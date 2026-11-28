@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271478
-Last-Updated: Sat, 28 Nov 2026 20:41:02 GMT
+Last-Updated: Sat, 28 Nov 2026 21:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -127987,7 +127987,7 @@ Linux::DVB::DVBT::Freq             1.01  S/SD/SDPRICE/Linux-DVB-DVBT-2.20.tar.gz
 Linux::DVB::DVBT::TS               0.08  S/SD/SDPRICE/Linux-DVB-DVBT-TS-0.08.tar.gz
 Linux::DVB::DVBT::Utils            2.07  S/SD/SDPRICE/Linux-DVB-DVBT-2.20.tar.gz
 Linux::DVB::Frontend               1.03  M/ML/MLEHMANN/Linux-DVB-1.03.tar.gz
-Linux::Epoll                      0.020  L/LE/LEONT/Linux-Epoll-0.020.tar.gz
+Linux::Epoll                      0.021  L/LE/LEONT/Linux-Epoll-0.021.tar.gz
 Linux::Ethtool                     0.11  D/DJ/DJCOLLINS/Linux-Ethtool-0.11.tar.gz
 Linux::Ethtool::Settings           0.11  D/DJ/DJCOLLINS/Linux-Ethtool-0.11.tar.gz
 Linux::Ethtool::WOL                0.11  D/DJ/DJCOLLINS/Linux-Ethtool-0.11.tar.gz
@@ -128064,12 +128064,12 @@ Linux::Ext2::FileAttributes        0.01  D/DW/DWILSON/Linux-Ext2-FileAttributes-
 Linux::Fanotify                   undef  B/BA/BASTIAN/Linux-Fanotify-1.2.0.tar.gz
 Linux::Fanotify::Event            undef  B/BA/BASTIAN/Linux-Fanotify-1.2.0.tar.gz
 Linux::Fanotify::FanotifyGroup    undef  B/BA/BASTIAN/Linux-Fanotify-1.2.0.tar.gz
-Linux::FD                         0.017  L/LE/LEONT/Linux-FD-0.017.tar.gz
-Linux::FD::Event                  0.017  L/LE/LEONT/Linux-FD-0.017.tar.gz
+Linux::FD                         0.018  L/LE/LEONT/Linux-FD-0.018.tar.gz
+Linux::FD::Event                  0.018  L/LE/LEONT/Linux-FD-0.018.tar.gz
 Linux::FD::Mem                    0.002  L/LE/LEONT/Linux-FD-Mem-0.002.tar.gz
 Linux::FD::Pid                    0.007  L/LE/LEONT/Linux-FD-Pid-0.007.tar.gz
-Linux::FD::Signal                 0.017  L/LE/LEONT/Linux-FD-0.017.tar.gz
-Linux::FD::Timer                  0.017  L/LE/LEONT/Linux-FD-0.017.tar.gz
+Linux::FD::Signal                 0.018  L/LE/LEONT/Linux-FD-0.018.tar.gz
+Linux::FD::Timer                  0.018  L/LE/LEONT/Linux-FD-0.018.tar.gz
 Linux::Fuser                        1.6  J/JS/JSTOWE/Linux-Fuser-1.6.tar.gz
 Linux::Fuser::FileDescriptor        1.6  J/JS/JSTOWE/Linux-Fuser-1.6.tar.gz
 Linux::Fuser::Procinfo              1.6  J/JS/JSTOWE/Linux-Fuser-1.6.tar.gz
