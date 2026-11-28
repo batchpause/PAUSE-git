@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678850
+Line-Count:  678854
 Written-By:  PAUSE version 1.005
-Date:        Sat, 28 Nov 2026 16:41:19 GMT
+Date:        Sat, 28 Nov 2026 23:42:19 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -554721,6 +554721,10 @@ Pongo::BSON,HAPPYBEAR,f
 Pongo::CheckVersion,HAPPYBEAR,f
 Pongo::Client,HAPPYBEAR,f
 Pongo::Logging,HAPPYBEAR,f
+Pono,YUSUKEBE,f
+Pono::Context,YUSUKEBE,f
+Pono::Request,YUSUKEBE,f
+Pono::TestResponse,YUSUKEBE,f
 Pony,DCANTRELL,f
 Pony::Object,BUGOV,f
 Pony::Object::Throwable,BUGOV,f
