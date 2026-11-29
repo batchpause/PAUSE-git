@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271483
-Last-Updated: Sun, 29 Nov 2026 02:29:02 GMT
+Line-Count:   271484
+Last-Updated: Sun, 29 Nov 2026 03:54:12 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4454,6 +4454,7 @@ Alien::Font::Vera                 0.016  B/BR/BRAMOS/Alien-Font-Vera-0.016.tar.g
 Alien::FontForge                  0.001  Z/ZM/ZMUGHAL/Alien-FontForge-0.001.tar.gz
 Alien::fpm                         0.04  N/NH/NHUBBARD/Alien-fpm-0.04.tar.gz
 Alien::FreeImage                  1.001  K/KM/KMX/Alien-FreeImage-1.001.tar.gz
+Alien::FreeType                    0.01  H/HA/HAX/Alien-FreeType-0.01.tar.gz
 Alien::freexl                      1.06  S/SL/SLAFFAN/Alien-freexl-1.06.tar.gz
 Alien::GCrypt                  1.006005000  A/AJ/AJGB/Alien-GCrypt-1.6.5.0.tar.gz
 Alien::gdal                        1.44  S/SL/SLAFFAN/Alien-gdal-1.44.tar.gz
