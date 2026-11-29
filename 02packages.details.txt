@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271486
-Last-Updated: Sun, 29 Nov 2026 05:54:12 GMT
+Last-Updated: Sun, 29 Nov 2026 06:17:03 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -6116,29 +6116,29 @@ AnyEvent::Log::LOG                undef  M/ML/MLEHMANN/AnyEvent-7.17.tar.gz
 AnyEvent::Loop                    undef  M/ML/MLEHMANN/AnyEvent-7.17.tar.gz
 AnyEvent::Mac::Pasteboard          0.03  O/OG/OGATA/AnyEvent-Mac-Pasteboard-0.03.tar.gz
 AnyEvent::Mattermost              0.002  J/JS/JSIME/AnyEvent-Mattermost-0.002.tar.gz
-AnyEvent::MCP                      0.91  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Base                0.91  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Client             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Client::HTTP       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Client::JSONL      undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Client::Request    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Config             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Extension          undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
+AnyEvent::MCP                      0.92  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Base                0.92  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Client             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Client::HTTP       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Client::JSONL      undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Client::Request    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Config             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Extension          undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
 AnyEvent::MCP::File               undef  M/ML/MLEHMANN/AnyEvent-MCP-0.82.tar.gz
-AnyEvent::MCP::Helper             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::IMAP::OAuth2       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::IMAP::Providers    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Permissions::Ask   undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server::Connect    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server::HTTP       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server::JSONL      undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server::Permissions undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server::Request    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server::Simple     undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Server::Toolset    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Workdirs           undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
-AnyEvent::MCP::Worker::IMAP       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.91.tar.gz
+AnyEvent::MCP::Helper             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::IMAP::OAuth2       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::IMAP::Providers    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Permissions::Ask   undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server             undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server::Connect    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server::HTTP       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server::JSONL      undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server::Permissions undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server::Request    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server::Simple     undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Server::Toolset    undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Workdirs           undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
+AnyEvent::MCP::Worker::IMAP       undef  M/ML/MLEHMANN/AnyEvent-MCP-0.92.tar.gz
 AnyEvent::mDNS                     0.06  M/MI/MIYAGAWA/AnyEvent-mDNS-0.06.tar.gz
 AnyEvent::Memcached                0.08  M/MO/MONS/AnyEvent-Memcached-0.08.tar.gz
 AnyEvent::Memcached::Hash::WithNext undef  M/MO/MONS/AnyEvent-Memcached-0.08.tar.gz
@@ -141173,7 +141173,7 @@ MicroWiki::Views                  undef  B/BE/BEPPU/Squatting-0.83.tar.gz
 MIDI                               0.84  C/CO/CONKLIN/MIDI-Perl-0.84.tar.gz
 MIDI::ALSA                         1.22  P/PJ/PJB/MIDI-ALSA-1.22.tar.gz
 MIDI::Chord::Guitar              0.0706  G/GE/GENE/MIDI-Chord-Guitar-0.0706.tar.gz
-MIDI::ClockDaemon                0.0100  G/GE/GENE/MIDI-ClockDaemon-0.0100.tar.gz
+MIDI::ClockDaemon                0.0101  G/GE/GENE/MIDI-ClockDaemon-0.0101.tar.gz
 MIDI::Device                     0.0300  G/GE/GENE/MIDI-Device-0.0300.tar.gz
 MIDI::Device::DX7                0.0101  G/GE/GENE/MIDI-Device-DX7-0.0101.tar.gz
 MIDI::Drummer::Tiny              0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
@@ -253593,17 +253593,17 @@ Voxgig::Struct::Bool           0.001000  R/RJ/RJRODGER/Voxgig-Struct-0.1.0.tar.g
 Voxgig::Struct::JsonParser     0.001000  R/RJ/RJRODGER/Voxgig-Struct-0.1.0.tar.gz
 Voxgig::Struct::Null           0.001000  R/RJ/RJRODGER/Voxgig-Struct-0.1.0.tar.gz
 Voxgig::Struct::OrderedHash    0.001000  R/RJ/RJRODGER/Voxgig-Struct-0.1.0.tar.gz
-VPNDetection                   3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::Bogon            3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::Bogons              undef  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::Cache            3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::Database         3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::Error            3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::Oauth            3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::OauthAccessDeniedError 3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::OauthError       3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::OauthExpiredTokenError 3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
-VPNDetection::Result           3.020000  M/MS/MSLM/VPNDetection-3.20.0.tar.gz
+VPNDetection                   3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::Bogon            3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::Bogons              undef  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::Cache            3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::Database         3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::Error            3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::Oauth            3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::OauthAccessDeniedError 3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::OauthError       3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::OauthExpiredTokenError 3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
+VPNDetection::Result           3.021000  M/MS/MSLM/VPNDetection-3.21.0.tar.gz
 vpopmail                           0.08  S/SS/SSCANLON/vpopmail-0.08.tar.gz
 vptk_w::ConfigRead                undef  F/FE/FELIXL/vptk/vptk_w_2_42b.tgz
 vptk_w::EditorServices            undef  F/FE/FELIXL/vptk/vptk_w_2_42b.tgz
