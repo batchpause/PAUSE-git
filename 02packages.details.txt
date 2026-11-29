@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271487
-Last-Updated: Sun, 29 Nov 2026 16:54:11 GMT
+Last-Updated: Sun, 29 Nov 2026 17:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -21598,7 +21598,7 @@ Audio::RaveMPServer                0.01  D/DO/DOUGM/Audio-RaveMP-0.04.tar.gz
 Audio::RaveMPSlotRemote           undef  D/DO/DOUGM/Audio-RaveMP-0.04.tar.gz
 Audio::Resonator                  undef  N/NI/NI-S/Audio-1.029.tar.gz
 Audio::RPLD                       0.006  S/ST/STEPHANJ/Audio-RPLD-0.006.tar.gz
-Audio::Scan                        1.13  E/EL/ELBRUS/Audio-Scan-1.13.tar.gz
+Audio::Scan                        1.14  E/EL/ELBRUS/Audio-Scan-1.14.tar.gz
 Audio::Scrobbler                   0.01  R/RO/ROAM/Audio-Scrobbler-0.01.tar.gz
 Audio::Scrobbler2                  1.00  B/BA/BAGET/Audio-Scrobbler2-1.00.tar.gz
 Audio::SID                         4.01  L/LA/LALA/Audio-SID-4.01.tar.gz
@@ -120881,7 +120881,7 @@ JSON::Schema::Modern::Vocabulary::Validation 0.654  E/ET/ETHER/JSON-Schema-Moder
 JSON::Schema::Null                0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
 JSON::Schema::Result              0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
 JSON::Schema::Shorthand          v0.0.2  Y/YA/YANICK/JSON-Schema-Shorthand-0.0.2.tar.gz
-JSON::Schema::Tiny                0.035  E/ET/ETHER/JSON-Schema-Tiny-0.035.tar.gz
+JSON::Schema::Tiny                0.036  E/ET/ETHER/JSON-Schema-Tiny-0.036.tar.gz
 JSON::Schema::ToJSON               0.20  L/LE/LEEJO/JSON-Schema-ToJSON-0.20.tar.gz
 JSON::Schema::Types               0.001  E/ET/ETHER/JSON-Schema-Types-0.001.tar.gz
 JSON::Schema::Validate         0.009002  J/JD/JDEGUEST/JSON-Schema-Validate-v0.9.2.tar.gz
@@ -148612,14 +148612,14 @@ Music::NeoRiemannianTonnetz        0.27  J/JM/JMATES/Music-NeoRiemannianTonnetz-
 Music::Note                        0.01  B/BD/BDAGLISH/Music-Note-0.01.tar.gz
 Music::Note::Frequency             0.05  K/KR/KROH/Music-Note-Frequency-0.05.tar.gz
 Music::Note::Role::Operators       0.04  Z/ZA/ZARQUON/Music-Note-Role-Operators-0.04.tar.gz
-Music::NWC2MusicXML            0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
-Music::NWC2MusicXML::Diagnostics 0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
-Music::NWC2MusicXML::Event     0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
-Music::NWC2MusicXML::MusicXML  0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
-Music::NWC2MusicXML::NWC       0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
-Music::NWC2MusicXML::Parser    0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
-Music::NWC2MusicXML::Score     0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
-Music::NWC2MusicXML::Staff     0.003001  N/NH/NHORNE/Music-NWC2MusicXML-0.003.1.tar.gz
+Music::NWC2MusicXML            0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
+Music::NWC2MusicXML::Diagnostics 0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
+Music::NWC2MusicXML::Event     0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
+Music::NWC2MusicXML::MusicXML  0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
+Music::NWC2MusicXML::NWC       0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
+Music::NWC2MusicXML::Parser    0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
+Music::NWC2MusicXML::Score     0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
+Music::NWC2MusicXML::Staff     0.003002  N/NH/NHORNE/Music-NWC2MusicXML-0.003.2.tar.gz
 Music::Percussion::Tabla         0.0803  G/GE/GENE/Music-Percussion-Tabla-0.0803.tar.gz
 Music::PitchNum                    0.09  J/JM/JMATES/Music-PitchNum-0.09.tar.gz
 Music::PitchNum::ABC               0.09  J/JM/JMATES/Music-PitchNum-0.09.tar.gz
