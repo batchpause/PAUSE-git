@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678880
+Line-Count:  678900
 Written-By:  PAUSE version 1.005
-Date:        Sun, 29 Nov 2026 20:18:06 GMT
+Date:        Sun, 29 Nov 2026 22:18:24 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -621538,6 +621538,26 @@ Text::Mecabist::Helper,TOMITA,f
 Text::Mecabist::Iter,TOMITA,f
 Text::Mecabist::Node,TOMITA,f
 Text::MediaWiki::Parser,LEGIONER,f
+Text::MediaWiki::Parser::Builder,LEGIONER,f
+Text::MediaWiki::Parser::Contexts,LEGIONER,f
+Text::MediaWiki::Parser::Definitions,LEGIONER,f
+Text::MediaWiki::Parser::Entities,LEGIONER,f
+Text::MediaWiki::Parser::Node,LEGIONER,f
+Text::MediaWiki::Parser::Node::Argument,LEGIONER,f
+Text::MediaWiki::Parser::Node::Attribute,LEGIONER,f
+Text::MediaWiki::Parser::Node::Comment,LEGIONER,f
+Text::MediaWiki::Parser::Node::ExternalLink,LEGIONER,f
+Text::MediaWiki::Parser::Node::HTMLEntity,LEGIONER,f
+Text::MediaWiki::Parser::Node::Heading,LEGIONER,f
+Text::MediaWiki::Parser::Node::Parameter,LEGIONER,f
+Text::MediaWiki::Parser::Node::Tag,LEGIONER,f
+Text::MediaWiki::Parser::Node::Template,LEGIONER,f
+Text::MediaWiki::Parser::Node::Text,LEGIONER,f
+Text::MediaWiki::Parser::Node::Wikilink,LEGIONER,f
+Text::MediaWiki::Parser::NodeList,LEGIONER,f
+Text::MediaWiki::Parser::Token,LEGIONER,f
+Text::MediaWiki::Parser::Tokenizer,LEGIONER,f
+Text::MediaWiki::Parser::Wikicode,LEGIONER,f
 Text::Median,LMETCALF,f
 Text::MediawikiFormat,DPRICE,f
 Text::MediawikiFormat,MANWAR,c
