@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271508
-Last-Updated: Sun, 29 Nov 2026 20:17:02 GMT
+Last-Updated: Sun, 29 Nov 2026 20:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -78624,7 +78624,7 @@ File::Stat::Moose                  0.06  D/DE/DEXTER/File-Stat-Moose-0.06.tar.gz
 File::Stat::OO                     0.03  D/DH/DHORNE/File-Stat-OO-0.03.tar.gz
 File::Stat::Trigger                0.05  A/AK/AKIHITO/File-Stat-Trigger-0.05.tar.gz
 File::StatCache                    0.06  P/PE/PEVANS/File-StatCache-0.06.tar.gz
-File::StatX                       0.005  L/LE/LEONT/File-StatX-0.005.tar.gz
+File::StatX                       0.006  L/LE/LEONT/File-StatX-0.006.tar.gz
 File::Sticker                       4.9  R/RU/RUBYKAT/File-Sticker-4.9.tar.gz
 File::Sticker::Database             4.9  R/RU/RUBYKAT/File-Sticker-4.9.tar.gz
 File::Sticker::Derive               4.9  R/RU/RUBYKAT/File-Sticker-4.9.tar.gz
@@ -229502,7 +229502,7 @@ Stats::Fermi::FermiDiracStats     undef  K/KO/KOBOLDWIZ/Perl5/Stats-Fermi-0.1.7.
 Stats::Hawking                 0.001003  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
 Stats::Hawking::HawkingTemperature undef  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
 Stats::Hawking::HTRandom          undef  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
-Stats::LikeR                     0.3501  D/DC/DCON/Stats-LikeR-0.3501.tar.gz
+Stats::LikeR                     0.3502  D/DC/DCON/Stats-LikeR-0.3502.tar.gz
 Stats::LikeR::col                  0.28  D/DC/DCON/Stats-LikeR-0.28.tar.gz
 Stats::LikeR::Pred                 0.16  D/DC/DCON/Stats-LikeR-0.16.tar.gz
 Stats::LikeR::Usage              0.3413  D/DC/DCON/Stats-LikeR-0.3413.tar.gz
