@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678901
+Line-Count:  678908
 Written-By:  PAUSE version 1.005
-Date:        Sun, 29 Nov 2026 22:55:31 GMT
+Date:        Sun, 29 Nov 2026 23:18:22 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -8035,6 +8035,7 @@ Alien::Packages::Pkg_Info::pkgsrc,REHSACK,f
 Alien::Packages::Pkg_Info::ports,REHSACK,f
 Alien::Packages::Rpm,REHSACK,f
 Alien::Packages::RpmDB,REHSACK,f
+Alien::PhysFS,SANKO,f
 Alien::PlantUML,ZMUGHAL,f
 Alien::Plotly::Kaleido,SLOYD,f
 Alien::Plotly::Orca,SLOYD,f
@@ -137163,6 +137164,10 @@ Ekorn::Pipeline::Stages::Taps,CPANIC,f
 Ekorn::Pipeline::Stop,CPANIC,f
 Ekorn::Pipeline::Sugar,CPANIC,f
 Ekorn::Pipeline::Tooling,CPANIC,f
+Ekorn::Pipeline::Workers,CPANIC,f
+Ekorn::Pipeline::Workers::Pool,CPANIC,f
+Ekorn::Pipeline::Workers::Wire,CPANIC,f
+Ekorn::Pipeline::Workers::Worker,CPANIC,f
 Ekps9566,INA,f
 Eksc5601,INA,f
 Elastic::Doc,DIEGOK,c
@@ -154260,6 +154265,7 @@ Game::Oware::Variant,LNATION,f
 Game::Pexeso,POTYL,f
 Game::Pexeso::Card,POTYL,f
 Game::Pexeso::Spinner,POTYL,f
+Game::PhysicsFS,SANKO,f
 Game::Planeshift::Info,DUPUISARN,f
 Game::PlatformsOfPeril,JMATES,f
 Game::PseudoRand,JMATES,f
@@ -336852,6 +336858,7 @@ Image::PNM,DOY,c
 Image::ParseGIF,BENL,f
 Image::Pbm,SGOELDNER,f
 Image::Photo,BPOSTLE,f
+Image::Pixels,LNATION,f
 Image::Placeholder,MNF,f
 Image::Pngslimmer,ACMCMEN,f
 Image::Processor,AARONJJ,f
