@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271505
-Last-Updated: Sun, 29 Nov 2026 19:29:02 GMT
+Line-Count:   271506
+Last-Updated: Sun, 29 Nov 2026 19:54:21 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -240217,6 +240217,7 @@ Text::Mecabist::Helper            undef  T/TO/TOMITA/Text-Mecabist-0.02.tar.gz
 Text::Mecabist::Iter              undef  T/TO/TOMITA/Text-Mecabist-0.02.tar.gz
 Text::Mecabist::Node              undef  T/TO/TOMITA/Text-Mecabist-0.02.tar.gz
 Text::Median                       0.02  L/LM/LMETCALF/Text-Median-0.02.tar.gz
+Text::MediaWiki::Parser           0.001  L/LE/LEGIONER/Text-MediaWiki-Parser-0.001.tar.gz
 Text::MediawikiFormat              1.04  S/SZ/SZABGAB/Text-MediawikiFormat-1.04.tar.gz
 Text::MediawikiFormat::Blocks      1.04  S/SZ/SZABGAB/Text-MediawikiFormat-1.04.tar.gz
 Text::Merge                        0.36  S/SH/SHARRIS/Text-Merge-0.36.tar.gz
