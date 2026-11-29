@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271486
-Last-Updated: Sun, 29 Nov 2026 06:17:03 GMT
+Last-Updated: Sun, 29 Nov 2026 06:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8844,7 +8844,7 @@ App::ansicolumn::Document         undef  U/UT/UTASHIRO/App-ansicolumn-1.73.tar.g
 App::ansiecho                      1.10  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiecho::Util               undef  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiexpand                    1.06  U/UT/UTASHIRO/App-ansiexpand-1.06.tar.gz
-App::ansifold                      1.39  U/UT/UTASHIRO/App-ansifold-1.39.tar.gz
+App::ansifold                      1.40  U/UT/UTASHIRO/App-ansifold-1.40.tar.gz
 App::ansipic                       0.03  U/UT/UTASHIRO/Text-ANSI-Image-0.03.tar.gz
 App::ansiprintf                    2.07  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
 App::ansiprintf::Util             undef  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
@@ -13946,15 +13946,15 @@ App::Perlambda::CLI::Dist         undef  M/MO/MOZNION/App-Perlambda-0.01.tar.gz
 App::Perlambda::CLI::Help         undef  M/MO/MOZNION/App-Perlambda-0.01.tar.gz
 App::Perlambda::CLI::Update       undef  M/MO/MOZNION/App-Perlambda-0.01.tar.gz
 App::Perlambda::Util              undef  M/MO/MOZNION/App-Perlambda-0.01.tar.gz
-App::perlbrew                      1.02  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::HTTP               undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::Patchperl          undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::Path               undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::Path::Installation undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::Path::Installations undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::Path::Root         undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::Sys                undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
-App::Perlbrew::Util               undef  G/GU/GUGOD/App-perlbrew-1.02.tar.gz
+App::perlbrew                      1.03  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::HTTP               undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::Patchperl          undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::Path               undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::Path::Installation undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::Path::Installations undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::Path::Root         undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::Sys                undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
+App::Perlbrew::Util               undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
 App::PerlbrewUtils                 0.04  P/PE/PERLANCAR/App-PerlbrewUtils-0.04.tar.gz
 App::PerlCalc                    v1.2.0  D/DA/DAVID/App-PerlCalc-v1.2.0.tar.gz
 App::PerlCriticUtils              0.008  P/PE/PERLANCAR/App-PerlCriticUtils-0.008.tar.gz
@@ -61015,7 +61015,7 @@ DateTime::TimeZone::Local::Android 2.72  D/DR/DROLSKY/DateTime-TimeZone-2.72.tar
 DateTime::TimeZone::Local::hpux   undef  D/DO/DOLMEN/DateTime-TimeZone-HPUX-1.04.tar.gz
 DateTime::TimeZone::Local::Unix    2.72  D/DR/DROLSKY/DateTime-TimeZone-2.72.tar.gz
 DateTime::TimeZone::Local::VMS     2.72  D/DR/DROLSKY/DateTime-TimeZone-2.72.tar.gz
-DateTime::TimeZone::Local::Win32   2.09  D/DA/DAPINK/DateTime-TimeZone-Local-Win32-2.09.tar.gz
+DateTime::TimeZone::Local::Win32   2.10  D/DA/DAPINK/DateTime-TimeZone-Local-Win32-2.10.tar.gz
 DateTime::TimeZone::MET            2.62  D/DR/DROLSKY/DateTime-TimeZone-2.62.tar.gz
 DateTime::TimeZone::MST            2.62  D/DR/DROLSKY/DateTime-TimeZone-2.62.tar.gz
 DateTime::TimeZone::MST7MDT        2.72  D/DR/DROLSKY/DateTime-TimeZone-2.72.tar.gz
