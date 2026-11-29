@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271508
-Last-Updated: Sun, 29 Nov 2026 20:41:02 GMT
+Last-Updated: Sun, 29 Nov 2026 21:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -267710,7 +267710,7 @@ XML::ParseDTD                  0.001004  M/MO/MORNI/XML-ParseDTD-0.1.4.tar.gz
 XML::Parsepp                       0.08  K/KE/KEICHNER/XML-Parsepp-0.08.tar.gz
 XML::Parsepp::ExpatNB              0.08  K/KE/KEICHNER/XML-Parsepp-0.08.tar.gz
 XML::Parsepp::Testgen              0.03  K/KE/KEICHNER/XML-Parsepp-Testgen-0.03.tar.gz
-XML::Parser                        2.59  T/TO/TODDR/XML-Parser-2.59.tar.gz
+XML::Parser                        2.61  T/TO/TODDR/XML-Parser-2.61.tar.gz
 XML::Parser::ClinicalTrials::Study 1.20150818  C/CH/CHROMATIC/XML-Parser-ClinicalTrials-Study-1.20150818.tar.gz
 XML::Parser::ClinicalTrials::Study::Contact 1.20150818  C/CH/CHROMATIC/XML-Parser-ClinicalTrials-Study-1.20150818.tar.gz
 XML::Parser::ClinicalTrials::Study::Design 1.20150818  C/CH/CHROMATIC/XML-Parser-ClinicalTrials-Study-1.20150818.tar.gz
@@ -267724,7 +267724,7 @@ XML::Parser::Debug                 2.31  C/CO/COOPERCL/XML-Parser-2.31.tar.gz
 XML::Parser::Dom                   1.46  T/TJ/TJMATHER/XML-DOM-1.46.tar.gz
 XML::Parser::EasyTree              0.01  E/EB/EBOHLMAN/XML-Parser-EasyTree-0.01.tar.gz
 XML::Parser::Encinfo               2.36  M/MS/MSERGEANT/XML-Parser-2.36.tar.gz
-XML::Parser::Expat                 2.59  T/TO/TODDR/XML-Parser-2.59.tar.gz
+XML::Parser::Expat                 2.61  T/TO/TODDR/XML-Parser-2.61.tar.gz
 XML::Parser::Expat::Dispatched    0.952  P/PA/PATPATPAT/XML-Parser-Expat-Dispatched-0.952.tar.gz
 XML::Parser::ExpatNB               2.36  M/MS/MSERGEANT/XML-Parser-2.36.tar.gz
 XML::Parser::GlobEvents           0.400  B/BA/BARTL/XML-Parser-GlobEvents-0.400.tar.gz
@@ -267748,17 +267748,17 @@ XML::Parser::PerlSAX               0.08  K/KM/KMACLEOD/libxml-perl-0.08.tar.gz
 XML::Parser::PYX                   0.07  M/MS/MSERGEANT/XML-PYX-0.07.tar.gz
 XML::Parser::REX                   1.01  J/JH/JHIVER/XML-Parser-REX-1.01.tar.gz
 XML::Parser::Stream                2.31  C/CO/COOPERCL/XML-Parser-2.31.tar.gz
-XML::Parser::Style::Debug         undef  T/TO/TODDR/XML-Parser-2.59.tar.gz
+XML::Parser::Style::Debug         undef  T/TO/TODDR/XML-Parser-2.61.tar.gz
 XML::Parser::Style::EasyTree       0.09  M/MO/MONS/XML-Parser-Style-EasyTree-0.09.tar.gz
 XML::Parser::Style::Elemental      0.72  T/TI/TIMA/XML-Elemental-2.11.tar.gz
 XML::Parser::Style::ETree          0.09  M/MO/MONS/XML-Parser-Style-EasyTree-0.09.tar.gz
 XML::Parser::Style::IxTree          1.0  A/AF/AFAN/XML-Parser-Style-IxTree-1.0.tar.gz
-XML::Parser::Style::Objects       undef  T/TO/TODDR/XML-Parser-2.59.tar.gz
+XML::Parser::Style::Objects       undef  T/TO/TODDR/XML-Parser-2.61.tar.gz
 XML::Parser::Style::RDF            0.01  A/AW/AWIN/XML-Parser-Style-RDF-0.01.tar.gz
 XML::Parser::Style::RDF::State     0.01  A/AW/AWIN/XML-Parser-Style-RDF-0.01.tar.gz
-XML::Parser::Style::Stream        undef  T/TO/TODDR/XML-Parser-2.59.tar.gz
-XML::Parser::Style::Subs          undef  T/TO/TODDR/XML-Parser-2.59.tar.gz
-XML::Parser::Style::Tree          undef  T/TO/TODDR/XML-Parser-2.59.tar.gz
+XML::Parser::Style::Stream        undef  T/TO/TODDR/XML-Parser-2.61.tar.gz
+XML::Parser::Style::Subs          undef  T/TO/TODDR/XML-Parser-2.61.tar.gz
+XML::Parser::Style::Tree          undef  T/TO/TODDR/XML-Parser-2.61.tar.gz
 XML::Parser::Subs                  2.31  C/CO/COOPERCL/XML-Parser-2.31.tar.gz
 XML::Parser::SVG2zinc              0.10  C/CM/CMERTZ/svg-svg2zinc-0.10.tar.gz
 XML::Parser::Tree                  2.31  C/CO/COOPERCL/XML-Parser-2.31.tar.gz
