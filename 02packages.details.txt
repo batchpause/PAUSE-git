@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271484
-Last-Updated: Sun, 29 Nov 2026 03:54:12 GMT
+Line-Count:   271485
+Last-Updated: Sun, 29 Nov 2026 04:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4655,6 +4655,7 @@ Alien::Qhull::Install::Files   v8.0.2.2  D/DJ/DJERIUS/Alien-Qhull-v8.0.2.2.tar.g
 Alien::QtSmoke                 4.003003  C/CB/CBUREL/Alien-QtSmoke-4.3.3.tar.gz
 Alien::raylib                     0.025  A/AT/ATHREEF/Alien-raylib-0.025.tar.gz
 Alien::raylib5                     0.03  P/PE/PERIGRIN/Alien-raylib5-0.03.tar.gz
+Alien::RmlUi                       0.02  H/HA/HAX/Alien-RmlUi-0.02.tar.gz
 Alien::Role                        2.88  P/PL/PLICEASE/Alien-Build-2.88.tar.gz
 Alien::Role::Alt                   0.05  P/PL/PLICEASE/Alien-Role-Alt-0.05.tar.gz
 Alien::Role::Dino                  0.08  P/PL/PLICEASE/Alien-Role-Dino-0.08.tar.gz
