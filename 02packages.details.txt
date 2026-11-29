@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271536
-Last-Updated: Sun, 29 Nov 2026 23:17:02 GMT
+Last-Updated: Sun, 29 Nov 2026 23:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -73445,36 +73445,36 @@ Ekahau::Server::Test::Background  undef  G/GI/GIFF/Ekahau-0.001.tar.gz
 Ekahau::Server::Test::Listener    undef  G/GI/GIFF/Ekahau-0.001.tar.gz
 Ekoi8r                             1.22  I/IN/INA/KOI8R/KOI8R-1.22.tar.gz
 Ekoi8u                             1.22  I/IN/INA/KOI8U/KOI8U-1.22.tar.gz
-Ekorn::Pipeline                  v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Context         v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::CSV             v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::CSV::Text        undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Element         v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Errors          v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Factories       v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Feed            v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
+Ekorn::Pipeline                  v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Context         v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::CSV             v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::CSV::Text        undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Element         v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Errors          v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Factories       v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Feed            v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
 Ekorn::Pipeline::Futures         v0.1.0  C/CP/CPANIC/Ekorn-Pipeline-Futures-v0.1.0.tar.gz
-Ekorn::Pipeline::Gather          v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Iterator        v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::JSON            v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Operators       v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Operators::Chain undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Operators::Stages undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Origin           undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Pipes           v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Sink            v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Sink::Many       undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Sink::One        undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Sinks           v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Source          v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Sources         v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Stage           v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Stages::Batch   v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Stages::Flow    v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Stages::Taps    v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Stop            v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Sugar           v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
-Ekorn::Pipeline::Tooling         v0.5.1  C/CP/CPANIC/Ekorn-Pipeline-v0.5.1.tar.gz
+Ekorn::Pipeline::Gather          v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Iterator        v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::JSON            v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Operators       v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Operators::Chain undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Operators::Stages undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Origin           undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Pipes           v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Sink            v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Sink::Many       undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Sink::One        undef  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Sinks           v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Source          v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Sources         v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Stage           v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Stages::Batch   v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Stages::Flow    v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Stages::Taps    v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Stop            v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Sugar           v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
+Ekorn::Pipeline::Tooling         v0.5.2  C/CP/CPANIC/Ekorn-Pipeline-v0.5.2.tar.gz
 Ekorn::Pipeline::Workers         v0.1.0  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.0.tar.gz
 Ekorn::Pipeline::Workers::Pool   v0.1.0  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.0.tar.gz
 Ekorn::Pipeline::Workers::Wire   v0.1.0  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.0.tar.gz
