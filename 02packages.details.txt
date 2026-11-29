@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271487
-Last-Updated: Sun, 29 Nov 2026 17:54:07 GMT
+Line-Count:   271496
+Last-Updated: Sun, 29 Nov 2026 18:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -43960,7 +43960,7 @@ CheckAncestors                    undef  T/TJ/TJMATHER/XML-DOM-1.46.tar.gz
 checkDependencies                 undef  D/DG/DGALAN/IxNetwork-9.01.tar.gz
 CheckDisplayReads                 undef  T/TJ/TJBYRNE/PerlActor-0.02.tar.gz
 Checkster                         0.001  D/DV/DVINCI/Checkster-0.001.tar.gz
-CheerLights::API                   1.00  N/NO/NOTHANS/CheerLights-API-1.00.tar.gz
+CheerLights::API                   1.01  N/NO/NOTHANS/CheerLights-API-1.01.tar.gz
 Chef                               0.01  H/HO/HOLOWAY/Chef-0.01.tar.gz
 Chef::Encoder                       1.1  B/BP/BPATEL/Chef-REST-Client-1.2.tar.gz
 Chef::Encoder::base64               1.1  B/BP/BPATEL/Chef-REST-Client-1.2.tar.gz
@@ -87108,7 +87108,7 @@ Getopt::TypeConstraint::Mouse      0.05  C/CS/CSIDE/Getopt-TypeConstraint-Mouse-
 Getopt::Usaginator               0.0012  R/RO/ROKR/Getopt-Usaginator-0.0012.tar.gz
 Getopt::Valid                  0.001004  U/UK/UKAUTZ/Getopt-Valid-v0.1.4.tar.gz
 Getopt::Whatever                   0.01  J/JM/JMCADA/Getopt-Whatever-0.01.tar.gz
-Getopt::WonderBra                  1.05  R/RP/RPAUL/Getopt-WonderBra-1.05.tar.gz
+Getopt::WonderBra                  1.06  R/RP/RPAUL/Getopt-WonderBra-1.06.tar.gz
 Getopt::XML                        0.53  R/RG/RGLAUE/Getopt-XML-0.53.tgz
 Getopt::Yagow                      1.01  E/EC/ECASTILLA/Getopt-Yagow-1.01.tar.gz
 Getopt::Yath                   2.000011  E/EX/EXODIST/Getopt-Yath-2.000011.tar.gz
@@ -205707,6 +205707,7 @@ POSIX::1003::Termios               1.02  M/MA/MARKOV/POSIX-1003-1.02.tar.gz
 POSIX::1003::Time                  1.02  M/MA/MARKOV/POSIX-1003-1.02.tar.gz
 POSIX::1003::User                  1.02  M/MA/MARKOV/POSIX-1003-1.02.tar.gz
 POSIX::2008                        0.30  C/CG/CGPAN/POSIX-2008-0.30.tar.gz
+POSIX::At                          0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
 POSIX::AtFork                      0.04  N/NI/NIKOLAS/POSIX-AtFork-0.04.tar.gz
 POSIX::bsearch                     0.02  D/DA/DAVIDNICO/POSIX-bsearch-0.02.tar.gz
 POSIX::getpeername                 0.01  K/KA/KAZEBURO/POSIX-getpeername-0.01.tar.gz
@@ -205732,6 +205733,13 @@ POSIX::strftime::GNU             0.0305  D/DE/DEXTER/POSIX-strftime-GNU-0.0305.t
 POSIX::strftime::GNU::PP         0.0305  D/DE/DEXTER/POSIX-strftime-GNU-0.0305.tar.gz
 POSIX::strftime::GNU::XS         0.0305  D/DE/DEXTER/POSIX-strftime-GNU-0.0305.tar.gz
 POSIX::strptime                    0.13  G/GO/GOZER/POSIX-strptime-0.13.tar.gz
+POSIX::Structs                     0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
+POSIX::Structs::Dirent             0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
+POSIX::Structs::Flock              0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
+POSIX::Structs::Iovec              0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
+POSIX::Structs::Stat               0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
+POSIX::Structs::Timespec           0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
+POSIX::Structs::Timeval            0.01  R/RP/RPAUL/POSIX-At-0.01.tar.gz
 POSIX::Termios                    undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 POSIX::Util                        0.10  M/MA/MARKOV/POSIX-Util-0.10.tar.gz
 POSIX::Wide                          12  K/KR/KRYDE/POSIX-Wide-12.tar.gz
@@ -207016,6 +207024,7 @@ Process::Storable                  0.30  A/AD/ADAMK/Process-0.30.tar.gz
 Process::SubProcess            2.001012  B/BO/BODOLFO/Process-SubProcess-2.1.12.tar.gz
 Process::SubProcess::Group        undef  B/BO/BODOLFO/Process-SubProcess-2.1.12.tar.gz
 Process::SubProcess::Pool         undef  B/BO/BODOLFO/Process-SubProcess-2.1.12.tar.gz
+Process::Sudo                     1.001  R/RP/RPAUL/Process-Sudo-1.001.tar.gz
 Process::YAML                      0.04  S/SM/SMUELLER/Process-YAML-0.04.tar.gz
 Proch::N50                       v1.7.0  P/PR/PROCH/Proch-N50-1.7.0.tar.gz
 Proch::Seqfu                     v1.7.0  P/PR/PROCH/Proch-N50-1.7.0.tar.gz

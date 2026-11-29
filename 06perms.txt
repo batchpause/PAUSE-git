@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678859
+Line-Count:  678868
 Written-By:  PAUSE version 1.005
-Date:        Sun, 29 Nov 2026 16:41:28 GMT
+Date:        Sun, 29 Nov 2026 18:30:12 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -444547,6 +444547,7 @@ POSIX::1003::User,MARKOV,f
 POSIX::2008,CGPAN,f
 POSIX::3,MARKOV,f
 POSIX::Account::LDAP,JFENAL,f
+POSIX::At,RPAUL,f
 POSIX::AtFork,GFUJI,f
 POSIX::AtFork,NIKOLAS,c
 POSIX::Open3,AMBS,f
@@ -444603,6 +444604,13 @@ POSIX::SigSet,RJBS,f
 POSIX::SigSet,SHAY,c
 POSIX::SigSet,XSAWYERX,c
 POSIX::Socket,YURY,f
+POSIX::Structs,RPAUL,f
+POSIX::Structs::Dirent,RPAUL,f
+POSIX::Structs::Flock,RPAUL,f
+POSIX::Structs::Iovec,RPAUL,f
+POSIX::Structs::Stat,RPAUL,f
+POSIX::Structs::Timespec,RPAUL,f
+POSIX::Structs::Timeval,RPAUL,f
 POSIX::Termios,NOVOZHILV,f
 POSIX::Util,MARKOV,f
 POSIX::Wide,KRYDE,f
@@ -556045,6 +556053,7 @@ Process::Storable,ETHER,c
 Process::SubProcess,BODOLFO,f
 Process::SubProcess::Group,BODOLFO,f
 Process::SubProcess::Pool,BODOLFO,f
+Process::Sudo,RPAUL,f
 Process::YAML,SMUELLER,f
 ProcessHandle,DORMANDO,f
 ProcessHash,RJBS,f
