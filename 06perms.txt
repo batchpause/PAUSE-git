@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678900
+Line-Count:  678901
 Written-By:  PAUSE version 1.005
-Date:        Sun, 29 Nov 2026 22:18:24 GMT
+Date:        Sun, 29 Nov 2026 22:55:31 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -137141,6 +137141,7 @@ Ekorn::Pipeline::Element,CPANIC,f
 Ekorn::Pipeline::Errors,CPANIC,f
 Ekorn::Pipeline::Factories,CPANIC,f
 Ekorn::Pipeline::Feed,CPANIC,f
+Ekorn::Pipeline::Futures,CPANIC,f
 Ekorn::Pipeline::Gather,CPANIC,f
 Ekorn::Pipeline::Iterator,CPANIC,f
 Ekorn::Pipeline::JSON,CPANIC,f
