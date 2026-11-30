@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271564
-Last-Updated: Mon, 30 Nov 2026 17:41:02 GMT
+Line-Count:   271565
+Last-Updated: Mon, 30 Nov 2026 18:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -11457,12 +11457,12 @@ App::Greple::ical                  1.00  U/UT/UTASHIRO/App-Greple-ical-1.00.tar.
 App::Greple::jq                    0.06  U/UT/UTASHIRO/App-Greple-jq-0.06.tar.gz
 App::Greple::L                     1.01  U/UT/UTASHIRO/App-Greple-L-1.01.tar.gz
 App::Greple::line                 undef  U/UT/UTASHIRO/App-Greple-9.23.tar.gz
-App::Greple::md                    1.34  U/UT/UTASHIRO/App-mdee-1.34.tar.gz
-App::Greple::md::Blocks            1.34  U/UT/UTASHIRO/App-mdee-1.34.tar.gz
-App::Greple::md::Image            undef  U/UT/UTASHIRO/App-mdee-1.34.tar.gz
-App::Greple::md::Mermaid          undef  U/UT/UTASHIRO/App-mdee-1.34.tar.gz
-App::Greple::md::Step             undef  U/UT/UTASHIRO/App-mdee-1.34.tar.gz
-App::Greple::md::widen             1.34  U/UT/UTASHIRO/App-mdee-1.34.tar.gz
+App::Greple::md                    1.35  U/UT/UTASHIRO/App-mdee-1.35.tar.gz
+App::Greple::md::Blocks            1.35  U/UT/UTASHIRO/App-mdee-1.35.tar.gz
+App::Greple::md::Image            undef  U/UT/UTASHIRO/App-mdee-1.35.tar.gz
+App::Greple::md::Mermaid          undef  U/UT/UTASHIRO/App-mdee-1.35.tar.gz
+App::Greple::md::Step             undef  U/UT/UTASHIRO/App-mdee-1.35.tar.gz
+App::Greple::md::widen             1.35  U/UT/UTASHIRO/App-mdee-1.35.tar.gz
 App::Greple::msdoc                 1.07  U/UT/UTASHIRO/App-Greple-msdoc-1.07.tar.gz
 App::Greple::NumberUtil           undef  U/UT/UTASHIRO/App-Greple-8.3203.tar.gz
 App::Greple::Pattern              undef  U/UT/UTASHIRO/App-Greple-10.05.tar.gz
@@ -12612,7 +12612,7 @@ App::MCP::CLI::Command::servers  v0.0.1  M/MA/MANWAR/App-MCP-CLI-v0.0.1.tar.gz
 App::MCP::CLI::Command::version  v0.0.1  M/MA/MANWAR/App-MCP-CLI-v0.0.1.tar.gz
 App::MCP::CLI::Config            v0.0.1  M/MA/MANWAR/App-MCP-CLI-v0.0.1.tar.gz
 App::md2html                   0.001001  C/CR/CRABAPP/App-md2html-0.01.1.tar.gz
-App::mdee                          1.34  U/UT/UTASHIRO/App-mdee-1.34.tar.gz
+App::mdee                          1.35  U/UT/UTASHIRO/App-mdee-1.35.tar.gz
 App::MechaCPAN                     0.32  A/AT/ATRODO/App-MechaCPAN-0.32.tar.gz
 App::MechaCPAN::Deploy            undef  A/AT/ATRODO/App-MechaCPAN-0.32.tar.gz
 App::MechaCPAN::Install           undef  A/AT/ATRODO/App-MechaCPAN-0.32.tar.gz
@@ -45814,10 +45814,10 @@ Class::Scalar                  0.001002  J/JD/JDEGUEST/Class-Generic-v0.1.1.tar.
 Class::Scalar::Iter               undef  K/KM/KMACLEOD/Class-Visitor-0.02.tar.gz
 Class::SelfMethods                 1.08  T/TE/TEVERETT/Class-SelfMethods-1.08.tar.gz
 Class::Serializer                  0.04  N/NI/NILSONSFJ/Class-Serializer-0.04.tar.gz
-Class::Shared                   0.001.0  N/NH/NHORNE/Class-Shared-0.001.0.tar.gz
-Class::Shared::Backend          0.001.0  N/NH/NHORNE/Class-Shared-0.001.0.tar.gz
-Class::Shared::Frontend         0.001.0  N/NH/NHORNE/Class-Shared-0.001.0.tar.gz
-Class::Shared::Protocol         0.001.0  N/NH/NHORNE/Class-Shared-0.001.0.tar.gz
+Class::Shared                   0.001.1  N/NH/NHORNE/Class-Shared-0.001.1.tar.gz
+Class::Shared::Backend          0.001.1  N/NH/NHORNE/Class-Shared-0.001.1.tar.gz
+Class::Shared::Frontend         0.001.1  N/NH/NHORNE/Class-Shared-0.001.1.tar.gz
+Class::Shared::Protocol         0.001.1  N/NH/NHORNE/Class-Shared-0.001.1.tar.gz
 Class::Simple                       1.1  S/SU/SULLIVAN/Class-Simple-1.1.tar.gz
 Class::Simple::Cached              0.07  N/NH/NHORNE/Class-Simple-Cached-0.07.tar.gz
 Class::Simple::Readonly::Cached    0.13  N/NH/NHORNE/Class-Simple-Readonly-Cached-0.13.tar.gz
@@ -53454,6 +53454,7 @@ Dancer2::Plugin::GoogleAnalytics  0.002  G/GA/GARCER/Dancer2-Plugin-GoogleAnalyt
 Dancer2::Plugin::GraphQL           0.09  E/ET/ETJ/Dancer2-Plugin-GraphQL-0.09.tar.gz
 Dancer2::Plugin::Growler           0.03  D/DM/DMUEY/Dancer2-Plugin-Growler-0.03.tar.gz
 Dancer2::Plugin::HostSpecificRoute 1.0000  G/GE/GEEKRUTH/Dancer2-Plugin-HostSpecificRoute-1.0000.tar.gz
+Dancer2::Plugin::HTMX            0.0001  G/GE/GEEKRUTH/Dancer2-Plugin-HTMX-0.0001.tar.gz
 Dancer2::Plugin::HTTP::Auth::Extensible 0.121  V/VA/VANHOESEL/Dancer2-Plugin-HTTP-Auth-Extensible-0.121.tar.gz
 Dancer2::Plugin::HTTP::Bundle      0.02  V/VA/VANHOESEL/Dancer2-Plugin-HTTP-Bundle-0.02.tar.gz
 Dancer2::Plugin::HTTP::Caching     0.01  V/VA/VANHOESEL/Dancer2-Plugin-HTTP-Caching-0.01.tar.gz

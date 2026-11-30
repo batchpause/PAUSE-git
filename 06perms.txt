@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678938
+Line-Count:  678939
 Written-By:  PAUSE version 1.005
-Date:        Mon, 30 Nov 2026 13:29:14 GMT
+Date:        Mon, 30 Nov 2026 18:17:39 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -114820,6 +114820,7 @@ Dancer2::Plugin::Github::Webhook,DSONNTAG,f
 Dancer2::Plugin::GoogleAnalytics,GARCER,f
 Dancer2::Plugin::GraphQL,ETJ,f
 Dancer2::Plugin::Growler,DMUEY,f
+Dancer2::Plugin::HTMX,GEEKRUTH,f
 Dancer2::Plugin::HTTP::Auth::Extensible,VANHOESEL,f
 Dancer2::Plugin::HTTP::Bundle,VANHOESEL,f
 Dancer2::Plugin::HTTP::Caching,VANHOESEL,f
