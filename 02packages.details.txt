@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271540
-Last-Updated: Mon, 30 Nov 2026 07:54:30 GMT
+Last-Updated: Mon, 30 Nov 2026 10:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -133661,8 +133661,8 @@ Mail::Exchange::PropertyContainer  0.04  G/GB/GBL/Mail-Exchange-0.04.tar.gz
 Mail::Exchange::PropertyTypes     undef  G/GB/GBL/Mail-Exchange-0.04.tar.gz
 Mail::Exchange::Recipient          0.04  G/GB/GBL/Mail-Exchange-0.04.tar.gz
 Mail::Exchange::Time               0.03  G/GB/GBL/Mail-Exchange-0.04.tar.gz
-Mail::Exim::ACL::Attachments      1.006  V/VO/VOEGELAS/Mail-Exim-ACL-Attachments-1.006.tar.gz
-Mail::Exim::ACL::Geolocation      1.005  V/VO/VOEGELAS/Mail-Exim-ACL-Geolocation-1.005.tar.gz
+Mail::Exim::ACL::Attachments      1.007  V/VO/VOEGELAS/Mail-Exim-ACL-Attachments-1.007.tar.gz
+Mail::Exim::ACL::Geolocation      1.006  V/VO/VOEGELAS/Mail-Exim-ACL-Geolocation-1.006.tar.gz
 Mail::Exim::MainLogParser          0.02  R/RG/RGLAUE/Mail-Exim-MainLogParser-0.02.tar.gz
 Mail::ExpandAliases                0.49  D/DA/DARREN/Mail-ExpandAliases-0.49.tar.gz
 Mail::EXPN                         0.04  F/FL/FLORIAN/Mail-EXPN-0.04.tar.gz
