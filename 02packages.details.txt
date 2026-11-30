@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271537
-Last-Updated: Mon, 30 Nov 2026 06:17:02 GMT
+Last-Updated: Mon, 30 Nov 2026 06:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -114715,7 +114715,7 @@ Image::Pbm                         0.04  S/SG/SGOELDNER/Image-Pbm-0.04.tar.gz
 Image::PBMlib                      2.00  E/EL/ELIJAH/Image-PBMlib-2.00.tar.gz
 Image::PHash                        0.3  D/DK/DKECHAG/Image-PHash-0.3.tar.gz
 Image::Photo                       0.01  B/BP/BPOSTLE/Image-RGBA-0.04.tar.gz
-Image::Pixels                      0.01  L/LN/LNATION/Image-Pixels-0.01.tar.gz
+Image::Pixels                      0.02  L/LN/LNATION/Image-Pixels-0.02.tar.gz
 Image::Placeholder             1.000000  M/MN/MNF/Image-Placeholder-v1.0.0.tar.gz
 Image::PNG                         0.25  B/BK/BKB/Image-PNG-0.25.tar.gz
 Image::PNG::Cairo                  0.09  B/BK/BKB/Image-PNG-Cairo-0.09.tar.gz
