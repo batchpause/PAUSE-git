@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678909
+Line-Count:  678912
 Written-By:  PAUSE version 1.005
-Date:        Sun, 29 Nov 2026 23:42:22 GMT
+Date:        Mon, 30 Nov 2026 07:55:53 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -550543,6 +550543,9 @@ Pickles::View::Xslate,IKEBE,f
 Pickles::WebApp,DMAKI,c
 Pickles::WebApp,IKEBE,f
 Picture,MISHIN,f
+Picture::Lock,LNATION,f
+Picture::Lock::CLI,LNATION,f
+Picture::Lock::Picker,LNATION,f
 Pid::File::Flock,LONERR,f
 PidFile,LROMAN,f
 Piddy,BRADH,f
