@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271537
-Last-Updated: Mon, 30 Nov 2026 05:41:02 GMT
+Last-Updated: Mon, 30 Nov 2026 06:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8847,7 +8847,7 @@ App::ansiecho                      1.10  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiecho::Util               undef  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiexpand                    1.06  U/UT/UTASHIRO/App-ansiexpand-1.06.tar.gz
 App::ansifold                      1.40  U/UT/UTASHIRO/App-ansifold-1.40.tar.gz
-App::ansipic                       0.03  U/UT/UTASHIRO/Text-ANSI-Image-0.03.tar.gz
+App::ansipic                       0.04  U/UT/UTASHIRO/Text-ANSI-Image-0.04.tar.gz
 App::ansiprintf                    2.07  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
 App::ansiprintf::Util             undef  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
 App::AnteREPL                      0.01  O/OO/OODLER/App-AnteREPL-0.01.tar.gz
@@ -51529,8 +51529,8 @@ Crypt::Stream::Sober128           0.091  M/MI/MIK/CryptX-0.091.tar.gz
 Crypt::Stream::Sosemanuk          0.091  M/MI/MIK/CryptX-0.091.tar.gz
 Crypt::Stream::XChaCha            0.091  M/MI/MIK/CryptX-0.091.tar.gz
 Crypt::Stream::XSalsa20           0.091  M/MI/MIK/CryptX-0.091.tar.gz
-Crypt::Symmetric::Primitives       0.01  L/LN/LNATION/Crypt-Symmetric-Primitives-0.01.tar.gz
-Crypt::Symmetric::Primitives::BLAKE2b 0.01  L/LN/LNATION/Crypt-Symmetric-Primitives-0.01.tar.gz
+Crypt::Symmetric::Primitives       0.02  L/LN/LNATION/Crypt-Symmetric-Primitives-0.02.tar.gz
+Crypt::Symmetric::Primitives::BLAKE2b 0.02  L/LN/LNATION/Crypt-Symmetric-Primitives-0.02.tar.gz
 Crypt::SysRandom                  0.008  L/LE/LEONT/Crypt-SysRandom-0.008.tar.gz
 Crypt::SysRandom::XS              0.011  L/LE/LEONT/Crypt-SysRandom-XS-0.011.tar.gz
 Crypt::TC18                         1.0  J/JC/JCDUQUE/Crypt-TC18-1.0.0.tar.gz
@@ -239530,8 +239530,8 @@ Text::ANSI::Highlight::IO         undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.
 Text::ANSI::Highlight::pandoc     undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
 Text::ANSI::Highlight::skylighting undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
 Text::ANSI::Highlight::sourcehighlight undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
-Text::ANSI::Image                  0.03  U/UT/UTASHIRO/Text-ANSI-Image-0.03.tar.gz
-Text::ANSI::Image::kitty          undef  U/UT/UTASHIRO/Text-ANSI-Image-0.03.tar.gz
+Text::ANSI::Image                  0.04  U/UT/UTASHIRO/Text-ANSI-Image-0.04.tar.gz
+Text::ANSI::Image::kitty          undef  U/UT/UTASHIRO/Text-ANSI-Image-0.04.tar.gz
 Text::ANSI::Printf                 2.07  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
 Text::ANSI::Tabs                   1.06  U/UT/UTASHIRO/Text-ANSI-Tabs-1.06.tar.gz
 Text::ANSI::Util                  0.234  P/PE/PERLANCAR/Text-ANSI-Util-0.234.tar.gz
