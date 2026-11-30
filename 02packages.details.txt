@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271564
-Last-Updated: Mon, 30 Nov 2026 14:17:02 GMT
+Last-Updated: Mon, 30 Nov 2026 16:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -206362,7 +206362,7 @@ PRANG::Util                        0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PRANG::XMLSchema::Types            0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PRANG::XMLSchema::Whatever         0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PrankCall                         0.004  L/LO/LOGIE/PrankCall-0.004.tar.gz
-Praxo::Core                      v0.8.1  H/HA/HANHUIWEN/Praxo-Core-0.8.1.tar.gz
+Praxo::Core                      v0.9.0  H/HA/HANHUIWEN/Praxo-Core-0.9.0.tar.gz
 Predicate                         undef  A/AY/AYMULYAR/SemMed-Interface-0.05.tar.gz
 pref                              undef  T/TO/TOMC/scripts/ADVLABS/rprint/pref.pm.gz
 PrefixCompiler                        0  M/MA/MARKLEEUW/SVN-TeamTools-Indexer-0.002.tar.gz
@@ -224016,7 +224016,7 @@ SimpleDBI                          0.02  A/AB/ABBYPAN/SimpleDBI-0.02.tar.gz
 SimpleDBI::mysql                  undef  A/AB/ABBYPAN/SimpleDBI-0.02.tar.gz
 SimpleException                   0.103  C/CA/CAPOEIRAB/Exceptions-0.103.tar.gz
 SimpleFlake                        0.11  J/JE/JEGADE/SimpleFlake-0.11.tar.gz
-SimpleFlow                       0.1961  D/DC/DCON/SimpleFlow-0.1961.tar.gz
+SimpleFlow                       0.1962  D/DC/DCON/SimpleFlow-0.1962.tar.gz
 SimpleMock                         0.05  C/CH/CHOLLOWAY/SimpleMock-0.05.tar.gz
 SimpleMock::Mocks::DBI             0.05  C/CH/CHOLLOWAY/SimpleMock-0.05.tar.gz
 SimpleMock::Mocks::LWP::UserAgent  0.05  C/CH/CHOLLOWAY/SimpleMock-0.05.tar.gz
