@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271537
-Last-Updated: Mon, 30 Nov 2026 01:41:02 GMT
+Last-Updated: Mon, 30 Nov 2026 02:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -159608,7 +159608,7 @@ No::Worries::Stat                   1.7  L/LC/LCONS/No-Worries-1.7.tar.gz
 No::Worries::String                 1.7  L/LC/LCONS/No-Worries-1.7.tar.gz
 No::Worries::Syslog                 1.7  L/LC/LCONS/No-Worries-1.7.tar.gz
 No::Worries::Warn                   1.7  L/LC/LCONS/No-Worries-1.7.tar.gz
-NOAA::Aurora                        0.1  D/DK/DKECHAG/NOAA-Aurora-0.1.tar.gz
+NOAA::Aurora                        0.2  D/DK/DKECHAG/NOAA-Aurora-0.2.tar.gz
 Nobody::Auto                       0.01  R/RP/RPAUL/Nobody-Util-0.01.tar.gz
 Nobody::Exes                      undef  R/RP/RPAUL/Nobody-Util-0.01.tar.gz
 Nobody::JSON                       0.01  R/RP/RPAUL/Nobody-Util-0.01.tar.gz
