@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271565
-Last-Updated: Mon, 30 Nov 2026 21:17:02 GMT
+Line-Count:   271566
+Last-Updated: Mon, 30 Nov 2026 22:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -200328,8 +200328,9 @@ Perl::Types                       0.009  W/WB/WBRASWELL/Perl-Types-0.400.tar.gz
 Perl::Unix::Keywords               0.03  O/OO/OODLER/Perl-Unix-Keywords-0.03.tar.gz
 Perl::Unsafe::Signals              0.03  R/RG/RGARCIA/Perl-Unsafe-Signals-0.03.tar.gz
 Perl::Version                     1.019  B/BR/BRIANDFOY/Perl-Version-1.019.tar.gz
-Perl::Version::Bumper             0.277  B/BO/BOOK/Perl-Version-Bumper-0.277.tar.gz
-Perl::Version::Bumper::Helper::Version 0.277  B/BO/BOOK/Perl-Version-Bumper-0.277.tar.gz
+Perl::Version::Bumper             0.289  B/BO/BOOK/Perl-Version-Bumper-0.289.tar.gz
+Perl::Version::Bumper::Helper::PPI 0.289  B/BO/BOOK/Perl-Version-Bumper-0.289.tar.gz
+Perl::Version::Bumper::Helper::Version 0.289  B/BO/BOOK/Perl-Version-Bumper-0.289.tar.gz
 Perl::Visualize                    1.02  J/JN/JNAGRA/Perl-Visualize-1.02.tar.gz
 Perl::WhichPhase                   0.01  J/JS/JSMITH/Perl-WhichPhase-0.01.tar.gz
 PERL_FRAGMENTS                     1.01  A/AS/ASTEWART/Gimp-ScriptFu-Client-1.01.tar.gz
