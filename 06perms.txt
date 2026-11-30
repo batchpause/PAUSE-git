@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678914
+Line-Count:  678938
 Written-By:  PAUSE version 1.005
-Date:        Mon, 30 Nov 2026 08:17:47 GMT
+Date:        Mon, 30 Nov 2026 13:29:14 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -29497,6 +29497,27 @@ App::tarweb,PLICEASE,f
 App::tchart,PERLANCAR,f
 App::tcpproxy,GETTY,f
 App::td,PERLANCAR,f
+App::teai,EGOR,f
+App::teai::Address,EGOR,f
+App::teai::Bus,EGOR,f
+App::teai::Config,EGOR,f
+App::teai::Dash,EGOR,f
+App::teai::Dash::Ctx,EGOR,f
+App::teai::Dash::Mail,EGOR,f
+App::teai::Dash::Rounds,EGOR,f
+App::teai::Dash::Sessions,EGOR,f
+App::teai::Dash::Threads,EGOR,f
+App::teai::Err,EGOR,f
+App::teai::Exec,EGOR,f
+App::teai::Hook,EGOR,f
+App::teai::Lead,EGOR,f
+App::teai::Lock,EGOR,f
+App::teai::MCP,EGOR,f
+App::teai::MCP::Tools,EGOR,f
+App::teai::Presence,EGOR,f
+App::teai::Round,EGOR,f
+App::teai::Session,EGOR,f
+App::teai::Wire,EGOR,f
 App::term::hr,WOLDRICH,f
 App::termpub,MDOM,f
 App::termpub::Epub,MDOM,f
@@ -66457,6 +66478,7 @@ CPAN::Maker,BIGFOOT,f
 CPAN::Maker::Bootstrapper,BIGFOOT,f
 CPAN::Maker::Bootstrapper::ConfigReader,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Constants,BIGFOOT,f
+CPAN::Maker::Bootstrapper::Role::AddPlugin,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::CreateBuildConfig,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::CreateConfig,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::CreateDeps,BIGFOOT,f
@@ -66464,6 +66486,7 @@ CPAN::Maker::Bootstrapper::Role::Critic,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::DarkPANRequires,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::DepsFilter,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::DistFile,BIGFOOT,f
+CPAN::Maker::Bootstrapper::Role::DistImporter,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::ExtraFiles,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::Filter,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::Importer,BIGFOOT,f
@@ -66483,6 +66506,7 @@ CPAN::Maker::Bootstrapper::Role::ReconcileDeps,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::ResolveVars,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::ScaffoldImporter,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::ShowDefaults,BIGFOOT,f
+CPAN::Maker::Bootstrapper::Role::Uninstall,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::UpdateAvailable,BIGFOOT,f
 CPAN::Maker::Bootstrapper::Role::Version,BIGFOOT,f
 CPAN::Maker::Constants,BIGFOOT,f

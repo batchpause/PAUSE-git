@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271540
-Last-Updated: Mon, 30 Nov 2026 10:41:02 GMT
+Line-Count:   271564
+Last-Updated: Mon, 30 Nov 2026 13:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -16627,6 +16627,27 @@ App::tchart                       0.062  P/PE/PERLANCAR/App-tchart-0.062.tar.gz
 App::tcpproxy                     0.005  G/GE/GETTY/App-tcpproxy-0.005.tar.gz
 App::td                           0.112  P/PE/PERLANCAR/App-td-0.112.tar.gz
 App::TDWTF                        0.003  M/MG/MGV/WebService-TDWTF-0.003.tar.gz
+App::teai                          0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Address                 0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Bus                     0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Config                  0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Dash                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Dash::Ctx               0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Dash::Mail              0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Dash::Rounds            0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Dash::Sessions          0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Dash::Threads           0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Err                     0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Exec                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Hook                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Lead                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Lock                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::MCP                     0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::MCP::Tools              0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Presence                0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Round                   0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Session                 0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai::Wire                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
 App::Tel                       0.201601  R/RD/RDRAKE/App-Tel-0.201601.tar.gz
 App::Tel::Color                   undef  R/RD/RDRAKE/App-Tel-0.201601.tar.gz
 App::Tel::Color::Base               0.2  R/RD/RDRAKE/App-Tel-0.201601.tar.gz
@@ -49285,21 +49306,23 @@ CPAN::Local::Role::Prune          0.010  P/PS/PSHANGOV/CPAN-Local-0.010.tar.gz
 CPAN::Local::Role::Remove         0.010  P/PS/PSHANGOV/CPAN-Local-0.010.tar.gz
 CPAN::LWP::UserAgent             1.9601  A/AN/ANDK/CPAN-2.41.tar.gz
 CPAN::Maker                     v2.0.13  B/BI/BIGFOOT/CPAN-Maker-2.0.13.tar.gz
-CPAN::Maker::Bootstrapper        v2.5.0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::ConfigReader 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Constants  0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::CreateBuildConfig 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::CreateConfig 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::CreateDeps 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::Critic 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::DarkPANRequires 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::DepsFilter 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::DistFile 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::ExtraFiles v2.5.0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::Filter 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::Importer v2.5.0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::Init 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::Installer v2.5.0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
+CPAN::Maker::Bootstrapper         2.6.2  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::ConfigReader 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Constants  0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::AddPlugin 2.6.2  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::CreateBuildConfig 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::CreateConfig 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::CreateDeps 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Critic 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::DarkPANRequires 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::DepsFilter 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::DistFile 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::DistImporter 2.6.2  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::ExtraFiles 2.6.2  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Filter 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Importer 2.6.2  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Init 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Installer 2.6.2  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
 CPAN::Maker::Bootstrapper::Role::LLM::Annotator 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
 CPAN::Maker::Bootstrapper::Role::LLM::ChangeLog 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
 CPAN::Maker::Bootstrapper::Role::LLM::Models 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
@@ -49307,15 +49330,16 @@ CPAN::Maker::Bootstrapper::Role::LLM::ReleaseNotes 0  B/BI/BIGFOOT/CPAN-Maker-Bo
 CPAN::Maker::Bootstrapper::Role::LLM::Reviewer 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
 CPAN::Maker::Bootstrapper::Role::LLM::Utils 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
 CPAN::Maker::Bootstrapper::Role::PAUSEUpload 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::PerlCritic 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::PerlTidy 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::Provides 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::ReconcileDeps 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::ResolveVars 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::ScaffoldImporter 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::ShowDefaults 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::UpdateAvailable 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
-CPAN::Maker::Bootstrapper::Role::Version 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
+CPAN::Maker::Bootstrapper::Role::PerlCritic 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::PerlTidy 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Provides 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::ReconcileDeps 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::ResolveVars 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::ScaffoldImporter 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::ShowDefaults 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Uninstall 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::UpdateAvailable 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
+CPAN::Maker::Bootstrapper::Role::Version 0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
 CPAN::Maker::Constants          v2.0.13  B/BI/BIGFOOT/CPAN-Maker-2.0.13.tar.gz
 CPAN::Maker::Role::FileUtils    v2.0.13  B/BI/BIGFOOT/CPAN-Maker-2.0.13.tar.gz
 CPAN::Maker::Role::ModuleUtils  v2.0.13  B/BI/BIGFOOT/CPAN-Maker-2.0.13.tar.gz
@@ -87707,7 +87731,7 @@ Git::Release::BranchManager       undef  C/CO/CORNELIUS/Git-Release-0.05.tar.gz
 Git::Release::Config              undef  C/CO/CORNELIUS/Git-Release-0.05.tar.gz
 Git::Release::Remote              undef  C/CO/CORNELIUS/Git-Release-0.05.tar.gz
 Git::Release::RemoteManager       undef  C/CO/CORNELIUS/Git-Release-0.05.tar.gz
-Git::ReleaseDiffs                     0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
+Git::ReleaseDiffs                     0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
 Git::ReleaseRepo                  0.006  P/PR/PREACTION/Git-ReleaseRepo-0.006.tar.gz
 Git::ReleaseRepo::Command         0.006  P/PR/PREACTION/Git-ReleaseRepo-0.006.tar.gz
 Git::ReleaseRepo::Command::add    0.006  P/PR/PREACTION/Git-ReleaseRepo-0.006.tar.gz
@@ -239571,7 +239595,7 @@ Text::ASCIIMathML::Node            0.81  N/NO/NODINE/Text-ASCIIMathML-0.81.tar.g
 Text::ASCIIPipe                1.001000  T/TH/THORGIS/Text-ASCIIPipe-1.001000.tar.gz
 Text::ASCIITable                   0.22  L/LU/LUNATIC/Text-ASCIITable-0.22.tar.gz
 Text::ASCIITable::EasyTable       1.006  B/BI/BIGFOOT/Text-ASCIITable-EasyTable-1.006.tar.gz
-Text::ASCIITable::FixANSI        v1.0.0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.5.0.tar.gz
+Text::ASCIITable::FixANSI         1.0.0  B/BI/BIGFOOT/CPAN-Maker-Bootstrapper-2.6.2.tar.gz
 Text::ASCIITable::Wrap              0.2  L/LU/LUNATIC/Text-ASCIITable-0.22.tar.gz
 Text::AsciiTeX                     0.05  J/JB/JBERGER/Text-AsciiTeX-0.05.tar.gz
 Text::Aspell                       0.09  H/HA/HANK/Text-Aspell-0.09.tar.gz
