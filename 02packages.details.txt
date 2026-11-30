@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271565
-Last-Updated: Mon, 30 Nov 2026 20:17:01 GMT
+Last-Updated: Mon, 30 Nov 2026 20:54:28 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -31941,7 +31941,7 @@ Business::OnlinePayment::IPayment  0.09  H/HO/HORNBURG/Business-OnlinePayment-IP
 Business::OnlinePayment::IPayment::Response undef  H/HO/HORNBURG/Business-OnlinePayment-IPayment-0.09.tar.gz
 Business::OnlinePayment::IPayment::Return undef  H/HO/HORNBURG/Business-OnlinePayment-IPayment-0.09.tar.gz
 Business::OnlinePayment::IPayment::Transaction undef  H/HO/HORNBURG/Business-OnlinePayment-IPayment-0.09.tar.gz
-Business::OnlinePayment::IPPay     0.12  I/IV/IVAN/Business-OnlinePayment-IPPay-0.12.tar.gz
+Business::OnlinePayment::IPPay     0.13  I/IV/IVAN/Business-OnlinePayment-IPPay-0.13.tar.gz
 Business::OnlinePayment::Iridium   1.03  G/GH/GHENRY/Business-OnlinePayment-Iridium-1.03.tar.gz
 Business::OnlinePayment::Iridium::Action undef  G/GH/GHENRY/Business-OnlinePayment-Iridium-1.03.tar.gz
 Business::OnlinePayment::Iridium::Action::CardDetailsTransaction undef  G/GH/GHENRY/Business-OnlinePayment-Iridium-1.03.tar.gz
