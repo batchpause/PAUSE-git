@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271566
-Last-Updated: Mon, 30 Nov 2026 23:17:02 GMT
+Last-Updated: Mon, 30 Nov 2026 23:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -68816,10 +68816,10 @@ Dist::Zilla::Plugin::DistINI      6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
 Dist::Zilla::Plugin::DistManifestTests 2.000006  E/ET/ETHER/Dist-Zilla-Plugin-Test-DistManifest-2.000006.tar.gz
 Dist::Zilla::Plugin::DOAP         0.003  T/TO/TOBYINK/Dist-Zilla-Plugin-DOAP-0.003.tar.gz
 Dist::Zilla::Plugin::Docker        0.01  M/MS/MSCHOUT/Dist-Zilla-Plugin-Docker-0.01.tar.gz
-Dist::Zilla::Plugin::Docker::API  0.107  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.107.tar.gz
-Dist::Zilla::Plugin::Docker::API::Client 0.107  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.107.tar.gz
-Dist::Zilla::Plugin::Docker::API::Result 0.107  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.107.tar.gz
-Dist::Zilla::Plugin::Docker::API::TagTemplate 0.107  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.107.tar.gz
+Dist::Zilla::Plugin::Docker::API  0.108  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.108.tar.gz
+Dist::Zilla::Plugin::Docker::API::Client 0.108  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.108.tar.gz
+Dist::Zilla::Plugin::Docker::API::Result 0.108  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.108.tar.gz
+Dist::Zilla::Plugin::Docker::API::TagTemplate 0.108  G/GE/GETTY/Dist-Zilla-Plugin-Docker-API-0.108.tar.gz
 Dist::Zilla::Plugin::Docker::DockerClient 0.01  M/MS/MSCHOUT/Dist-Zilla-Plugin-Docker-0.01.tar.gz
 Dist::Zilla::Plugin::Documentation::SQL 0.03  M/MA/MARMAND/Dist-Zilla-Plugin-Documentation-SQL-0.03.tar.gz
 Dist::Zilla::Plugin::Doppelgaenger 0.008  D/DA/DAGOLDEN/Dist-Zilla-Plugin-Doppelgaenger-0.008.tar.gz
@@ -68866,7 +68866,7 @@ Dist::Zilla::Plugin::For::App::shcompgen 0.04  P/PE/PERLANCAR/Dist-Zilla-Plugin-
 Dist::Zilla::Plugin::For::Data::Sah 0.004  P/PE/PERLANCAR/Dist-Zilla-Plugin-For-Data-Sah-0.004.tar.gz
 Dist::Zilla::Plugin::For::DefHash::Examples 0.001  P/PE/PERLANCAR/Dist-Zilla-Plugin-For-DefHash-Examples-0.001.tar.gz
 Dist::Zilla::Plugin::FullFaker    1.002  S/ST/STRO/Dist-Zilla-Plugin-FullFaker-1.002.tar.gz
-Dist::Zilla::Plugin::GatherAgentContext 0.002  G/GE/GETTY/Dist-Zilla-Plugin-GatherAgentContext-0.002.tar.gz
+Dist::Zilla::Plugin::GatherAgentContext 0.003  G/GE/GETTY/Dist-Zilla-Plugin-GatherAgentContext-0.003.tar.gz
 Dist::Zilla::Plugin::GatherDir    6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
 Dist::Zilla::Plugin::GatherDir::Template 6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
 Dist::Zilla::Plugin::GatherFile   6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
@@ -113047,7 +113047,7 @@ HTTP::LRDD                        0.106  T/TO/TOBYINK/HTTP-LRDD-0.106.tar.gz
 HTTP::Message                      7.04  O/OA/OALDERS/HTTP-Message-7.04.tar.gz
 HTTP::Message::JSON               undef  S/SK/SKINGTON/LWP-JSON-Tiny-0.014.tar.gz
 HTTP::Message::PSGI               undef  M/MI/MIYAGAWA/Plack-1.0057.tar.gz
-HTTP::Message::Signature         v0.1.2  R/RR/RRWO/HTTP-Message-Signature-v0.1.2.tar.gz
+HTTP::Message::Signature         v0.2.0  R/RR/RRWO/HTTP-Message-Signature-v0.2.0.tar.gz
 HTTP::MessageParser                 0.3  C/CH/CHANSEN/HTTP-MessageParser-0.3.tar.gz
 HTTP::Method                       0.03  V/VA/VANHOESEL/HTTP-Method-0.03.tar.gz
 HTTP::MHTTP                        0.15  P/PI/PIERS/HTTP-MHTTP-0.15.tar.gz
