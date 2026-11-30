@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678912
+Line-Count:  678914
 Written-By:  PAUSE version 1.005
-Date:        Mon, 30 Nov 2026 07:55:53 GMT
+Date:        Mon, 30 Nov 2026 08:17:47 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -589712,7 +589712,9 @@ Sereal::Performance,RGARCIA,c
 Sereal::Performance,SMUELLER,c
 Sereal::Performance,YVES,f
 Sereal::Splitter,DAMS,f
+Sereal::Splitter,YVES,c
 Sereal::Splitter::Constants,DAMS,f
+Sereal::Splitter::Constants,YVES,c
 SerealX::Store,GVL,f
 Serengeti,CLAESJAC,f
 Serengeti::Backend::Native,CLAESJAC,f
