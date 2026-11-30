@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271537
-Last-Updated: Mon, 30 Nov 2026 02:29:01 GMT
+Last-Updated: Mon, 30 Nov 2026 02:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -57182,7 +57182,7 @@ Data::Random::NL                    1.6  W/WA/WATERKIP/Data-Random-NL-1.6.tar.gz
 Data::Random::Nucleotides           0.1  A/AG/AGORDON/Data-Random-Nucleotides-0.1.tar.gz
 Data::Random::Person               0.02  S/SK/SKIM/Data-Random-Person-0.02.tar.gz
 Data::Random::String               0.03  M/MA/MAKIS/Data-Random-String-0.03.tar.gz
-Data::Random::String::Matches      0.04  N/NH/NHORNE/Data-Random-String-Matches-0.04.tar.gz
+Data::Random::String::Matches      0.05  N/NH/NHORNE/Data-Random-String-Matches-0.05.tar.gz
 Data::Random::Structure            0.01  M/MA/MALLEN/Data-Random-Structure-0.01.tar.gz
 Data::Random::Structure::UTF8      0.06  B/BL/BLIAKO/Data-Random-Structure-UTF8-0.06.tar.gz
 Data::Random::Tree                 0.06  P/PE/PERLANCAR/Data-Random-Tree-0.06.tar.gz
