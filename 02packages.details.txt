@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271569
-Last-Updated: Tue, 01 Dec 2026 00:41:02 GMT
+Line-Count:   271570
+Last-Updated: Tue, 01 Dec 2026 01:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4686,6 +4686,7 @@ Alien::SDL3                     v3.4.22  S/SA/SANKO/Alien-SDL3-v3.4.22.tar.gz
 Alien::SDL3::Native                0.02  H/HA/HAX/Alien-SDL3-Native-0.02.tar.gz
 Alien::Selenium                    0.09  D/DO/DOMQ/Alien-Selenium-0.09.tar.gz
 Alien::SeleniumRC                   3.7  H/HI/HISSO/Alien-SeleniumRC-3.7.tar.gz
+Alien::SentencePiece              0.011  C/CJ/CJCOLLIER/Alien-SentencePiece-0.011.tar.gz
 Alien::SeqAlignment::bowtie2       0.03  C/CH/CHRISARG/Alien-SeqAlignment-bowtie2-0.03.tar.gz
 Alien::SeqAlignment::cutadapt      0.05  C/CH/CHRISARG/Alien-SeqAlignment-cutadapt-0.05.tar.gz
 Alien::SeqAlignment::edlib         0.10  C/CH/CHRISARG/Alien-SeqAlignment-edlib-0.10.tar.gz
@@ -16315,8 +16316,8 @@ App::Slackeria::Plugin::Ubuntu     0.12  D/DE/DERF/App-Slackeria-0.12.tar.gz
 App::Slackeria::Plugin::Whohas     0.12  D/DE/DERF/App-Slackeria-0.12.tar.gz
 App::Slackeria::PluginLoader       0.12  D/DE/DERF/App-Slackeria-0.12.tar.gz
 App::SlideServer                  0.003  N/NE/NERDVANA/App-SlideServer-0.003.tar.gz
-App::SlimPacker                    0.09  N/NI/NICOMEN/App-SlimPacker-0.09.tar.gz
-App::SlimPacker::Minify            0.09  N/NI/NICOMEN/App-SlimPacker-0.09.tar.gz
+App::SlimPacker                    0.10  N/NI/NICOMEN/App-SlimPacker-0.10.tar.gz
+App::SlimPacker::Minify            0.10  N/NI/NICOMEN/App-SlimPacker-0.10.tar.gz
 App::SlowQuitApps              0.000003  D/DC/DCONWAY/App-SlowQuitApps-0.000003.tar.gz
 App::Smarkmail                    0.006  R/RJ/RJBS/App-Smarkmail-0.006.tar.gz
 App::Smbxfer                       0.01  K/KE/KERISMAN/App-Smbxfer-0.01.tar.gz
@@ -68638,10 +68639,10 @@ Dist::Zilla::Plugin::Author::CSSON::GithubActions 0.0107  C/CS/CSSON/Dist-Zilla-
 Dist::Zilla::Plugin::Author::CSSON::GithubActions::BaseWorkflow 0.0103  C/CS/CSSON/Dist-Zilla-Plugin-Author-CSSON-GithubActions-0.0103.tar.gz
 Dist::Zilla::Plugin::Author::CSSON::GithubActions::Role::Workflow 0.0103  C/CS/CSSON/Dist-Zilla-Plugin-Author-CSSON-GithubActions-0.0103.tar.gz
 Dist::Zilla::Plugin::Author::CSSON::GithubActions::Workflow::TestWithMakefile 0.0107  C/CS/CSSON/Dist-Zilla-Plugin-Author-CSSON-GithubActions-0.0107.tar.gz
-Dist::Zilla::Plugin::Author::GETTY::Binary 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
-Dist::Zilla::Plugin::Author::GETTY::GiteaMeta 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
-Dist::Zilla::Plugin::Author::GETTY::GitHubRelease 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
-Dist::Zilla::Plugin::Author::GETTY::InstallCheck 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
+Dist::Zilla::Plugin::Author::GETTY::Binary 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
+Dist::Zilla::Plugin::Author::GETTY::GiteaMeta 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
+Dist::Zilla::Plugin::Author::GETTY::GitHubRelease 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
+Dist::Zilla::Plugin::Author::GETTY::InstallCheck 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
 Dist::Zilla::Plugin::Author::GSG v0.6.2  G/GS/GSG/Dist-Zilla-PluginBundle-Author-GSG-v0.6.2.tar.gz
 Dist::Zilla::Plugin::Author::GSG::HasVersionTests v0.6.2  G/GS/GSG/Dist-Zilla-PluginBundle-Author-GSG-v0.6.2.tar.gz
 Dist::Zilla::Plugin::Author::HAYOBAAN::LinkCheck 0.016  H/HA/HAYOBAAN/Dist-Zilla-PluginBundle-Author-HAYOBAAN-0.016.tar.gz
@@ -69410,9 +69411,9 @@ Dist::Zilla::PluginBundle::Author::DOMM 0.912  D/DO/DOMM/Dist-Zilla-PluginBundle
 Dist::Zilla::PluginBundle::Author::ETHER 0.174  E/ET/ETHER/Dist-Zilla-PluginBundle-Author-ETHER-0.174.tar.gz
 Dist::Zilla::PluginBundle::Author::FERREIRA v0.4.0  F/FE/FERREIRA/Dist-Zilla-PluginBundle-Author-FERREIRA-0.4.0.tar.gz
 Dist::Zilla::PluginBundle::Author::GABRIEL 0.01  G/GA/GABRIEL/Dist-Zilla-PluginBundle-Author-GABRIEL-0.01.tar.gz
-Dist::Zilla::PluginBundle::Author::GETTY 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
-Dist::Zilla::PluginBundle::Author::GETTY::Binary 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
-Dist::Zilla::PluginBundle::Author::GETTY::Docker 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
+Dist::Zilla::PluginBundle::Author::GETTY 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
+Dist::Zilla::PluginBundle::Author::GETTY::Binary 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
+Dist::Zilla::PluginBundle::Author::GETTY::Docker 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
 Dist::Zilla::PluginBundle::Author::GSG v0.6.2  G/GS/GSG/Dist-Zilla-PluginBundle-Author-GSG-v0.6.2.tar.gz
 Dist::Zilla::PluginBundle::Author::GTERMARS 0.06  G/GT/GTERMARS/Dist-Zilla-PluginBundle-Author-GTERMARS-0.06.tar.gz
 Dist::Zilla::PluginBundle::Author::HAYOBAAN 0.016  H/HA/HAYOBAAN/Dist-Zilla-PluginBundle-Author-HAYOBAAN-0.016.tar.gz
@@ -203805,7 +203806,7 @@ Pod::Elemental::Paragraph      0.103006  R/RJ/RJBS/Pod-Elemental-0.103006.tar.gz
 Pod::Elemental::PerlMunger     0.200007  R/RJ/RJBS/Pod-Elemental-PerlMunger-0.200007.tar.gz
 Pod::Elemental::Selectors      0.103006  R/RJ/RJBS/Pod-Elemental-0.103006.tar.gz
 Pod::Elemental::Transformer    0.103006  R/RJ/RJBS/Pod-Elemental-0.103006.tar.gz
-Pod::Elemental::Transformer::Author::GETTY 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
+Pod::Elemental::Transformer::Author::GETTY 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
 Pod::Elemental::Transformer::Codebox 0.101001  R/RJ/RJBS/Pod-Elemental-Transformer-SynHi-0.101001.tar.gz
 Pod::Elemental::Transformer::Cowl_GenDoc undef  Z/ZM/ZMUGHAL/RDF-Cowl-1.0.0.tar.gz
 Pod::Elemental::Transformer::Ditaa 0.001006  F/FR/FREW/Pod-Weaver-Plugin-Ditaa-0.001006.tar.gz
@@ -204328,7 +204329,7 @@ Pod::Weaver::PluginBundle::Author::CCM 0.012  C/CC/CCM/Dist-Zilla-PluginBundle-A
 Pod::Weaver::PluginBundle::Author::CSSON 0.1101  C/CS/CSSON/Pod-Weaver-PluginBundle-Author-CSSON-0.1101.tar.gz
 Pod::Weaver::PluginBundle::Author::DOHERTY 0.010  D/DO/DOHERTY/Pod-Weaver-PluginBundle-Author-DOHERTY-0.010.tar.gz
 Pod::Weaver::PluginBundle::Author::ETHER 0.174  E/ET/ETHER/Dist-Zilla-PluginBundle-Author-ETHER-0.174.tar.gz
-Pod::Weaver::PluginBundle::Author::GETTY 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
+Pod::Weaver::PluginBundle::Author::GETTY 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
 Pod::Weaver::PluginBundle::Author::HAYOBAAN 0.016  H/HA/HAYOBAAN/Dist-Zilla-PluginBundle-Author-HAYOBAAN-0.016.tar.gz
 Pod::Weaver::PluginBundle::Author::IOANR 1.230480  I/IO/IOANR/Dist-Zilla-PluginBundle-Author-IOANR-1.230480.tar.gz
 Pod::Weaver::PluginBundle::Author::KENTNL 0.001003  K/KE/KENTNL/Pod-Weaver-PluginBundle-Author-KENTNL-0.001003.tar.gz
@@ -204404,8 +204405,8 @@ Pod::Weaver::Role::SortSections    0.02  P/PE/PERLANCAR/Pod-Weaver-Role-SortSect
 Pod::Weaver::Role::StringFromComment 4.022  R/RJ/RJBS/Pod-Weaver-4.022.tar.gz
 Pod::Weaver::Role::Transformer    4.022  R/RJ/RJBS/Pod-Weaver-4.022.tar.gz
 Pod::Weaver::Section::AllowOverride 0.05  C/CJ/CJM/Pod-Weaver-Section-AllowOverride-0.05.tar.gz
-Pod::Weaver::Section::Author::GETTY::Legal 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
-Pod::Weaver::Section::Author::GETTY::Support 0.329  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.329.tar.gz
+Pod::Weaver::Section::Author::GETTY::Legal 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
+Pod::Weaver::Section::Author::GETTY::Support 0.330  G/GE/GETTY/Dist-Zilla-PluginBundle-Author-GETTY-0.330.tar.gz
 Pod::Weaver::Section::Author::HAYOBAAN::Bugs 0.016  H/HA/HAYOBAAN/Dist-Zilla-PluginBundle-Author-HAYOBAAN-0.016.tar.gz
 Pod::Weaver::Section::Authors     4.022  R/RJ/RJBS/Pod-Weaver-4.022.tar.gz
 Pod::Weaver::Section::AutoDoc     0.001  Z/ZU/ZURBORG/Method-Signatures-WithDocumentation-0.001.tar.gz
