@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271670
-Last-Updated: Tue, 01 Dec 2026 07:29:02 GMT
+Last-Updated: Tue, 01 Dec 2026 08:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -160607,10 +160607,10 @@ Number::Util::Range               0.008  P/PE/PERLANCAR/Number-Util-Range-0.008.
 Number::WithError                  1.01  S/SM/SMUELLER/Number-WithError-1.01.tar.gz
 Number::WithError::LaTeX           0.06  S/SM/SMUELLER/Number-WithError-LaTeX-0.06.tar.gz
 Number::YAUID                       1.5  L/LA/LASTMAC/Number-YAUID-1.5.tar.gz
-Number::ZipCode::JP            0.20261030  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261030.tar.gz
-Number::ZipCode::JP::Table     0.20261030  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261030.tar.gz
-Number::ZipCode::JP::Table::Area 0.20261030  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261030.tar.gz
-Number::ZipCode::JP::Table::Company 0.20261030  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261030.tar.gz
+Number::ZipCode::JP            0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
+Number::ZipCode::JP::Table     0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
+Number::ZipCode::JP::Table::Area 0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
+Number::ZipCode::JP::Table::Company 0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
 Numeric::LL_Array                0.1504  I/IL/ILYAZ/modules/Numeric-LL_Array-0.1504.tar.gz
 Numeric::Matrix                    0.04  L/LN/LNATION/Numeric-Matrix-0.04.tar.gz
 Numeric::Vector                    0.03  L/LN/LNATION/Numeric-Vector-0.03.tar.gz
@@ -201738,9 +201738,9 @@ Pickles::View::MicroTemplate      undef  D/DM/DMAKI/Pickles-0.10.tar.gz
 Pickles::View::TT                 undef  D/DM/DMAKI/Pickles-0.10.tar.gz
 Pickles::View::Xslate             undef  D/DM/DMAKI/Pickles-0.10.tar.gz
 Pickles::WebApp                   undef  D/DM/DMAKI/Pickles-0.10.tar.gz
-Picture::Lock                      0.01  L/LN/LNATION/Picture-Lock-0.01.tar.gz
-Picture::Lock::CLI                 0.01  L/LN/LNATION/Picture-Lock-0.01.tar.gz
-Picture::Lock::Picker              0.01  L/LN/LNATION/Picture-Lock-0.01.tar.gz
+Picture::Lock                      0.02  L/LN/LNATION/Picture-Lock-0.02.tar.gz
+Picture::Lock::CLI                 0.02  L/LN/LNATION/Picture-Lock-0.02.tar.gz
+Picture::Lock::Picker              0.02  L/LN/LNATION/Picture-Lock-0.02.tar.gz
 PID::File                          0.32  C/CA/CAGAO/PID-File-0.32.tar.gz
 Pid::File::Flock                   0.08  L/LO/LONERR/Pid-File-Flock-0.08.tar.gz
 PID::File::Guard                  undef  C/CA/CAGAO/PID-File-0.32.tar.gz
