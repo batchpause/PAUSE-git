@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678955
+Line-Count:  679026
 Written-By:  PAUSE version 1.005
-Date:        Tue, 01 Dec 2026 02:18:26 GMT
+Date:        Tue, 01 Dec 2026 05:29:31 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -37550,6 +37550,77 @@ Azure::AD::Error,JLMARTIN,f
 Azure::AD::Password,JLMARTIN,f
 Azure::AD::RemoteError,JLMARTIN,f
 Azure::SAS::Timestamp,WHOSGONNA,f
+Azure::SDK,OMNIDETH,f
+Azure::SDK::AppConfiguration,OMNIDETH,f
+Azure::SDK::AppConfiguration::ConfigurationLabel,OMNIDETH,f
+Azure::SDK::AppConfiguration::ConfigurationLabelPage,OMNIDETH,f
+Azure::SDK::AppConfiguration::ConfigurationSetting,OMNIDETH,f
+Azure::SDK::AppConfiguration::ConfigurationSettingPage,OMNIDETH,f
+Azure::SDK::AppConfiguration::ConfigurationSnapshot,OMNIDETH,f
+Azure::SDK::AppConfiguration::ConfigurationSnapshotPage,OMNIDETH,f
+Azure::SDK::AppConfiguration::ConnectionString,OMNIDETH,f
+Azure::SDK::AppConfiguration::CreateSnapshotOperation,OMNIDETH,f
+Azure::SDK::AppConfiguration::Hmac,OMNIDETH,f
+Azure::SDK::AppConfiguration::Serializer,OMNIDETH,f
+Azure::SDK::AppConfiguration::SnapshotFilter,OMNIDETH,f
+Azure::SDK::AppConfiguration::SyncToken,OMNIDETH,f
+Azure::SDK::AppConfiguration::Uri,OMNIDETH,f
+Azure::SDK::Core,OMNIDETH,f
+Azure::SDK::Core::ClientOptions,OMNIDETH,f
+Azure::SDK::Core::Context,OMNIDETH,f
+Azure::SDK::Core::Credential,OMNIDETH,f
+Azure::SDK::Core::Credential::Sas,OMNIDETH,f
+Azure::SDK::Core::Credential::SharedKey,OMNIDETH,f
+Azure::SDK::Core::Credential::StaticToken,OMNIDETH,f
+Azure::SDK::Core::Error,OMNIDETH,f
+Azure::SDK::Core::Headers,OMNIDETH,f
+Azure::SDK::Core::Page,OMNIDETH,f
+Azure::SDK::Core::Pager,OMNIDETH,f
+Azure::SDK::Core::Pipeline,OMNIDETH,f
+Azure::SDK::Core::Policy,OMNIDETH,f
+Azure::SDK::Core::Policy::Credential,OMNIDETH,f
+Azure::SDK::Core::Policy::Diagnostics,OMNIDETH,f
+Azure::SDK::Core::Policy::Headers,OMNIDETH,f
+Azure::SDK::Core::Policy::Retry,OMNIDETH,f
+Azure::SDK::Core::Policy::Telemetry,OMNIDETH,f
+Azure::SDK::Core::Request,OMNIDETH,f
+Azure::SDK::Core::Response,OMNIDETH,f
+Azure::SDK::Core::SecretString,OMNIDETH,f
+Azure::SDK::Core::Transport,OMNIDETH,f
+Azure::SDK::Core::Transport::Default,OMNIDETH,f
+Azure::SDK::Storage::Blobs,OMNIDETH,f
+Azure::SDK::Storage::Blobs::BlobItem,OMNIDETH,f
+Azure::SDK::Storage::Blobs::BlobPage,OMNIDETH,f
+Azure::SDK::Storage::Blobs::ConnectionString,OMNIDETH,f
+Azure::SDK::Storage::Blobs::Serializer,OMNIDETH,f
+Azure::SDK::Storage::Blobs::SharedKey,OMNIDETH,f
+Azure::SDK::Storage::Blobs::Uri,OMNIDETH,f
+Azure::SDK::Storage::Queues,OMNIDETH,f
+Azure::SDK::Storage::Queues::ConnectionString,OMNIDETH,f
+Azure::SDK::Storage::Queues::Message,OMNIDETH,f
+Azure::SDK::Storage::Queues::QueueItem,OMNIDETH,f
+Azure::SDK::Storage::Queues::QueuePage,OMNIDETH,f
+Azure::SDK::Storage::Queues::QueueProperties,OMNIDETH,f
+Azure::SDK::Storage::Queues::Serializer,OMNIDETH,f
+Azure::SDK::Storage::Queues::SharedKey,OMNIDETH,f
+Azure::SDK::Storage::Queues::Uri,OMNIDETH,f
+Azure::SDK::Storage::Tables,OMNIDETH,f
+Azure::SDK::Storage::Tables::ConnectionString,OMNIDETH,f
+Azure::SDK::Storage::Tables::Entity,OMNIDETH,f
+Azure::SDK::Storage::Tables::EntityContinuation,OMNIDETH,f
+Azure::SDK::Storage::Tables::EntityPage,OMNIDETH,f
+Azure::SDK::Storage::Tables::EntityProperty,OMNIDETH,f
+Azure::SDK::Storage::Tables::Filter,OMNIDETH,f
+Azure::SDK::Storage::Tables::Serializer,OMNIDETH,f
+Azure::SDK::Storage::Tables::SharedKey,OMNIDETH,f
+Azure::SDK::Storage::Tables::TableItem,OMNIDETH,f
+Azure::SDK::Storage::Tables::TablePage,OMNIDETH,f
+Azure::SDK::Storage::Tables::Transaction,OMNIDETH,f
+Azure::SDK::Storage::Tables::TransactionError,OMNIDETH,f
+Azure::SDK::Storage::Tables::TransactionOperation,OMNIDETH,f
+Azure::SDK::Storage::Tables::TransactionResult,OMNIDETH,f
+Azure::SDK::Storage::Tables::TransactionResultItem,OMNIDETH,f
+Azure::SDK::Storage::Tables::Uri,OMNIDETH,f
 Azure::Storage::Blob::Client,UREE,f
 Azure::Storage::Blob::Client::Call,UREE,f
 Azure::Storage::Blob::Client::Call::DeleteBlob,UREE,f
