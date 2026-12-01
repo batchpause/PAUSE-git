@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271687
-Last-Updated: Tue, 01 Dec 2026 19:41:02 GMT
+Last-Updated: Tue, 01 Dec 2026 20:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -18046,11 +18046,11 @@ ARGV::readonly                     0.01  D/DA/DAVIDNICO/ARGV-readonly-0.01.tar.g
 ARGV::Struct                       0.06  J/JL/JLMARTIN/ARGV-Struct-0.06.tar.gz
 ARGV::URL                          0.93  D/DO/DOLMEN/ARGV-URL-0.93.tar.gz
 Argv::Win32Utils                   1.28  D/DS/DSB/Argv-1.28.tar.gz
-Arithmetic::PaperAndPencil         0.01  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.01.tar.gz
-Arithmetic::PaperAndPencil::Action 0.01  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.01.tar.gz
-Arithmetic::PaperAndPencil::Char   0.01  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.01.tar.gz
-Arithmetic::PaperAndPencil::Label  0.01  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.01.tar.gz
-Arithmetic::PaperAndPencil::Number 0.01  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.01.tar.gz
+Arithmetic::PaperAndPencil         0.02  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.02.tar.gz
+Arithmetic::PaperAndPencil::Action 0.02  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.02.tar.gz
+Arithmetic::PaperAndPencil::Char   0.02  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.02.tar.gz
+Arithmetic::PaperAndPencil::Label  0.02  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.02.tar.gz
+Arithmetic::PaperAndPencil::Number 0.02  J/JF/JFORGET/Arithmetic-PaperAndPencil-0.02.tar.gz
 Ark                                1.22  S/SO/SONGMU/Ark-1.22.tar.gz
 Ark::Action                       undef  S/SO/SONGMU/Ark-1.22.tar.gz
 Ark::ActionClass::Form            undef  S/SO/SONGMU/Ark-1.22.tar.gz
