@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271670
-Last-Updated: Tue, 01 Dec 2026 08:17:02 GMT
+Last-Updated: Tue, 01 Dec 2026 10:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -73604,10 +73604,10 @@ Ekorn::Pipeline::Stages::Taps    v0.5.3  C/CP/CPANIC/Ekorn-Pipeline-v0.5.3.tar.g
 Ekorn::Pipeline::Stop            v0.5.3  C/CP/CPANIC/Ekorn-Pipeline-v0.5.3.tar.gz
 Ekorn::Pipeline::Sugar           v0.5.3  C/CP/CPANIC/Ekorn-Pipeline-v0.5.3.tar.gz
 Ekorn::Pipeline::Tooling         v0.5.3  C/CP/CPANIC/Ekorn-Pipeline-v0.5.3.tar.gz
-Ekorn::Pipeline::Workers         v0.1.1  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.1.tar.gz
-Ekorn::Pipeline::Workers::Pool   v0.1.1  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.1.tar.gz
-Ekorn::Pipeline::Workers::Wire   v0.1.1  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.1.tar.gz
-Ekorn::Pipeline::Workers::Worker v0.1.1  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.1.tar.gz
+Ekorn::Pipeline::Workers         v0.1.2  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.2.tar.gz
+Ekorn::Pipeline::Workers::Pool   v0.1.2  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.2.tar.gz
+Ekorn::Pipeline::Workers::Wire   v0.1.2  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.2.tar.gz
+Ekorn::Pipeline::Workers::Worker v0.1.2  C/CP/CPANIC/Ekorn-Pipeline-Workers-v0.1.2.tar.gz
 Ekps9566                           1.22  I/IN/INA/KPS9566/KPS9566-1.22.tar.gz
 Eksc5601                           1.22  I/IN/INA/KSC5601/KSC5601-1.22.tar.gz
 ELab::Client                      0.020  A/AK/AKHUETTEL/ELab-Client-0.020.tar.gz
@@ -78358,20 +78358,20 @@ File::Ignore                      0.021  R/RK/RKRIMEN/File-Ignore-0.021.tar.gz
 File::IgnoreReadonly               0.01  A/AD/ADAMK/File-IgnoreReadonly-0.01.tar.gz
 File::Index                        0.06  G/GR/GRAHJENK/File-Index-0.06.tar.gz
 File::Info                         1.02  F/FL/FLUFFY/File-Info-1.02.tar.gz
-File::Information               v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Base         v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Chunk        v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Deep         v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Editor       v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Filesystem   v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Inode        v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Link         v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Lock         v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Remote       v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::Tagpool      v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::VerifyBase   v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::VerifyResult v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
-File::Information::VerifyTestResult v0.17.0  L/LI/LION/File-Information-v0.17.tar.gz
+File::Information               v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Base         v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Chunk        v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Deep         v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Editor       v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Filesystem   v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Inode        v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Link         v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Lock         v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Remote       v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::Tagpool      v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::VerifyBase   v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::VerifyResult v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
+File::Information::VerifyTestResult v0.18.0  L/LI/LION/File-Information-v0.18.tar.gz
 File::Inplace                      0.20  C/CH/CHIPT/File-Inplace-0.20.tar.gz
 File::Irenamer                     1.03  B/BH/BHECKEL/File-Irenamer-1.03.tar.gz
 File::is                           0.04  J/JK/JKUTEJ/File-is-0.04.tar.gz
