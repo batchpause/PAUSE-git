@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271669
-Last-Updated: Tue, 01 Dec 2026 06:29:02 GMT
+Line-Count:   271670
+Last-Updated: Tue, 01 Dec 2026 06:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -22193,37 +22193,38 @@ AWS::Lambda::ResponseWriter       undef  S/SH/SHOGO/AWS-Lambda-0.11.2.tar.gz
 AWS::Networks                      0.01  J/JL/JLMARTIN/AWS-Networks-0.01.tar.gz
 Aws::Polly::Select             20171217  P/PR/PRBRENAN/Aws-Polly-Select-20171217.tar.gz
 Aws::Polly::Select::Speaker       undef  P/PR/PRBRENAN/Aws-Polly-Select-20171217.tar.gz
-AWS::S3                            2.00  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Bucket                   undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::File                     undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::FileIterator             undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::HTTPRequest              undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Owner                    undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
+AWS::S3                            3.00  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Bucket                   undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::File                     undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::FileIterator             undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::HTTPRequest              undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Owner                    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
 AWS::S3::Request                  undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::Request::CreateBucket    undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::DeleteBucket    undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::DeleteFile      undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::DeleteMulti     undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::GetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::GetBucketLocationConstraint undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::GetBucketPolicy undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::GetFileContents undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::GetFileInfo     undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
+AWS::S3::Request::CreateBucket    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::DeleteBucket    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::DeleteFile      undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::DeleteMulti     undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::GetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::GetBucketLocationConstraint undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::GetBucketPolicy undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::GetFileContents undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::GetFileInfo     undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
 AWS::S3::Request::GetObjectAccessControl undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::Request::GetPreSignedUrl undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::ListAllMyBuckets undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::ListBucket      undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::SetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
+AWS::S3::Request::GetPreSignedUrl undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::ListAllMyBuckets undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::ListBucket      undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::SetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
 AWS::S3::Request::SetBucketLocationConstraint undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::Request::SetBucketPolicy undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Request::SetFileContents undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
+AWS::S3::Request::SetBucketPolicy undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::SetFileContents undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
 AWS::S3::Response                 undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::ResponseParser           undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Roles::Bucket            undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Roles::BucketAction      undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Roles::Request           undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
+AWS::S3::ResponseParser           undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Roles::Bucket            undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Roles::BucketAction      undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Roles::Request           undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
 AWS::S3::Signer                   undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Signer::V4               undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
+AWS::S3::Signer::V4               undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Types                    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
 AWS::Signature4                    1.02  L/LD/LDS/AWS-Signature4-1.02.tar.gz
 AWS::Signature::V2                 0.01  K/KA/KABLAMO/AWS-Signature-V2-0.01.tar.gz
 AWS::Signature::V4                0.004  P/PO/POLETTIX/AWS-Signature-V4-0.004.tar.gz
@@ -141313,7 +141314,7 @@ MIDI                               0.84  C/CO/CONKLIN/MIDI-Perl-0.84.tar.gz
 MIDI::ALSA                         1.22  P/PJ/PJB/MIDI-ALSA-1.22.tar.gz
 MIDI::Chord::Guitar              0.0706  G/GE/GENE/MIDI-Chord-Guitar-0.0706.tar.gz
 MIDI::ClockDaemon                0.0202  G/GE/GENE/MIDI-ClockDaemon-0.0202.tar.gz
-MIDI::Device                     0.0303  G/GE/GENE/MIDI-Device-0.0303.tar.gz
+MIDI::Device                     0.0304  G/GE/GENE/MIDI-Device-0.0304.tar.gz
 MIDI::Device::DX7                0.0101  G/GE/GENE/MIDI-Device-DX7-0.0101.tar.gz
 MIDI::Drummer::Tiny              0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
 MIDI::Drummer::Tiny::Grooves     0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
