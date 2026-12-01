@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   271688
-Last-Updated: Tue, 01 Dec 2026 22:29:02 GMT
+Line-Count:   271693
+Last-Updated: Tue, 01 Dec 2026 23:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4443,7 +4443,7 @@ Alien::ed::GNU                     0.02  S/SK/SKIM/Alien-ed-GNU-0.02.tar.gz
 Alien::Editline                    0.10  P/PL/PLICEASE/Alien-Editline-0.10.tar.gz
 Alien::Electron                   0.201  F/FR/FRACTAL/Alien-Electron-0.201.tar.gz
 Alien::Expat                       0.04  P/PL/PLICEASE/Alien-Expat-0.04.tar.gz
-Alien::FAISS                      0.011  C/CJ/CJCOLLIER/Alien-FAISS-0.011.tar.gz
+Alien::FAISS                      0.012  C/CJ/CJCOLLIER/Alien-FAISS-0.012.tar.gz
 Alien::FFCall                      0.03  D/DC/DCMERTENS/Alien-FFCall-0.03.tar.gz
 Alien::FFI                         0.27  P/PL/PLICEASE/Alien-FFI-0.27.tar.gz
 Alien::ffmpeg                     0.105  W/WO/WOUTER/Alien-ffmpeg-0.105.tar.gz
@@ -4562,6 +4562,7 @@ Alien::libtermkey                  0.22  P/PE/PEVANS/Alien-libtermkey-0.22.tar.g
 Alien::libtickit                   0.16  P/PE/PEVANS/Alien-libtickit-0.16.tar.gz
 Alien::libtiff                     1.02  S/SL/SLAFFAN/Alien-libtiff-1.02.tar.gz
 Alien::libtool                     0.15  P/PL/PLICEASE/Alien-libtool-0.15.tar.gz
+Alien::LibTorch                   0.002  C/CJ/CJCOLLIER/Alien-LibTorch-0.002.tar.gz
 Alien::libudev                     0.15  A/AT/ATHREEF/Alien-libudev-0.15.tar.gz
 Alien::libui                       0.03  S/SA/SANKO/Alien-libui-0.03.tar.gz
 Alien::liburing                   0.103  S/SI/SIMCOP/Alien-liburing-0.103.tar.gz
@@ -4589,7 +4590,7 @@ Alien::MariaDB                     0.01  E/EG/EGOR/Alien-MariaDB-0.01.tar.gz
 Alien::MeCab                    0.97005  D/DM/DMAKI/Alien-MeCab-0.97005.tar.gz
 Alien::Meson                       0.06  Z/ZM/ZMUGHAL/Alien-Meson-0.06.tar.gz
 Alien::Microsoft::Outlook          0.06  D/DU/DUNCAN/Alien-Microsoft-Outlook-0.06d.zip
-Alien::MLPack                     0.011  C/CJ/CJCOLLIER/Alien-MLPack-0.011.tar.gz
+Alien::MLPack                     0.012  C/CJ/CJCOLLIER/Alien-MLPack-0.012.tar.gz
 Alien::Moot                       0.003  M/MO/MOOCOW/Alien-Moot-0.003.tar.gz
 Alien::mpg123                     0.003  G/GE/GETTY/Alien-mpg123-0.003.tar.gz
 Alien::MSYS                        0.17  P/PL/PLICEASE/Alien-MSYS-0.17.tar.gz
@@ -4686,7 +4687,7 @@ Alien::SDL3                     v3.4.22  S/SA/SANKO/Alien-SDL3-v3.4.22.tar.gz
 Alien::SDL3::Native                0.02  H/HA/HAX/Alien-SDL3-Native-0.02.tar.gz
 Alien::Selenium                    0.09  D/DO/DOMQ/Alien-Selenium-0.09.tar.gz
 Alien::SeleniumRC                   3.7  H/HI/HISSO/Alien-SeleniumRC-3.7.tar.gz
-Alien::SentencePiece              0.011  C/CJ/CJCOLLIER/Alien-SentencePiece-0.011.tar.gz
+Alien::SentencePiece              0.012  C/CJ/CJCOLLIER/Alien-SentencePiece-0.012.tar.gz
 Alien::SeqAlignment::bowtie2       0.03  C/CH/CHRISARG/Alien-SeqAlignment-bowtie2-0.03.tar.gz
 Alien::SeqAlignment::cutadapt      0.05  C/CH/CHRISARG/Alien-SeqAlignment-cutadapt-0.05.tar.gz
 Alien::SeqAlignment::edlib         0.10  C/CH/CHRISARG/Alien-SeqAlignment-edlib-0.10.tar.gz
@@ -197714,6 +197715,7 @@ PDL::Demos::General               undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Gnuplot               undef  E/ET/ETJ/PDL-Graphics-Gnuplot-2.033.tar.gz
 PDL::Demos::GSL_CDF               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
 PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
+PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.012.tar.gz
 PDL::Demos::PGPLOT                undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
 PDL::Demos::PGPLOT_OO             undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
 PDL::Demos::PLplot                undef  E/ET/ETJ/PDL-Graphics-PLplot-0.842.tar.gz
@@ -197915,7 +197917,7 @@ PDL::IO::FastRaw               0.000003  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::FITS                      0.92  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::FlexRaw                  undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::GD                       undef  E/ET/ETJ/PDL-IO-GD-2.103.tar.gz
-PDL::IO::GGUF                     0.011  C/CJ/CJCOLLIER/PDL-IO-GGUF-0.011.tar.gz
+PDL::IO::GGUF                     0.012  C/CJ/CJCOLLIER/PDL-IO-GGUF-0.012.tar.gz
 PDL::IO::Grib                         2  J/JE/JEDWARDS/PDL-IO-Grib-2.0.tar.gz
 PDL::IO::Grib::Field              undef  J/JE/JEDWARDS/PDL-IO-Grib-2.0.tar.gz
 PDL::IO::HDF                      2.005  E/ET/ETJ/PDL-IO-HDF-2.005.tar.gz
@@ -197930,10 +197932,11 @@ PDL::IO::MDIF                     undef  E/EW/EWHEELER/PDL-IO-Touchstone-1.016.t
 PDL::IO::Misc                     undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::NDF                       1.07  G/GS/GSB/PDL-IO-NDF-1.07.tar.gz
 PDL::IO::Nifti                     0.73  F/FA/FANTASMA/PDL-IO-Nifti/PDL-IO-Nifti-0.73.tar.gz
+PDL::IO::ONNX                     0.012  C/CJ/CJCOLLIER/PDL-IO-ONNX-0.012.tar.gz
 PDL::IO::Pic                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::Pnm                      undef  E/ET/ETJ/PDL-2.106.tar.gz
-PDL::IO::Protobuf                  0.01  C/CJ/CJCOLLIER/Google-Cloud/PDL-IO-Protobuf-0.01.tar.gz
-PDL::IO::Safetensors               0.01  C/CJ/CJCOLLIER/Google-Cloud/PDL-IO-Safetensors-0.01.tar.gz
+PDL::IO::Protobuf                 0.012  C/CJ/CJCOLLIER/PDL-IO-Protobuf-0.012.tar.gz
+PDL::IO::Safetensors              0.012  C/CJ/CJCOLLIER/PDL-IO-Safetensors-0.012.tar.gz
 PDL::IO::Sereal                   0.003  K/KM/KMX/PDL-IO-Sereal-0.003.tar.gz
 PDL::IO::STL                      0.001  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::Storable                 2.096  E/ET/ETJ/PDL-2.106.tar.gz
@@ -197970,8 +197973,10 @@ PDL::Matrix                         0.5  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::MatrixOps                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Meschach                      0.03  E/EG/EGROSS/Meschach-0.03.tar.gz
 PDL::Minuit                       0.002  E/ET/ETJ/PDL-Minuit-0.002.tar.gz
-PDL::ML::Metrics                   0.01  C/CJ/CJCOLLIER/Google-Cloud/PDL-ML-Metrics-0.01.tar.gz
-PDL::ML::Preprocess                0.01  C/CJ/CJCOLLIER/Google-Cloud/PDL-ML-Preprocess-0.01.tar.gz
+PDL::ML::Gateway                  0.012  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.012.tar.gz
+PDL::ML::Hub                      0.012  C/CJ/CJCOLLIER/PDL-ML-Hub-0.012.tar.gz
+PDL::ML::Metrics                  0.012  C/CJ/CJCOLLIER/PDL-ML-Metrics-0.012.tar.gz
+PDL::ML::Preprocess               0.012  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.012.tar.gz
 PDL::NamedArgs                     0.12  C/CA/CAVANAUGH/PDL-NamedArgs-0.12.tar.gz
 PDL::NDBin                        0.029  E/ET/ETJ/PDL-NDBin-0.029.tar.gz
 PDL::NDBin::Action::Avg           0.029  E/ET/ETJ/PDL-NDBin-0.029.tar.gz

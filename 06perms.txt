@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  679065
+Line-Count:  679073
 Written-By:  PAUSE version 1.005
-Date:        Tue, 01 Dec 2026 20:29:36 GMT
+Date:        Tue, 01 Dec 2026 23:18:27 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -7953,6 +7953,7 @@ Alien::LibJIT,SMUELLER,f
 Alien::LibJQ,DONGXU,f
 Alien::LibMagic,ZMUGHAL,f
 Alien::LibMagic::Install::Files,ZMUGHAL,f
+Alien::LibTorch,CJCOLLIER,f
 Alien::LibUSB,ATHREEF,f
 Alien::LibUSB::Compat,BRIX,f
 Alien::LibUSBx,ADOPTME,f
@@ -314893,6 +314894,7 @@ Google::gRPC::Engine::NGHTTP2,CJCOLLIER,f
 Google::gRPC::Engine::PP,CJCOLLIER,f
 Google::gRPC::Framing,CJCOLLIER,f
 Google::gRPC::Server,CJCOLLIER,f
+Google::gRPC::Server::Session,CJCOLLIER,f
 Google::gRPC::Status,CJCOLLIER,f
 Google::gRPC::Stream,CJCOLLIER,f
 Google::reCAPTCHA,TCORKRAN,f
@@ -434571,6 +434573,9 @@ PDL::Demos::Gnuplot_demo,KGB,c
 PDL::Demos::Gnuplot_demo,LUKKA,c
 PDL::Demos::Gnuplot_demo,PERLDL,c
 PDL::Demos::Gnuplot_demo,ZOWIE,c
+PDL::Demos::ML_Preprocess,CJCOLLIER,c
+PDL::Demos::ML_Preprocess,ETJ,f
+PDL::Demos::ML_Preprocess,ZMUGHAL,c
 PDL::Demos::PGPLOT,CSOE,c
 PDL::Demos::PGPLOT,DJERIUS,c
 PDL::Demos::PGPLOT,ETJ,f
@@ -436022,6 +436027,7 @@ PDL::IO::NDF,GSB,f
 PDL::IO::NDF,KGB,c
 PDL::IO::NDF,TJENNESS,c
 PDL::IO::Nifti,FANTASMA,f
+PDL::IO::ONNX,CJCOLLIER,f
 PDL::IO::Pic,CSOE,c
 PDL::IO::Pic,DJERIUS,c
 PDL::IO::Pic,ETJ,f
@@ -436162,6 +436168,8 @@ PDL::Lvalue,KGB,c
 PDL::Lvalue,LUKKA,c
 PDL::Lvalue,PERLDL,c
 PDL::Lvalue,ZMUGHAL,c
+PDL::ML::Gateway,CJCOLLIER,f
+PDL::ML::Hub,CJCOLLIER,f
 PDL::ML::Metrics,CJCOLLIER,c
 PDL::ML::Metrics,ETJ,f
 PDL::ML::Metrics,ZMUGHAL,c
