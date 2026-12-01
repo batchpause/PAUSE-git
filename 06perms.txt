@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  679026
+Line-Count:  679043
 Written-By:  PAUSE version 1.005
-Date:        Tue, 01 Dec 2026 05:29:31 GMT
+Date:        Tue, 01 Dec 2026 06:18:26 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -110408,6 +110408,7 @@ DBIx::QuickORM::CAS::Result,EXODIST,f
 DBIx::QuickORM::Cache,EXODIST,f
 DBIx::QuickORM::Cache::Naive,EXODIST,f
 DBIx::QuickORM::Cache::None,EXODIST,f
+DBIx::QuickORM::Command::GenerateSQL,EXODIST,f
 DBIx::QuickORM::Conflator,EXODIST,f
 DBIx::QuickORM::Conflator::DateTime,EXODIST,f
 DBIx::QuickORM::Conflator::JSON,EXODIST,f
@@ -110416,6 +110417,8 @@ DBIx::QuickORM::Conflator::UUID,EXODIST,f
 DBIx::QuickORM::Conflator::UUID::Binary,EXODIST,f
 DBIx::QuickORM::Conflator::UUID::Stringy,EXODIST,f
 DBIx::QuickORM::Connection,EXODIST,f
+DBIx::QuickORM::Connection::Offline,EXODIST,f
+DBIx::QuickORM::Connection::Offline::DBH,EXODIST,f
 DBIx::QuickORM::Connection::RowData,EXODIST,f
 DBIx::QuickORM::Connection::Transaction,EXODIST,f
 DBIx::QuickORM::DB,EXODIST,f
@@ -110425,6 +110428,7 @@ DBIx::QuickORM::DB::Percona,EXODIST,f
 DBIx::QuickORM::DB::PostgreSQL,EXODIST,f
 DBIx::QuickORM::DB::SQLite,EXODIST,f
 DBIx::QuickORM::DSL,EXODIST,f
+DBIx::QuickORM::Debug,EXODIST,f
 DBIx::QuickORM::Dialect,EXODIST,f
 DBIx::QuickORM::Dialect::DuckDB,EXODIST,f
 DBIx::QuickORM::Dialect::MariaDB,EXODIST,f
@@ -110445,6 +110449,9 @@ DBIx::QuickORM::JoinRow,EXODIST,f
 DBIx::QuickORM::Link,EXODIST,f
 DBIx::QuickORM::LiteralSource,EXODIST,f
 DBIx::QuickORM::LookupTable,EXODIST,f
+DBIx::QuickORM::LookupTable::Identity,EXODIST,f
+DBIx::QuickORM::LookupTable::Scoped,EXODIST,f
+DBIx::QuickORM::LookupTable::Unchecked,EXODIST,f
 DBIx::QuickORM::Manual,EXODIST,f
 DBIx::QuickORM::Manual::Aggregates,EXODIST,f
 DBIx::QuickORM::Manual::Aliasing,EXODIST,f
@@ -110471,6 +110478,8 @@ DBIx::QuickORM::Manual::Relations,EXODIST,f
 DBIx::QuickORM::Manual::RowClasses,EXODIST,f
 DBIx::QuickORM::Manual::SQLBuilder,EXODIST,f
 DBIx::QuickORM::Manual::Schema,EXODIST,f
+DBIx::QuickORM::Manual::SchemaBuilding,EXODIST,f
+DBIx::QuickORM::Manual::TempTables,EXODIST,f
 DBIx::QuickORM::Manual::Transactions,EXODIST,f
 DBIx::QuickORM::Manual::Types,EXODIST,f
 DBIx::QuickORM::Manual::Values,EXODIST,f
@@ -110478,6 +110487,7 @@ DBIx::QuickORM::Map,EXODIST,f
 DBIx::QuickORM::MetaTable,EXODIST,f
 DBIx::QuickORM::ORM,EXODIST,f
 DBIx::QuickORM::Plugin,EXODIST,f
+DBIx::QuickORM::Process::BuildSchema,EXODIST,f
 DBIx::QuickORM::Raw,EXODIST,f
 DBIx::QuickORM::Role,EXODIST,f
 DBIx::QuickORM::Role::Async,EXODIST,f
@@ -110487,6 +110497,7 @@ DBIx::QuickORM::Role::HasORM,EXODIST,f
 DBIx::QuickORM::Role::HasSQLSpec,EXODIST,f
 DBIx::QuickORM::Role::HasTransactions,EXODIST,f
 DBIx::QuickORM::Role::Linked,EXODIST,f
+DBIx::QuickORM::Role::LookupTable,EXODIST,f
 DBIx::QuickORM::Role::Plugin,EXODIST,f
 DBIx::QuickORM::Role::Row,EXODIST,f
 DBIx::QuickORM::Role::SQLBuilder,EXODIST,f
@@ -110500,6 +110511,7 @@ DBIx::QuickORM::Row::Async,EXODIST,f
 DBIx::QuickORM::Row::AutoAccessors,EXODIST,f
 DBIx::QuickORM::RowManager,EXODIST,f
 DBIx::QuickORM::RowManager::Cached,EXODIST,f
+DBIx::QuickORM::RowState,EXODIST,f
 DBIx::QuickORM::SQLAbstract,EXODIST,f
 DBIx::QuickORM::SQLBuilder::SQLAbstract,EXODIST,f
 DBIx::QuickORM::SQLSpec,EXODIST,f
@@ -110513,6 +110525,10 @@ DBIx::QuickORM::Schema::Autofill,EXODIST,f
 DBIx::QuickORM::Schema::Table,EXODIST,f
 DBIx::QuickORM::Schema::Table::Column,EXODIST,f
 DBIx::QuickORM::Schema::View,EXODIST,f
+DBIx::QuickORM::SchemaBuilder::ORM,EXODIST,f
+DBIx::QuickORM::SchemaBuilder::Table,EXODIST,f
+DBIx::QuickORM::SchemaBuilder::Table::Temp,EXODIST,f
+DBIx::QuickORM::SchemaBuilder::View,EXODIST,f
 DBIx::QuickORM::Select,EXODIST,f
 DBIx::QuickORM::Select::Aside,EXODIST,f
 DBIx::QuickORM::Select::Async,EXODIST,f
@@ -110522,6 +110538,7 @@ DBIx::QuickORM::Source,EXODIST,f
 DBIx::QuickORM::Source::Join,EXODIST,f
 DBIx::QuickORM::Source::Query,EXODIST,f
 DBIx::QuickORM::Source::Table,EXODIST,f
+DBIx::QuickORM::Source::Table::Temp,EXODIST,f
 DBIx::QuickORM::Table,EXODIST,f
 DBIx::QuickORM::Table::Column,EXODIST,f
 DBIx::QuickORM::Table::Relation,EXODIST,f
