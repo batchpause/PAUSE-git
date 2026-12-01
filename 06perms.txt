@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  679046
+Line-Count:  679048
 Written-By:  PAUSE version 1.005
-Date:        Tue, 01 Dec 2026 11:29:17 GMT
+Date:        Tue, 01 Dec 2026 13:17:40 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -115050,7 +115050,8 @@ Dancer2::Plugin::Redis::SerializationRole,BURNERSK,c
 Dancer2::Plugin::Redis::SerializationRole,SIMBABQUE,f
 Dancer2::Plugin::Redis::SerializationRole,SYSPETE,c
 Dancer2::Plugin::Res,MANWAR,f
-Dancer2::Plugin::RootURIFor,JBARRETT,f
+Dancer2::Plugin::RootURIFor,ADOPTME,f
+Dancer2::Plugin::RootURIFor,JBARRETT,c
 Dancer2::Plugin::RoutePodCoverage,DREBOLO,f
 Dancer2::Plugin::Routing,MZIESCHA,f
 Dancer2::Plugin::SPID,AAR,f
@@ -115072,7 +115073,8 @@ Dancer2::Plugin::TemplateFlute,HORNBURG,c
 Dancer2::Plugin::TemplateFlute,SYSPETE,f
 Dancer2::Plugin::TemplateFlute::Form,HORNBURG,c
 Dancer2::Plugin::TemplateFlute::Form,SYSPETE,f
-Dancer2::Plugin::UnicodeNormalize,JBARRETT,f
+Dancer2::Plugin::UnicodeNormalize,ADOPTME,f
+Dancer2::Plugin::UnicodeNormalize,JBARRETT,c
 Dancer2::Plugin::Users,TONKIN,f
 Dancer2::Plugin::ViewCache,CLEARBLT,f
 Dancer2::Plugin::WebService,MPOURASG,f
