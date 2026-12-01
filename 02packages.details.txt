@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271652
-Last-Updated: Tue, 01 Dec 2026 05:29:02 GMT
+Last-Updated: Tue, 01 Dec 2026 05:54:17 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -121027,9 +121027,9 @@ JSON::String                   0.002000  B/BR/BRUMMETT/JSON-String-0.2.0.tar.gz
 JSON::String::ARRAY            0.002000  B/BR/BRUMMETT/JSON-String-0.2.0.tar.gz
 JSON::String::BaseHandler      0.002000  B/BR/BRUMMETT/JSON-String-0.2.0.tar.gz
 JSON::String::HASH             0.002000  B/BR/BRUMMETT/JSON-String-0.2.0.tar.gz
-JSON::Structure                    0.01  C/CL/CLEMENSV/JSON-Structure-0.8.2.tar.gz
-JSON::Structure::InstanceValidator 0.01  C/CL/CLEMENSV/JSON-Structure-0.8.2.tar.gz
-JSON::Structure::SchemaValidator   0.01  C/CL/CLEMENSV/JSON-Structure-0.8.2.tar.gz
+JSON::Structure                    0.01  C/CL/CLEMENSV/JSON-Structure-0.8.3.tar.gz
+JSON::Structure::InstanceValidator 0.01  C/CL/CLEMENSV/JSON-Structure-0.8.3.tar.gz
+JSON::Structure::SchemaValidator   0.01  C/CL/CLEMENSV/JSON-Structure-0.8.3.tar.gz
 JSON::Syck                         1.47  T/TO/TODDR/YAML-Syck-1.47.tar.gz
 JSON::T                           0.104  T/TO/TOBYINK/JSON-T-0.104.tar.gz
 JSON::T::JE                       0.104  T/TO/TOBYINK/JSON-T-0.104.tar.gz
@@ -141296,7 +141296,7 @@ MIDI                               0.84  C/CO/CONKLIN/MIDI-Perl-0.84.tar.gz
 MIDI::ALSA                         1.22  P/PJ/PJB/MIDI-ALSA-1.22.tar.gz
 MIDI::Chord::Guitar              0.0706  G/GE/GENE/MIDI-Chord-Guitar-0.0706.tar.gz
 MIDI::ClockDaemon                0.0202  G/GE/GENE/MIDI-ClockDaemon-0.0202.tar.gz
-MIDI::Device                     0.0300  G/GE/GENE/MIDI-Device-0.0300.tar.gz
+MIDI::Device                     0.0301  G/GE/GENE/MIDI-Device-0.0301.tar.gz
 MIDI::Device::DX7                0.0101  G/GE/GENE/MIDI-Device-DX7-0.0101.tar.gz
 MIDI::Drummer::Tiny              0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
 MIDI::Drummer::Tiny::Grooves     0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
