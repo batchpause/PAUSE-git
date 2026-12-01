@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  678945
+Line-Count:  678953
 Written-By:  PAUSE version 1.005
-Date:        Tue, 01 Dec 2026 01:42:10 GMT
+Date:        Tue, 01 Dec 2026 01:55:53 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -14967,6 +14967,14 @@ App::Basis::ConvertText2::UtfTransform,MOODFARM,f
 App::Basis::Email,MOODFARM,f
 App::Basis::Queue,MOODFARM,f
 App::BatParser,PABLROD,f
+App::BatchRelease,TEODESIAN,f
+App::BatchRelease::Credentials,TEODESIAN,f
+App::BatchRelease::MetaCPAN,TEODESIAN,f
+App::BatchRelease::Prereqs,TEODESIAN,f
+App::BatchRelease::Prompt,TEODESIAN,f
+App::BatchRelease::Release,TEODESIAN,f
+App::BatchRelease::Source::Git,TEODESIAN,f
+App::BatchRelease::State,TEODESIAN,f
 App::Beeminder::Hook,LETO,f
 App::BenchDateModules,PERLANCAR,f
 App::BenchDates,PERLANCAR,f
