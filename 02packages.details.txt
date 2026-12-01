@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271688
-Last-Updated: Tue, 01 Dec 2026 20:54:21 GMT
+Last-Updated: Tue, 01 Dec 2026 21:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -244127,16 +244127,16 @@ Travel::Status::DE::EFA::Result    2.02  D/DE/DERF/Travel-Status-DE-VRR-2.02.tar
 Travel::Status::DE::EFA::Services  3.22  D/DE/DERF/Travel-Status-DE-VRR-3.22.tar.gz
 Travel::Status::DE::EFA::Stop      3.22  D/DE/DERF/Travel-Status-DE-VRR-3.22.tar.gz
 Travel::Status::DE::EFA::Trip      3.22  D/DE/DERF/Travel-Status-DE-VRR-3.22.tar.gz
-Travel::Status::DE::HAFAS          6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
-Travel::Status::DE::HAFAS::Journey 6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
-Travel::Status::DE::HAFAS::Location 6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
-Travel::Status::DE::HAFAS::Message 6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
-Travel::Status::DE::HAFAS::Polyline 6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
-Travel::Status::DE::HAFAS::Product 6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
+Travel::Status::DE::HAFAS          6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
+Travel::Status::DE::HAFAS::Journey 6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
+Travel::Status::DE::HAFAS::Location 6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
+Travel::Status::DE::HAFAS::Message 6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
+Travel::Status::DE::HAFAS::Polyline 6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
+Travel::Status::DE::HAFAS::Product 6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
 Travel::Status::DE::HAFAS::Result  3.01  D/DE/DERF/Travel-Status-DE-DeutscheBahn-3.01.tar.gz
-Travel::Status::DE::HAFAS::Services 6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
-Travel::Status::DE::HAFAS::Stop    6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
-Travel::Status::DE::HAFAS::StopFinder 6.25  D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
+Travel::Status::DE::HAFAS::Services 6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
+Travel::Status::DE::HAFAS::Stop    6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
+Travel::Status::DE::HAFAS::StopFinder 6.26  D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
 Travel::Status::DE::IRIS           2.05  D/DE/DERF/Travel-Status-DE-IRIS-2.05.tar.gz
 Travel::Status::DE::IRIS::Result   2.05  D/DE/DERF/Travel-Status-DE-IRIS-2.05.tar.gz
 Travel::Status::DE::IRIS::Stations 2.05  D/DE/DERF/Travel-Status-DE-IRIS-2.05.tar.gz
