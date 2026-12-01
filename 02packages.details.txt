@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   271688
-Last-Updated: Tue, 01 Dec 2026 21:29:02 GMT
+Last-Updated: Tue, 01 Dec 2026 21:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -46474,18 +46474,18 @@ CLI::Popt                          0.01  F/FE/FELIPE/CLI-Popt-0.01.tar.gz
 CLI::Popt::X                      undef  F/FE/FELIPE/CLI-Popt-0.01.tar.gz
 CLI::Popt::X::BadOption           undef  F/FE/FELIPE/CLI-Popt-0.01.tar.gz
 CLI::Popt::X::Base                undef  F/FE/FELIPE/CLI-Popt-0.01.tar.gz
-CLI::Simple                       2.7.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Constants            2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::DumpSpec             2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Helpers              2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Migrate              2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Modulino             2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Options              2.7.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Scaffold             2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Shell                2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::TempDir              2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::TempFile             2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
-CLI::Simple::Utils                2.6.0  B/BI/BIGFOOT/CLI-Simple-2.7.0.tar.gz
+CLI::Simple                       2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Constants            2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::DumpSpec             2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Helpers              2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Migrate              2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Modulino             2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Options              2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Scaffold             2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Shell                2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::TempDir              2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::TempFile             2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
+CLI::Simple::Utils                2.7.1  B/BI/BIGFOOT/CLI-Simple-2.7.1.tar.gz
 CLI::Startup                       0.29  B/BU/BUDNEY/CLI-Startup-0.29.tar.gz
 CLI::Table::Key::Finder            0.31  T/TU/TULAMILI/CLI-Table-Key-Finder-0.31.tar.gz
 CLI::Table::Util                   0.06  T/TU/TULAMILI/CLI-Table-Util-0.06.tar.gz
