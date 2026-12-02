@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275248
-Last-Updated: Wed, 02 Dec 2026 19:17:02 GMT
+Line-Count:   275329
+Last-Updated: Wed, 02 Dec 2026 19:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -200969,6 +200969,10 @@ PDF::Imposition::Schema2x4x2      undef  M/ME/MELMOTHX/PDF-Imposition-0.26.tar.g
 PDF::Imposition::Schema4up        undef  M/ME/MELMOTHX/PDF-Imposition-0.26.tar.gz
 PDF::Imposition::Schemaduplex2up  undef  M/ME/MELMOTHX/PDF-Imposition-0.26.tar.gz
 PDF::Imposition::Schemaea4x4      undef  M/ME/MELMOTHX/PDF-Imposition-0.26.tar.gz
+PDF::ISO32000::Audit               1.00  U/UT/UTILVO/PDF-ISO32000-Audit-1.00.tar.gz
+PDF::ISO32000::Audit::CycloneDX    1.00  U/UT/UTILVO/PDF-ISO32000-Audit-1.00.tar.gz
+PDF::ISO32000::Audit::Incremental  1.00  U/UT/UTILVO/PDF-ISO32000-Audit-1.00.tar.gz
+PDF::ISO32000::Audit::PDFUA        1.00  U/UT/UTILVO/PDF-ISO32000-Audit-1.00.tar.gz
 PDF::Kit                         v1.0.5  S/SH/SHCOREY/PDF-Kit-v1.0.5.tar.gz
 PDF::Labels                         1.8  O/OW/OWEN/PDF-Labels-1.8.tar.gz
 PDF::Labels::base                 undef  J/JL/JLAWRENC/PDF-Labels-0.01.tar.gz
@@ -202904,7 +202908,8 @@ Perl::Critic::Compatibility       1.001  E/EL/ELLIOTJS/Perl-Critic-Compatibility
 Perl::Critic::Config              1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Dancer2            0.4100  G/GE/GEEKRUTH/Perl-Critic-Dancer2-0.4100.tar.gz
 Perl::Critic::Deprecated          1.119  T/TH/THALJEF/Perl-Critic-Deprecated-1.119.tar.gz
-Perl::Critic::Distribution        0.004  T/TE/TEODESIAN/Perl-Critic-Distribution-0.004.tar.gz
+Perl::Critic::Distribution        0.005  T/TE/TEODESIAN/Perl-Critic-Distribution-0.005.tar.gz
+Perl::Critic::Distribution::PPI   0.005  T/TE/TEODESIAN/Perl-Critic-Distribution-0.005.tar.gz
 Perl::Critic::Document            1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Dynamic              0.05  T/TH/THALJEF/Perl-Critic-Dynamic-0.05.tar.gz
 Perl::Critic::DynamicPolicy        0.05  T/TH/THALJEF/Perl-Critic-Dynamic-0.05.tar.gz
@@ -266008,6 +266013,82 @@ WWW::FMyLife::Item                 0.05  X/XS/XSAWYERX/WWW-FMyLife-0.15.tar.gz
 WWW::FMyLife::Vote                 0.02  X/XS/XSAWYERX/WWW-FMyLife-0.15.tar.gz
 WWW::FoneFinder                    0.02  W/WI/WILSOND/WWW-FoneFinder-0.02.tar.gz
 WWW::Foreman::API                 0.001  S/SK/SKYSYMBOL/WWW-Foreman-API-0.001.tar.gz
+WWW::Forgejo                      0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::ActivityPub    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Admin          0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Admin::Cron    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Admin::Hooks   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Admin::Quota   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Admin::Runners 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Admin::Users   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::CurrentUser    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Misc           0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Notifications  0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Org::Actions   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Org::BlockedUsers 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Org::Hooks     0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Org::Labels    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Org::Members   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Org::Quota     0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Org::Teams     0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Orgs           0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Packages       0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Actions  0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Assignees 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Branches 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::BranchProtections 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Collaborators 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Contents 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Flags    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Forks    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Git      0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Hooks    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Issues   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Keys     0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Labels   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Milestones 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::PullRequests 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Releases 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Reviewers 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Stargazers 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Statuses 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Subscribers 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Subscription 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::TagProtections 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Tags     0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Teams    0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Topics   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repo::Wiki     0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Repos          0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Teams          0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::API::Users          0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity              0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Branch      0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::BranchProtection 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Collaborator 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::CommitStatus 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::DeployKey   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Hook        0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Issue       0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::IssueComment 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Milestone   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Org         0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::PullRequest 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::PullRequestReview 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::QuotaGroup  0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::QuotaRule   0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Release     0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::ReleaseAsset 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Repo        0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::Team        0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::WorkflowJob 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Entity::WorkflowRun 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::HTTPRequest         0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::HTTPResponse        0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::LWPIO               0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Role::HTTP          0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::Role::IO            0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
+WWW::Forgejo::URL                 0.001  G/GE/GETTY/WWW-Forgejo-0.001.tar.gz
 WWW::Form                          1.23  S/SH/SHLOMIF/WWW-Form-1.23.tar.gz
 WWW::Form::UrlEncoded              0.26  K/KA/KAZEBURO/WWW-Form-UrlEncoded-0.26.tar.gz
 WWW::Form::UrlEncoded::PP         undef  K/KA/KAZEBURO/WWW-Form-UrlEncoded-0.26.tar.gz

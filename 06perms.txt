@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682637
+Line-Count:  682718
 Written-By:  PAUSE version 1.005
-Date:        Wed, 02 Dec 2026 19:17:19 GMT
+Date:        Wed, 02 Dec 2026 19:41:25 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -437339,6 +437339,10 @@ PDF::FromImage,TYPESTER,f
 PDF::FromImage::Image,TYPESTER,f
 PDF::GetImages,LEOCHARRE,f
 PDF::Haru,BUTILW,f
+PDF::ISO32000::Audit,UTILVO,f
+PDF::ISO32000::Audit::CycloneDX,UTILVO,f
+PDF::ISO32000::Audit::Incremental,UTILVO,f
+PDF::ISO32000::Audit::PDFUA,UTILVO,f
 PDF::Image::GIF,FTASSIN,c
 PDF::Image::GIF,MANWAR,c
 PDF::Image::GIF,MARKUSB,c
@@ -549656,6 +549660,7 @@ Perl::Critic::Deprecated,PETDANCE,c
 Perl::Critic::Deprecated,THALJEF,c
 Perl::Critic::Deprecated,WYANT,c
 Perl::Critic::Distribution,TEODESIAN,f
+Perl::Critic::Distribution::PPI,TEODESIAN,f
 Perl::Critic::Document,CDOLAN,c
 Perl::Critic::Document,CRITICRE,f
 Perl::Critic::Document,ELLIOTJS,c
@@ -646910,6 +646915,82 @@ WWW::FleXtel,NICOLAW,f
 WWW::FoneFinder,WILSOND,f
 WWW::Foreman::API,SKYSYMBOL,f
 WWW::Forge,FPORCHER,f
+WWW::Forgejo,GETTY,f
+WWW::Forgejo::API::ActivityPub,GETTY,f
+WWW::Forgejo::API::Admin,GETTY,f
+WWW::Forgejo::API::Admin::Cron,GETTY,f
+WWW::Forgejo::API::Admin::Hooks,GETTY,f
+WWW::Forgejo::API::Admin::Quota,GETTY,f
+WWW::Forgejo::API::Admin::Runners,GETTY,f
+WWW::Forgejo::API::Admin::Users,GETTY,f
+WWW::Forgejo::API::CurrentUser,GETTY,f
+WWW::Forgejo::API::Misc,GETTY,f
+WWW::Forgejo::API::Notifications,GETTY,f
+WWW::Forgejo::API::Org::Actions,GETTY,f
+WWW::Forgejo::API::Org::BlockedUsers,GETTY,f
+WWW::Forgejo::API::Org::Hooks,GETTY,f
+WWW::Forgejo::API::Org::Labels,GETTY,f
+WWW::Forgejo::API::Org::Members,GETTY,f
+WWW::Forgejo::API::Org::Quota,GETTY,f
+WWW::Forgejo::API::Org::Teams,GETTY,f
+WWW::Forgejo::API::Orgs,GETTY,f
+WWW::Forgejo::API::Packages,GETTY,f
+WWW::Forgejo::API::Repo::Actions,GETTY,f
+WWW::Forgejo::API::Repo::Assignees,GETTY,f
+WWW::Forgejo::API::Repo::BranchProtections,GETTY,f
+WWW::Forgejo::API::Repo::Branches,GETTY,f
+WWW::Forgejo::API::Repo::Collaborators,GETTY,f
+WWW::Forgejo::API::Repo::Contents,GETTY,f
+WWW::Forgejo::API::Repo::Flags,GETTY,f
+WWW::Forgejo::API::Repo::Forks,GETTY,f
+WWW::Forgejo::API::Repo::Git,GETTY,f
+WWW::Forgejo::API::Repo::Hooks,GETTY,f
+WWW::Forgejo::API::Repo::Issues,GETTY,f
+WWW::Forgejo::API::Repo::Keys,GETTY,f
+WWW::Forgejo::API::Repo::Labels,GETTY,f
+WWW::Forgejo::API::Repo::Milestones,GETTY,f
+WWW::Forgejo::API::Repo::PullRequests,GETTY,f
+WWW::Forgejo::API::Repo::Releases,GETTY,f
+WWW::Forgejo::API::Repo::Reviewers,GETTY,f
+WWW::Forgejo::API::Repo::Stargazers,GETTY,f
+WWW::Forgejo::API::Repo::Statuses,GETTY,f
+WWW::Forgejo::API::Repo::Subscribers,GETTY,f
+WWW::Forgejo::API::Repo::Subscription,GETTY,f
+WWW::Forgejo::API::Repo::TagProtections,GETTY,f
+WWW::Forgejo::API::Repo::Tags,GETTY,f
+WWW::Forgejo::API::Repo::Teams,GETTY,f
+WWW::Forgejo::API::Repo::Topics,GETTY,f
+WWW::Forgejo::API::Repo::Wiki,GETTY,f
+WWW::Forgejo::API::Repos,GETTY,f
+WWW::Forgejo::API::Teams,GETTY,f
+WWW::Forgejo::API::Users,GETTY,f
+WWW::Forgejo::Entity,GETTY,f
+WWW::Forgejo::Entity::Branch,GETTY,f
+WWW::Forgejo::Entity::BranchProtection,GETTY,f
+WWW::Forgejo::Entity::Collaborator,GETTY,f
+WWW::Forgejo::Entity::CommitStatus,GETTY,f
+WWW::Forgejo::Entity::DeployKey,GETTY,f
+WWW::Forgejo::Entity::Hook,GETTY,f
+WWW::Forgejo::Entity::Issue,GETTY,f
+WWW::Forgejo::Entity::IssueComment,GETTY,f
+WWW::Forgejo::Entity::Milestone,GETTY,f
+WWW::Forgejo::Entity::Org,GETTY,f
+WWW::Forgejo::Entity::PullRequest,GETTY,f
+WWW::Forgejo::Entity::PullRequestReview,GETTY,f
+WWW::Forgejo::Entity::QuotaGroup,GETTY,f
+WWW::Forgejo::Entity::QuotaRule,GETTY,f
+WWW::Forgejo::Entity::Release,GETTY,f
+WWW::Forgejo::Entity::ReleaseAsset,GETTY,f
+WWW::Forgejo::Entity::Repo,GETTY,f
+WWW::Forgejo::Entity::Team,GETTY,f
+WWW::Forgejo::Entity::WorkflowJob,GETTY,f
+WWW::Forgejo::Entity::WorkflowRun,GETTY,f
+WWW::Forgejo::HTTPRequest,GETTY,f
+WWW::Forgejo::HTTPResponse,GETTY,f
+WWW::Forgejo::LWPIO,GETTY,f
+WWW::Forgejo::Role::HTTP,GETTY,f
+WWW::Forgejo::Role::IO,GETTY,f
+WWW::Forgejo::URL,GETTY,f
 WWW::Form,BSCHMAU,f
 WWW::Form,SHLOMIF,c
 WWW::Form::UrlEncoded,KAZEBURO,f
