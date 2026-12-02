@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682569
+Line-Count:  682627
 Written-By:  PAUSE version 1.005
-Date:        Wed, 02 Dec 2026 15:30:26 GMT
+Date:        Wed, 02 Dec 2026 15:55:29 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -156924,6 +156924,64 @@ Games::Sudoku::Trainer::Run,ASB,c
 Games::Sudoku::Trainer::Run,WITTROCK,f
 Games::Sudoku::Trainer::Strategies,WITTROCK,f
 Games::Sudoku::Trainer::Training,WITTROCK,f
+Games::TF2::Demo,DAVENONYM,f
+Games::TF2::Demo::Chat,DAVENONYM,f
+Games::TF2::Demo::Diagnostics,DAVENONYM,f
+Games::TF2::Demo::DirectHit,DAVENONYM,f
+Games::TF2::Demo::Entity,DAVENONYM,f
+Games::TF2::Demo::Error,DAVENONYM,f
+Games::TF2::Demo::GameState,DAVENONYM,f
+Games::TF2::Demo::GameState::Building,DAVENONYM,f
+Games::TF2::Demo::GameState::Cart,DAVENONYM,f
+Games::TF2::Demo::GameState::ControlPoint,DAVENONYM,f
+Games::TF2::Demo::GameState::Player,DAVENONYM,f
+Games::TF2::Demo::GameState::Projectile,DAVENONYM,f
+Games::TF2::Demo::Handler,DAVENONYM,f
+Games::TF2::Demo::Header,DAVENONYM,f
+Games::TF2::Demo::Item,DAVENONYM,f
+Games::TF2::Demo::Item::ConsoleCommand,DAVENONYM,f
+Games::TF2::Demo::Item::EntityChange,DAVENONYM,f
+Games::TF2::Demo::Item::GameEvent,DAVENONYM,f
+Games::TF2::Demo::Item::Message,DAVENONYM,f
+Games::TF2::Demo::Item::Sound,DAVENONYM,f
+Games::TF2::Demo::Item::StringTableChange,DAVENONYM,f
+Games::TF2::Demo::Item::TempEntity,DAVENONYM,f
+Games::TF2::Demo::Item::Tick,DAVENONYM,f
+Games::TF2::Demo::Item::UserMessage,DAVENONYM,f
+Games::TF2::Demo::Iterator,DAVENONYM,f
+Games::TF2::Demo::Names,DAVENONYM,f
+Games::TF2::Demo::Player,DAVENONYM,f
+Games::TF2::Demo::ServerInfo,DAVENONYM,f
+Games::TF2::Demo::StateReader,DAVENONYM,f
+Games::TF2::Demo::StringTable,DAVENONYM,f
+Games::TF2::Demo::Summary,DAVENONYM,f
+Games::TF2::Demo::Summary::ChatLine,DAVENONYM,f
+Games::TF2::Demo::Summary::Death,DAVENONYM,f
+Games::TF2::Demo::Summary::Pause,DAVENONYM,f
+Games::TF2::Demo::Summary::Round,DAVENONYM,f
+Games::TF2::Demo::Summary::User,DAVENONYM,f
+Games::TF2::Demo::Vector,DAVENONYM,f
+Games::TF2::Server,DAVENONYM,f
+Games::TF2::Server::Event,DAVENONYM,f
+Games::TF2::Server::Event::Chat,DAVENONYM,f
+Games::TF2::Server::Event::Convars,DAVENONYM,f
+Games::TF2::Server::Event::CvarQuery,DAVENONYM,f
+Games::TF2::Server::Event::Disconnected,DAVENONYM,f
+Games::TF2::Server::Event::EntityFrame,DAVENONYM,f
+Games::TF2::Server::Event::GameEvent,DAVENONYM,f
+Games::TF2::Server::Event::InGame,DAVENONYM,f
+Games::TF2::Server::Event::LevelChange,DAVENONYM,f
+Games::TF2::Server::Event::Menu,DAVENONYM,f
+Games::TF2::Server::Event::Print,DAVENONYM,f
+Games::TF2::Server::Event::ServerInfo,DAVENONYM,f
+Games::TF2::Server::Event::Stats,DAVENONYM,f
+Games::TF2::Server::Event::UserMessage,DAVENONYM,f
+Games::TF2::Server::FrameEntity,DAVENONYM,f
+Games::TF2::Server::Handler,DAVENONYM,f
+Games::TF2::Server::MenuItem,DAVENONYM,f
+Games::TF2::Server::Player,DAVENONYM,f
+Games::TF2::Server::SourceTV,DAVENONYM,f
+Games::TF2::Server::Stats,DAVENONYM,f
 Games::TMX::Parser,EILARA,f
 Games::TMX::Parser::Cell,EILARA,f
 Games::TMX::Parser::Layer,EILARA,f

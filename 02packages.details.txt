@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275181
-Last-Updated: Wed, 02 Dec 2026 15:29:02 GMT
+Line-Count:   275239
+Last-Updated: Wed, 02 Dec 2026 15:54:08 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -84714,6 +84714,64 @@ Games::Tetris                      0.01  R/RC/RCLAMP/Games-Tetris-0.01.tar.gz
 Games::Tetris::Complete            0.03  B/BL/BLAKEW/Games-Tetris-Complete-0.03-withoutworldwriteables.tar.gz
 Games::Tetris::Complete::Shape     0.03  B/BL/BLAKEW/Games-Tetris-Complete-0.03-withoutworldwriteables.tar.gz
 Games::Tetris::Shape              undef  R/RC/RCLAMP/Games-Tetris-0.01.tar.gz
+Games::TF2::Demo                   0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Chat             0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Diagnostics      0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::DirectHit        0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Entity           0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Error            0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::GameState        0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::GameState::Building 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::GameState::Cart  0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::GameState::ControlPoint 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::GameState::Player 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::GameState::Projectile 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Handler          0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Header           0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item             0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::ConsoleCommand 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::EntityChange 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::GameEvent  0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::Message    0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::Sound      0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::StringTableChange 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::TempEntity 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::Tick       0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Item::UserMessage 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Iterator         0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Names            0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Player           0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::ServerInfo       0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::StateReader      0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::StringTable      0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Summary          0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Summary::ChatLine 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Summary::Death   0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Summary::Pause   0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Summary::Round   0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Summary::User    0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Demo::Vector           0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server                 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event          0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::Chat    0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::Convars 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::CvarQuery 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::Disconnected 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::EntityFrame 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::GameEvent 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::InGame  0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::LevelChange 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::Menu    0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::Print   0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::ServerInfo 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::Stats   0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Event::UserMessage 0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::FrameEntity    0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Handler        0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::MenuItem       0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Player         0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::SourceTV       0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
+Games::TF2::Server::Stats          0.01  D/DA/DAVENONYM/Games-TF2-Demo-0.01.tar.gz
 Games::TicTacToe                   0.26  M/MA/MANWAR/Games-TicTacToe-0.26.tar.gz
 Games::TicTacToe::Board            0.26  M/MA/MANWAR/Games-TicTacToe-0.26.tar.gz
 Games::TicTacToe::Move             0.26  M/MA/MANWAR/Games-TicTacToe-0.26.tar.gz
