@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682723
+Line-Count:  682755
 Written-By:  PAUSE version 1.005
-Date:        Wed, 02 Dec 2026 22:42:26 GMT
+Date:        Wed, 02 Dec 2026 22:55:47 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -110483,18 +110483,23 @@ DBIx::QuickORM::Manual::Connections,EXODIST,f
 DBIx::QuickORM::Manual::DBIC,EXODIST,f
 DBIx::QuickORM::Manual::DBIxClass,EXODIST,f
 DBIx::QuickORM::Manual::Dialects,EXODIST,f
+DBIx::QuickORM::Manual::DocSchema,EXODIST,f
+DBIx::QuickORM::Manual::DocSchema::Extended,EXODIST,f
 DBIx::QuickORM::Manual::Errors,EXODIST,f
 DBIx::QuickORM::Manual::Features,EXODIST,f
 DBIx::QuickORM::Manual::ForeignKeys,EXODIST,f
 DBIx::QuickORM::Manual::Joins,EXODIST,f
 DBIx::QuickORM::Manual::Keys,EXODIST,f
 DBIx::QuickORM::Manual::Optimizations,EXODIST,f
+DBIx::QuickORM::Manual::OrmClasses,EXODIST,f
 DBIx::QuickORM::Manual::Querying,EXODIST,f
 DBIx::QuickORM::Manual::Quickstart,EXODIST,f
 DBIx::QuickORM::Manual::Recipes,EXODIST,f
 DBIx::QuickORM::Manual::Relations,EXODIST,f
 DBIx::QuickORM::Manual::RowClasses,EXODIST,f
+DBIx::QuickORM::Manual::RowData,EXODIST,f
 DBIx::QuickORM::Manual::SQLBuilder,EXODIST,f
+DBIx::QuickORM::Manual::ScanOverrides,EXODIST,f
 DBIx::QuickORM::Manual::Schema,EXODIST,f
 DBIx::QuickORM::Manual::SchemaBuilding,EXODIST,f
 DBIx::QuickORM::Manual::TempTables,EXODIST,f
@@ -110502,6 +110507,7 @@ DBIx::QuickORM::Manual::Transactions,EXODIST,f
 DBIx::QuickORM::Manual::Types,EXODIST,f
 DBIx::QuickORM::Manual::Values,EXODIST,f
 DBIx::QuickORM::Map,EXODIST,f
+DBIx::QuickORM::Map::Table,EXODIST,f
 DBIx::QuickORM::MetaTable,EXODIST,f
 DBIx::QuickORM::ORM,EXODIST,f
 DBIx::QuickORM::Plugin,EXODIST,f
@@ -110563,6 +110569,8 @@ DBIx::QuickORM::Table::Relation,EXODIST,f
 DBIx::QuickORM::Test,EXODIST,f
 DBIx::QuickORM::Transaction,EXODIST,f
 DBIx::QuickORM::Txn,EXODIST,f
+DBIx::QuickORM::Type::Boolean,EXODIST,f
+DBIx::QuickORM::Type::Boolean::Strict,EXODIST,f
 DBIx::QuickORM::Type::DateTime,EXODIST,f
 DBIx::QuickORM::Type::DateTime::Lazy,EXODIST,f
 DBIx::QuickORM::Type::JSON,EXODIST,f
@@ -651124,6 +651132,30 @@ WWW::eiNetwork,AQUILINA,f
 WWW::hmaip,DFARRELL,f
 WWW::hmaip,SILLYMOOS,c
 WWW::httpBL,CMILLS,f
+WWW::iDRAC,GETTY,f
+WWW::iDRAC::Bios,GETTY,f
+WWW::iDRAC::Capabilities,GETTY,f
+WWW::iDRAC::Error,GETTY,f
+WWW::iDRAC::Error::API,GETTY,f
+WWW::iDRAC::Error::Network,GETTY,f
+WWW::iDRAC::Error::Unsupported,GETTY,f
+WWW::iDRAC::Error::Validation,GETTY,f
+WWW::iDRAC::Jobs,GETTY,f
+WWW::iDRAC::Logs,GETTY,f
+WWW::iDRAC::Manager,GETTY,f
+WWW::iDRAC::Power,GETTY,f
+WWW::iDRAC::Racadm,GETTY,f
+WWW::iDRAC::Racadm::SSH,GETTY,f
+WWW::iDRAC::Redfish,GETTY,f
+WWW::iDRAC::Role::Area,GETTY,f
+WWW::iDRAC::Role::Capability,GETTY,f
+WWW::iDRAC::Role::HTTP,GETTY,f
+WWW::iDRAC::Role::Racadm,GETTY,f
+WWW::iDRAC::Role::Transport,GETTY,f
+WWW::iDRAC::Sensors,GETTY,f
+WWW::iDRAC::System,GETTY,f
+WWW::iDRAC::Util,GETTY,f
+WWW::iDRAC::VirtualMedia,GETTY,f
 WWW::iTunesConnect,BFOZ,f
 WWW::iloxx::Detail,STEFANOS,f
 WWW::ipinfo,DFARRELL,f
