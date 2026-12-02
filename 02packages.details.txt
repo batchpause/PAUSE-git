@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275171
-Last-Updated: Wed, 02 Dec 2026 09:29:02 GMT
+Last-Updated: Wed, 02 Dec 2026 09:54:19 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -64419,8 +64419,8 @@ DBIx::ORM::Declarative::JRow      undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22
 DBIx::ORM::Declarative::Row       undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22.tar.gz
 DBIx::ORM::Declarative::Schema    undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22.tar.gz
 DBIx::ORM::Declarative::Table     undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22.tar.gz
-DBIx::Otogiri                     undef  Y/YT/YTURTLE/Otogiri-0.25.tar.gz
-DBIx::Otogiri::Iterator           undef  Y/YT/YTURTLE/Otogiri-0.25.tar.gz
+DBIx::Otogiri                     undef  Y/YT/YTURTLE/Otogiri-0.26.tar.gz
+DBIx::Otogiri::Iterator           undef  Y/YT/YTURTLE/Otogiri-0.26.tar.gz
 DBIx::Pager                        0.02  I/IK/IKEBE/DBIx-Pager-0.02.tar.gz
 DBIx::ParseDSN                   v0.9.3  T/TO/TORBJORN/DBIx-ParseDSN-v0.9.3.tar.gz
 DBIx::ParseDSN::Default          v0.9.3  T/TO/TORBJORN/DBIx-ParseDSN-v0.9.3.tar.gz
@@ -109788,11 +109788,11 @@ Google::ProtocolBuffers::CodeGen  undef  S/SA/SAXJAZMAN/protobuf/Google-Protocol
 Google::ProtocolBuffers::Compiler undef  S/SA/SAXJAZMAN/protobuf/Google-ProtocolBuffers-0.12.tar.gz
 Google::ProtocolBuffers::Compiler::SymbolTable undef  S/SA/SAXJAZMAN/protobuf/Google-ProtocolBuffers-0.12.tar.gz
 Google::ProtocolBuffers::Constants undef  S/SA/SAXJAZMAN/protobuf/Google-ProtocolBuffers-0.12.tar.gz
-Google::ProtocolBuffers::Dynamic   0.44  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.44.tar.gz
-Google::ProtocolBuffers::Dynamic::AddPragma undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.44.tar.gz
-Google::ProtocolBuffers::Dynamic::MakeModule undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.44.tar.gz
-Google::ProtocolBuffers::Dynamic::ProtocInterface undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.44.tar.gz
-Google::ProtocolBuffers::Dynamic::ProtocPlugin undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.44.tar.gz
+Google::ProtocolBuffers::Dynamic   0.45  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.45.tar.gz
+Google::ProtocolBuffers::Dynamic::AddPragma undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.45.tar.gz
+Google::ProtocolBuffers::Dynamic::MakeModule undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.45.tar.gz
+Google::ProtocolBuffers::Dynamic::ProtocInterface undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.45.tar.gz
+Google::ProtocolBuffers::Dynamic::ProtocPlugin undef  M/MB/MBARBON/Google-ProtocolBuffers-Dynamic-0.45.tar.gz
 Google::ProtocolBuffers::Enum      0.12  S/SA/SAXJAZMAN/protobuf/Google-ProtocolBuffers-0.12.tar.gz
 Google::ProtocolBuffers::Group     0.12  S/SA/SAXJAZMAN/protobuf/Google-ProtocolBuffers-0.12.tar.gz
 Google::ProtocolBuffers::Message   0.12  S/SA/SAXJAZMAN/protobuf/Google-ProtocolBuffers-0.12.tar.gz
@@ -167215,7 +167215,7 @@ ossec::log::parse                 undef  U/UN/UNUSEDPHD/Ossec-Log-Parse-0.1.1.ta
 OSSEC::MySQL                        0.1  B/BY/BYTERAZOR/OSSEC-0.1.tar.gz
 OSUtil                             0.02  E/EH/EHOOD/perlSGML.1997Sep18.tar.gz
 OTHER                              1.04  K/KC/KCODY/Class-Multi-1.04.tar.gz
-Otogiri                            0.25  Y/YT/YTURTLE/Otogiri-0.25.tar.gz
+Otogiri                            0.26  Y/YT/YTURTLE/Otogiri-0.26.tar.gz
 Otogiri::Plugin                    0.03  T/TS/TSUCCHI/Otogiri-Plugin-0.03.tar.gz
 Otogiri::Plugin::BulkInsert        0.02  Y/YT/YTURTLE/Otogiri-Plugin-BulkInsert-0.02.tar.gz
 Otogiri::Plugin::Count             0.02  T/TS/TSUCCHI/Otogiri-Plugin-Count-0.02.tar.gz
@@ -218760,25 +218760,25 @@ RWDE::Web::SessionMissingException  515  D/DA/DAMJANP/RWDE-573.tar.gz
 RWDE::Web::TemplateAdapter          509  D/DA/DAMJANP/RWDE-573.tar.gz
 Rx                                 0.53  M/MJ/MJD/Rx-0.53.tar.gz
 RxLaser                            0.15  M/MA/MARTINDT/RxLaser-0.15.tar.gz
-RxPerl                          v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
+RxPerl                          v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
 RxPerl::AnyEvent                 v6.8.1  K/KA/KARJALA/RxPerl-AnyEvent-v6.8.1.tar.gz
-RxPerl::Base                    v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::BehaviorSubject         v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::ConnectableObservable   v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
+RxPerl::Base                    v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::BehaviorSubject         v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::ConnectableObservable   v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
 RxPerl::Extras                   v0.0.5  K/KA/KARJALA/RxPerl-Extras-v0.0.5.tar.gz
-RxPerl::Functions               v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
+RxPerl::Functions               v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
 RxPerl::IOAsync                  v6.9.1  K/KA/KARJALA/RxPerl-IOAsync-v6.9.1.tar.gz
 RxPerl::Mojo                     v6.8.2  K/KA/KARJALA/RxPerl-Mojo-v6.8.2.tar.gz
-RxPerl::Observable              v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::Operators::Creation     v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::Operators::Pipeable     v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::ReplaySubject           v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::Subject                 v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::Subscriber              v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::Subscription            v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::SyncTimers              v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::Test                    v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
-RxPerl::Utils                   v6.29.8  K/KA/KARJALA/RxPerl-v6.29.8.tar.gz
+RxPerl::Observable              v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Operators::Creation     v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Operators::Pipeable     v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::ReplaySubject           v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Subject                 v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Subscriber              v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Subscription            v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::SyncTimers              v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Test                    v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Utils                   v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
 Ryu                               4.001  T/TE/TEAM/Ryu-4.001.tar.gz
 Ryu::Async                        0.020  T/TE/TEAM/Ryu-Async-0.020.tar.gz
 Ryu::Async::Client                0.020  T/TE/TEAM/Ryu-Async-0.020.tar.gz
