@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275332
-Last-Updated: Wed, 02 Dec 2026 21:41:02 GMT
+Last-Updated: Wed, 02 Dec 2026 22:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -49357,13 +49357,13 @@ CPAN::IndexPod                     0.25  L/LB/LBROCARD/CPAN-IndexPod-0.25.tar.gz
 CPAN::Info::FromRepoName          0.001  P/PE/PERLANCAR/CPAN-Info-FromRepoName-0.001.tar.gz
 CPAN::Info::FromURL               0.092  P/PE/PERLANCAR/CPAN-Info-FromURL-0.092.tar.gz
 CPAN::InfoObj                       5.5  A/AN/ANDK/CPAN-2.41.tar.gz
-CPAN::InGit                       0.009  N/NE/NERDVANA/CPAN-InGit-0.009.tar.gz
-CPAN::InGit::Advisories           0.009  N/NE/NERDVANA/CPAN-InGit-0.009.tar.gz
-CPAN::InGit::ArchiveTree          0.009  N/NE/NERDVANA/CPAN-InGit-0.009.tar.gz
-CPAN::InGit::DistTree             0.009  N/NE/NERDVANA/CPAN-InGit-0.009.tar.gz
-CPAN::InGit::MirrorTree           0.009  N/NE/NERDVANA/CPAN-InGit-0.009.tar.gz
-CPAN::InGit::MutableTree          0.009  N/NE/NERDVANA/CPAN-InGit-0.009.tar.gz
-CPAN::InGit::Server               0.009  N/NE/NERDVANA/CPAN-InGit-0.009.tar.gz
+CPAN::InGit                       0.010  N/NE/NERDVANA/CPAN-InGit-0.010.tar.gz
+CPAN::InGit::Advisories           0.010  N/NE/NERDVANA/CPAN-InGit-0.010.tar.gz
+CPAN::InGit::ArchiveTree          0.010  N/NE/NERDVANA/CPAN-InGit-0.010.tar.gz
+CPAN::InGit::DistTree             0.010  N/NE/NERDVANA/CPAN-InGit-0.010.tar.gz
+CPAN::InGit::MirrorTree           0.010  N/NE/NERDVANA/CPAN-InGit-0.010.tar.gz
+CPAN::InGit::MutableTree          0.010  N/NE/NERDVANA/CPAN-InGit-0.010.tar.gz
+CPAN::InGit::Server               0.010  N/NE/NERDVANA/CPAN-InGit-0.010.tar.gz
 CPAN::Inject                       1.14  P/PS/PSHANGOV/CPAN-Inject-1.14.tar.gz
 CPAN::Kwalify                      5.50  A/AN/ANDK/CPAN-2.41.tar.gz
 CPAN::Local                       0.010  P/PS/PSHANGOV/CPAN-Local-0.010.tar.gz
@@ -218833,25 +218833,25 @@ RWDE::Web::SessionMissingException  515  D/DA/DAMJANP/RWDE-573.tar.gz
 RWDE::Web::TemplateAdapter          509  D/DA/DAMJANP/RWDE-573.tar.gz
 Rx                                 0.53  M/MJ/MJD/Rx-0.53.tar.gz
 RxLaser                            0.15  M/MA/MARTINDT/RxLaser-0.15.tar.gz
-RxPerl                          v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl                          v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
 RxPerl::AnyEvent                 v6.8.1  K/KA/KARJALA/RxPerl-AnyEvent-v6.8.1.tar.gz
-RxPerl::Base                    v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::BehaviorSubject         v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::ConnectableObservable   v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Base                    v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::BehaviorSubject         v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::ConnectableObservable   v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
 RxPerl::Extras                   v0.0.5  K/KA/KARJALA/RxPerl-Extras-v0.0.5.tar.gz
-RxPerl::Functions               v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Functions               v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
 RxPerl::IOAsync                  v6.9.1  K/KA/KARJALA/RxPerl-IOAsync-v6.9.1.tar.gz
 RxPerl::Mojo                     v6.8.2  K/KA/KARJALA/RxPerl-Mojo-v6.8.2.tar.gz
-RxPerl::Observable              v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::Operators::Creation     v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::Operators::Pipeable     v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::ReplaySubject           v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::Subject                 v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::Subscriber              v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::Subscription            v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::SyncTimers              v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::Test                    v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
-RxPerl::Utils                   v6.30.0  K/KA/KARJALA/RxPerl-v6.30.0.tar.gz
+RxPerl::Observable              v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::Operators::Creation     v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::Operators::Pipeable     v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::ReplaySubject           v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::Subject                 v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::Subscriber              v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::Subscription            v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::SyncTimers              v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::Test                    v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
+RxPerl::Utils                   v6.30.1  K/KA/KARJALA/RxPerl-v6.30.1.tar.gz
 Ryu                               4.001  T/TE/TEAM/Ryu-4.001.tar.gz
 Ryu::Async                        0.020  T/TE/TEAM/Ryu-Async-0.020.tar.gz
 Ryu::Async::Client                0.020  T/TE/TEAM/Ryu-Async-0.020.tar.gz
