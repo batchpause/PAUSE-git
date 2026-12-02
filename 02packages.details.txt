@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275171
-Last-Updated: Wed, 02 Dec 2026 14:54:10 GMT
+Line-Count:   275173
+Last-Updated: Wed, 02 Dec 2026 15:17:03 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -207573,6 +207573,7 @@ Pod::Perldoc::Cache                0.02  A/AD/ADDSICT/Pod-Perldoc-Cache-0.02.tar
 Pod::Perldoc::GetOptsOO            3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
 Pod::Perldoc::ToANSI               3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
 Pod::Perldoc::ToChecker            3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
+Pod::Perldoc::ToFancy              0.01  U/UT/UTASHIRO/Pod-Text-Fancy-0.01.tar.gz
 Pod::Perldoc::ToMan                3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
 Pod::Perldoc::ToMarkdown          3.400  R/RW/RWSTAUNER/Pod-Markdown-3.400.tar.gz
 Pod::Perldoc::ToNroff              3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
@@ -207829,6 +207830,7 @@ Pod::Text                        v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Text::Ansi                    0.05  H/HI/HINRIK/Pod-Text-Ansi-0.05.tar.gz
 Pod::Text::Color                 v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Text::Color::Delight          0.07  M/MO/MOZNION/Pod-Text-Color-Delight-0.07.tar.gz
+Pod::Text::Fancy                   0.01  U/UT/UTASHIRO/Pod-Text-Fancy-0.01.tar.gz
 Pod::Text::Overstrike            v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Text::Termcap               v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Thread                        3.01  R/RR/RRA/Pod-Thread-3.01.tar.gz

@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682550
+Line-Count:  682561
 Written-By:  PAUSE version 1.005
-Date:        Wed, 02 Dec 2026 03:55:56 GMT
+Date:        Wed, 02 Dec 2026 15:18:30 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -8077,7 +8077,8 @@ Alien::Role::Dino::linux,PLICEASE,f
 Alien::Role::Dino::netbsd,PLICEASE,f
 Alien::Role::Dino::openbsd,PLICEASE,f
 Alien::Role::Dino::solaris,PLICEASE,f
-Alien::RtMidi,JBARRETT,f
+Alien::RtMidi,ADOPTME,f
+Alien::RtMidi,JBARRETT,c
 Alien::Ruby,JJNAPIORK,c
 Alien::Ruby,NHUBBARD,c
 Alien::Ruby,RMZG,c
@@ -372126,11 +372127,16 @@ MIDI::RtController::Filter::Drums,GENE,f
 MIDI::RtController::Filter::Gene,GENE,f
 MIDI::RtController::Filter::Math,GENE,f
 MIDI::RtController::Filter::Tonal,GENE,f
-MIDI::RtMidi::FFI,JBARRETT,f
-MIDI::RtMidi::FFI::AbstractDevice,JBARRETT,f
-MIDI::RtMidi::FFI::Device,JBARRETT,f
-MIDI::RtMidi::FFI::Device::In,JBARRETT,f
-MIDI::RtMidi::FFI::Device::Out,JBARRETT,f
+MIDI::RtMidi::FFI,ADOPTME,f
+MIDI::RtMidi::FFI,JBARRETT,c
+MIDI::RtMidi::FFI::AbstractDevice,ADOPTME,f
+MIDI::RtMidi::FFI::AbstractDevice,JBARRETT,c
+MIDI::RtMidi::FFI::Device,ADOPTME,f
+MIDI::RtMidi::FFI::Device,JBARRETT,c
+MIDI::RtMidi::FFI::Device::In,ADOPTME,f
+MIDI::RtMidi::FFI::Device::In,JBARRETT,c
+MIDI::RtMidi::FFI::Device::Out,ADOPTME,f
+MIDI::RtMidi::FFI::Device::Out,JBARRETT,c
 MIDI::RtMidi::ScorePlayer,GENE,f
 MIDI::RtMidi::Util,GENE,f
 MIDI::SP404sx,RVOSA,f
@@ -557249,6 +557255,7 @@ Pod::Perldoc::ToANSI,BRIANDFOY,f
 Pod::Perldoc::ToANSI,XSAWYERX,c
 Pod::Perldoc::ToChecker,BRIANDFOY,f
 Pod::Perldoc::ToChecker,XSAWYERX,c
+Pod::Perldoc::ToFancy,UTASHIRO,f
 Pod::Perldoc::ToMan,BRIANDFOY,f
 Pod::Perldoc::ToMan,XSAWYERX,c
 Pod::Perldoc::ToMarkdown,MARCEL,c
@@ -557707,6 +557714,7 @@ Pod::Text,TOMC,c
 Pod::Text::Ansi,HINRIK,f
 Pod::Text::Color,RRA,f
 Pod::Text::Color::Delight,MOZNION,f
+Pod::Text::Fancy,UTASHIRO,f
 Pod::Text::Overstrike,RRA,f
 Pod::Text::Termcap,RRA,f
 Pod::Thread,RRA,f
@@ -576618,9 +576626,12 @@ Rsync::Config::Exceptions,DIABLO,f
 Rsync::Config::Module,DIABLO,f
 Rsync::Config::Parser,DIABLO,f
 Rsync::Config::Renderer,DIABLO,f
-RtMidiIn,JBARRETT,f
-RtMidiOut,JBARRETT,f
-RtMidiWrapper,JBARRETT,f
+RtMidiIn,ADOPTME,f
+RtMidiIn,JBARRETT,c
+RtMidiOut,ADOPTME,f
+RtMidiOut,JBARRETT,c
+RtMidiWrapper,ADOPTME,f
+RtMidiWrapper,JBARRETT,c
 Rtmgr,CLEM,f
 Rtmgr::Gen,CLEM,f
 Rtmgr::Gen::Db,CLEM,f
