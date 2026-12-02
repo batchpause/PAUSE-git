@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275171
-Last-Updated: Wed, 02 Dec 2026 11:29:02 GMT
+Last-Updated: Wed, 02 Dec 2026 11:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -230768,12 +230768,12 @@ Spreadsheet::ParseODS::Settings    0.39  C/CO/CORION/Spreadsheet-ReadSXC-0.39.ta
 Spreadsheet::ParseODS::Styles      0.39  C/CO/CORION/Spreadsheet-ReadSXC-0.39.tar.gz
 Spreadsheet::ParseODS::Workbook    0.39  C/CO/CORION/Spreadsheet-ReadSXC-0.39.tar.gz
 Spreadsheet::ParseODS::Worksheet   0.39  C/CO/CORION/Spreadsheet-ReadSXC-0.39.tar.gz
-Spreadsheet::ParseXLSX             0.37  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.37.tar.gz
-Spreadsheet::ParseXLSX::Cell       0.37  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.37.tar.gz
-Spreadsheet::ParseXLSX::Decryptor  0.37  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.37.tar.gz
-Spreadsheet::ParseXLSX::Decryptor::Agile 0.37  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.37.tar.gz
-Spreadsheet::ParseXLSX::Decryptor::Standard 0.37  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.37.tar.gz
-Spreadsheet::ParseXLSX::Worksheet  0.37  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.37.tar.gz
+Spreadsheet::ParseXLSX             0.38  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.38.tar.gz
+Spreadsheet::ParseXLSX::Cell       0.38  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.38.tar.gz
+Spreadsheet::ParseXLSX::Decryptor  0.38  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.38.tar.gz
+Spreadsheet::ParseXLSX::Decryptor::Agile 0.38  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.38.tar.gz
+Spreadsheet::ParseXLSX::Decryptor::Standard 0.38  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.38.tar.gz
+Spreadsheet::ParseXLSX::Worksheet  0.38  N/NU/NUDDLEGG/Spreadsheet-ParseXLSX-0.38.tar.gz
 Spreadsheet::Perl                  0.12  N/NK/NKH/Spreadsheet-Perl-0.12.tar.gz
 Spreadsheet::Perl::Arithmetic      0.02  N/NK/NKH/Spreadsheet-Perl-0.12.tar.gz
 Spreadsheet::PrintExcelSheet       0.02  H/HA/HAVI/Spreadsheet-PrintExcelSheet-0.02.tar.gz
@@ -239184,12 +239184,12 @@ Term::Animation                     2.6  K/KB/KBAUCOM/Term-Animation-2.6.tar.gz
 Term::Animation::Entity           undef  K/KB/KBAUCOM/Term-Animation-2.6.tar.gz
 Term::ANSI::Sprintf                0.11  L/LN/LNATION/Term-ANSI-Sprintf-0.11.tar.gz
 Term::ANSIColor                    5.01  R/RR/RRA/Term-ANSIColor-5.01.tar.gz
-Term::ANSIColor::Concise           3.06  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.06.tar.gz
-Term::ANSIColor::Concise::Color    3.06  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.06.tar.gz
-Term::ANSIColor::Concise::ColorObject 3.06  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.06.tar.gz
-Term::ANSIColor::Concise::ColorUtils 3.06  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.06.tar.gz
-Term::ANSIColor::Concise::Table    3.06  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.06.tar.gz
-Term::ANSIColor::Concise::Transform 3.06  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.06.tar.gz
+Term::ANSIColor::Concise           3.07  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.07.tar.gz
+Term::ANSIColor::Concise::Color    3.07  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.07.tar.gz
+Term::ANSIColor::Concise::ColorObject 3.07  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.07.tar.gz
+Term::ANSIColor::Concise::ColorUtils 3.07  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.07.tar.gz
+Term::ANSIColor::Concise::Table    3.07  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.07.tar.gz
+Term::ANSIColor::Concise::Transform 3.07  U/UT/UTASHIRO/Term-ANSIColor-Concise-3.07.tar.gz
 Term::ANSIColor::Conditional      0.009  P/PE/PERLANCAR/Term-ANSIColor-Conditional-0.009.tar.gz
 Term::ANSIColor::Gradients         0.10  N/NK/NKH/Term-ANSIColor-Gradients-0.10.tar.gz
 Term::ANSIColor::Gradients::Accessibility 0.10  N/NK/NKH/Term-ANSIColor-Gradients-0.10.tar.gz
