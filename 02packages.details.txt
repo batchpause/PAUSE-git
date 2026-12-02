@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275239
-Last-Updated: Wed, 02 Dec 2026 16:54:24 GMT
+Last-Updated: Wed, 02 Dec 2026 17:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4438,7 +4438,7 @@ Alien::Deno                        0.01  Z/ZM/ZMUGHAL/Alien-Deno-0.01.tar.gz
 Alien::Ditaa                      0.002  B/BO/BOBTFISH/Alien-Ditaa-0.002.tar.gz
 Alien::DjVuLibre                   0.07  S/SK/SKIM/Alien-DjVuLibre-0.07.tar.gz
 Alien::Doxyparse                   0.17  J/JO/JOENIO/Alien-Doxyparse-0.17.tar.gz
-Alien::DuckDB                      0.04  P/PE/PERIGRIN/Alien-DuckDB-0.04.tar.gz
+Alien::DuckDB                     0.041  C/CJ/CJCOLLIER/Alien-DuckDB-0.041.tar.gz
 Alien::ed::GNU                     0.02  S/SK/SKIM/Alien-ed-GNU-0.02.tar.gz
 Alien::Editline                    0.10  P/PL/PLICEASE/Alien-Editline-0.10.tar.gz
 Alien::Electron                   0.201  F/FR/FRACTAL/Alien-Electron-0.201.tar.gz
@@ -217047,7 +217047,7 @@ Robotics::Tecan::Genesis::Liha    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.
 Robotics::Tecan::Genesis::Roma    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Genesis::Session undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Server            0.22  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
-Robots::Validate                v0.4.18  R/RR/RRWO/Robots-Validate-v0.4.18.tar.gz
+Robots::Validate                 v0.5.1  R/RR/RRWO/Robots-Validate-v0.5.1.tar.gz
 RocksDB                            0.05  J/JI/JIRO/RocksDB-0.05.tar.gz
 Rodney::XML::QuickStruct            1.1  R/RB/RBROOM/Rodney-XML-QuickStruct-1.1.tar.gz
 RogersMine::App                   undef  G/GF/GFR/RogersMine-0.1.12.tar.gz
