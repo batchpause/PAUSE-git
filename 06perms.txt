@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682497
+Line-Count:  682550
 Written-By:  PAUSE version 1.005
-Date:        Wed, 02 Dec 2026 02:58:33 GMT
+Date:        Wed, 02 Dec 2026 03:55:56 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -316960,22 +316960,33 @@ Google::Cloud::Websecurityscanner::V1,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::CrawledUrl,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::CrawledUrl::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::Finding,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::Finding::Finding::Severity,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::Finding::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::FindingAddon,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::FindingAddon::Types,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::FindingAddon::Xss::AttackVector,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::FindingAddon::Xxe::Location,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::FindingTypeStats,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::FindingTypeStats::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanConfig,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanConfig::ScanConfig::ExportToSecurityCommandCenter,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanConfig::ScanConfig::RiskLevel,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanConfig::ScanConfig::UserAgent,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanConfig::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanConfigError,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanConfigError::ScanConfigError::Code,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanConfigError::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRun,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanRun::ScanRun::ExecutionState,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanRun::ScanRun::ResultState,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRun::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRunErrorTrace,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanRunErrorTrace::ScanRunErrorTrace::Code,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRunErrorTrace::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRunLog,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRunLog::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRunWarningTrace,CJCOLLIER,f
+Google::Cloud::Websecurityscanner::V1::ScanRunWarningTrace::ScanRunWarningTrace::Code,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::ScanRunWarningTrace::Types,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::WebSecurityScanner,CJCOLLIER,f
 Google::Cloud::Websecurityscanner::V1::WebSecurityScanner::Types,CJCOLLIER,f
@@ -317023,6 +317034,9 @@ Google::Cloud::Websecurityscanner::V1beta::WebSecurityScanner::WebSecurityScanne
 Google::Cloud::Websecurityscanner::V1beta::WebSecurityScannerClient,CJCOLLIER,f
 Google::Cloud::Workflows::Executions::V1,CJCOLLIER,f
 Google::Cloud::Workflows::Executions::V1::Executions,CJCOLLIER,f
+Google::Cloud::Workflows::Executions::V1::Executions::Execution::CallLogLevel,CJCOLLIER,f
+Google::Cloud::Workflows::Executions::V1::Executions::Execution::State,CJCOLLIER,f
+Google::Cloud::Workflows::Executions::V1::Executions::ExecutionView,CJCOLLIER,f
 Google::Cloud::Workflows::Executions::V1::Executions::ExecutionsClient,CJCOLLIER,f
 Google::Cloud::Workflows::Executions::V1::Executions::Types,CJCOLLIER,f
 Google::Cloud::Workflows::Executions::V1::ExecutionsClient,CJCOLLIER,f
@@ -317033,7 +317047,10 @@ Google::Cloud::Workflows::Executions::V1beta::Executions::Types,CJCOLLIER,f
 Google::Cloud::Workflows::Executions::V1beta::ExecutionsClient,CJCOLLIER,f
 Google::Cloud::Workflows::V1,CJCOLLIER,f
 Google::Cloud::Workflows::V1::Workflows,CJCOLLIER,f
+Google::Cloud::Workflows::V1::Workflows::ExecutionHistoryLevel,CJCOLLIER,f
 Google::Cloud::Workflows::V1::Workflows::Types,CJCOLLIER,f
+Google::Cloud::Workflows::V1::Workflows::Workflow::CallLogLevel,CJCOLLIER,f
+Google::Cloud::Workflows::V1::Workflows::Workflow::State,CJCOLLIER,f
 Google::Cloud::Workflows::V1::Workflows::WorkflowsClient,CJCOLLIER,f
 Google::Cloud::Workflows::V1::WorkflowsClient,CJCOLLIER,f
 Google::Cloud::Workflows::V1beta,CJCOLLIER,f
@@ -317043,11 +317060,20 @@ Google::Cloud::Workflows::V1beta::Workflows::WorkflowsClient,CJCOLLIER,f
 Google::Cloud::Workflows::V1beta::WorkflowsClient,CJCOLLIER,f
 Google::Cloud::Workloadidentity::V1,CJCOLLIER,f
 Google::Cloud::Workloadidentity::V1::Service,CJCOLLIER,f
+Google::Cloud::Workloadidentity::V1::Service::ServiceAgent::State,CJCOLLIER,f
 Google::Cloud::Workloadidentity::V1::Service::Types,CJCOLLIER,f
 Google::Cloud::Workloadidentity::V1::Service::WorkloadIdentityClient,CJCOLLIER,f
 Google::Cloud::Workloadidentity::V1::WorkloadIdentityClient,CJCOLLIER,f
 Google::Cloud::Workloadmanager::V1,CJCOLLIER,f
 Google::Cloud::Workloadmanager::V1::Service,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::Evaluation::EvaluationType,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::Execution::Engine,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::Execution::State,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::Execution::Type,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::ExecutionResult::Type,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::ResourceStatus::State,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::Rule::RuleType,CJCOLLIER,f
+Google::Cloud::Workloadmanager::V1::Service::RuleExecutionResult::State,CJCOLLIER,f
 Google::Cloud::Workloadmanager::V1::Service::Types,CJCOLLIER,f
 Google::Cloud::Workloadmanager::V1::Service::WorkloadManagerClient,CJCOLLIER,f
 Google::Cloud::Workloadmanager::V1::WorkloadManagerClient,CJCOLLIER,f
@@ -317057,6 +317083,7 @@ Google::Cloud::Workstations::Logging::V1::PlatformLogs::Types,CJCOLLIER,f
 Google::Cloud::Workstations::V1,CJCOLLIER,f
 Google::Cloud::Workstations::V1::Workstations,CJCOLLIER,f
 Google::Cloud::Workstations::V1::Workstations::Types,CJCOLLIER,f
+Google::Cloud::Workstations::V1::Workstations::Workstation::State,CJCOLLIER,f
 Google::Cloud::Workstations::V1::Workstations::WorkstationsClient,CJCOLLIER,f
 Google::Cloud::Workstations::V1::WorkstationsClient,CJCOLLIER,f
 Google::Cloud::Workstations::V1beta,CJCOLLIER,f
@@ -318358,14 +318385,34 @@ Grafeas::V1::Attestation::Types,CJCOLLIER,f
 Grafeas::V1::Build,CJCOLLIER,f
 Grafeas::V1::Build::Types,CJCOLLIER,f
 Grafeas::V1::Common,CJCOLLIER,f
+Grafeas::V1::Common::NoteKind,CJCOLLIER,f
 Grafeas::V1::Common::Types,CJCOLLIER,f
 Grafeas::V1::Compliance,CJCOLLIER,f
 Grafeas::V1::Compliance::Types,CJCOLLIER,f
 Grafeas::V1::Cvss,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::AttackComplexity,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::AttackRequirements,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::AttackVector,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::Authentication,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::ExploitMaturity,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::Impact,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::PrivilegesRequired,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::Scope,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSS::UserInteraction,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSSVersion,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSSv3::AttackComplexity,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSSv3::AttackVector,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSSv3::Impact,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSSv3::PrivilegesRequired,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSSv3::Scope,CJCOLLIER,f
+Grafeas::V1::Cvss::CVSSv3::UserInteraction,CJCOLLIER,f
 Grafeas::V1::Cvss::Types,CJCOLLIER,f
 Grafeas::V1::Deployment,CJCOLLIER,f
+Grafeas::V1::Deployment::DeploymentOccurrence::Platform,CJCOLLIER,f
 Grafeas::V1::Deployment::Types,CJCOLLIER,f
 Grafeas::V1::Discovery,CJCOLLIER,f
+Grafeas::V1::Discovery::DiscoveryOccurrence::AnalysisStatus,CJCOLLIER,f
+Grafeas::V1::Discovery::DiscoveryOccurrence::ContinuousAnalysis,CJCOLLIER,f
 Grafeas::V1::Discovery::Types,CJCOLLIER,f
 Grafeas::V1::DsseAttestation,CJCOLLIER,f
 Grafeas::V1::DsseAttestation::Types,CJCOLLIER,f
@@ -318380,16 +318427,22 @@ Grafeas::V1::IntotoProvenance::Types,CJCOLLIER,f
 Grafeas::V1::IntotoStatement,CJCOLLIER,f
 Grafeas::V1::IntotoStatement::Types,CJCOLLIER,f
 Grafeas::V1::Package,CJCOLLIER,f
+Grafeas::V1::Package::Architecture,CJCOLLIER,f
 Grafeas::V1::Package::Types,CJCOLLIER,f
+Grafeas::V1::Package::Version::VersionKind,CJCOLLIER,f
 Grafeas::V1::Provenance,CJCOLLIER,f
+Grafeas::V1::Provenance::AliasContext::Kind,CJCOLLIER,f
 Grafeas::V1::Provenance::Types,CJCOLLIER,f
 Grafeas::V1::Risk,CJCOLLIER,f
 Grafeas::V1::Risk::Types,CJCOLLIER,f
 Grafeas::V1::Sbom,CJCOLLIER,f
 Grafeas::V1::Sbom::Types,CJCOLLIER,f
 Grafeas::V1::Secret,CJCOLLIER,f
+Grafeas::V1::Secret::SecretKind,CJCOLLIER,f
+Grafeas::V1::Secret::SecretStatus::Status,CJCOLLIER,f
 Grafeas::V1::Secret::Types,CJCOLLIER,f
 Grafeas::V1::Severity,CJCOLLIER,f
+Grafeas::V1::Severity::Severity,CJCOLLIER,f
 Grafeas::V1::Severity::Types,CJCOLLIER,f
 Grafeas::V1::SlsaProvenance,CJCOLLIER,f
 Grafeas::V1::SlsaProvenance::Types,CJCOLLIER,f
