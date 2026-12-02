@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275171
-Last-Updated: Wed, 02 Dec 2026 11:17:02 GMT
+Last-Updated: Wed, 02 Dec 2026 11:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4609,7 +4609,7 @@ Alien::NLopt::Install::Files   v2.11.0.0  D/DJ/DJERIUS/Alien-NLopt-v2.11.0.0.tar
 Alien::Nodejs                      0.01  Z/ZM/ZMUGHAL/Alien-Nodejs-0.01.tar.gz
 Alien::nragent                     0.08  P/PL/PLICEASE/Alien-nragent-0.08.tar.gz
 Alien::NSS                         0.23  J/JO/JOHANNA/Alien-NSS-0.23.tar.gz
-Alien::onnxruntime                undef  E/EG/EGOR/Alien-onnxruntime-0.1.tar.gz
+Alien::onnxruntime                undef  E/EG/EGOR/Alien-onnxruntime-0.2.tar.gz
 Alien::OpenCV                     0.003  Z/ZM/ZMUGHAL/Alien-OpenCV-0.003.tar.gz
 Alien::OpenJDK                     0.02  Z/ZM/ZMUGHAL/Alien-OpenJDK-0.02.tar.gz
 Alien::OpenJPEG                   0.002  Z/ZM/ZMUGHAL/Alien-OpenJPEG-0.002.tar.gz
