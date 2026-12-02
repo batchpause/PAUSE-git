@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  679270
+Line-Count:  679318
 Written-By:  PAUSE version 1.005
-Date:        Tue, 01 Dec 2026 23:55:48 GMT
+Date:        Wed, 02 Dec 2026 00:18:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -307422,22 +307422,33 @@ Google::Api::Visibility::Types,CJCOLLIER,f
 Google::Appengine::Logging::V1::RequestLog,CJCOLLIER,f
 Google::Appengine::Logging::V1::RequestLog::Types,CJCOLLIER,f
 Google::Appengine::V1::AppYaml,CJCOLLIER,f
+Google::Appengine::V1::AppYaml::AuthFailAction,CJCOLLIER,f
+Google::Appengine::V1::AppYaml::ErrorHandler::ErrorCode,CJCOLLIER,f
+Google::Appengine::V1::AppYaml::LoginRequirement,CJCOLLIER,f
+Google::Appengine::V1::AppYaml::SecurityLevel,CJCOLLIER,f
 Google::Appengine::V1::AppYaml::Types,CJCOLLIER,f
+Google::Appengine::V1::AppYaml::UrlMap::RedirectHttpResponseCode,CJCOLLIER,f
 Google::Appengine::V1::Appengine,CJCOLLIER,f
 Google::Appengine::V1::Appengine::ApplicationsClient,CJCOLLIER,f
+Google::Appengine::V1::Appengine::AuthorizedCertificateView,CJCOLLIER,f
 Google::Appengine::V1::Appengine::AuthorizedCertificatesClient,CJCOLLIER,f
 Google::Appengine::V1::Appengine::AuthorizedDomainsClient,CJCOLLIER,f
 Google::Appengine::V1::Appengine::DomainMappingsClient,CJCOLLIER,f
+Google::Appengine::V1::Appengine::DomainOverrideStrategy,CJCOLLIER,f
 Google::Appengine::V1::Appengine::FirewallClient,CJCOLLIER,f
 Google::Appengine::V1::Appengine::InstancesClient,CJCOLLIER,f
 Google::Appengine::V1::Appengine::ServicesClient,CJCOLLIER,f
 Google::Appengine::V1::Appengine::Types,CJCOLLIER,f
+Google::Appengine::V1::Appengine::VersionView,CJCOLLIER,f
 Google::Appengine::V1::Appengine::VersionsClient,CJCOLLIER,f
 Google::Appengine::V1::Application,CJCOLLIER,f
+Google::Appengine::V1::Application::Application::DatabaseType,CJCOLLIER,f
+Google::Appengine::V1::Application::Application::ServingStatus,CJCOLLIER,f
 Google::Appengine::V1::Application::Types,CJCOLLIER,f
 Google::Appengine::V1::AuditData,CJCOLLIER,f
 Google::Appengine::V1::AuditData::Types,CJCOLLIER,f
 Google::Appengine::V1::Certificate,CJCOLLIER,f
+Google::Appengine::V1::Certificate::ManagementStatus,CJCOLLIER,f
 Google::Appengine::V1::Certificate::Types,CJCOLLIER,f
 Google::Appengine::V1::Deploy,CJCOLLIER,f
 Google::Appengine::V1::Deploy::Types,CJCOLLIER,f
@@ -307446,21 +307457,31 @@ Google::Appengine::V1::DeployedFiles::Types,CJCOLLIER,f
 Google::Appengine::V1::Domain,CJCOLLIER,f
 Google::Appengine::V1::Domain::Types,CJCOLLIER,f
 Google::Appengine::V1::DomainMapping,CJCOLLIER,f
+Google::Appengine::V1::DomainMapping::ResourceRecord::RecordType,CJCOLLIER,f
+Google::Appengine::V1::DomainMapping::SslSettings::SslManagementType,CJCOLLIER,f
 Google::Appengine::V1::DomainMapping::Types,CJCOLLIER,f
 Google::Appengine::V1::Firewall,CJCOLLIER,f
+Google::Appengine::V1::Firewall::FirewallRule::Action,CJCOLLIER,f
 Google::Appengine::V1::Firewall::Types,CJCOLLIER,f
 Google::Appengine::V1::Instance,CJCOLLIER,f
+Google::Appengine::V1::Instance::Instance::Availability,CJCOLLIER,f
 Google::Appengine::V1::Instance::Types,CJCOLLIER,f
 Google::Appengine::V1::Location,CJCOLLIER,f
 Google::Appengine::V1::Location::Types,CJCOLLIER,f
 Google::Appengine::V1::NetworkSettings,CJCOLLIER,f
+Google::Appengine::V1::NetworkSettings::NetworkSettings::IngressTrafficAllowed,CJCOLLIER,f
 Google::Appengine::V1::NetworkSettings::Types,CJCOLLIER,f
 Google::Appengine::V1::Operation,CJCOLLIER,f
 Google::Appengine::V1::Operation::Types,CJCOLLIER,f
 Google::Appengine::V1::Service,CJCOLLIER,f
+Google::Appengine::V1::Service::TrafficSplit::ShardBy,CJCOLLIER,f
 Google::Appengine::V1::Service::Types,CJCOLLIER,f
 Google::Appengine::V1::Version,CJCOLLIER,f
+Google::Appengine::V1::Version::EndpointsApiService::RolloutStrategy,CJCOLLIER,f
+Google::Appengine::V1::Version::InboundServiceType,CJCOLLIER,f
+Google::Appengine::V1::Version::ServingStatus,CJCOLLIER,f
 Google::Appengine::V1::Version::Types,CJCOLLIER,f
+Google::Appengine::V1::Version::VpcAccessConnector::EgressSetting,CJCOLLIER,f
 Google::Appengine::V1beta::AppYaml,CJCOLLIER,f
 Google::Appengine::V1beta::AppYaml::Types,CJCOLLIER,f
 Google::Appengine::V1beta::Appengine,CJCOLLIER,f
@@ -307500,8 +307521,10 @@ Google::Appengine::V1beta::Service::Types,CJCOLLIER,f
 Google::Appengine::V1beta::Version,CJCOLLIER,f
 Google::Appengine::V1beta::Version::Types,CJCOLLIER,f
 Google::Apps::Script::Type::AddonWidgetSet,CJCOLLIER,f
+Google::Apps::Script::Type::AddonWidgetSet::AddOnWidgetSet::WidgetType,CJCOLLIER,f
 Google::Apps::Script::Type::AddonWidgetSet::Types,CJCOLLIER,f
 Google::Apps::Script::Type::Calendar::CalendarAddonManifest,CJCOLLIER,f
+Google::Apps::Script::Type::Calendar::CalendarAddonManifest::CalendarAddOnManifest::EventAccess,CJCOLLIER,f
 Google::Apps::Script::Type::Calendar::CalendarAddonManifest::Types,CJCOLLIER,f
 Google::Apps::Script::Type::Docs::DocsAddonManifest,CJCOLLIER,f
 Google::Apps::Script::Type::Docs::DocsAddonManifest::Types,CJCOLLIER,f
@@ -307510,8 +307533,10 @@ Google::Apps::Script::Type::Drive::DriveAddonManifest::Types,CJCOLLIER,f
 Google::Apps::Script::Type::ExtensionPoint,CJCOLLIER,f
 Google::Apps::Script::Type::ExtensionPoint::Types,CJCOLLIER,f
 Google::Apps::Script::Type::Gmail::GmailAddonManifest,CJCOLLIER,f
+Google::Apps::Script::Type::Gmail::GmailAddonManifest::ComposeTrigger::DraftAccess,CJCOLLIER,f
 Google::Apps::Script::Type::Gmail::GmailAddonManifest::Types,CJCOLLIER,f
 Google::Apps::Script::Type::ScriptManifest,CJCOLLIER,f
+Google::Apps::Script::Type::ScriptManifest::HttpAuthorizationHeader,CJCOLLIER,f
 Google::Apps::Script::Type::ScriptManifest::Types,CJCOLLIER,f
 Google::Apps::Script::Type::Sheets::SheetsAddonManifest,CJCOLLIER,f
 Google::Apps::Script::Type::Sheets::SheetsAddonManifest::Types,CJCOLLIER,f
@@ -308073,6 +308098,7 @@ Google::Cloud::Apihub::V1::RuntimeProjectAttachmentServiceClient,CJCOLLIER,f
 Google::Cloud::Apiregistry::V1,CJCOLLIER,f
 Google::Cloud::Apiregistry::V1::CloudApiRegistryClient,CJCOLLIER,f
 Google::Cloud::Apiregistry::V1::Common,CJCOLLIER,f
+Google::Cloud::Apiregistry::V1::Common::State,CJCOLLIER,f
 Google::Cloud::Apiregistry::V1::Common::Types,CJCOLLIER,f
 Google::Cloud::Apiregistry::V1::Resources,CJCOLLIER,f
 Google::Cloud::Apiregistry::V1::Resources::Types,CJCOLLIER,f
@@ -308113,21 +308139,32 @@ Google::Cloud::Apphub::V1::ApphubService,CJCOLLIER,f
 Google::Cloud::Apphub::V1::ApphubService::AppHubClient,CJCOLLIER,f
 Google::Cloud::Apphub::V1::ApphubService::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Application,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Application::Application::State,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Application::ApplicationType::Type,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Application::Scope::Type,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Application::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Attributes,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Attributes::Criticality::Type,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Attributes::Environment::Type,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Attributes::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Boundary,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Boundary::Boundary::Type,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Boundary::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::ExtendedMetadataSchema,CJCOLLIER,f
 Google::Cloud::Apphub::V1::ExtendedMetadataSchema::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Properties,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Properties::FunctionalType::Type,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Properties::RegistrationType::Type,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Properties::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Service,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Service::Service::State,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Service::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::ServiceProjectAttachment,CJCOLLIER,f
+Google::Cloud::Apphub::V1::ServiceProjectAttachment::ServiceProjectAttachment::State,CJCOLLIER,f
 Google::Cloud::Apphub::V1::ServiceProjectAttachment::Types,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Workload,CJCOLLIER,f
 Google::Cloud::Apphub::V1::Workload::Types,CJCOLLIER,f
+Google::Cloud::Apphub::V1::Workload::Workload::State,CJCOLLIER,f
 Google::Cloud::Appoptimize::V1beta,CJCOLLIER,f
 Google::Cloud::Appoptimize::V1beta::AppOptimize,CJCOLLIER,f
 Google::Cloud::Appoptimize::V1beta::AppOptimize::AppOptimizeClient,CJCOLLIER,f
@@ -308145,6 +308182,7 @@ Google::Cloud::Apptopology::V1::AppTopologyClient,CJCOLLIER,f
 Google::Cloud::Apptopology::V1::Graph,CJCOLLIER,f
 Google::Cloud::Apptopology::V1::Graph::Types,CJCOLLIER,f
 Google::Cloud::Apptopology::V1::Query,CJCOLLIER,f
+Google::Cloud::Apptopology::V1::Query::EdgePattern::Direction,CJCOLLIER,f
 Google::Cloud::Apptopology::V1::Query::Types,CJCOLLIER,f
 Google::Cloud::Apptopology::V1::Schema,CJCOLLIER,f
 Google::Cloud::Apptopology::V1::Schema::Types,CJCOLLIER,f
@@ -308155,10 +308193,15 @@ Google::Cloud::Asset::V1,CJCOLLIER,f
 Google::Cloud::Asset::V1::AssetEnrichmentResourceowners,CJCOLLIER,f
 Google::Cloud::Asset::V1::AssetEnrichmentResourceowners::Types,CJCOLLIER,f
 Google::Cloud::Asset::V1::AssetService,CJCOLLIER,f
+Google::Cloud::Asset::V1::AssetService::AnalyzeMoveRequest::AnalysisView,CJCOLLIER,f
 Google::Cloud::Asset::V1::AssetService::AssetServiceClient,CJCOLLIER,f
+Google::Cloud::Asset::V1::AssetService::ContentType,CJCOLLIER,f
+Google::Cloud::Asset::V1::AssetService::PartitionSpec::PartitionKey,CJCOLLIER,f
 Google::Cloud::Asset::V1::AssetService::Types,CJCOLLIER,f
 Google::Cloud::Asset::V1::AssetServiceClient,CJCOLLIER,f
 Google::Cloud::Asset::V1::Assets,CJCOLLIER,f
+Google::Cloud::Asset::V1::Assets::ConditionEvaluation::EvaluationValue,CJCOLLIER,f
+Google::Cloud::Asset::V1::Assets::TemporalAsset::PriorAssetState,CJCOLLIER,f
 Google::Cloud::Asset::V1::Assets::Types,CJCOLLIER,f
 Google::Cloud::Assistant::Embedded::V1alpha1,CJCOLLIER,f
 Google::Cloud::Assistant::Embedded::V1alpha1::EmbeddedAssistantClient,CJCOLLIER,f
@@ -308168,7 +308211,12 @@ Google::Cloud::Assuredworkloads::V1,CJCOLLIER,f
 Google::Cloud::Assuredworkloads::V1::AssuredWorkloadsServiceClient,CJCOLLIER,f
 Google::Cloud::Assuredworkloads::V1::Assuredworkloads,CJCOLLIER,f
 Google::Cloud::Assuredworkloads::V1::Assuredworkloads::AssuredWorkloadsServiceClient,CJCOLLIER,f
+Google::Cloud::Assuredworkloads::V1::Assuredworkloads::RestrictAllowedResourcesRequest::RestrictionType,CJCOLLIER,f
 Google::Cloud::Assuredworkloads::V1::Assuredworkloads::Types,CJCOLLIER,f
+Google::Cloud::Assuredworkloads::V1::Assuredworkloads::Violation::State,CJCOLLIER,f
+Google::Cloud::Assuredworkloads::V1::Assuredworkloads::Workload::ComplianceRegime,CJCOLLIER,f
+Google::Cloud::Assuredworkloads::V1::Assuredworkloads::Workload::KajEnrollmentState,CJCOLLIER,f
+Google::Cloud::Assuredworkloads::V1::Assuredworkloads::Workload::Partner,CJCOLLIER,f
 Google::Cloud::Assuredworkloads::V1beta1,CJCOLLIER,f
 Google::Cloud::Assuredworkloads::V1beta1::AssuredWorkloadsServiceClient,CJCOLLIER,f
 Google::Cloud::Assuredworkloads::V1beta1::Assuredworkloads,CJCOLLIER,f
