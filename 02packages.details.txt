@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275137
-Last-Updated: Wed, 02 Dec 2026 06:54:16 GMT
+Line-Count:   275171
+Last-Updated: Wed, 02 Dec 2026 07:54:20 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -105051,6 +105051,13 @@ Google::Cloud::Gkeconnect::Gateway::V1beta1::Control::Types undef  C/CJ/CJCOLLIE
 Google::Cloud::Gkeconnect::Gateway::V1beta1::GatewayControlClient 0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkeconnect-Gateway-V1beta1-0.06.tar.gz
 Google::Cloud::Gkehub::Cloudauditlogging::V1alpha::Cloudauditlogging 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Cloudauditlogging::V1alpha::Cloudauditlogging::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
+Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::ConfigSyncState::CRDState 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::ConfigSyncState::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::DeploymentState 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::MembershipSpec::Management 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::SyncState::SyncCode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::Configmanagement::V1alpha::Configmanagement 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Configmanagement::V1alpha::Configmanagement::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Configmanagement::V1beta::Configmanagement 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
@@ -105059,6 +105066,8 @@ Google::Cloud::Gkehub::Metering::V1alpha::Metering 0.14  C/CJ/CJCOLLIER/Google-C
 Google::Cloud::Gkehub::Metering::V1alpha::Metering::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Metering::V1beta::Metering 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Metering::V1beta::Metering::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
+Google::Cloud::Gkehub::Multiclusteringress::V1::Multiclusteringress 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Multiclusteringress::V1::Multiclusteringress::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::Multiclusteringress::V1alpha::Multiclusteringress 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Multiclusteringress::V1alpha::Multiclusteringress::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Multiclusteringress::V1beta::Multiclusteringress 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
@@ -105066,11 +105075,36 @@ Google::Cloud::Gkehub::Multiclusteringress::V1beta::Multiclusteringress::Types u
 Google::Cloud::Gkehub::Policycontroller::V1beta 0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Policycontroller-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Policycontroller::V1beta::Policycontroller 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Policycontroller-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Policycontroller::V1beta::Policycontroller::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Policycontroller-V1beta-0.06.tar.gz
+Google::Cloud::Gkehub::Rbacrolebindingactuation::V1::Rbacrolebindingactuation 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::Rbacrolebindingactuation::V1::Rbacrolebindingactuation::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1alpha::Servicemesh 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1alpha::Servicemesh::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1beta 0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Servicemesh-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1beta::Servicemesh 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Servicemesh-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1beta::Servicemesh::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Servicemesh-V1beta-0.06.tar.gz
+Google::Cloud::Gkehub::V1         0.061  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Feature 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Feature::FeatureResourceState::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Feature::FeatureState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Feature::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet   0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::BinaryAuthorizationConfig::EvaluationMode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::CompliancePostureConfig::Mode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::FleetLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::MembershipBindingLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::NamespaceLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::RBACRoleBindingLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::ScopeLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::SecurityPostureConfig::Mode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::SecurityPostureConfig::VulnerabilityMode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Fleet::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::GkeHubClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Membership 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Membership::MembershipState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Membership::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Service 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Service::GkeHubClient 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
+Google::Cloud::Gkehub::V1::Service::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::V1alpha     0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::V1alpha::Feature 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::V1alpha::Feature::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
