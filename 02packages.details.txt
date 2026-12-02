@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275157
-Last-Updated: Wed, 02 Dec 2026 05:54:13 GMT
+Line-Count:   275137
+Last-Updated: Wed, 02 Dec 2026 06:54:16 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4708,7 +4708,7 @@ Alien::SNMP::MIBDEV            2.020000  I/IN/INPHOBIA/Alien-SNMP-MIBDEV-2.02000
 Alien::Sodium                     2.000  C/CA/CAPOEIRAB/Alien-Sodium-2.000.tar.gz
 Alien::Sord                        0.01  Z/ZM/ZMUGHAL/Alien-Sord-0.01.tar.gz
 Alien::spatialite                  1.09  S/SL/SLAFFAN/Alien-spatialite-1.09.tar.gz
-Alien::sqlite                      1.09  S/SL/SLAFFAN/Alien-sqlite-1.09.tar.gz
+Alien::sqlite                      1.10  S/SL/SLAFFAN/Alien-sqlite-1.10.tar.gz
 Alien::sqlite_vec                 0.001  G/GE/GETTY/Alien-sqlite_vec-0.001.tar.gz
 Alien::SunVox                      0.03  J/JB/JBARRETT/Alien-SunVox-0.03.tar.gz
 Alien::SVN                     v1.8.11.0  M/MS/MSCHWERN/Alien-SVN-v1.8.11.0.tar.gz
@@ -28819,11 +28819,11 @@ Bio::WGS2NCBI::MrnaFeature        undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
 Bio::WGS2NCBI::Seq                undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
 Bio::WGS2NCBI::StrandedFeature    undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
 Bio::WGS2NCBI::TableReader        undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
-Bioconda::Packages             2026.011007  P/PR/PROCH/Bioconda-Packages-2026.11.7.tar.gz
-Bioconda::Packages::DB             0.01  P/PR/PROCH/Bioconda-Packages-2026.11.7.tar.gz
-Bioconda::Packages::Package        0.01  P/PR/PROCH/Bioconda-Packages-2026.11.7.tar.gz
-Bioconda::Packages::RecipeParser   0.01  P/PR/PROCH/Bioconda-Packages-2026.11.7.tar.gz
-Bioconda::Packages::Updater        0.01  P/PR/PROCH/Bioconda-Packages-2026.11.7.tar.gz
+Bioconda::Packages             2026.012001  P/PR/PROCH/Bioconda-Packages-2026.12.1.tar.gz
+Bioconda::Packages::DB             0.01  P/PR/PROCH/Bioconda-Packages-2026.12.1.tar.gz
+Bioconda::Packages::Package        0.01  P/PR/PROCH/Bioconda-Packages-2026.12.1.tar.gz
+Bioconda::Packages::RecipeParser   0.01  P/PR/PROCH/Bioconda-Packages-2026.12.1.tar.gz
+Bioconda::Packages::Updater        0.01  P/PR/PROCH/Bioconda-Packages-2026.12.1.tar.gz
 BioGraph::Analyze                   1.0  B/BA/BALDR/BioGraph/BioGraph-1.0.1.tar.gz
 BioGraph::Clustering                1.0  B/BA/BALDR/BioGraph/BioGraph-1.0.1.tar.gz
 BioGraph::Compute                   1.0  B/BA/BALDR/BioGraph/BioGraph-1.0.1.tar.gz
@@ -105051,13 +105051,6 @@ Google::Cloud::Gkeconnect::Gateway::V1beta1::Control::Types undef  C/CJ/CJCOLLIE
 Google::Cloud::Gkeconnect::Gateway::V1beta1::GatewayControlClient 0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkeconnect-Gateway-V1beta1-0.06.tar.gz
 Google::Cloud::Gkehub::Cloudauditlogging::V1alpha::Cloudauditlogging 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Cloudauditlogging::V1alpha::Cloudauditlogging::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
-Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::ConfigSyncState::CRDState 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::ConfigSyncState::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::DeploymentState 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::MembershipSpec::Management 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::SyncState::SyncCode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Configmanagement::V1::Configmanagement::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::Configmanagement::V1alpha::Configmanagement 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Configmanagement::V1alpha::Configmanagement::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Configmanagement::V1beta::Configmanagement 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
@@ -105066,8 +105059,6 @@ Google::Cloud::Gkehub::Metering::V1alpha::Metering 0.14  C/CJ/CJCOLLIER/Google-C
 Google::Cloud::Gkehub::Metering::V1alpha::Metering::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Metering::V1beta::Metering 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Metering::V1beta::Metering::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
-Google::Cloud::Gkehub::Multiclusteringress::V1::Multiclusteringress 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Multiclusteringress::V1::Multiclusteringress::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::Multiclusteringress::V1alpha::Multiclusteringress 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Multiclusteringress::V1alpha::Multiclusteringress::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Multiclusteringress::V1beta::Multiclusteringress 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1beta-0.06.tar.gz
@@ -105075,36 +105066,11 @@ Google::Cloud::Gkehub::Multiclusteringress::V1beta::Multiclusteringress::Types u
 Google::Cloud::Gkehub::Policycontroller::V1beta 0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Policycontroller-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Policycontroller::V1beta::Policycontroller 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Policycontroller-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Policycontroller::V1beta::Policycontroller::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Policycontroller-V1beta-0.06.tar.gz
-Google::Cloud::Gkehub::Rbacrolebindingactuation::V1::Rbacrolebindingactuation 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::Rbacrolebindingactuation::V1::Rbacrolebindingactuation::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1alpha::Servicemesh 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1alpha::Servicemesh::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1beta 0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Servicemesh-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1beta::Servicemesh 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Servicemesh-V1beta-0.06.tar.gz
 Google::Cloud::Gkehub::Servicemesh::V1beta::Servicemesh::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-Servicemesh-V1beta-0.06.tar.gz
-Google::Cloud::Gkehub::V1         0.061  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Feature 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Feature::FeatureResourceState::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Feature::FeatureState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Feature::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet   0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::BinaryAuthorizationConfig::EvaluationMode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::CompliancePostureConfig::Mode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::FleetLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::MembershipBindingLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::NamespaceLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::RBACRoleBindingLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::ScopeLifecycleState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::SecurityPostureConfig::Mode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::SecurityPostureConfig::VulnerabilityMode 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Fleet::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::GkeHubClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Membership 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Membership::MembershipState::Code 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Membership::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Service 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Service::GkeHubClient 0.14  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
-Google::Cloud::Gkehub::V1::Service::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Gkehub-V1-0.061.tar.gz
 Google::Cloud::Gkehub::V1alpha     0.06  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::V1alpha::Feature 0.14  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
 Google::Cloud::Gkehub::V1alpha::Feature::Types undef  C/CJ/CJCOLLIER/Google-Cloud/Google-Cloud-Gkehub-V1alpha-0.06.tar.gz
@@ -107789,6 +107755,8 @@ Google::Cloud::Spanner::Admin::Database::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-S
 Google::Cloud::Spanner::Admin::Database::V1::DatabaseAdminClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Database-V1-0.061.tar.gz
 Google::Cloud::Spanner::Admin::Instance::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
 Google::Cloud::Spanner::Admin::Instance::V1::InstanceAdminClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
+Google::Cloud::Spanner::Admin::Omni::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Cloud::Spanner::Admin::Omni::V1::OmniAdminClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
 Google::Cloud::Spanner::Auth::V1  0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Cloud::Spanner::Auth::V1::UsersServiceClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Cloud::Spanner::Executor::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Executor-V1-0.061.tar.gz
@@ -109939,6 +109907,18 @@ Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::InstanceConfig::Type
 Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::InstancePartition::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
 Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::ReplicaInfo::ReplicaType 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
 Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::CreateServerMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::CreateZoneMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::DeleteServerMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::DeleteZoneMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::OmniAdminClient 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Rollout::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::RotateInternalKeysRequest::KeyType 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Server::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Zone::ReplicaType 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
+Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Zone::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
 Google::Spanner::Auth::V1::Authentication 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Spanner::Auth::V1::Authentication::PasswordAuthenticationProtocol 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Spanner::Auth::V1::Authentication::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
