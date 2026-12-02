@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275171
-Last-Updated: Wed, 02 Dec 2026 03:54:35 GMT
+Line-Count:   275157
+Last-Updated: Wed, 02 Dec 2026 05:54:13 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -107789,8 +107789,6 @@ Google::Cloud::Spanner::Admin::Database::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-S
 Google::Cloud::Spanner::Admin::Database::V1::DatabaseAdminClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Database-V1-0.061.tar.gz
 Google::Cloud::Spanner::Admin::Instance::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
 Google::Cloud::Spanner::Admin::Instance::V1::InstanceAdminClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
-Google::Cloud::Spanner::Admin::Omni::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Cloud::Spanner::Admin::Omni::V1::OmniAdminClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
 Google::Cloud::Spanner::Auth::V1  0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Cloud::Spanner::Auth::V1::UsersServiceClient 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Cloud::Spanner::Executor::V1 0.061  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Executor-V1-0.061.tar.gz
@@ -109941,18 +109939,6 @@ Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::InstanceConfig::Type
 Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::InstancePartition::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
 Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::ReplicaInfo::ReplicaType 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
 Google::Spanner::Admin::Instance::V1::SpannerInstanceAdmin::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Instance-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::CreateServerMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::CreateZoneMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::DeleteServerMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::DeleteZoneMetadata::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::OmniAdminClient 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Rollout::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::RotateInternalKeysRequest::KeyType 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Server::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Zone::ReplicaType 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
-Google::Spanner::Admin::Omni::V1::SpannerOmniAdmin::Zone::State 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Admin-Omni-V1-0.061.tar.gz
 Google::Spanner::Auth::V1::Authentication 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Spanner::Auth::V1::Authentication::PasswordAuthenticationProtocol 0.14  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
 Google::Spanner::Auth::V1::Authentication::Types undef  C/CJ/CJCOLLIER/Google-Cloud-Spanner-Auth-V1-0.061.tar.gz
@@ -231629,35 +231615,35 @@ SPVM::Time::Piece                 0.012  K/KI/KIMOTO/SPVM-Time-Piece-0.012.tar.g
 SPVM::Time::Seconds               undef  K/KI/KIMOTO/SPVM-Time-Piece-0.012.tar.gz
 SPVM::Unicode                     0.058  K/KI/KIMOTO/SPVM-Unicode-0.058.tar.gz
 SPVM::Unicode::Normalize          0.011  K/KI/KIMOTO/SPVM-Unicode-Normalize-0.011.tar.gz
-SPVM::UV                          0.014  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Async         undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Close         undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Exit          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::FsEvent       undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Idle          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Poll          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Read          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Signal        undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Timer         undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Callback::Write         undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::ConfigBuilder           undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle                  undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Async           undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::FsEvent         undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Idle            undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Pipe            undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Poll            undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Process         undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Signal          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Stream          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::TCP             undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Handle::Timer           undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Loop                    undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::ProcessOptions          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Request                 undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Request::Write          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::Resource::UV            undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
-SPVM::UV::StdioContainer          undef  K/KI/KIMOTO/SPVM-UV-0.014.tar.gz
+SPVM::UV                          0.015  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Async         undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Close         undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Exit          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::FsEvent       undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Idle          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Poll          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Read          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Signal        undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Timer         undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Callback::Write         undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::ConfigBuilder           undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle                  undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Async           undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::FsEvent         undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Idle            undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Pipe            undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Poll            undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Process         undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Signal          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Stream          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::TCP             undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Handle::Timer           undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Loop                    undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::ProcessOptions          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Request                 undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Request::Write          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::Resource::UV            undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
+SPVM::UV::StdioContainer          undef  K/KI/KIMOTO/SPVM-UV-0.015.tar.gz
 SQ                               v0.0.6  S/SH/SHLOMIF/SQ-0.0.6.tar.gz
 Sqids                              0.03  M/MY/MYSOCIETY/Sqids-0.03.tar.gz
 Sqids::Constants                  undef  M/MY/MYSOCIETY/Sqids-0.03.tar.gz
