@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275171
-Last-Updated: Wed, 02 Dec 2026 07:54:20 GMT
+Last-Updated: Wed, 02 Dec 2026 09:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -64419,8 +64419,8 @@ DBIx::ORM::Declarative::JRow      undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22
 DBIx::ORM::Declarative::Row       undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22.tar.gz
 DBIx::ORM::Declarative::Schema    undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22.tar.gz
 DBIx::ORM::Declarative::Table     undef  J/JS/JSCHNEID/DBIx-ORM-Declarative-0.22.tar.gz
-DBIx::Otogiri                     undef  Y/YT/YTURTLE/Otogiri-0.24.tar.gz
-DBIx::Otogiri::Iterator           undef  Y/YT/YTURTLE/Otogiri-0.24.tar.gz
+DBIx::Otogiri                     undef  Y/YT/YTURTLE/Otogiri-0.25.tar.gz
+DBIx::Otogiri::Iterator           undef  Y/YT/YTURTLE/Otogiri-0.25.tar.gz
 DBIx::Pager                        0.02  I/IK/IKEBE/DBIx-Pager-0.02.tar.gz
 DBIx::ParseDSN                   v0.9.3  T/TO/TORBJORN/DBIx-ParseDSN-v0.9.3.tar.gz
 DBIx::ParseDSN::Default          v0.9.3  T/TO/TORBJORN/DBIx-ParseDSN-v0.9.3.tar.gz
@@ -167215,7 +167215,7 @@ ossec::log::parse                 undef  U/UN/UNUSEDPHD/Ossec-Log-Parse-0.1.1.ta
 OSSEC::MySQL                        0.1  B/BY/BYTERAZOR/OSSEC-0.1.tar.gz
 OSUtil                             0.02  E/EH/EHOOD/perlSGML.1997Sep18.tar.gz
 OTHER                              1.04  K/KC/KCODY/Class-Multi-1.04.tar.gz
-Otogiri                            0.24  Y/YT/YTURTLE/Otogiri-0.24.tar.gz
+Otogiri                            0.25  Y/YT/YTURTLE/Otogiri-0.25.tar.gz
 Otogiri::Plugin                    0.03  T/TS/TSUCCHI/Otogiri-Plugin-0.03.tar.gz
 Otogiri::Plugin::BulkInsert        0.02  Y/YT/YTURTLE/Otogiri-Plugin-BulkInsert-0.02.tar.gz
 Otogiri::Plugin::Count             0.02  T/TS/TSUCCHI/Otogiri-Plugin-Count-0.02.tar.gz
