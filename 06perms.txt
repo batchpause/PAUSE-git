@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682718
+Line-Count:  682722
 Written-By:  PAUSE version 1.005
-Date:        Wed, 02 Dec 2026 19:41:25 GMT
+Date:        Wed, 02 Dec 2026 20:55:50 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -117220,6 +117220,7 @@ Data::Dumper,NWCLARK,c
 Data::Dumper,P5P,f
 Data::Dumper,SMUELLER,c
 Data::Dumper,XSAWYERX,c
+Data::Dumper,YVES,c
 Data::Dumper::Again,FERREIRA,f
 Data::Dumper::AutoEncode,BAYASHI,f
 Data::Dumper::AutoEncode::AsDumper,TONKIN,f
@@ -625743,6 +625744,9 @@ Text::Nunjucks::Runtime::SafeString,GETTY,f
 Text::Nunjucks::Template,GETTY,f
 Text::Nunjucks::Tests,GETTY,f
 Text::Nunjucks::Transformer,GETTY,f
+Text::OCR::Benchmark,UTILVO,f
+Text::OCR::Benchmark::Layout,UTILVO,f
+Text::OCR::Benchmark::Normalize,UTILVO,f
 Text::Orientation,XERN,f
 Text::Orientation::StringOperation,XERN,f
 Text::Original,SIMONW,f
