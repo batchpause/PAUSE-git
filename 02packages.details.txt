@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275373
-Last-Updated: Thu, 03 Dec 2026 15:17:02 GMT
+Line-Count:   275381
+Last-Updated: Thu, 03 Dec 2026 15:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -147104,7 +147104,15 @@ Mojo::Netdata::Collector          undef  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
 Mojo::Netdata::Collector::HTTP     0.04  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
 Mojo::Netdata::Config              0.04  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
 Mojo::Netdata::Util               undef  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
+Mojo::OAuth2                      0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OAuth2::Authorization       0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OAuth2::Error               0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OAuth2::Metadata            0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OAuth2::Tokens              0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
 Mojo::OBS::Client                  0.03  C/CO/CORION/Mojo-OBS-Client-0.03.tar.gz
+Mojo::OIDC                        0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OIDC::Metadata              0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OIDC::Tokens                0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
 Mojo::Parameters                  undef  S/SR/SRI/Mojolicious-9.54.tar.gz
 Mojo::Path                        undef  S/SR/SRI/Mojolicious-9.54.tar.gz
 Mojo::Path::Role::Relative         0.01  K/KI/KIWIROY/tmp/Mojo-Path-Role-Relative-0.01.tar.gz

@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682763
+Line-Count:  682771
 Written-By:  PAUSE version 1.005
-Date:        Thu, 03 Dec 2026 15:18:33 GMT
+Date:        Thu, 03 Dec 2026 15:30:29 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -391029,7 +391029,15 @@ Mojo::Netdata::Collector,JHTHORSEN,f
 Mojo::Netdata::Collector::HTTP,JHTHORSEN,f
 Mojo::Netdata::Config,JHTHORSEN,f
 Mojo::Netdata::Util,JHTHORSEN,f
+Mojo::OAuth2,LEONT,f
+Mojo::OAuth2::Authorization,LEONT,f
+Mojo::OAuth2::Error,LEONT,f
+Mojo::OAuth2::Metadata,LEONT,f
+Mojo::OAuth2::Tokens,LEONT,f
 Mojo::OBS::Client,CORION,f
+Mojo::OIDC,LEONT,f
+Mojo::OIDC::Metadata,LEONT,f
+Mojo::OIDC::Tokens,LEONT,f
 Mojo::PDF,SADAMS,c
 Mojo::PDF,ZOFFIX,f
 Mojo::PDF::Primitive::Table,SADAMS,c
