@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275372
-Last-Updated: Thu, 03 Dec 2026 13:29:01 GMT
+Line-Count:   275373
+Last-Updated: Thu, 03 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203155,6 +203155,7 @@ Perl::Critic::Policy::InputOutput::ProhibitTwoArgOpen 1.156  P/PE/PETDANCE/Perl-
 Perl::Critic::Policy::InputOutput::RequireBracedFileHandleWithPrint 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::InputOutput::RequireBriefOpen 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::InputOutput::RequireCheckedClose 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
+Perl::Critic::Policy::InputOutput::RequireCheckedIOOpen 0.001  T/TE/TEODESIAN/Perl-Critic-Policy-InputOutput-RequireCheckedIOOpen-0.001.tar.gz
 Perl::Critic::Policy::InputOutput::RequireCheckedOpen 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::InputOutput::RequireCheckedSyscalls 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::InputOutput::RequireEncodingWithUTF8Layer 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz

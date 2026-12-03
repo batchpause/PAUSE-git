@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682762
+Line-Count:  682763
 Written-By:  PAUSE version 1.005
-Date:        Thu, 03 Dec 2026 08:17:46 GMT
+Date:        Thu, 03 Dec 2026 15:18:33 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -550378,6 +550378,7 @@ Perl::Critic::Policy::InputOutput::RequireCheckedClose,ELLIOTJS,c
 Perl::Critic::Policy::InputOutput::RequireCheckedClose,PETDANCE,c
 Perl::Critic::Policy::InputOutput::RequireCheckedClose,THALJEF,c
 Perl::Critic::Policy::InputOutput::RequireCheckedClose,WYANT,c
+Perl::Critic::Policy::InputOutput::RequireCheckedIOOpen,TEODESIAN,f
 Perl::Critic::Policy::InputOutput::RequireCheckedOpen,CDOLAN,c
 Perl::Critic::Policy::InputOutput::RequireCheckedOpen,CRITICRE,f
 Perl::Critic::Policy::InputOutput::RequireCheckedOpen,ELLIOTJS,c
