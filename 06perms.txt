@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682771
+Line-Count:  682774
 Written-By:  PAUSE version 1.005
-Date:        Thu, 03 Dec 2026 15:30:29 GMT
+Date:        Thu, 03 Dec 2026 20:55:45 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -340054,6 +340054,7 @@ Image::ExifTool::GIF,EXIFTOOL,f
 Image::ExifTool::GIMP,EXIFTOOL,f
 Image::ExifTool::GM,EXIFTOOL,f
 Image::ExifTool::GPS,EXIFTOOL,f
+Image::ExifTool::Garmin,EXIFTOOL,f
 Image::ExifTool::GeoTiff,EXIFTOOL,f
 Image::ExifTool::Geolocation,EXIFTOOL,f
 Image::ExifTool::Geotag,EXIFTOOL,f
@@ -340124,6 +340125,7 @@ Image::ExifTool::MacOS,EXIFTOOL,f
 Image::ExifTool::MakerNotes,EXIFTOOL,f
 Image::ExifTool::Matroska,EXIFTOOL,f
 Image::ExifTool::Microsoft,EXIFTOOL,f
+Image::ExifTool::Mini,EXIFTOOL,f
 Image::ExifTool::Minolta,EXIFTOOL,f
 Image::ExifTool::MinoltaRaw,EXIFTOOL,f
 Image::ExifTool::Motorola,EXIFTOOL,f
@@ -340191,6 +340193,7 @@ Image::ExifTool::Trailer,EXIFTOOL,f
 Image::ExifTool::Unknown,EXIFTOOL,f
 Image::ExifTool::VCard,EXIFTOOL,f
 Image::ExifTool::Validate,EXIFTOOL,f
+Image::ExifTool::Vivo,EXIFTOOL,f
 Image::ExifTool::Vorbis,EXIFTOOL,f
 Image::ExifTool::WAV,EXIFTOOL,f
 Image::ExifTool::WPG,EXIFTOOL,f
