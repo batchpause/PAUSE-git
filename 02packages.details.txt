@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275384
-Last-Updated: Thu, 03 Dec 2026 21:17:01 GMT
+Last-Updated: Thu, 03 Dec 2026 22:17:03 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -51551,14 +51551,14 @@ Crypt::SaltedHash                  0.12  R/RR/RRWO/Crypt-SaltedHash-0.12.tar.gz
 Crypt::Scrypt                      0.05  G/GR/GRAY/Crypt-Scrypt-0.05.tar.gz
 Crypt::ScryptKDF                  0.011  M/MI/MIK/Crypt-ScryptKDF-0.011.tar.gz
 Crypt::SEAL2                        1.0  J/JC/JCDUQUE/Crypt-SEAL2-1.0.4.tar.gz
-Crypt::SecretBuffer               0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
-Crypt::SecretBuffer::AsyncResult  0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
-Crypt::SecretBuffer::ConsoleState 0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
-Crypt::SecretBuffer::Exports      0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
-Crypt::SecretBuffer::INI          0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
-Crypt::SecretBuffer::PEM          0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
-Crypt::SecretBuffer::PEM::Headers 0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
-Crypt::SecretBuffer::Span         0.024  N/NE/NERDVANA/Crypt-SecretBuffer-0.024.tar.gz
+Crypt::SecretBuffer               0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
+Crypt::SecretBuffer::AsyncResult  0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
+Crypt::SecretBuffer::ConsoleState 0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
+Crypt::SecretBuffer::Exports      0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
+Crypt::SecretBuffer::INI          0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
+Crypt::SecretBuffer::PEM          0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
+Crypt::SecretBuffer::PEM::Headers 0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
+Crypt::SecretBuffer::Span         0.025  N/NE/NERDVANA/Crypt-SecretBuffer-0.025.tar.gz
 Crypt::SEED                        0.01  J/JP/JPJEON/Crypt-SEED-0.01.tar.gz
 Crypt::Serpent                     1.01  J/JH/JHUGHES/Crypt-Serpent-1.01.tar.gz
 Crypt::Shark                        1.0  J/JC/JCDUQUE/Crypt-Shark-1.0.1.tar.gz
