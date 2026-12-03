@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682755
+Line-Count:  682756
 Written-By:  PAUSE version 1.005
-Date:        Wed, 02 Dec 2026 22:55:47 GMT
+Date:        Thu, 03 Dec 2026 03:55:51 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -19953,6 +19953,7 @@ App::Netdisco::Web::Plugin::Device::Neighbors,OLIVER,f
 App::Netdisco::Web::Plugin::Device::Ports,OLIVER,f
 App::Netdisco::Web::Plugin::Device::SNMP,OLIVER,f
 App::Netdisco::Web::Plugin::Device::Vlans,OLIVER,f
+App::Netdisco::Web::Plugin::Device::Vrfs,OLIVER,f
 App::Netdisco::Web::Plugin::Inventory,OLIVER,f
 App::Netdisco::Web::Plugin::Report::ApChannelDist,OLIVER,f
 App::Netdisco::Web::Plugin::Report::ApClients,OLIVER,f
