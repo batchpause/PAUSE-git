@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275381
-Last-Updated: Thu, 03 Dec 2026 17:29:02 GMT
+Last-Updated: Thu, 03 Dec 2026 19:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -88366,10 +88366,10 @@ Gnuplot::Simple                   0.013  F/FI/FINNPERL/Gnuplot-Simple-0.013.tar.
 Gnus::Newsrc                       1.04  G/GA/GAAS/perl-lisp-0.06.tar.gz
 GO                                undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
 GO::Admin                         undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
-GO::AnnotatedGene                  0.11  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::Annotation                     0.11  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::AnnotationProvider             0.12  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::AnnotationProvider::AnnotationParser 0.15  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
+GO::AnnotatedGene                  0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::Annotation                     0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::AnnotationProvider             0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::AnnotationProvider::AnnotationParser 0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
 GO::AppHandle                      0.01  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
 GO::AppHandles::AppHandleAbstractSqlImpl undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
 GO::AppHandles::AppHandleCachingImpl undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
@@ -88441,12 +88441,12 @@ GO::Model::Species                undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Model::Term                   undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Model::TreeIterator           undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Model::Xref                   undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
-GO::Node                           0.16  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
+GO::Node                           0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
 GO::ObjCache                      undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::ObjFactory                    undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
-GO::OntologyProvider               0.12  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::OntologyProvider::OboParser    0.01  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::OntologyProvider::OntologyParser 0.15  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
+GO::OntologyProvider               0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::OntologyProvider::OboParser    0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::OntologyProvider::OntologyParser 0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
 GO::Parser                        undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Parsers::base_parser          undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Parsers::generic_tagval_parser undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
@@ -88473,22 +88473,22 @@ GO::Parsers::refgenomes_parser    undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Parsers::unknown_format_parser undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Parsers::xrf_abbs_parser      undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
 GO::Reasoner                      undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
-GO::Reference                       0.1  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
+GO::Reference                      0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
 GO::SqlWrapper                    undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
 GO::Tango                         undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
-GO::TermFinder                     0.86  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::TermFinder::Native            undef  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::TermFinder::Native::Distributions undef  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::TermFinder::Nativec           undef  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::TermFinderReport::Html         0.12  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::TermFinderReport::Text          0.1  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
+GO::TermFinder                     0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::TermFinder::Native            undef  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::TermFinder::Native::Distributions undef  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::TermFinder::Nativec           undef  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::TermFinderReport::Html         0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::TermFinderReport::Text         0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
 GO::TestHarness                   undef  S/SJ/SJCARBON/go-db-perl-0.04.tar.gz
 Go::Tokenize                       0.02  B/BK/BKB/Go-Tokenize-0.02.tar.gz
 GO::Utils                         undef  C/CM/CMUNGALL/go-perl-0.15.tar.gz
-GO::Utils::File                    0.12  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::Utils::General                 0.11  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::View                           0.15  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
-GO::View::GD                       0.11  S/SH/SHERLOCK/GO-TermFinder-0.86.tar.gz
+GO::Utils::File                    0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::Utils::General                 0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::View                           0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
+GO::View::GD                       0.89  S/SH/SHERLOCK/GO-TermFinder-0.89.tar.gz
 GOBO                               0.03  C/CM/CMUNGALL/GOBO-0.03.tar.gz
 GOBO::AmiGO::Indexes::AmiGOStatementIndex undef  C/CM/CMUNGALL/GOBO-0.03.tar.gz
 GOBO::AmiGO::Indexes::AmiGOWrapper undef  C/CM/CMUNGALL/GOBO-0.03.tar.gz
