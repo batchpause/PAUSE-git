@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275372
-Last-Updated: Thu, 03 Dec 2026 08:54:31 GMT
+Last-Updated: Thu, 03 Dec 2026 09:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -79109,16 +79109,16 @@ Filter::Arguments                  0.14  D/DY/DYLAN/Filter-Arguments-0.14.tar.gz
 Filter::BoxString                  0.05  D/DY/DYLAN/Filter-BoxString-0.05.tar.gz
 Filter::CBC                        0.10  B/BE/BEATNIK/Filter-CBC-0.10.tar.gz
 Filter::Cleanup                    0.03  J/JE/JEFFOBER/Filter-Cleanup-0.03.tar.gz
-Filter::cpp                        1.65  R/RU/RURBAN/Filter-1.65.tar.gz
+Filter::cpp                        1.66  R/RU/RURBAN/Filter-1.66.tar.gz
 Filter::Crypto                     2.10  S/SH/SHAY/Filter-Crypto-2.10.tar.gz
 Filter::Crypto::CryptFile          2.10  S/SH/SHAY/Filter-Crypto-2.10.tar.gz
 Filter::Crypto::Decrypt            2.10  S/SH/SHAY/Filter-Crypto-2.10.tar.gz
 Filter::Decompress                 1.02  R/RU/RURBAN/Filter-1.55.tar.gz
-Filter::decrypt                    1.65  R/RU/RURBAN/Filter-1.65.tar.gz
+Filter::decrypt                    1.66  R/RU/RURBAN/Filter-1.66.tar.gz
 Filter::Dockerfile             0.000002  C/CO/CORYB/Filter-Dockerfile-0.0.2.tar.gz
 Filter::Encoding                   0.01  S/SP/SPROUT/Filter-Encoding-0.01.tar.gz
 Filter::EOF                        0.04  P/PH/PHAYLON/Filter-EOF-0.04.tar.gz
-Filter::exec                       1.65  R/RU/RURBAN/Filter-1.65.tar.gz
+Filter::exec                       1.66  R/RU/RURBAN/Filter-1.66.tar.gz
 Filter::ExtractSource              0.02  J/JO/JONALLEN/Filter-ExtractSource-0.02.tar.gz
 Filter::ExtractSource::CodeObj    undef  J/JO/JONALLEN/Filter-ExtractSource-0.02.tar.gz
 Filter::gunzip                        8  K/KR/KRYDE/Filter-gunzip-8.tar.gz
@@ -79130,7 +79130,7 @@ Filter::HereDocIndent              1.01  M/MI/MIKO/Filter-HereDocIndent-1.01.tar
 Filter::Include                     1.7  B/BR/BROQ/Filter-Include-1.7.tar.gz
 Filter::Indent::HereDoc            1.01  J/JO/JONALLEN/Filter-Indent-HereDoc-1.01.tar.gz
 Filter::LiterateComments           0.01  A/AU/AUTRIJUS/Filter-LiterateComments-0.01.tar.gz
-Filter::m4                         1.65  R/RU/RURBAN/Filter-1.65.tar.gz
+Filter::m4                         1.66  R/RU/RURBAN/Filter-1.66.tar.gz
 Filter::Macro                      0.11  A/AU/AUTRIJUS/Filter-Macro-0.11.tar.gz
 Filter::NumberLines                0.02  B/BE/BEATNIK/Filter-NumberLines-0.02.tar.gz
 Filter::NumberLines::Scratch      undef  B/BE/BEATNIK/Filter-NumberLines-0.02.tar.gz
@@ -79141,21 +79141,21 @@ Filter::PerlTags::Extra            0.01  J/JI/JIMI/Filter-PerlTags-Extra-0.01.ta
 Filter::PPI::Transform         0.000002  Y/YA/YAKEX/Filter-PPI-Transform-v0.0.2.tar.gz
 Filter::QuasiQuote                 0.07  A/AG/AGENT/Filter-QuasiQuote-0.07.tar.gz
 Filter::Rijndael                   0.04  A/AS/ASP/Filter-Rijndael-0.04.tar.gz
-Filter::sh                         1.65  R/RU/RURBAN/Filter-1.65.tar.gz
+Filter::sh                         1.66  R/RU/RURBAN/Filter-1.66.tar.gz
 Filter::signatures                 0.19  C/CO/CORION/Filter-signatures-0.19.tar.gz
 Filter::Simple                     0.94  S/SM/SMUELLER/Filter-Simple-0.94.tar.gz
 Filter::Simple::Compile            0.02  A/AU/AUDREYT/Filter-Simple-Compile-0.02.tar.gz
 Filter::SQL                        0.10  K/KA/KAZUHO/Filter-SQL-0.10.tar.gz
 Filter::Syntactic              0.000002  D/DC/DCONWAY/Filter-Syntactic-0.000002.tar.gz
-Filter::tee                        1.65  R/RU/RURBAN/Filter-1.65.tar.gz
+Filter::tee                        1.66  R/RU/RURBAN/Filter-1.66.tar.gz
 Filter::Template                  1.043  R/RC/RCAPUTO/Filter-Template-1.043.tar.gz
 Filter::Template::UseBytes        1.043  R/RC/RCAPUTO/Filter-Template-1.043.tar.gz
 Filter::Trigraph                   0.02  K/KA/KASEI/Filter-Trigraph-0.02.tar.gz
 Filter::Uncomment                  0.03  N/NK/NKH/Filter-Uncomment-0.03.3.tar.gz
 Filter::Undent                   v1.0.3  K/KI/KILNA/Filter-Undent-v1.0.3.tar.gz
 Filter::Unpound                     1.1  C/CL/CLSN/Filter-Unpound-1.1.tar.gz
-Filter::Util::Call                 1.65  R/RU/RURBAN/Filter-1.65.tar.gz
-Filter::Util::Exec                 1.65  R/RU/RURBAN/Filter-1.65.tar.gz
+Filter::Util::Call                 1.66  R/RU/RURBAN/Filter-1.66.tar.gz
+Filter::Util::Exec                 1.66  R/RU/RURBAN/Filter-1.66.tar.gz
 Filter::UUdecode                   1.00  R/RU/RURBAN/Filter-1.55.tar.gz
 filter_ent                        undef  U/UT/UTASHIRO/App-Greple-8.58.tar.gz
 filtered                       0.000007  Y/YA/YAKEX/filtered-v0.0.7.tar.gz
