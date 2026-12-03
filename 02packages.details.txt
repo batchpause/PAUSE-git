@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275372
-Last-Updated: Thu, 03 Dec 2026 08:17:02 GMT
+Last-Updated: Thu, 03 Dec 2026 08:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -213798,7 +213798,7 @@ Razor2::Signature::Whiplash       undef  T/TO/TODDR/Razor2-Client-Agent-2.88.tar
 Razor2::String                    undef  T/TO/TODDR/Razor2-Client-Agent-2.88.tar.gz
 Razor2::Syslog                     0.03  T/TO/TODDR/Razor2-Client-Agent-2.87.tar.gz
 RBAC::Tiny                        0.003  X/XS/XSAWYERX/RBAC-Tiny-0.003.tar.gz
-RBGen                               0.1  N/NE/NERDVANA/Tree-RB-XS-0.21.tar.gz
+RBGen                               0.1  N/NE/NERDVANA/Tree-RB-XS-0.22.tar.gz
 Rc                                 0.03  J/JP/JPRIT/Rc-0.03.tar.gz
 Rc::Csh                           undef  J/JP/JPRIT/Rc-0.03.tar.gz
 Rc::Deparse                       undef  J/JP/JPRIT/Rc-0.03.tar.gz
@@ -247865,7 +247865,7 @@ Tree::Range::RB                    0.22  O/ON/ONEGRAY/Tree-Range-0.22.tar.gz
 Tree::Range::RB::Conflict          0.22  O/ON/ONEGRAY/Tree-Range-0.22.tar.gz
 Tree::RB                       0.500006  A/AR/ARUNBEAR/Tree-RB-0.500006.tar.gz
 Tree::RB::Node                 0.500006  A/AR/ARUNBEAR/Tree-RB-0.500006.tar.gz
-Tree::RB::XS                       0.21  N/NE/NERDVANA/Tree-RB-XS-0.21.tar.gz
+Tree::RB::XS                       0.22  N/NE/NERDVANA/Tree-RB-XS-0.22.tar.gz
 Tree::RedBlack                      0.5  B/BH/BHOLZMAN/Tree-RedBlack-0.5.tar.gz
 Tree::RedBlack::Node              undef  B/BH/BHOLZMAN/Tree-RedBlack-0.5.tar.gz
 Tree::SEMETrie                     0.04  M/MO/MORNINDED/Tree-SEMETrie-0.04.tar.gz
