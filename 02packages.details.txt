@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275372
-Last-Updated: Thu, 03 Dec 2026 09:17:02 GMT
+Last-Updated: Thu, 03 Dec 2026 10:54:17 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -55021,7 +55021,7 @@ Data::Dump::Trace::Call            0.02  G/GA/GARU/Data-Dump-1.28.tar.gz
 Data::Dump::Trace::Wrapper         0.02  G/GA/GARU/Data-Dump-1.28.tar.gz
 Data::Dump::XML                    1.19  A/AP/APLA/Data-Dump-XML-1.19.tar.gz
 Data::Dump::XML::Parser            1.19  A/AP/APLA/Data-Dump-XML-1.19.tar.gz
-Data::Dumper                      2.183  N/NW/NWCLARK/Data-Dumper-2.183.tar.gz
+Data::Dumper                      2.193  Y/YV/YVES/Data-Dumper-2.193.tar.gz
 Data::Dumper::Again                0.01  F/FE/FERREIRA/Data-Dumper-Again-0.01.tar.gz
 Data::Dumper::AutoEncode           1.00  B/BA/BAYASHI/Data-Dumper-AutoEncode-1.00.tar.gz
 Data::Dumper::Compact          0.006000  M/MS/MSTROUT/Data-Dumper-Compact-0.006000.tar.gz
