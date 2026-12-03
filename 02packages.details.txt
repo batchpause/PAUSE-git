@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275372
-Last-Updated: Thu, 03 Dec 2026 10:54:17 GMT
+Last-Updated: Thu, 03 Dec 2026 11:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -238214,10 +238214,10 @@ TBX::Min::TermGroup                0.06  B/BY/BYUTRG/TBX-Min-0.06.tar.gz
 TBX::Min::TIG                      0.08  B/BY/BYUTRG/TBX-Min-0.08.tar.gz
 TBX::XCS                           0.05  B/BY/BYUTRG/TBX-XCS-0.05.tar.gz
 TBX::XCS::JSON                     0.05  B/BY/BYUTRG/TBX-XCS-0.05.tar.gz
-Tcl                                1.53  V/VK/VKON/Tcl-1.53.tar.gz
-Tcl::Cmdbase                       1.53  V/VK/VKON/Tcl-1.53.tar.gz
-Tcl::Code                          1.53  V/VK/VKON/Tcl-1.53.tar.gz
-Tcl::List                          1.53  V/VK/VKON/Tcl-1.53.tar.gz
+Tcl                                1.54  V/VK/VKON/Tcl-1.54.tar.gz
+Tcl::Cmdbase                       1.54  V/VK/VKON/Tcl-1.54.tar.gz
+Tcl::Code                          1.54  V/VK/VKON/Tcl-1.54.tar.gz
+Tcl::List                          1.54  V/VK/VKON/Tcl-1.54.tar.gz
 Tcl::pTk                           1.11  C/CA/CAC/Tcl-pTk-1.11.tar.gz
 Tcl::pTk::Adjuster                 1.11  C/CA/CAC/Tcl-pTk-1.11.tar.gz
 Tcl::pTk::Adjuster::Item           1.11  C/CA/CAC/Tcl-pTk-1.11.tar.gz
@@ -238304,7 +238304,7 @@ Tcl::Tk::Widget                    1.53  V/VK/VKON/Tcl-Tk-1.53.tar.gz
 Tcl::Tk::Widget::Balloon          undef  V/VK/VKON/Tcl-Tk-1.53.tar.gz
 Tcl::Tk::Widget::MainWindow        1.53  V/VK/VKON/Tcl-Tk-1.53.tar.gz
 Tcl::Tk::Widget::Text             undef  V/VK/VKON/Tcl-Tk-1.53.tar.gz
-Tcl::Var                           1.53  V/VK/VKON/Tcl-1.53.tar.gz
+Tcl::Var                           1.54  V/VK/VKON/Tcl-1.54.tar.gz
 TCOD                              0.009  J/JJ/JJATRIA/TCOD-0.009.tar.gz
 TCOD::Color                       0.009  J/JJ/JJATRIA/TCOD-0.009.tar.gz
 TCOD::ColorRGBA                   0.009  J/JJ/JJATRIA/TCOD-0.009.tar.gz
