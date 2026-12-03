@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275372
-Last-Updated: Thu, 03 Dec 2026 08:41:02 GMT
+Last-Updated: Thu, 03 Dec 2026 08:54:31 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8854,7 +8854,7 @@ App::ansicolumn::Document         undef  U/UT/UTASHIRO/App-ansicolumn-1.73.tar.g
 App::ansiecho                      1.10  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiecho::Util               undef  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiexpand                    1.06  U/UT/UTASHIRO/App-ansiexpand-1.06.tar.gz
-App::ansifold                      1.40  U/UT/UTASHIRO/App-ansifold-1.40.tar.gz
+App::ansifold                      1.41  U/UT/UTASHIRO/App-ansifold-1.41.tar.gz
 App::ansipic                       0.06  U/UT/UTASHIRO/Text-ANSI-Image-0.06.tar.gz
 App::ansiprintf                    2.07  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
 App::ansiprintf::Util             undef  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
@@ -207658,7 +207658,7 @@ Pod::Perldoc::Cache                0.02  A/AD/ADDSICT/Pod-Perldoc-Cache-0.02.tar
 Pod::Perldoc::GetOptsOO            3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
 Pod::Perldoc::ToANSI               3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
 Pod::Perldoc::ToChecker            3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
-Pod::Perldoc::ToFancy              0.01  U/UT/UTASHIRO/Pod-Text-Fancy-0.01.tar.gz
+Pod::Perldoc::ToFancy              0.02  U/UT/UTASHIRO/Pod-Text-Fancy-0.02.tar.gz
 Pod::Perldoc::ToMan                3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
 Pod::Perldoc::ToMarkdown          3.400  R/RW/RWSTAUNER/Pod-Markdown-3.400.tar.gz
 Pod::Perldoc::ToNroff              3.28  M/MA/MALLEN/Pod-Perldoc-3.28.tar.gz
@@ -207915,7 +207915,7 @@ Pod::Text                        v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Text::Ansi                    0.05  H/HI/HINRIK/Pod-Text-Ansi-0.05.tar.gz
 Pod::Text::Color                 v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Text::Color::Delight          0.07  M/MO/MOZNION/Pod-Text-Color-Delight-0.07.tar.gz
-Pod::Text::Fancy                   0.01  U/UT/UTASHIRO/Pod-Text-Fancy-0.01.tar.gz
+Pod::Text::Fancy                   0.02  U/UT/UTASHIRO/Pod-Text-Fancy-0.02.tar.gz
 Pod::Text::Overstrike            v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Text::Termcap               v6.1.1  R/RR/RRA/podlators-v6.1.1.tar.gz
 Pod::Thread                        3.01  R/RR/RRA/Pod-Thread-3.01.tar.gz
