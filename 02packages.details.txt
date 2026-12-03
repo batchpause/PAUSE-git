@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275365
-Last-Updated: Wed, 02 Dec 2026 22:54:26 GMT
+Last-Updated: Thu, 03 Dec 2026 00:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4456,7 +4456,7 @@ Alien::Font::Vera                 0.016  B/BR/BRAMOS/Alien-Font-Vera-0.016.tar.g
 Alien::FontForge                  0.001  Z/ZM/ZMUGHAL/Alien-FontForge-0.001.tar.gz
 Alien::fpm                         0.04  N/NH/NHUBBARD/Alien-fpm-0.04.tar.gz
 Alien::FreeImage                  1.001  K/KM/KMX/Alien-FreeImage-1.001.tar.gz
-Alien::FreeType                    0.01  H/HA/HAX/Alien-FreeType-0.01.tar.gz
+Alien::FreeType                    0.02  H/HA/HAX/Alien-FreeType-0.02.tar.gz
 Alien::freexl                      1.06  S/SL/SLAFFAN/Alien-freexl-1.06.tar.gz
 Alien::GCrypt                  1.006005000  A/AJ/AJGB/Alien-GCrypt-1.6.5.0.tar.gz
 Alien::gdal                        1.44  S/SL/SLAFFAN/Alien-gdal-1.44.tar.gz
@@ -4661,7 +4661,7 @@ Alien::Qhull::Install::Files   v8.0.2.2  D/DJ/DJERIUS/Alien-Qhull-v8.0.2.2.tar.g
 Alien::QtSmoke                 4.003003  C/CB/CBUREL/Alien-QtSmoke-4.3.3.tar.gz
 Alien::raylib                     0.025  A/AT/ATHREEF/Alien-raylib-0.025.tar.gz
 Alien::raylib5                     0.03  P/PE/PERIGRIN/Alien-raylib5-0.03.tar.gz
-Alien::RmlUi                       0.02  H/HA/HAX/Alien-RmlUi-0.02.tar.gz
+Alien::RmlUi                       0.03  H/HA/HAX/Alien-RmlUi-0.03.tar.gz
 Alien::Role                        2.88  P/PL/PLICEASE/Alien-Build-2.88.tar.gz
 Alien::Role::Alt                   0.05  P/PL/PLICEASE/Alien-Role-Alt-0.05.tar.gz
 Alien::Role::Dino                  0.08  P/PL/PLICEASE/Alien-Role-Dino-0.08.tar.gz
@@ -32771,7 +32771,7 @@ Cache::Entry                       2.11  S/SH/SHLOMIF/Cache-2.11.tar.gz
 Cache::Escalate                    0.02  H/HA/HANDLE/Cache-Escalate-0.02.tar.gz
 Cache::FastMemoryBackend          undef  M/MI/MILLAWAY/Cache-FastMemoryCache-0.01.tar.gz
 Cache::FastMemoryCache             0.01  M/MI/MILLAWAY/Cache-FastMemoryCache-0.01.tar.gz
-Cache::FastMmap                    1.66  R/RO/ROBM/Cache-FastMmap-1.66.tar.gz
+Cache::FastMmap                    1.67  R/RO/ROBM/Cache-FastMmap-1.67.tar.gz
 Cache::FastMmap::OnLeave           1.60  R/RO/ROBM/Cache-FastMmap-1.60.tar.gz
 Cache::FastMmap::Tie               0.03  S/SU/SUZUKI/Cache-FastMmap-Tie-0.03.tar.gz
 Cache::File                        2.11  S/SH/SHLOMIF/Cache-2.11.tar.gz
@@ -217030,15 +217030,15 @@ RMI::Server                    0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::Server::ForkedPipes       0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::Server::Tcp               0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::TestClass                    undef  S/SA/SAKOHT/RMI-v0.07.tar.gz
-RmlUi                              0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::_Handle                     0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::Application                 0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::Context                     0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::Document                    0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::Element                     0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::Input                       0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::Renderer                    0.02  H/HA/HAX/RmlUi-0.02.tar.gz
-RmlUi::System                      0.02  H/HA/HAX/RmlUi-0.02.tar.gz
+RmlUi                              0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::_Handle                     0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::Application                 0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::Context                     0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::Document                    0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::Element                     0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::Input                       0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::Renderer                    0.03  H/HA/HAX/RmlUi-0.03.tar.gz
+RmlUi::System                      0.03  H/HA/HAX/RmlUi-0.03.tar.gz
 RmqPublishFactory                 undef  J/JA/JASEI/Stor-1.5.2.tar.gz
 rms                                0.01  J/JC/JCTEBBAL/rms.zip
 RN::RealText                      0.893  C/CD/CDAWSON/Smil-0.898.tar.gz
@@ -231272,39 +231272,39 @@ SPVM::Format                      undef  K/KI/KIMOTO/SPVM-0.990209.tar.gz
 SPVM::Getopt::Long                0.004  K/KI/KIMOTO/SPVM-Getopt-Long-0.004.tar.gz
 SPVM::Getopt::Long::Spec          undef  K/KI/KIMOTO/SPVM-Getopt-Long-0.004.tar.gz
 SPVM::Global                      undef  K/KI/KIMOTO/SPVM-0.990209.tar.gz
-SPVM::Go                          0.063  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Channel                 undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Channel::Wait           undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Context                 undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Context::CanncelCallback undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Context::Derived        undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Context::Error          undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Context::Error::Canceled undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Context::Error::DeadlineExceeded undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Context::Value          undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
+SPVM::Go                          0.064  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Channel                 undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Channel::Wait           undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Context                 undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Context::CanncelCallback undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Context::Derived        undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Context::Error          undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Context::Error::Canceled undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Context::Error::DeadlineExceeded undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Context::Value          undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
 SPVM::Go::Coroutine               undef  K/KI/KIMOTO/SPVM-Go-0.030.tar.gz
-SPVM::Go::Duration_1l             undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
+SPVM::Go::Duration_1l             undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
 SPVM::Go::Error::IOTimeout        undef  K/KI/KIMOTO/SPVM-Go-0.060.tar.gz
-SPVM::Go::Fsnotify                undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Fsnotify::Event         undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Goroutine               undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::OS::Exec                undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::OS::Exec::Cmd           undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
+SPVM::Go::Fsnotify                undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Fsnotify::Event         undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Goroutine               undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::OS::Exec                undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::OS::Exec::Cmd           undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
 SPVM::Go::OS::FD                  undef  K/KI/KIMOTO/SPVM-Go-0.053.tar.gz
-SPVM::Go::OS::File                undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::OS::Poll                undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::OS::Signal              undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
+SPVM::Go::OS::File                undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::OS::Poll                undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::OS::Signal              undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
 SPVM::Go::Poll                    undef  K/KI/KIMOTO/SPVM-Go-0.030.tar.gz
 SPVM::Go::Resource::UV            undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
-SPVM::Go::Schedule                undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
+SPVM::Go::Schedule                undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
 SPVM::Go::Schedule::Callback::Finish undef  K/KI/KIMOTO/SPVM-Go-0.059.tar.gz
 SPVM::Go::Schedule::Info          undef  K/KI/KIMOTO/SPVM-Go-0.054.tar.gz
 SPVM::Go::Schedule::Task          undef  K/KI/KIMOTO/SPVM-Go-0.031.tar.gz
-SPVM::Go::Select                  undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Select::Case            undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Select::Result          undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Sync::WaitGroup         undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
-SPVM::Go::Time                    undef  K/KI/KIMOTO/SPVM-Go-0.063.tar.gz
+SPVM::Go::Select                  undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Select::Case            undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Select::Result          undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Sync::WaitGroup         undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
+SPVM::Go::Time                    undef  K/KI/KIMOTO/SPVM-Go-0.064.tar.gz
 SPVM::Go::UV                      undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
 SPVM::Go::UV::Callback::Async     undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
 SPVM::Go::UV::Callback::Close     undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
