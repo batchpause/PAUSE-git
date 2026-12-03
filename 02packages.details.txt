@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275370
-Last-Updated: Thu, 03 Dec 2026 06:41:02 GMT
+Line-Count:   275372
+Last-Updated: Thu, 03 Dec 2026 08:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -118413,6 +118413,7 @@ Image::PNG::Write::BW              0.01  A/AN/ANALL/Image-PNG-Write-BW-0.01.tar.
 Image::Pngslimmer                  0.30  A/AC/ACMCMEN/Image-Pngslimmer-0.30.tar.gz
 Image::PNGwriter                   0.01  A/AN/ANK/pngwriter/Image-PNGwriter-0.01.tar.gz
 Image::PNM                         0.01  D/DO/DOY/Image-PNM-0.01.tar.gz
+Image::Privacy::ByteSanitizer      1.00  U/UT/UTILVO/Image-Privacy-ByteSanitizer-1.00.tar.gz
 Image::Processor                    0.6  A/AA/AARONJJ/Image-Processor-0.6.tar.gz
 Image::Processor::Base            undef  A/AA/AARONJJ/Image-Processor-0.6.tar.gz
 Image::Processor::CD              undef  A/AA/AARONJJ/Image-Processor-0.6.tar.gz
@@ -230902,6 +230903,7 @@ Spreadsheet::Reader::Format::ParseExcelFormatStrings v0.6.5  J/JA/JANDREW/Spread
 Spreadsheet::Reader::Format::Types v0.6.5  J/JA/JANDREW/Spreadsheet-Reader-Format-v0.6.5.tar.gz
 Spreadsheet::ReadGnumeric           0.4  R/RG/RGRJR/Spreadsheet-ReadGnumeric-0.4.tar.gz
 Spreadsheet::ReadSXC               0.39  C/CO/CORION/Spreadsheet-ReadSXC-0.39.tar.gz
+Spreadsheet::Security::CWE1236     1.00  U/UT/UTILVO/Spreadsheet-Security-CWE1236-1.00.tar.gz
 Spreadsheet::Simple                 1.0  D/DH/DHARDISON/Spreadsheet-Simple-1.0.0.tar.gz
 Spreadsheet::Simple::Cell           1.0  D/DH/DHARDISON/Spreadsheet-Simple-1.0.0.tar.gz
 Spreadsheet::Simple::Document       1.0  D/DH/DHARDISON/Spreadsheet-Simple-1.0.0.tar.gz
