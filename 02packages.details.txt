@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275381
-Last-Updated: Thu, 03 Dec 2026 15:29:02 GMT
+Last-Updated: Thu, 03 Dec 2026 16:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -50303,20 +50303,20 @@ Cron::Sequencer                    0.05  N/NW/NWCLARK/Cron-Sequencer-0.05.tar.gz
 Cron::Sequencer::CLI               0.05  N/NW/NWCLARK/Cron-Sequencer-0.05.tar.gz
 Cron::Sequencer::Output            0.04  N/NW/NWCLARK/Cron-Sequencer-0.05.tar.gz
 Cron::Sequencer::Parser            0.02  N/NW/NWCLARK/Cron-Sequencer-0.05.tar.gz
-Cron::Toolkit                      1.04  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern            undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::Last      undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::LastW     undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::List      undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::NearestWeekday undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::Nth       undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::Range     undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::Single    undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::Step      undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::StepValue undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::Unspecified undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Pattern::Wildcard  undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
-Cron::Toolkit::Utils              undef  N/NG/NGRAHAM/Cron-Toolkit-1.04.tar.gz
+Cron::Toolkit                      1.05  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern            undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::Last      undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::LastW     undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::List      undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::NearestWeekday undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::Nth       undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::Range     undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::Single    undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::Step      undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::StepValue undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::Unspecified undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Pattern::Wildcard  undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
+Cron::Toolkit::Utils              undef  N/NG/NGRAHAM/Cron-Toolkit-1.05.tar.gz
 Cronos                            undef  K/KA/KAN/pantheon-0.58.tar.gz
 Cronos::Calendar                  undef  K/KA/KAN/pantheon-0.58.tar.gz
 Cronos::Calendar::Month           undef  K/KA/KAN/pantheon-0.58.tar.gz
