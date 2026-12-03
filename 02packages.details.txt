@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275365
-Last-Updated: Thu, 03 Dec 2026 00:17:02 GMT
+Last-Updated: Thu, 03 Dec 2026 00:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4685,7 +4685,7 @@ Alien::scriptaculous           v1.8.0.3  G/GT/GTERMARS/Alien-scriptaculous-v1.8.
 Alien::SDL                        1.446  F/FR/FROGGS/Alien-SDL-1.446.tar.gz
 Alien::SDL2                       0.002  K/KT/KTHAKORE/Alien-SDL2-0.002.tar.gz
 Alien::SDL3                     v3.4.22  S/SA/SANKO/Alien-SDL3-v3.4.22.tar.gz
-Alien::SDL3::Native                0.02  H/HA/HAX/Alien-SDL3-Native-0.02.tar.gz
+Alien::SDL3::Native                0.03  H/HA/HAX/Alien-SDL3-Native-0.03.tar.gz
 Alien::Selenium                    0.09  D/DO/DOMQ/Alien-Selenium-0.09.tar.gz
 Alien::SeleniumRC                   3.7  H/HI/HISSO/Alien-SeleniumRC-3.7.tar.gz
 Alien::SentencePiece              0.012  C/CJ/CJCOLLIER/Alien-SentencePiece-0.012.tar.gz
