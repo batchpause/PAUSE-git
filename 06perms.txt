@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682756
+Line-Count:  682760
 Written-By:  PAUSE version 1.005
-Date:        Thu, 03 Dec 2026 03:55:51 GMT
+Date:        Thu, 03 Dec 2026 06:42:19 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -57545,6 +57545,9 @@ Bitcoin::Crypto::Role::Compressed,BRTASTIC,f
 Bitcoin::Crypto::Role::ExtendedKey,BRTASTIC,f
 Bitcoin::Crypto::Role::Key,BRTASTIC,f
 Bitcoin::Crypto::Role::Network,BRTASTIC,f
+Bitcoin::Crypto::Role::PSBT::Combiner,BRTASTIC,f
+Bitcoin::Crypto::Role::PSBT::Finalizer,BRTASTIC,f
+Bitcoin::Crypto::Role::PSBT::Signer,BRTASTIC,f
 Bitcoin::Crypto::Role::ShallowClone,BRTASTIC,f
 Bitcoin::Crypto::Role::SignVerify,BRTASTIC,f
 Bitcoin::Crypto::Role::WithDerivationPath,BRTASTIC,f
@@ -57558,6 +57561,7 @@ Bitcoin::Crypto::Script::Recognition,BRTASTIC,f
 Bitcoin::Crypto::Script::Runner,BRTASTIC,f
 Bitcoin::Crypto::Script::Transaction,BRTASTIC,f
 Bitcoin::Crypto::Script::Tree,BRTASTIC,f
+Bitcoin::Crypto::Script::Tree::Leaf,BRTASTIC,f
 Bitcoin::Crypto::Secret,BRTASTIC,f
 Bitcoin::Crypto::Segwit,BRTASTIC,f
 Bitcoin::Crypto::Tapscript,BRTASTIC,f
