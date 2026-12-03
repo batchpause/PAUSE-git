@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275366
-Last-Updated: Thu, 03 Dec 2026 03:54:25 GMT
+Last-Updated: Thu, 03 Dec 2026 04:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -231385,7 +231385,7 @@ SPVM::IO::Socket::Interface       undef  K/KI/KIMOTO/SPVM-IO-0.17.tar.gz
 SPVM::IO::Socket::IP              undef  K/KI/KIMOTO/SPVM-IO-0.265.tar.gz
 SPVM::IO::Socket::IP::Import::IPv4 undef  K/KI/KIMOTO/SPVM-IO-0.265.tar.gz
 SPVM::IO::Socket::IP::Import::IPv6 undef  K/KI/KIMOTO/SPVM-IO-0.265.tar.gz
-SPVM::IO::Socket::SSL             0.029  K/KI/KIMOTO/SPVM-IO-Socket-SSL-0.029.tar.gz
+SPVM::IO::Socket::SSL             0.030  K/KI/KIMOTO/SPVM-IO-Socket-SSL-0.030.tar.gz
 SPVM::IO::Socket::UNIX            undef  K/KI/KIMOTO/SPVM-IO-0.265.tar.gz
 SPVM::IO::Util                    undef  K/KI/KIMOTO/SPVM-IO-0.17.tar.gz
 SPVM::JIT                         undef  K/KI/KIMOTO/SPVM-0.990209.tar.gz
