@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682774
+Line-Count:  682775
 Written-By:  PAUSE version 1.005
-Date:        Thu, 03 Dec 2026 20:55:45 GMT
+Date:        Thu, 03 Dec 2026 23:30:18 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -57882,6 +57882,7 @@ BoardStreams::Exception::DbError::Duplicate,KARJALA,f
 BoardStreams::Exceptions,KARJALA,f
 BoardStreams::Hub,KARJALA,f
 BoardStreams::Hub::Duplicate,KARJALA,f
+BoardStreams::Hub::Unavailable,KARJALA,f
 BoardStreams::ListenerObservable,KARJALA,f
 BoardStreams::REs,KARJALA,f
 BoardStreams::Registry,KARJALA,f
