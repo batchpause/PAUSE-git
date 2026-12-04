@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275498
-Last-Updated: Fri, 04 Dec 2026 18:29:02 GMT
+Last-Updated: Fri, 04 Dec 2026 19:54:23 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -50644,9 +50644,9 @@ Crypt::Enigma::Rotors::RotorVIII    1.4  A/AL/ALIZTA/Crypt-Enigma-1.4.tar.gz
 Crypt::FDH                        1.010  H/HA/HASH/Crypt-FDH-1.010.tar.gz
 Crypt::Fernet                    0.0306  W/WA/WANLEUNG/Crypt-Fernet-0.0306.tar.gz
 Crypt::FileHandle                  0.03  P/PH/PHILBURT/Crypt-FileHandle-0.03.tar.gz
-Crypt::FNA                         0.65  A/AN/ANAK/Crypt-FNA-0.65.tar.gz
+Crypt::FNA                         0.72  A/AN/ANAK/Crypt-FNA-0.72.tar.gz
 Crypt::FNA::Async                  0.10  A/AN/ANAK/Crypt-FNA-Async-0.10.tar.gz
-Crypt::FNA::Validation             0.02  A/AN/ANAK/Crypt-FNA-0.65.tar.gz
+Crypt::FNA::Validation             0.02  A/AN/ANAK/Crypt-FNA-0.72.tar.gz
 Crypt::Format                      0.12  F/FE/FELIPE/Crypt-Format-0.12.tar.gz
 Crypt::FPE::FF1                    0.01  A/AX/AXPEPPER/Crypt-FPE-FF1-0.01.tar.gz
 Crypt::FPE::FF1::Format           undef  A/AX/AXPEPPER/Crypt-FPE-FF1-0.01.tar.gz
