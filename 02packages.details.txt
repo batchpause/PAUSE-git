@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275502
-Last-Updated: Fri, 04 Dec 2026 22:54:17 GMT
+Last-Updated: Fri, 04 Dec 2026 23:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -30567,8 +30567,8 @@ Brownie::XPath                    undef  M/MA/MASAKI/Brownie-0.09.tar.gz
 Browser::Find::Windows            0.002  P/PE/PERLANCAR/Browser-Find-Windows-0.002.tar.gz
 Browser::LibModule                 0.67  R/RK/RKIES/Tk-Browser-0.82-1.tar.gz
 Browser::LibModuleSymbol           0.53  R/RK/RKIES/Tk-Browser-0.82-1.tar.gz
-Browser::OAuth2                   undef  L/LE/LEONT/Browser-OIDC-0.005.tar.gz
-Browser::OIDC                     0.005  L/LE/LEONT/Browser-OIDC-0.005.tar.gz
+Browser::OAuth2                   undef  L/LE/LEONT/Browser-OIDC-0.006.tar.gz
+Browser::OIDC                     0.006  L/LE/LEONT/Browser-OIDC-0.006.tar.gz
 Browser::OIDC::TokenResponse      0.005  L/LE/LEONT/Browser-OIDC-0.005.tar.gz
 Browser::Open                      0.04  C/CF/CFRANKS/Browser-Open-0.04.tar.gz
 Browser::Start                     0.01  P/PL/PLICEASE/Browser-Start-0.01.tar.gz
@@ -147122,15 +147122,15 @@ Mojo::Netdata::Collector          undef  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
 Mojo::Netdata::Collector::HTTP     0.04  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
 Mojo::Netdata::Config              0.04  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
 Mojo::Netdata::Util               undef  J/JH/JHTHORSEN/Mojo-Netdata-0.04.tar.gz
-Mojo::OAuth2                      0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
-Mojo::OAuth2::Authorization       0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
-Mojo::OAuth2::Error               0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
-Mojo::OAuth2::Metadata            0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
-Mojo::OAuth2::Tokens              0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OAuth2                      0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
+Mojo::OAuth2::Authorization       0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
+Mojo::OAuth2::Error               0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
+Mojo::OAuth2::Metadata            0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
+Mojo::OAuth2::Tokens              0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
 Mojo::OBS::Client                  0.03  C/CO/CORION/Mojo-OBS-Client-0.03.tar.gz
-Mojo::OIDC                        0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
-Mojo::OIDC::Metadata              0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
-Mojo::OIDC::Tokens                0.001  L/LE/LEONT/Mojo-OAuth2-0.001.tar.gz
+Mojo::OIDC                        0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
+Mojo::OIDC::Metadata              0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
+Mojo::OIDC::Tokens                0.002  L/LE/LEONT/Mojo-OAuth2-0.002.tar.gz
 Mojo::Parameters                  undef  S/SR/SRI/Mojolicious-9.54.tar.gz
 Mojo::Path                        undef  S/SR/SRI/Mojolicious-9.54.tar.gz
 Mojo::Path::Role::Relative         0.01  K/KI/KIWIROY/tmp/Mojo-Path-Role-Relative-0.01.tar.gz
