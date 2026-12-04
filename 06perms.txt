@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682781
+Line-Count:  682782
 Written-By:  PAUSE version 1.005
-Date:        Fri, 04 Dec 2026 04:29:16 GMT
+Date:        Fri, 04 Dec 2026 08:55:26 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -69374,6 +69374,7 @@ Call::Immediate::Call,LPALMER,f
 CallBackery,OETIKER,f
 CallBackery::Command::config,OETIKER,f
 CallBackery::Command::shell,OETIKER,f
+CallBackery::Command::showconfig,OETIKER,f
 CallBackery::Config,OETIKER,f
 CallBackery::Controller::RpcService,OETIKER,f
 CallBackery::Database,OETIKER,f
