@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682988
+Line-Count:  682994
 Written-By:  PAUSE version 1.005
-Date:        Fri, 04 Dec 2026 09:18:32 GMT
+Date:        Fri, 04 Dec 2026 18:30:17 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -130563,6 +130563,7 @@ Developer::Dashboard::CLI::OpenFile,MICVU,f
 Developer::Dashboard::CLI::OpenFileChooser,MICVU,f
 Developer::Dashboard::CLI::OpenFileGrep,MICVU,f
 Developer::Dashboard::CLI::OpenFileJavaSource,MICVU,f
+Developer::Dashboard::CLI::OpenFileRg,MICVU,f
 Developer::Dashboard::CLI::OpenFileUtil,MICVU,f
 Developer::Dashboard::CLI::Paths,MICVU,f
 Developer::Dashboard::CLI::Progress,MICVU,f
@@ -157003,6 +157004,11 @@ Games::TF2::Server::FrameEntity,DAVENONYM,f
 Games::TF2::Server::Handler,DAVENONYM,f
 Games::TF2::Server::MenuItem,DAVENONYM,f
 Games::TF2::Server::Player,DAVENONYM,f
+Games::TF2::Server::Rcon,DAVENONYM,f
+Games::TF2::Server::Rcon::Log,DAVENONYM,f
+Games::TF2::Server::Rcon::LogLine,DAVENONYM,f
+Games::TF2::Server::Rcon::Status,DAVENONYM,f
+Games::TF2::Server::Rcon::Status::Player,DAVENONYM,f
 Games::TF2::Server::SourceTV,DAVENONYM,f
 Games::TF2::Server::Stats,DAVENONYM,f
 Games::TMX::Parser,EILARA,f
