@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275492
-Last-Updated: Fri, 04 Dec 2026 11:29:02 GMT
+Last-Updated: Fri, 04 Dec 2026 12:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -157112,7 +157112,7 @@ Net::Easypost::Resource            0.23  M/MC/MCMILLHJ/Net-Easypost-0.23.tar.gz
 Net::Easypost::Shipment            0.23  M/MC/MCMILLHJ/Net-Easypost-0.23.tar.gz
 Net::EasyTCP                       0.26  M/MN/MNAGUIB/EasyTCP-0.26.tar.gz
 Net::eBay                          0.66  I/IC/ICHUDOV/Net-eBay-0.66.tar.gz
-Net::Eboks                         0.11  K/KA/KARASIK/Net-Eboks-0.11.tar.gz
+Net::Eboks                         0.12  K/KA/KARASIK/Net-Eboks-0.12.tar.gz
 Net::EC2::Tiny                     0.03  M/MA/MALLEN/Net-EC2-Tiny-0.03.tar.gz
 Net::EGTS                          0.04  R/RS/RSHADOW/Net-EGTS-0.04.tar.gz
 Net::EGTS::Codes                  undef  R/RS/RSHADOW/Net-EGTS-0.04.tar.gz
