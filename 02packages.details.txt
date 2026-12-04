@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275492
-Last-Updated: Fri, 04 Dec 2026 11:17:02 GMT
+Last-Updated: Fri, 04 Dec 2026 11:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -145195,37 +145195,37 @@ Minima::View::PlainText           undef  T/TE/TESSARIN/Minima-v0.8.0.tar.gz
 MinimalApp                        undef  N/NE/NES/CGI-Application-Plugin-Nes-0.01.tar.gz
 MinimalAppNes                     undef  N/NE/NES/CGI-Application-Plugin-Nes-0.01.tar.gz
 Minio                              0.07  G/GR/GRIBUSER/Minio-0.07.tar.gz
-Minion                             12.0  S/SR/SRI/Minion-12.0.tar.gz
+Minion                             13.0  S/SR/SRI/Minion-13.0.tar.gz
 Minion::_Guard                    10.02  S/SR/SRI/Minion-10.02.tar.gz
-Minion::Backend                   undef  S/SR/SRI/Minion-12.0.tar.gz
+Minion::Backend                   undef  S/SR/SRI/Minion-13.0.tar.gz
 Minion::Backend::API                  1  L/LT/LTM/Minion-Backend-API-1.00.tar.gz
 Minion::Backend::Fake             undef  L/LT/LTM/Minion-Backend-API-0.03.tar.gz
 Minion::Backend::Mango             1.02  A/AV/AVKHOZOV/Minion-Backend-Mango-1.02.tar.gz
 Minion::Backend::MongoDB           1.14  E/EB/EBRUNI/Minion-Backend-MongoDB-1.14.tar.gz
 Minion::Backend::mysql            1.009  P/PR/PREACTION/Minion-Backend-mysql-1.009.tar.gz
-Minion::Backend::Pg               undef  S/SR/SRI/Minion-12.0.tar.gz
+Minion::Backend::Pg               undef  S/SR/SRI/Minion-13.0.tar.gz
 Minion::Backend::Pg91              6.05  V/VI/VIKAS/Minion-Backend-Pg91-6.05.tar.gz
 Minion::Backend::Redis            0.003  D/DF/DFUG/Minion-Backend-Redis-0.003.tar.gz
 Minion::Backend::Sereal           7.012  N/NI/NICZERO/Minion-Backend-Storable-7.012.tar.gz
 Minion::Backend::SQLite          v6.0.0  D/DB/DBOOK/Minion-Backend-SQLite-v6.0.0.tar.gz
 Minion::Backend::Storable         7.012  N/NI/NICZERO/Minion-Backend-Storable-7.012.tar.gz
 Minion::Backend::Storable::_Guard 6.101  N/NI/NICZERO/Minion-Backend-Storable-6.101.tar.gz
-Minion::Command::minion           undef  S/SR/SRI/Minion-12.0.tar.gz
-Minion::Command::minion::job      undef  S/SR/SRI/Minion-12.0.tar.gz
+Minion::Command::minion           undef  S/SR/SRI/Minion-13.0.tar.gz
+Minion::Command::minion::job      undef  S/SR/SRI/Minion-13.0.tar.gz
 Minion::Command::minion::jobx      0.05  B/BF/BFAIST/Minion-Command-minion-jobx-0.05.tar.gz
-Minion::Command::minion::schedule undef  S/SR/SRI/Minion-12.0.tar.gz
+Minion::Command::minion::schedule undef  S/SR/SRI/Minion-13.0.tar.gz
 Minion::Command::minion::version   0.02  B/BF/BFAIST/Minion-Command-minion-version-0.02.tar.gz
-Minion::Command::minion::worker   undef  S/SR/SRI/Minion-12.0.tar.gz
-Minion::Iterator                  undef  S/SR/SRI/Minion-12.0.tar.gz
-Minion::Job                       undef  S/SR/SRI/Minion-12.0.tar.gz
+Minion::Command::minion::worker   undef  S/SR/SRI/Minion-13.0.tar.gz
+Minion::Iterator                  undef  S/SR/SRI/Minion-13.0.tar.gz
+Minion::Job                       undef  S/SR/SRI/Minion-13.0.tar.gz
 Minion::Notifier                   0.08  J/JB/JBERGER/Minion-Notifier-0.08.tar.gz
 Minion::Notifier::Transport       undef  J/JB/JBERGER/Minion-Notifier-0.08.tar.gz
 Minion::Notifier::Transport::Pg   undef  J/JB/JBERGER/Minion-Notifier-0.08.tar.gz
 Minion::Notifier::Transport::Redis undef  J/JB/JBERGER/Minion-Notifier-0.08.tar.gz
 Minion::Notifier::Transport::WebSocket undef  J/JB/JBERGER/Minion-Notifier-0.08.tar.gz
 Minion::Task                   0.000003  C/CR/CRLCU/minion-task-0.0.3.tar.gz
-Minion::Util                      undef  S/SR/SRI/Minion-12.0.tar.gz
-Minion::Worker                    undef  S/SR/SRI/Minion-12.0.tar.gz
+Minion::Util                      undef  S/SR/SRI/Minion-13.0.tar.gz
+Minion::Worker                    undef  S/SR/SRI/Minion-13.0.tar.gz
 Minion::Worker::Role::Kevin      v0.7.1  F/FE/FERREIRA/Kevin-Command-kevin-0.7.1.tar.gz
 Minions                        1.000001  A/AR/ARUNBEAR/Minions-1.000001.tar.gz
 Minions::_Guts                    undef  A/AR/ARUNBEAR/Minions-0.000006.tar.gz
@@ -147977,8 +147977,8 @@ Mojolicious::Plugin::MethodOverride 0.060  G/GR/GRAF/Mojolicious-Plugin-MethodOv
 Mojolicious::Plugin::Migration::Sqitch 0.01  T/TY/TYRRMINAL/Mojolicious-Plugin-Migration-Sqitch-0.01.tar.gz
 Mojolicious::Plugin::Migration::Sqitch::Command::schema_initdb 0.01  T/TY/TYRRMINAL/Mojolicious-Plugin-Migration-Sqitch-0.01.tar.gz
 Mojolicious::Plugin::Migration::Sqitch::Command::schema_migrate 0.01  T/TY/TYRRMINAL/Mojolicious-Plugin-Migration-Sqitch-0.01.tar.gz
-Mojolicious::Plugin::Minion       undef  S/SR/SRI/Minion-12.0.tar.gz
-Mojolicious::Plugin::Minion::Admin undef  S/SR/SRI/Minion-12.0.tar.gz
+Mojolicious::Plugin::Minion       undef  S/SR/SRI/Minion-13.0.tar.gz
+Mojolicious::Plugin::Minion::Admin undef  S/SR/SRI/Minion-13.0.tar.gz
 Mojolicious::Plugin::Minion::API      1  L/LT/LTM/Minion-Backend-API-1.00.tar.gz
 Mojolicious::Plugin::Minion::Notifier undef  J/JB/JBERGER/Minion-Notifier-0.08.tar.gz
 Mojolicious::Plugin::Minion::Overview 0.001002  C/CR/CRLCU/Mojolicious-Plugin-Minion-Overview-0.1.2.tar.gz
