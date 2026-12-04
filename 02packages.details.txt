@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275492
-Last-Updated: Fri, 04 Dec 2026 15:17:02 GMT
+Last-Updated: Fri, 04 Dec 2026 16:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -132200,7 +132200,7 @@ List::Tuples                       0.04  N/NK/NKH/List-Tuples-0.04.4.tar.gz
 List::Uniq                         0.23  B/BL/BLAINEM/List-Uniq-0.23.tar.gz
 List::Uniqnum                      0.11  S/SI/SISYPHUS/List-Uniqnum-0.11.tar.gz
 List::Unique::DeterministicOrder  0.004  S/SL/SLAFFAN/List-Unique-DeterministicOrder-0.004.tar.gz
-List::Util                         1.70  P/PE/PEVANS/Scalar-List-Utils-1.70.tar.gz
+List::Util                         1.71  P/PE/PEVANS/Scalar-List-Utils-1.71.tar.gz
 List::Util::ArrayRef::PP          0.001  P/PE/PERLANCAR/List-Util-ArrayRef-PP-0.001.tar.gz
 List::Util::ContainsNull          0.004  P/PE/PERLANCAR/List-AllUtils-Null-0.004.tar.gz
 List::Util::Find                 v0.5.1  P/PE/PERLANCAR/List-Util-Find-0.005.1.tar.gz
@@ -132214,7 +132214,7 @@ List::Util::Superpositions          1.2  R/RS/RSOD/List-Util-Superpositions-1.2.
 List::Util::Uniq                  0.008  P/PE/PERLANCAR/List-Util-Uniq-0.008.tar.gz
 List::Util::WeightedChoice         0.06  D/DS/DSADINOFF/List-Util-WeightedChoice-0.06.tar.gz
 List::Util::WeightedRoundRobin      0.4  F/FR/FRIFFIN/List-Util-WeightedRoundRobin-0.4.tar.gz
-List::Util::XS                     1.70  P/PE/PEVANS/Scalar-List-Utils-1.70.tar.gz
+List::Util::XS                     1.71  P/PE/PEVANS/Scalar-List-Utils-1.71.tar.gz
 List::Utils::MoveElement           0.03  D/DS/DSTROMA/List-Utils-MoveElement-0.03.tar.gz
 List::Utils::MoveElement::PP      undef  D/DS/DSTROMA/List-Utils-MoveElement-0.03.tar.gz
 List::Utils::MoveElement::Splice  0.003  P/PE/PERLANCAR/Bencher-Scenarios-List-Utils-MoveElement-0.003.tar.gz
@@ -138572,7 +138572,7 @@ Map::Tube::Hongkong                0.03  C/CY/CYFUNG/Map-Tube-Hongkong-0.03.tar.
 Map::Tube::Kazan                   0.07  S/SK/SKIM/Map-Tube-Kazan-0.07.tar.gz
 Map::Tube::Kharkiv                 0.08  S/SK/SKIM/Map-Tube-Kharkiv-0.08.tar.gz
 Map::Tube::Kiev                    0.07  S/SK/SKIM/Map-Tube-Kiev-0.07.tar.gz
-Map::Tube::KoelnBonn            v0.92.6  G/GW/GWS/Map-Tube-KoelnBonn-v0.92.6.tar.gz
+Map::Tube::KoelnBonn            v0.92.7  G/GW/GWS/Map-Tube-KoelnBonn-v0.92.7.tar.gz
 Map::Tube::Kolkatta                0.34  M/MA/MANWAR/Map-Tube-Kolkatta-0.34.tar.gz
 Map::Tube::Kolkatta::Line::L1      0.34  M/MA/MANWAR/Map-Tube-Kolkatta-0.34.tar.gz
 Map::Tube::Kolkatta::Line::L2      0.34  M/MA/MANWAR/Map-Tube-Kolkatta-0.34.tar.gz
@@ -220322,7 +220322,7 @@ Scalar::IfDefined                  0.09  N/NM/NMBOOKER/Scalar-IfDefined-0.09.tar
 Scalar::In                        0.002  S/ST/STEFFENW/Scalar-In-0.002.tar.gz
 Scalar::Induce                     0.05  L/LE/LEONT/Scalar-Induce-0.05.tar.gz
 Scalar::Lazy                       0.03  D/DA/DANKOGAI/Scalar-Lazy-0.03.tar.gz
-Scalar::List::Utils                1.70  P/PE/PEVANS/Scalar-List-Utils-1.70.tar.gz
+Scalar::List::Utils                1.71  P/PE/PEVANS/Scalar-List-Utils-1.71.tar.gz
 Scalar::Listify                    0.03  T/TB/TBONE/Scalar-Listify-0.03.tar.gz
 Scalar::LockRefType                0.03  H/HE/HEIKO/Scalar-LockRefType-0.03.tar.gz
 Scalar::MoreUtils                  0.02  R/RK/RKRIMEN/Scalar-MoreUtils-0.02.tar.gz
@@ -220359,7 +220359,7 @@ Scalar::Random::PP::OO::Util::TypeConstraints 0.70  I/IN/INGY/Scalar-Random-PP-0
 Scalar::Readonly                   0.03  G/GO/GOZER/Scalar-Readonly-0.03.tar.gz
 Scalar::String                    0.003  Z/ZE/ZEFRAM/Scalar-String-0.003.tar.gz
 Scalar::Type                   1.000001  D/DC/DCANTRELL/Scalar-Type-1.0.1.tar.gz
-Scalar::Util                       1.70  P/PE/PEVANS/Scalar-List-Utils-1.70.tar.gz
+Scalar::Util                       1.71  P/PE/PEVANS/Scalar-List-Utils-1.71.tar.gz
 Scalar::Util::Instance            0.001  G/GF/GFUJI/Scalar-Util-Instance-0.001.tar.gz
 Scalar::Util::LooksLikeNumber  1.039002  P/PE/PERLANCAR/Scalar-Util-LooksLikeNumber-1.39.2.tar.gz
 Scalar::Util::Numeric              0.40  C/CH/CHOCOLATE/Scalar-Util-Numeric-0.40.tar.gz
@@ -234623,7 +234623,7 @@ Sub::Todo                      0.000003  D/DM/DMUEY/Sub-Todo-0.0.3.tar.gz
 Sub::Trigger::Lock                0.002  T/TO/TOBYINK/Sub-Trigger-Lock-0.002.tar.gz
 Sub::Uplevel                     0.2800  D/DA/DAGOLDEN/Sub-Uplevel-0.2800.tar.gz
 Sub::Usage                         0.03  H/HA/HASANT/Sub-Usage-0.03.tar.gz
-Sub::Util                          1.70  P/PE/PEVANS/Scalar-List-Utils-1.70.tar.gz
+Sub::Util                          1.71  P/PE/PEVANS/Scalar-List-Utils-1.71.tar.gz
 Sub::Versions                      1.07  G/GR/GRYPHON/Sub-Versions-1.07.tar.gz
 Sub::Versive                      undef  S/SI/SIMON/Sub-Versive-0.01.tar.gz
 Sub::Way                           0.02  B/BA/BAYASHI/Sub-Way-0.02.tar.gz
