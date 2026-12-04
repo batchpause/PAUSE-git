@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275492
-Last-Updated: Fri, 04 Dec 2026 09:17:01 GMT
+Last-Updated: Fri, 04 Dec 2026 10:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -135961,7 +135961,7 @@ Logic::Relational::Goal::Label    undef  M/MJ/MJOHNSON/Logic-Relational-0.10.tar
 Logic::Relational::Goal::Not      undef  M/MJ/MJOHNSON/Logic-Relational-0.10.tar.gz
 Logic::Relational::Goal::True     undef  M/MJ/MJOHNSON/Logic-Relational-0.10.tar.gz
 Logic::Relational::Goal::Unify    undef  M/MJ/MJOHNSON/Logic-Relational-0.10.tar.gz
-Logic::Relational::MCP             0.10  M/MJ/MJOHNSON/Logic-Relational-MCP-0.10.tar.gz
+Logic::Relational::MCP             0.11  M/MJ/MJOHNSON/Logic-Relational-MCP-0.11.tar.gz
 Logic::Relational::Program        undef  M/MJ/MJOHNSON/Logic-Relational-0.10.tar.gz
 Logic::Relational::Query          undef  M/MJ/MJOHNSON/Logic-Relational-0.10.tar.gz
 Logic::Relational::Query::Plan     0.10  M/MJ/MJOHNSON/Logic-Relational-0.10.tar.gz
