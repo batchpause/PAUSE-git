@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682994
+Line-Count:  682998
 Written-By:  PAUSE version 1.005
-Date:        Fri, 04 Dec 2026 18:30:17 GMT
+Date:        Fri, 04 Dec 2026 22:55:38 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -66484,11 +66484,15 @@ CPAN::HTTP::Credentials,ANDK,f
 CPAN::HandleConfig,ANDK,f
 CPAN::InGit,NERDVANA,f
 CPAN::InGit::Advisories,NERDVANA,f
+CPAN::InGit::ArchiveLimit,NERDVANA,f
 CPAN::InGit::ArchiveTree,NERDVANA,f
 CPAN::InGit::DistTree,NERDVANA,f
+CPAN::InGit::DownloadLimit,NERDVANA,f
 CPAN::InGit::MirrorTree,NERDVANA,f
 CPAN::InGit::MutableTree,NERDVANA,f
+CPAN::InGit::MutableTree::_LimitedReader,NERDVANA,f
 CPAN::InGit::Server,NERDVANA,f
+CPAN::InGit::TerminalEscape,NERDVANA,f
 CPAN::Index,ANDK,f
 CPAN::Index::API,CAPOEIRAB,c
 CPAN::Index::API,PSHANGOV,f
