@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275388
-Last-Updated: Fri, 04 Dec 2026 07:17:02 GMT
+Last-Updated: Fri, 04 Dec 2026 07:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8854,7 +8854,7 @@ App::ansicolumn::Document         undef  U/UT/UTASHIRO/App-ansicolumn-1.73.tar.g
 App::ansiecho                      1.10  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiecho::Util               undef  U/UT/UTASHIRO/App-ansiecho-1.10.tar.gz
 App::ansiexpand                    1.06  U/UT/UTASHIRO/App-ansiexpand-1.06.tar.gz
-App::ansifold                      1.41  U/UT/UTASHIRO/App-ansifold-1.41.tar.gz
+App::ansifold                      1.42  U/UT/UTASHIRO/App-ansifold-1.42.tar.gz
 App::ansipic                       0.06  U/UT/UTASHIRO/Text-ANSI-Image-0.06.tar.gz
 App::ansiprintf                    2.07  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
 App::ansiprintf::Util             undef  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
