@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  682998
+Line-Count:  683010
 Written-By:  PAUSE version 1.005
-Date:        Fri, 04 Dec 2026 22:55:38 GMT
+Date:        Fri, 04 Dec 2026 23:42:27 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -20668,6 +20668,17 @@ App::PPK,CPANEL,c
 App::PPK,XAN,f
 App::PPK::Deptool,CPANEL,c
 App::PPK::Deptool,XAN,f
+App::PPerlbrew::HTTP,PETAMEM,f
+App::PPerlbrew::Patchperl,PETAMEM,f
+App::PPerlbrew::Path,PETAMEM,f
+App::PPerlbrew::Path::Installation,PETAMEM,f
+App::PPerlbrew::Path::Installations,PETAMEM,f
+App::PPerlbrew::Path::Root,PETAMEM,f
+App::PPerlbrew::ReleaseJSON,PETAMEM,f
+App::PPerlbrew::Runtime,PETAMEM,f
+App::PPerlbrew::Sys,PETAMEM,f
+App::PPerlbrew::TempDir,PETAMEM,f
+App::PPerlbrew::Util,PETAMEM,f
 App::PRT,HITODE,f
 App::PRT::CLI,HITODE,f
 App::PRT::Collector::AllFiles,HITODE,f
@@ -29295,6 +29306,7 @@ App::podsel,PERLANCAR,f
 App::podtohtml,PERLANCAR,f
 App::podweaver,SGRAHAM,f
 App::powerdiff,POWERMAN,f
+App::pperlbrew,PETAMEM,f
 App::ppgrep,PERLANCAR,f
 App::ppisel,PERLANCAR,f
 App::ppll,BIFFEN,f

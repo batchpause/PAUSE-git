@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275502
-Last-Updated: Fri, 04 Dec 2026 23:29:02 GMT
+Line-Count:   275514
+Last-Updated: Fri, 04 Dec 2026 23:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14349,6 +14349,18 @@ App::powerdiff                   v1.0.1  P/PO/POWERMAN/App-powerdiff-v1.0.1.tar.
 App::PowerManagementUtils         0.005  P/PE/PERLANCAR/App-PowerManagementUtils-0.005.tar.gz
 App::PP::Autolink                  2.15  S/SL/SLAFFAN/App-PP-Autolink-2.15.tar.gz
 App::PPE                           0.04  K/KF/KFLY/App-PPE-0.04.tar.gz
+App::pperlbrew                 0.2612040  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::HTTP              undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Patchperl         undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Path              undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Path::Installation undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Path::Installations undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Path::Root        undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::ReleaseJSON       undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Runtime           undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Sys               undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::TempDir           undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
+App::PPerlbrew::Util              undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
 App::ppgrep                       0.033  P/PE/PERLANCAR/App-ppgrep-0.033.tar.gz
 App::PPH21Utils                   0.040  P/PE/PERLANCAR/App-PPH21Utils-0.040.tar.gz
 App::PPI::Dumper                  1.026  B/BR/BRIANDFOY/App-PPI-Dumper-1.026.tar.gz
