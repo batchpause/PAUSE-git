@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275492
-Last-Updated: Fri, 04 Dec 2026 12:17:02 GMT
+Last-Updated: Fri, 04 Dec 2026 13:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -234152,7 +234152,7 @@ String::FormatX                    0.01  C/CS/CSA/String-FormatX-0.01.tar.gz
 String::Fraction                   0.30  M/MA/MARKF/String-Fraction-0.30.tar.gz
 String::FriendlyID                1.000  A/AT/ATANATION/String-FriendlyID-1.000.tar.gz
 String::Fuzzy                  0.001001  J/JD/JDEGUEST/String-Fuzzy-v0.1.1.tar.gz
-String::FuzzyMatch                 0.01  C/CO/CORION/String-FuzzyMatch-0.01.tar.gz
+String::FuzzyMatch                 0.02  C/CO/CORION/String-FuzzyMatch-0.02.tar.gz
 String::Glob::Permute              0.01  M/MS/MSCHILLI/String-Glob-Permute-0.01.tar.gz
 String::Gsub                       0.04  H/HI/HIO/String-Gsub-0.04.tar.gz
 String::Gsub::Functions           undef  H/HI/HIO/String-Gsub-0.04.tar.gz
