@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275492
-Last-Updated: Fri, 04 Dec 2026 10:41:02 GMT
+Last-Updated: Fri, 04 Dec 2026 11:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -17027,7 +17027,7 @@ App::vaporcalc::Role::UI::Cmd  0.005004  A/AV/AVENJ/App-vaporcalc-0.005004.tar.g
 App::vaporcalc::Role::UI::ParseCmd 0.005004  A/AV/AVENJ/App-vaporcalc-0.005004.tar.gz
 App::vaporcalc::Role::UI::PrepareCmd 0.005004  A/AV/AVENJ/App-vaporcalc-0.005004.tar.gz
 App::vaporcalc::Types          0.005004  A/AV/AVENJ/App-vaporcalc-0.005004.tar.gz
-App::vcardtidy                 1.000002  M/ML/MLAWREN/App-vcardtidy-1.0.2.tar.gz
+App::vcardtidy                 1.001005  M/ML/MLAWREN/App-vcardtidy-v1.1.5.tar.gz
 App::venn                         0.121  T/TU/TULAMILI/App-venn-0.121.tar.gz
 App::VersioningSchemeUtils        0.001  P/PE/PERLANCAR/App-VersioningSchemeUtils-0.001.tar.gz
 App::Video::Generator              0.09  S/SK/SKIM/App-Video-Generator-0.09.tar.gz
@@ -87966,7 +87966,7 @@ Git::Repository::Plugin::Info      0.04  N/NN/NNUTTER/Git-Repository-Plugin-Info
 Git::Repository::Plugin::Log      1.314  B/BO/BOOK/Git-Repository-Plugin-Log-1.314.tar.gz
 Git::Repository::Plugin::Status    0.03  V/VO/VOJ/Git-Repository-Plugin-Status-0.03.tar.gz
 Git::Repository::Status            0.03  V/VO/VOJ/Git-Repository-Plugin-Status-0.03.tar.gz
-Git::Server                       0.048  B/BB/BBB/Git-Server-0.048.tar.gz
+Git::Server                       0.049  B/BB/BBB/Git-Server-0.049.tar.gz
 Git::Status::Tackle                0.01  S/SA/SARTAK/Git-Status-Tackle-0.01.tar.gz
 Git::Status::Tackle::CompletedFeatureBranches undef  S/SA/SARTAK/Git-Status-Tackle-0.01.tar.gz
 Git::Status::Tackle::IndexChanges undef  S/SA/SARTAK/Git-Status-Tackle-0.01.tar.gz
@@ -151665,7 +151665,7 @@ Moxy::Plugin::XMLisHTML           undef  T/TO/TOKUHIROM/Moxy-0.70.tar.gz
 Moxy::Request                     undef  T/TO/TOKUHIROM/Moxy-0.70.tar.gz
 Moxy::Session::State::BasicAuth   undef  T/TO/TOKUHIROM/Moxy-0.70.tar.gz
 Moxy::Util                        undef  T/TO/TOKUHIROM/Moxy-0.70.tar.gz
-Mozilla::CA                    20261105  L/LW/LWP/Mozilla-CA-20261105.tar.gz
+Mozilla::CA                    20261204  L/LW/LWP/Mozilla-CA-20261204.tar.gz
 Mozilla::ConsoleService            0.06  B/BO/BOSU/Mozilla-ConsoleService-0.06.tar.gz
 Mozilla::DOM                       0.23  S/SL/SLANNING/Mozilla-DOM-0.23.tar.gz
 Mozilla::DOM::AbstractView         0.23  S/SL/SLANNING/Mozilla-DOM-0.23.tar.gz
