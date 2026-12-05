@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683010
+Line-Count:  683022
 Written-By:  PAUSE version 1.005
-Date:        Fri, 04 Dec 2026 23:42:27 GMT
+Date:        Sat, 05 Dec 2026 03:41:11 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -68305,6 +68305,18 @@ CTM::ReadEM::WorkOnExceptionAlerts,WEEBLE,f
 CTM::ReadServer,WEEBLE,f
 CTime,ADOPTME,c
 CTime,MUIR,f
+CUDA::DriverAPI,PAPIX,f
+CUDA::DriverAPI::Buffer,PAPIX,f
+CUDA::DriverAPI::Constants,PAPIX,f
+CUDA::DriverAPI::Device,PAPIX,f
+CUDA::DriverAPI::Error,PAPIX,f
+CUDA::DriverAPI::Event,PAPIX,f
+CUDA::DriverAPI::Graph,PAPIX,f
+CUDA::DriverAPI::HostBuffer,PAPIX,f
+CUDA::DriverAPI::Kernel,PAPIX,f
+CUDA::DriverAPI::Memory,PAPIX,f
+CUDA::DriverAPI::Program,PAPIX,f
+CUDA::DriverAPI::Stream,PAPIX,f
 CUI,AYMULYAR,f
 CURRENT,TAMASHIRO,f
 CVS::Metrics,PERRAD,f
