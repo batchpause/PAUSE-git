@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275531
-Last-Updated: Sat, 05 Dec 2026 18:29:03 GMT
+Last-Updated: Sat, 05 Dec 2026 19:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203388,7 +203388,7 @@ Perl::Critic::Policy::ValuesAndExpressions::ProhibitBarewordDoubleColon 100  K/K
 Perl::Critic::Policy::ValuesAndExpressions::ProhibitCommaSeparatedStatements 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::ValuesAndExpressions::ProhibitComplexVersion 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::ValuesAndExpressions::ProhibitConstantPragma 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
-Perl::Critic::Policy::ValuesAndExpressions::ProhibitDefinedBeforeLength 0.002  T/TE/TEODESIAN/Perl-Critic-Policy-ValuesAndExpressions-ProhibitDefinedBeforeLength-0.002.tar.gz
+Perl::Critic::Policy::ValuesAndExpressions::ProhibitDefinedBeforeLength 0.003  T/TE/TEODESIAN/Perl-Critic-Policy-ValuesAndExpressions-ProhibitDefinedBeforeLength-0.003.tar.gz
 Perl::Critic::Policy::ValuesAndExpressions::ProhibitDescendingRanges 0.001  T/TE/TEODESIAN/Perl-Critic-Policy-ValuesAndExpressions-ProhibitDescendingRanges-0.001.tar.gz
 Perl::Critic::Policy::ValuesAndExpressions::ProhibitDuplicateHashKeys 100  K/KR/KRYDE/Perl-Critic-Pulp-100.tar.gz
 Perl::Critic::Policy::ValuesAndExpressions::ProhibitEmptyCommas 100  K/KR/KRYDE/Perl-Critic-Pulp-100.tar.gz
