@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275531
-Last-Updated: Sat, 05 Dec 2026 18:17:02 GMT
+Last-Updated: Sat, 05 Dec 2026 18:29:03 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203035,7 +203035,7 @@ Perl::Critic::Policy::BuiltinFunctions::ProhibitChainingSameListSub 0.001  T/TE/
 Perl::Critic::Policy::BuiltinFunctions::ProhibitComplexMappings 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::BuiltinFunctions::ProhibitDeleteOnArrays 0.02  L/LI/LIOSHA/Perl-Critic-Policy-BuiltinFunctions-ProhibitDeleteOnArrays-0.02.tar.gz
 Perl::Critic::Policy::BuiltinFunctions::ProhibitForeach 0.02  D/DJ/DJZORT/Perl-Critic-Policy-BuiltinFunctions-ProhibitForeach-0.02.tar.gz
-Perl::Critic::Policy::BuiltinFunctions::ProhibitIndirectBooleanGrep 0.001  T/TE/TEODESIAN/Perl-Critic-Policy-BuiltinFunctions-ProhibitIndirectBooleanGrep-0.001.tar.gz
+Perl::Critic::Policy::BuiltinFunctions::ProhibitIndirectBooleanGrep 0.002  T/TE/TEODESIAN/Perl-Critic-Policy-BuiltinFunctions-ProhibitIndirectBooleanGrep-0.002.tar.gz
 Perl::Critic::Policy::BuiltinFunctions::ProhibitLvalueSubstr 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::BuiltinFunctions::ProhibitReturnOr 0.01  J/JL/JLEADER/Perl-Critic-Policy-BuiltinFunctions-ProhibitReturnOr-0.01.tar.gz
 Perl::Critic::Policy::BuiltinFunctions::ProhibitReverseSortBlock 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
@@ -203163,7 +203163,7 @@ Perl::Critic::Policy::Dynamic::NoIndirect 0.06  V/VP/VPIT/Perl-Critic-Policy-Dyn
 Perl::Critic::Policy::Dynamic::ValidateAgainstSymbolTable 0.05  T/TH/THALJEF/Perl-Critic-Dynamic-0.05.tar.gz
 Perl::Critic::Policy::Editor::RequireEmacsFileVariables 1.003  T/TH/THALJEF/Perl-Critic-More-1.003.tar.gz
 Perl::Critic::Policy::ErrorHandling::RequireCarping 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
-Perl::Critic::Policy::ErrorHandling::RequireCheckedIndirectResults 0.001  T/TE/TEODESIAN/Perl-Critic-Policy-ErrorHandling-RequireCheckedIndirectResults-0.001.tar.gz
+Perl::Critic::Policy::ErrorHandling::RequireCheckedIndirectResults 0.002  T/TE/TEODESIAN/Perl-Critic-Policy-ErrorHandling-RequireCheckedIndirectResults-0.002.tar.gz
 Perl::Critic::Policy::ErrorHandling::RequireCheckingReturnValueOfEval 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::ErrorHandling::RequireReturnFromEval 1.00  B/BL/BLAINEM/Perl-Critic-Policy-ErrorHandling-RequireReturnFromEval-1.00.tar.gz
 Perl::Critic::Policy::ErrorHandling::RequireUseOfExceptions 1.003  T/TH/THALJEF/Perl-Critic-More-1.003.tar.gz
