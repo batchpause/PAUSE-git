@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275526
-Last-Updated: Sat, 05 Dec 2026 05:41:02 GMT
+Last-Updated: Sat, 05 Dec 2026 06:54:16 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8858,8 +8858,8 @@ App::ansifold                      1.42  U/UT/UTASHIRO/App-ansifold-1.42.tar.gz
 App::ansipic                       0.06  U/UT/UTASHIRO/Text-ANSI-Image-0.06.tar.gz
 App::ansiprintf                    2.07  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
 App::ansiprintf::Util             undef  U/UT/UTASHIRO/Text-ANSI-Printf-2.07.tar.gz
-App::AnteREPL                      0.01  O/OO/OODLER/App-AnteREPL-0.01.tar.gz
-App::AnteREPL::Shorthand          undef  O/OO/OODLER/App-AnteREPL-0.01.tar.gz
+App::AnteREPL                      0.02  O/OO/OODLER/App-AnteREPL-0.02.tar.gz
+App::AnteREPL::Shorthand          undef  O/OO/OODLER/App-AnteREPL-0.02.tar.gz
 App::Antigen                      0.001  T/TB/TBSLIVER/App-Antigen-0.001.tar.gz
 App::APA                          undef  R/RW/RWP/App-APA-0.230470.tar.gz
 App::ape                          0.001  T/TE/TEODESIAN/App-Prove-Plugin-Elasticsearch-0.001.tar.gz
