@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275529
-Last-Updated: Sat, 05 Dec 2026 11:17:01 GMT
+Line-Count:   275530
+Last-Updated: Sat, 05 Dec 2026 12:54:14 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -50663,9 +50663,9 @@ Crypt::Enigma::Rotors::RotorVIII    1.4  A/AL/ALIZTA/Crypt-Enigma-1.4.tar.gz
 Crypt::FDH                        1.010  H/HA/HASH/Crypt-FDH-1.010.tar.gz
 Crypt::Fernet                    0.0306  W/WA/WANLEUNG/Crypt-Fernet-0.0306.tar.gz
 Crypt::FileHandle                  0.03  P/PH/PHILBURT/Crypt-FileHandle-0.03.tar.gz
-Crypt::FNA                         0.74  A/AN/ANAK/Crypt-FNA-0.74.tar.gz
+Crypt::FNA                         0.80  A/AN/ANAK/Crypt-FNA-0.80.tar.gz
 Crypt::FNA::Async                  0.10  A/AN/ANAK/Crypt-FNA-Async-0.10.tar.gz
-Crypt::FNA::Validation             0.02  A/AN/ANAK/Crypt-FNA-0.74.tar.gz
+Crypt::FNA::Validation             0.02  A/AN/ANAK/Crypt-FNA-0.80.tar.gz
 Crypt::Format                      0.12  F/FE/FELIPE/Crypt-Format-0.12.tar.gz
 Crypt::FPE::FF1                    0.01  A/AX/AXPEPPER/Crypt-FPE-FF1-0.01.tar.gz
 Crypt::FPE::FF1::Format           undef  A/AX/AXPEPPER/Crypt-FPE-FF1-0.01.tar.gz
@@ -131140,6 +131140,7 @@ Lingua::RU::PhTranslit              0.4  M/MB/MBASOV/Lingua-RU-PhTranslit-0.4.ta
 Lingua::RU::Preposition            0.02  S/SH/SHOORICK/Lingua-RU-Preposition-0.02.tar.gz
 Lingua::RU::Sklon                  0.01  L/LE/LEXUS/Lingua-RU-Sklon-0.01.tar.gz
 Lingua::RU::Translit               0.02  S/SE/SERG/Lingua-RU-Translit-0.02.tar.gz
+Lingua::RU::WER                    0.01  A/AP/APETROV/Lingua-RU-WER-0.01.tar.gz
 Lingua::RUS::Num2Word          0.2604300  P/PE/PETAMEM/Lingua-RUS-Num2Word-0.2604300.tar.gz
 Lingua::RUS::Number            0.2603270  P/PE/PETAMEM/Lingua-RUS-Number-0.2603270.tar.gz
 Lingua::RUS::Word2Num          0.2603300  P/PE/PETAMEM/Lingua-RUS-Word2Num-0.2603300.tar.gz
