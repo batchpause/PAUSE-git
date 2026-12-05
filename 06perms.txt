@@ -5,7 +5,7 @@ Description: CSV file of upload permission to the CPAN per namespace
 Columns:     package,userid,best-permission
 Line-Count:  683024
 Written-By:  PAUSE version 1.005
-Date:        Sat, 05 Dec 2026 08:29:29 GMT
+Date:        Sat, 05 Dec 2026 09:41:19 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -98182,13 +98182,13 @@ Code::TidyAll::Plugin::SortLines::Naturally,OALDERS,c
 Code::TidyAll::Plugin::Spellunker,KARUPA,f
 Code::TidyAll::Plugin::Spellunker::Pod,KARUPA,f
 Code::TidyAll::Plugin::TSLint,SHLOMIF,f
-Code::TidyAll::Plugin::Test::Vars,ADOPTME,f
+Code::TidyAll::Plugin::Test::Vars,GEEKRUTH,f
 Code::TidyAll::Plugin::TestCount,SHLOMIF,f
 Code::TidyAll::Plugin::UniqueLines,ADOPTME,f
 Code::TidyAll::Plugin::UniqueLines,OALDERS,c
 Code::TidyAll::Plugin::YAML,ADOPTME,f
 Code::TidyAll::Plugin::YAML,OALDERS,c
-Code::TidyAll::Plugin::YAMLFrontMatter,ADOPTME,f
+Code::TidyAll::Plugin::YAMLFrontMatter,GEEKRUTH,f
 Code::TidyAll::Plugin::YAPF,ADOPTME,f
 Code::TidyAll::Plugin::YAPF,OALDERS,c
 Code::TidyAll::Result,DROLSKY,f
@@ -343321,7 +343321,7 @@ JSON::WithComments,RJRAY,f
 JSON::XS,MLEHMANN,f
 JSON::XS::Boolean,MLEHMANN,f
 JSON::XS::ByteString,CINDY,f
-JSON::XS::Sugar,ADOPTME,f
+JSON::XS::Sugar,GEEKRUTH,f
 JSON::XS::VersionOneAndTwo,LBROCARD,f
 JSON::YAJL,LBROCARD,f
 JSON::YAJL::Generator,LBROCARD,f
