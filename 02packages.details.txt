@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275530
-Last-Updated: Sat, 05 Dec 2026 12:54:14 GMT
+Last-Updated: Sat, 05 Dec 2026 13:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -68745,7 +68745,7 @@ Dist::Zilla::MintingProfile::Default 6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
 Dist::Zilla::MintingProfile::DistIller::Basic 0.1411  C/CS/CSSON/Dist-Iller-0.1411.tar.gz
 Dist::Zilla::MintingProfile::FB11 0.018  A/AL/ALTREUS/Dist-Zilla-MintingProfile-FB11-0.018.tar.gz
 Dist::Zilla::MintingProfile::FFI   0.03  P/PL/PLICEASE/Dist-Zilla-MintingProfile-FFI-0.03.tar.gz
-Dist::Zilla::MintingProfile::GEEKRUTH 5.0100  G/GE/GEEKRUTH/Dist-Zilla-PluginBundle-GEEKRUTH-5.0100.tar.gz
+Dist::Zilla::MintingProfile::GEEKRUTH 6.0000  G/GE/GEEKRUTH/Dist-Zilla-PluginBundle-GEEKRUTH-6.0000.tar.gz
 Dist::Zilla::MintingProfile::IDOPEREL 1.001000  I/ID/IDOPEREL/Dist-Zilla-PluginBundle-IDOPEREL-1.001000.tar.gz
 Dist::Zilla::MintingProfile::Iller::CSSON 0.0102  C/CS/CSSON/Dist-Zilla-MintingProfile-Iller-CSSON-0.0102.tar.gz
 Dist::Zilla::MintingProfile::JSAN  0.06  N/NP/NPLATONOV/Dist-Zilla-Plugin-JSAN-0.06.tar.gz
@@ -69654,7 +69654,7 @@ Dist::Zilla::PluginBundle::FakeClassic 6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
 Dist::Zilla::PluginBundle::FAYLAND 0.16  F/FA/FAYLAND/Dist-Zilla-PluginBundle-FAYLAND-0.16.tar.gz
 Dist::Zilla::PluginBundle::Filter 6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
 Dist::Zilla::PluginBundle::FLORA   0.18  E/ET/ETHER/Dist-Zilla-PluginBundle-FLORA-0.18.tar.gz
-Dist::Zilla::PluginBundle::GEEKRUTH 5.0100  G/GE/GEEKRUTH/Dist-Zilla-PluginBundle-GEEKRUTH-5.0100.tar.gz
+Dist::Zilla::PluginBundle::GEEKRUTH 6.0000  G/GE/GEEKRUTH/Dist-Zilla-PluginBundle-GEEKRUTH-6.0000.tar.gz
 Dist::Zilla::PluginBundle::GENEHACK 0.9  G/GE/GENEHACK/Dist-Zilla-PluginBundle-GENEHACK-0.9.tar.gz
 Dist::Zilla::PluginBundle::Git    2.052  E/ET/ETHER/Dist-Zilla-Plugin-Git-2.052.tar.gz
 Dist::Zilla::PluginBundle::Git::CheckFor 0.015  R/RS/RSRCHBOY/Dist-Zilla-PluginBundle-Git-CheckFor-0.015.tar.gz
