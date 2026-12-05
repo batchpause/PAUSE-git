@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683027
+Line-Count:  683029
 Written-By:  PAUSE version 1.005
-Date:        Sat, 05 Dec 2026 18:17:37 GMT
+Date:        Sat, 05 Dec 2026 20:55:34 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -352439,6 +352439,8 @@ Kubernetes::REST::HTTPTinyIO,GETTY,c
 Kubernetes::REST::HTTPTinyIO,JLMARTIN,f
 Kubernetes::REST::Kubeconfig,GETTY,c
 Kubernetes::REST::Kubeconfig,JLMARTIN,f
+Kubernetes::REST::Kubeconfig::YAML,GETTY,c
+Kubernetes::REST::Kubeconfig::YAML,JLMARTIN,f
 Kubernetes::REST::LWPIO,GETTY,c
 Kubernetes::REST::LWPIO,JLMARTIN,f
 Kubernetes::REST::ListToRequest,GETTY,c
