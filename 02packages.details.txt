@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275514
-Last-Updated: Fri, 04 Dec 2026 23:41:02 GMT
+Last-Updated: Sat, 05 Dec 2026 01:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -78305,11 +78305,11 @@ File::FormatIdentification::Pronom 0.07  A/AR/ART/File-FormatIdentification-Pron
 File::FormatIdentification::RandomSampling 0.006  A/AR/ART/File-FormatIdentification-RandomSampling-0.006.tar.gz
 File::FormatIdentification::RandomSampling::Model 0.006  A/AR/ART/File-FormatIdentification-RandomSampling-0.006.tar.gz
 File::FormatIdentification::Regex  0.07  A/AR/ART/File-FormatIdentification-Pronom-0.07.tar.gz
-File::FStore                     v0.8.0  L/LI/LION/File-FStore-v0.08.tar.gz
-File::FStore::Adder              v0.8.0  L/LI/LION/File-FStore-v0.08.tar.gz
-File::FStore::Base               v0.8.0  L/LI/LION/File-FStore-v0.08.tar.gz
-File::FStore::File               v0.8.0  L/LI/LION/File-FStore-v0.08.tar.gz
-File::FStore::Migration          v0.8.0  L/LI/LION/File-FStore-v0.08.tar.gz
+File::FStore                     v0.9.0  L/LI/LION/File-FStore-v0.09.tar.gz
+File::FStore::Adder              v0.9.0  L/LI/LION/File-FStore-v0.09.tar.gz
+File::FStore::Base               v0.9.0  L/LI/LION/File-FStore-v0.09.tar.gz
+File::FStore::File               v0.9.0  L/LI/LION/File-FStore-v0.09.tar.gz
+File::FStore::Migration          v0.9.0  L/LI/LION/File-FStore-v0.09.tar.gz
 File::Fu                         v0.0.8  E/EW/EWILHELM/File-Fu-v0.0.8.tar.gz
 File::Fu::Base                   v0.0.8  E/EW/EWILHELM/File-Fu-v0.0.8.tar.gz
 File::Fu::Dir                    v0.0.8  E/EW/EWILHELM/File-Fu-v0.0.8.tar.gz
