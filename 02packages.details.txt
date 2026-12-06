@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275541
-Last-Updated: Sun, 06 Dec 2026 07:17:02 GMT
+Last-Updated: Sun, 06 Dec 2026 08:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -45439,8 +45439,8 @@ Class::EHierarchy                  2.01  C/CO/CORLISS/Class-EHierarchy/Class-EHi
 Class::Entity                       0.5  P/PN/PNEWMAN/Class-Entity-0.5.tar.gz
 Class::Enum                        0.05  K/KI/KISEKI/Class-Enum-0.05.tar.gz
 Class::Enumemon                    0.01  P/PO/POKUTUNA/Class-Enumemon-0.01.tar.gz
-Class::Enumeration               v1.3.2  S/SV/SVW/Class-Enumeration-v1.3.2.tar.gz
-Class::Enumeration::Builder      v1.3.2  S/SV/SVW/Class-Enumeration-v1.3.2.tar.gz
+Class::Enumeration               v2.0.0  S/SV/SVW/Class-Enumeration-v2.0.0.tar.gz
+Class::Enumeration::Builder      v2.0.0  S/SV/SVW/Class-Enumeration-v2.0.0.tar.gz
 Class::Error                       2.41  S/SK/SKNPP/OOTools-2.41.tar.gz
 Class::ErrorHandler                0.04  T/TO/TOKUHIROM/Class-ErrorHandler-0.04.tar.gz
 Class::Exception               0.001002  J/JD/JDEGUEST/Class-Generic-v0.1.1.tar.gz
