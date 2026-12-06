@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275536
-Last-Updated: Sun, 06 Dec 2026 04:54:11 GMT
+Line-Count:   275541
+Last-Updated: Sun, 06 Dec 2026 05:54:04 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -76387,6 +76387,11 @@ ExtUtils::Command::MM              7.78  B/BI/BINGOS/ExtUtils-MakeMaker-7.78.tar
 ExtUtils::Config                  0.010  L/LE/LEONT/ExtUtils-Config-0.010.tar.gz
 ExtUtils::Config::MakeMaker       0.010  L/LE/LEONT/ExtUtils-Config-0.010.tar.gz
 ExtUtils::configPL                  1.1  P/PE/PEASE/ExtUtils-configPL-1.1.tar.gz
+ExtUtils::Configure                0.01  L/LN/LNATION/ExtUtils-Configure-0.01.tar.gz
+ExtUtils::Configure::Compiler      0.01  L/LN/LNATION/ExtUtils-Configure-0.01.tar.gz
+ExtUtils::Configure::Probe         0.01  L/LN/LNATION/ExtUtils-Configure-0.01.tar.gz
+ExtUtils::Configure::Provider      0.01  L/LN/LNATION/ExtUtils-Configure-0.01.tar.gz
+ExtUtils::Configure::Rules         0.01  L/LN/LNATION/ExtUtils-Configure-0.01.tar.gz
 ExtUtils::Constant                 0.25  N/NW/NWCLARK/ExtUtils-Constant-0.25.tar.gz
 ExtUtils::Constant::Aaargh56Hash  undef  N/NW/NWCLARK/ExtUtils-Constant-0.25.tar.gz
 ExtUtils::Constant::Base           0.06  N/NW/NWCLARK/ExtUtils-Constant-0.25.tar.gz
