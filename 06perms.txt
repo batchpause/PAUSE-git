@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683087
+Line-Count:  683090
 Written-By:  PAUSE version 1.005
-Date:        Sun, 06 Dec 2026 22:18:29 GMT
+Date:        Sun, 06 Dec 2026 23:55:41 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -35724,6 +35724,8 @@ AtteanX::Store::LDF,KJETILK,c
 AtteanX::Store::LDF::Plan::Triple,KJETILK,f
 AtteanX::Store::LMDB,GWILLIAMS,f
 AtteanX::Store::Memory,GWILLIAMS,f
+AtteanX::Store::Memory2,GWILLIAMS,f
+AtteanX::Store::Memory2::SPOGIndex,GWILLIAMS,f
 AtteanX::Store::SPARQL,KJETILK,f
 AtteanX::Store::SPARQL::Plan::BGP,KJETILK,f
 AtteanX::Store::Simple,GWILLIAMS,f
@@ -618244,6 +618246,7 @@ Test::Attean::MutableTimeCacheableQuadStore,GWILLIAMS,f
 Test::Attean::MutableTripleStore,GWILLIAMS,f
 Test::Attean::Plan::TestService,GWILLIAMS,f
 Test::Attean::QuadStore,GWILLIAMS,f
+Test::Attean::RDFSyntaxTestSuite,GWILLIAMS,f
 Test::Attean::SPARQLStarSuite,GWILLIAMS,f
 Test::Attean::SPARQLSuite,GWILLIAMS,f
 Test::Attean::Store::LDF::Role::CreateStore,HOCHSTEN,f
