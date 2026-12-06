@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683030
+Line-Count:  683031
 Written-By:  PAUSE version 1.005
-Date:        Sat, 05 Dec 2026 23:55:26 GMT
+Date:        Sun, 06 Dec 2026 03:55:22 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -133104,6 +133104,7 @@ Dist::Zilla::Plugin::LogContextual,ADOPTME,f
 Dist::Zilla::Plugin::Lump,PERLANCAR,f
 Dist::Zilla::Plugin::MAXMIND::TidyAll,MAXMIND,f
 Dist::Zilla::Plugin::MAXMIND::WeaverConfig,MAXMIND,f
+Dist::Zilla::Plugin::MaintainerPledge,GEEKRUTH,f
 Dist::Zilla::Plugin::MakeMaker,RJBS,f
 Dist::Zilla::Plugin::MakeMaker::ApacheTest,MSCHOUT,f
 Dist::Zilla::Plugin::MakeMaker::Awesome,AVAR,f
