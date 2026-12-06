@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275556
-Last-Updated: Sun, 06 Dec 2026 15:17:02 GMT
+Last-Updated: Sun, 06 Dec 2026 15:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -152328,8 +152328,8 @@ Museum::TePapa                     0.02  R/RS/RSHEAT/Museum-TePapa-0.02.tar.gz
 Music::ABC::Archive                0.02  W/WE/WELTYJJ/Music-ABC-Archive-0.02.tar.gz
 Music::Abc::DT                     0.01  B/BM/BMA/Music-Abc-DT-0.01.tar.gz
 Music::ABC::Song                   0.01  W/WE/WELTYJJ/Music-ABC-Song-0.01.tar.gz
-Music::AirGuitar                 v0.5.0  L/LI/LION/Music-AirGuitar-v0.05.tar.gz
-Music::AirGuitar::Performance    v0.5.0  L/LI/LION/Music-AirGuitar-v0.05.tar.gz
+Music::AirGuitar                 v0.6.0  L/LI/LION/Music-AirGuitar-v0.06.tar.gz
+Music::AirGuitar::Performance    v0.6.0  L/LI/LION/Music-AirGuitar-v0.06.tar.gz
 Music::Album                      undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::Artist                     undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::AtonalUtil                  1.18  J/JM/JMATES/Music-AtonalUtil-1.18.tar.gz
