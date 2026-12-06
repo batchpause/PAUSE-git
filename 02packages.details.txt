@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275554
-Last-Updated: Sun, 06 Dec 2026 14:41:02 GMT
+Last-Updated: Sun, 06 Dec 2026 14:54:16 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -253270,10 +253270,10 @@ Video::FindEvent::Manual           0.01  H/HV/HVC/Video-Manip-0.03.tar.gz
 Video::Flvstreamer                 0.04  R/RC/RCL/Video-Flvstreamer-0.04.tar.gz
 Video::FourCC::Info               1.005  J/JA/JAWNSY/Video-FourCC-Info-1.005.tar.gz
 Video::FrameGrab                   0.07  M/MS/MSCHILLI/Video-FrameGrab-0.07.tar.gz
-Video::Frames                      0.01  L/LN/LNATION/Video-Frames-0.01.tar.gz
-Video::Frames::Player              0.01  L/LN/LNATION/Video-Frames-0.01.tar.gz
-Video::Frames::Reader              0.01  L/LN/LNATION/Video-Frames-0.01.tar.gz
-Video::Frames::Writer              0.01  L/LN/LNATION/Video-Frames-0.01.tar.gz
+Video::Frames                      0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
+Video::Frames::Player              0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
+Video::Frames::Reader              0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
+Video::Frames::Writer              0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
 Video::Frequencies                 0.01  M/ML/MLEHMANN/Video-Capture-V4l-0.902.tar.gz
 Video::Function                    0.01  H/HV/HVC/Video-Manip-0.03.tar.gz
 Video::Generator                    0.1  S/SK/SKIM/Video-Generator-0.10.tar.gz
