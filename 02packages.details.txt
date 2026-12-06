@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275550
-Last-Updated: Sun, 06 Dec 2026 11:17:02 GMT
+Last-Updated: Sun, 06 Dec 2026 13:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -116693,11 +116693,11 @@ HTTP::Engine::Test::Request       undef  Y/YA/YAPPO/HTTP-Engine-0.03005.tar.gz
 HTTP::Engine::Types::Core         undef  Y/YA/YAPPO/HTTP-Engine-0.03005.tar.gz
 HTTP::Engine::Util                undef  Y/YA/YAPPO/HTTP-Engine-0.0.21.tar.gz
 HTTP::Enginer::Request::Upload    undef  Y/YA/YAPPO/HTTP-Engine-0.0.2.tar.gz
-HTTP::Entity::Parser               0.25  K/KA/KAZEBURO/HTTP-Entity-Parser-0.25.tar.gz
-HTTP::Entity::Parser::JSON        undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.25.tar.gz
-HTTP::Entity::Parser::MultiPart   undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.25.tar.gz
-HTTP::Entity::Parser::OctetStream undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.25.tar.gz
-HTTP::Entity::Parser::UrlEncoded  undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.25.tar.gz
+HTTP::Entity::Parser               0.26  K/KA/KAZEBURO/HTTP-Entity-Parser-0.26.tar.gz
+HTTP::Entity::Parser::JSON        undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.26.tar.gz
+HTTP::Entity::Parser::MultiPart   undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.26.tar.gz
+HTTP::Entity::Parser::OctetStream undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.26.tar.gz
+HTTP::Entity::Parser::UrlEncoded  undef  K/KA/KAZEBURO/HTTP-Entity-Parser-0.26.tar.gz
 HTTP::Exception                 0.04007  T/TM/TMUELLER/HTTP-Exception-0.04007.tar.gz
 HTTP::Exception::1XX            0.04007  T/TM/TMUELLER/HTTP-Exception-0.04007.tar.gz
 HTTP::Exception::2XX            0.04007  T/TM/TMUELLER/HTTP-Exception-0.04007.tar.gz
