@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275533
-Last-Updated: Sat, 05 Dec 2026 23:54:03 GMT
+Last-Updated: Sun, 06 Dec 2026 00:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -60850,8 +60850,8 @@ DateTime::Locale                   1.47  D/DR/DROLSKY/DateTime-Locale-1.47.tar.g
 DateTime::Locale::Base             1.47  D/DR/DROLSKY/DateTime-Locale-1.47.tar.gz
 DateTime::Locale::Catalog          1.47  D/DR/DROLSKY/DateTime-Locale-1.47.tar.gz
 DateTime::Locale::Data             1.47  D/DR/DROLSKY/DateTime-Locale-1.47.tar.gz
-DateTime::Locale::FromCLDR     0.008007  J/JD/JDEGUEST/DateTime-Locale-FromCLDR-v0.8.7.tar.gz
-DateTime::Locale::FromCLDR::Exception 0.008007  J/JD/JDEGUEST/DateTime-Locale-FromCLDR-v0.8.7.tar.gz
+DateTime::Locale::FromCLDR     0.008008  J/JD/JDEGUEST/DateTime-Locale-FromCLDR-v0.8.8.tar.gz
+DateTime::Locale::FromCLDR::Exception 0.008008  J/JD/JDEGUEST/DateTime-Locale-FromCLDR-v0.8.8.tar.gz
 DateTime::Locale::FromData         1.47  D/DR/DROLSKY/DateTime-Locale-1.47.tar.gz
 DateTime::Locale::Util             1.47  D/DR/DROLSKY/DateTime-Locale-1.47.tar.gz
 DateTime::Moonpig                  1.03  M/MJ/MJD/DateTime-Moonpig-1.03.tar.gz
