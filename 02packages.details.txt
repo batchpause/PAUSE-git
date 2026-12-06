@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275584
-Last-Updated: Sun, 06 Dec 2026 18:17:02 GMT
+Last-Updated: Sun, 06 Dec 2026 18:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -131777,14 +131777,14 @@ Linux::Event::Framer::LengthPrefix 0.120  H/HA/HAX/Linux-Event-0.120.tar.gz
 Linux::Event::Framer::Netstring   0.120  H/HA/HAX/Linux-Event-0.120.tar.gz
 Linux::Event::Framer::U32BE       0.120  H/HA/HAX/Linux-Event-0.120.tar.gz
 Linux::Event::Framer::Varint      0.120  H/HA/HAX/Linux-Event-0.120.tar.gz
-Linux::Event::HTTP                0.005  H/HA/HAX/Linux-Event-HTTP-0.005.tar.gz
+Linux::Event::HTTP                0.006  H/HA/HAX/Linux-Event-HTTP-0.006.tar.gz
 Linux::Event::HTTP::Body::Stream  0.003  H/HA/HAX/Linux-Event-HTTP-0.003.tar.gz
-Linux::Event::HTTP::Client        0.005  H/HA/HAX/Linux-Event-HTTP-0.005.tar.gz
+Linux::Event::HTTP::Client        0.006  H/HA/HAX/Linux-Event-HTTP-0.006.tar.gz
 Linux::Event::HTTP::Client::Connection 0.003  H/HA/HAX/Linux-Event-HTTP-0.003.tar.gz
 Linux::Event::HTTP::Client::Operation 0.003  H/HA/HAX/Linux-Event-HTTP-0.003.tar.gz
 Linux::Event::HTTP::Request       0.003  H/HA/HAX/Linux-Event-HTTP-0.003.tar.gz
 Linux::Event::HTTP::Response      0.003  H/HA/HAX/Linux-Event-HTTP-0.003.tar.gz
-Linux::Event::HTTP::Server        0.005  H/HA/HAX/Linux-Event-HTTP-0.005.tar.gz
+Linux::Event::HTTP::Server        0.006  H/HA/HAX/Linux-Event-HTTP-0.006.tar.gz
 Linux::Event::HTTP::Server::Connection 0.003  H/HA/HAX/Linux-Event-HTTP-0.003.tar.gz
 Linux::Event::HTTP::Transaction   0.003  H/HA/HAX/Linux-Event-HTTP-0.003.tar.gz
 Linux::Event::IO                  0.120  H/HA/HAX/Linux-Event-0.120.tar.gz
@@ -251138,11 +251138,11 @@ UniEvent::WebSocket            1.000003  S/SY/SYBER/UniEvent-WebSocket-1.0.3.tar
 UniEvent::Work                    undef  S/SY/SYBER/UniEvent-1.2.14.tar.gz
 Uniform                            1.05  H/HA/HAX/Uniform-1.05.tar.gz
 Uniform::Exceptions                1.02  H/HA/HAX/Uniform-1.05.tar.gz
-Uniform::HTMX                      0.16  H/HA/HAX/Uniform-HTMX-0.16.tar.gz
+Uniform::HTMX                      0.17  H/HA/HAX/Uniform-HTMX-0.17.tar.gz
 Uniform::HTMX::Dancer2             1.00  H/HA/HAX/Uniform-HTMX-Dancer2-1.00.tar.gz
 Uniform::HTMX::Mojolicious         1.02  H/HA/HAX/Uniform-HTMX-Mojolicious-1.02.tar.gz
 Uniform::HTMX::PAGI                1.02  H/HA/HAX/Uniform-HTMX-PAGI-1.02.tar.gz
-Uniform::HTMX::PSGI                1.03  H/HA/HAX/Uniform-HTMX-PSGI-1.03.tar.gz
+Uniform::HTMX::PSGI                1.04  H/HA/HAX/Uniform-HTMX-PSGI-1.04.tar.gz
 Uniform::HTTP                      0.06  H/HA/HAX/Uniform-HTTP-0.06.tar.gz
 Uniform::HTTP::Auth                0.06  H/HA/HAX/Uniform-HTTP-0.06.tar.gz
 Uniform::HTTP::Auth::Basic         0.06  H/HA/HAX/Uniform-HTTP-0.06.tar.gz
