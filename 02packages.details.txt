@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275554
-Last-Updated: Sun, 06 Dec 2026 14:17:02 GMT
+Last-Updated: Sun, 06 Dec 2026 14:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -227950,8 +227950,8 @@ Sirc::LimitMan                    1.006  R/RO/ROSCH/libsirc-0.12.tar.gz
 Sirc::URL                         1.001  R/RO/ROSCH/libsirc-0.12.tar.gz
 Sirc::Util                         0.12  R/RO/ROSCH/libsirc-0.12.tar.gz
 SIRTX::Datecode                  v0.7.0  L/LI/LION/SIRTX-Datecode-v0.07.tar.gz
-SIRTX::Font                      v0.8.0  L/LI/LION/SIRTX-Font-v0.08.tar.gz
-SIRTX::Font::Renderer            v0.8.0  L/LI/LION/SIRTX-Font-v0.08.tar.gz
+SIRTX::Font                      v0.9.0  L/LI/LION/SIRTX-Font-v0.09.tar.gz
+SIRTX::Font::Renderer            v0.9.0  L/LI/LION/SIRTX-Font-v0.09.tar.gz
 SIRTX::VM                       v0.13.0  L/LI/LION/SIRTX-VM-v0.13.tar.gz
 SIRTX::VM::Assembler            v0.13.0  L/LI/LION/SIRTX-VM-v0.13.tar.gz
 SIRTX::VM::Chunk                 v0.3.0  L/LI/LION/SIRTX-VM-Chunk-v0.03.tar.gz
