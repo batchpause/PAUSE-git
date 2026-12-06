@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683075
+Line-Count:  683084
 Written-By:  PAUSE version 1.005
-Date:        Sun, 06 Dec 2026 17:29:37 GMT
+Date:        Sun, 06 Dec 2026 17:55:32 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -382343,6 +382343,9 @@ Math::Rational::Approx::MaxD,DJERIUS,f
 Math::Recaman,SIMONW,f
 Math::ReedSolomon::Encoder,POLETTIX,f
 Math::Revhash,ZHMYLOVE,f
+Math::Rmath,SUMAN,f
+Math::Rmath::RNG,SUMAN,f
+Math::Rmath::Registry,SUMAN,f
 Math::RngStream,SALVA,f
 Math::Roman,PJACKLAM,c
 Math::Roman,TELS,f
@@ -382619,6 +382622,7 @@ MathPerl::GeometricAlgebra::Products,WBRASWELL,f
 MathPerl::Geometry::PiDigits,JJNAPIORK,c
 MathPerl::Geometry::PiDigits,RMZG,c
 MathPerl::Geometry::PiDigits,WBRASWELL,f
+MathVector,SUMAN,f
 MathWorks::Type::componentDepItem,AULUSOY,f
 MathWorks::Type::componentDepList,AULUSOY,f
 MathWorks::Type::ownerInfo,AULUSOY,f
@@ -576149,6 +576153,7 @@ RiveScript::Brain,KIRSLE,f
 RiveScript::Parser,KIRSLE,f
 RiveScript::Util,KIRSLE,f
 RiveScript::WD,KIRSLE,f
+Rmath,SUMAN,f
 Rmg::OddsConverter,SANTEX,f
 RmlUi,HAX,f
 RmlUi::Application,HAX,f
@@ -663732,6 +663737,10 @@ X::Motif::ToggleButtonCallData,KENFOX,f
 X::Motif::TraverseObscuredCallData,KENFOX,f
 X::Osd,GOZER,f
 X::Pixmap,KENFOX,f
+X::Rmath,SUMAN,f
+X::Rmath::Domain,SUMAN,f
+X::Rmath::InvalidArgument,SUMAN,f
+X::Rmath::Unsupported,SUMAN,f
 X::Tiny,FELIPE,f
 X::Tiny::Base,FELIPE,f
 X::Toolkit,KENFOX,f
