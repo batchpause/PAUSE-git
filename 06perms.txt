@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683084
+Line-Count:  683087
 Written-By:  PAUSE version 1.005
-Date:        Sun, 06 Dec 2026 17:55:32 GMT
+Date:        Sun, 06 Dec 2026 22:18:29 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -7990,6 +7990,7 @@ Alien::Lua,JJATRIA,f
 Alien::Lua,SMUELLER,c
 Alien::LuaJIT,JJATRIA,f
 Alien::LuaJIT,SMUELLER,c
+Alien::LunaSVG,HAX,f
 Alien::MLPack,CJCOLLIER,f
 Alien::MSYS,PLICEASE,f
 Alien::MSYS2,PLICEASE,f
@@ -369977,6 +369978,8 @@ Logic::Relational::ArrayRest,MJOHNSON,f
 Logic::Relational::Atom,MJOHNSON,f
 Logic::Relational::ChangeEvent,MJOHNSON,f
 Logic::Relational::Clause,MJOHNSON,f
+Logic::Relational::DBI,MJOHNSON,f
+Logic::Relational::DBI::_HandleGuard,MJOHNSON,f
 Logic::Relational::DSL,MJOHNSON,f
 Logic::Relational::Domain,MJOHNSON,f
 Logic::Relational::Goal,MJOHNSON,f
