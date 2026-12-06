@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275563
-Last-Updated: Sun, 06 Dec 2026 16:54:17 GMT
+Line-Count:   275573
+Last-Updated: Sun, 06 Dec 2026 17:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -212114,6 +212114,16 @@ PX::API::Request               0.000003  M/MI/MINDHACK/PX-API-v0.0.3.tar.gz
 PX::API::Response              0.000003  M/MI/MINDHACK/PX-API-v0.0.3.tar.gz
 PX::API::Response::JSON        0.000003  M/MI/MINDHACK/PX-API-v0.0.3.tar.gz
 PX::API::Response::Rest        0.000003  M/MI/MINDHACK/PX-API-v0.0.3.tar.gz
+PXDE                              0.001  H/HA/HAX/PXDE-0.001.tar.gz
+PXDE::DesktopEntry                0.001  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
+PXDE::DesktopEntry::Catalog       0.001  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
+PXDE::DesktopEntry::Exec          undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
+PXDE::DesktopEntry::Launch        undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
+PXDE::DesktopEntry::Monitor       undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
+PXDE::X11                         0.002  H/HA/HAX/PXDE-X11-0.002.tar.gz
+PXDE::X11::Client                 0.002  H/HA/HAX/PXDE-X11-0.002.tar.gz
+PXDE::XCB                         0.001  H/HA/HAX/PXDE-XCB-0.001.tar.gz
+PXDE::XCB::Request                0.001  H/HA/HAX/PXDE-XCB-0.001.tar.gz
 PXF::Util                         undef  D/DS/DSTROMA/PlackX-Framework-0.34.tar.gz
 PXML                              undef  P/PF/PFLANZE/FunctionalPerl-0.72.76.tar.gz
 PXML::_::XHTML                    undef  P/PF/PFLANZE/FunctionalPerl-0.72.76.tar.gz
