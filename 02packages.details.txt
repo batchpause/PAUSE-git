@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275534
-Last-Updated: Sun, 06 Dec 2026 04:17:02 GMT
+Line-Count:   275536
+Last-Updated: Sun, 06 Dec 2026 04:54:11 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -201340,6 +201340,7 @@ PDL::Demos::Transform_demo        undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::TriD1                 undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Demos::TriD2                 undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Demos::TriDGallery           undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
+PDL::Demos::XGBoost               undef  C/CJ/CJCOLLIER/PDL-ML-Engine-XGBoost-0.014.tar.gz
 PDL::Dims                         0.019  F/FA/FANTASMA/PDL-Dims/PDL-Dims-0.019.tar.gz
 PDL::DiskCache                      1.1  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Doc                          undef  E/ET/ETJ/PDL-2.106.tar.gz
@@ -201584,6 +201585,7 @@ PDL::Matrix                         0.5  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::MatrixOps                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Meschach                      0.03  E/EG/EGROSS/Meschach-0.03.tar.gz
 PDL::Minuit                       0.002  E/ET/ETJ/PDL-Minuit-0.002.tar.gz
+PDL::ML::Engine::XGBoost          0.014  C/CJ/CJCOLLIER/PDL-ML-Engine-XGBoost-0.014.tar.gz
 PDL::ML::Gateway                  0.012  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.012.tar.gz
 PDL::ML::Hub                      0.012  C/CJ/CJCOLLIER/PDL-ML-Hub-0.012.tar.gz
 PDL::ML::Metrics                  0.012  C/CJ/CJCOLLIER/PDL-ML-Metrics-0.012.tar.gz
@@ -217096,16 +217098,16 @@ RMI::Server                    0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::Server::ForkedPipes       0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::Server::Tcp               0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::TestClass                    undef  S/SA/SAKOHT/RMI-v0.07.tar.gz
-RmlUi                              0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::_Handle                     0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::Application                 0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::Context                     0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::Document                    0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::Element                     0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::Input                       0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::Renderer                    0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::System                      0.04  H/HA/HAX/RmlUi-0.04.tar.gz
-RmlUi::Window                      0.04  H/HA/HAX/RmlUi-0.04.tar.gz
+RmlUi                              0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::_Handle                     0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::Application                 0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::Context                     0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::Document                    0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::Element                     0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::Input                       0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::Renderer                    0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::System                      0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi::Window                      0.05  H/HA/HAX/RmlUi-0.05.tar.gz
 RmqPublishFactory                 undef  J/JA/JASEI/Stor-1.5.2.tar.gz
 rms                                0.01  J/JC/JCTEBBAL/rms.zip
 RN::RealText                      0.893  C/CD/CDAWSON/Smil-0.898.tar.gz
