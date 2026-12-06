@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683039
+Line-Count:  683048
 Written-By:  PAUSE version 1.005
-Date:        Sun, 06 Dec 2026 05:55:20 GMT
+Date:        Sun, 06 Dec 2026 11:17:48 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -10492,18 +10492,27 @@ AnyEvent::MCP::Client::Request,MLEHMANN,f
 AnyEvent::MCP::Config,MLEHMANN,f
 AnyEvent::MCP::Extension,MLEHMANN,f
 AnyEvent::MCP::File,MLEHMANN,f
+AnyEvent::MCP::Fritz,MLEHMANN,f
 AnyEvent::MCP::Helper,MLEHMANN,f
 AnyEvent::MCP::IMAP::OAuth2,MLEHMANN,f
 AnyEvent::MCP::IMAP::Providers,MLEHMANN,f
+AnyEvent::MCP::MQTT,MLEHMANN,f
 AnyEvent::MCP::Permissions::Ask,MLEHMANN,f
+AnyEvent::MCP::Permissions::Dialog,MLEHMANN,f
 AnyEvent::MCP::Server,MLEHMANN,f
 AnyEvent::MCP::Server::Connect,MLEHMANN,f
+AnyEvent::MCP::Server::Events,MLEHMANN,f
 AnyEvent::MCP::Server::HTTP,MLEHMANN,f
 AnyEvent::MCP::Server::JSONL,MLEHMANN,f
 AnyEvent::MCP::Server::Permissions,MLEHMANN,f
 AnyEvent::MCP::Server::Request,MLEHMANN,f
 AnyEvent::MCP::Server::Simple,MLEHMANN,f
 AnyEvent::MCP::Server::Toolset,MLEHMANN,f
+AnyEvent::MCP::UI,MLEHMANN,f
+AnyEvent::MCP::UI::ANSI,MLEHMANN,f
+AnyEvent::MCP::UI::TTY,MLEHMANN,f
+AnyEvent::MCP::UI::Tcl,MLEHMANN,f
+AnyEvent::MCP::UI::Tk,MLEHMANN,f
 AnyEvent::MCP::Workdirs,MLEHMANN,f
 AnyEvent::MCP::Worker::IMAP,MLEHMANN,f
 AnyEvent::MP,MLEHMANN,f
