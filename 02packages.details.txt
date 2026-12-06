@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275534
-Last-Updated: Sun, 06 Dec 2026 03:54:06 GMT
+Last-Updated: Sun, 06 Dec 2026 04:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -47050,7 +47050,7 @@ Code::TidyAll::Plugin::SortLines::Naturally 0.000003  O/OA/OALDERS/Code-TidyAll-
 Code::TidyAll::Plugin::Spellunker  0.01  K/KA/KARUPA/Code-TidyAll-Plugin-Spellunker-0.01.tar.gz
 Code::TidyAll::Plugin::Spellunker::Pod undef  K/KA/KARUPA/Code-TidyAll-Plugin-Spellunker-0.01.tar.gz
 Code::TidyAll::Plugin::SVG        0.003  J/JO/JONASS/Code-TidyAll-Plugin-SVG-0.003.tar.gz
-Code::TidyAll::Plugin::Test::Vars  0.04  M/MA/MAXMIND/Code-TidyAll-Plugin-Test-Vars-0.04.tar.gz
+Code::TidyAll::Plugin::Test::Vars 0.04001  G/GE/GEEKRUTH/Code-TidyAll-Plugin-Test-Vars-0.04001.tar.gz
 Code::TidyAll::Plugin::TestCount v0.0.2  S/SH/SHLOMIF/Code-TidyAll-Plugin-TestCount-0.0.2.tar.gz
 Code::TidyAll::Plugin::TSLint     0.001  S/SH/SHLOMIF/Code-TidyAll-Plugin-TSLint-0.001.tar.gz
 Code::TidyAll::Plugin::UniqueLines 0.000003  O/OA/OALDERS/Code-TidyAll-Plugin-UniqueLines-0.000003.tar.gz
@@ -69165,7 +69165,7 @@ Dist::Zilla::Plugin::LocalHTML   v0.2.5  V/VR/VRURG/Dist-Zilla-Plugin-LocalHTML-
 Dist::Zilla::Plugin::LocalHTML::Pod2HTML v0.2.5  V/VR/VRURG/Dist-Zilla-Plugin-LocalHTML-v0.2.5.tar.gz
 Dist::Zilla::Plugin::LogContextual 0.001000  K/KE/KENTNL/Dist-Zilla-Plugin-LogContextual-0.001000.tar.gz
 Dist::Zilla::Plugin::Lump          0.10  P/PE/PERLANCAR/Dist-Zilla-Plugin-Lump-0.10.tar.gz
-Dist::Zilla::Plugin::MaintainerPledge 0.0001  G/GE/GEEKRUTH/Dist-Zilla-Plugin-MaintainerPledge-0.0001.tar.gz
+Dist::Zilla::Plugin::MaintainerPledge 0.0002  G/GE/GEEKRUTH/Dist-Zilla-Plugin-MaintainerPledge-0.0002.tar.gz
 Dist::Zilla::Plugin::MakeMaker    6.040  R/RJ/RJBS/Dist-Zilla-6.040.tar.gz
 Dist::Zilla::Plugin::MakeMaker::ApacheTest 0.04  M/MS/MSCHOUT/Dist-Zilla-Plugin-ApacheTest-0.04.tar.gz
 Dist::Zilla::Plugin::MakeMaker::Awesome 0.49  E/ET/ETHER/Dist-Zilla-Plugin-MakeMaker-Awesome-0.49.tar.gz
