@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275554
-Last-Updated: Sun, 06 Dec 2026 14:29:02 GMT
+Last-Updated: Sun, 06 Dec 2026 14:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -130581,16 +130581,16 @@ Lingua::EUS::Numbers           0.2603270  P/PE/PETAMEM/Lingua-EUS-Numbers-0.2603
 Lingua::EUS::Word2Num          0.2603300  P/PE/PETAMEM/Lingua-EUS-Word2Num-0.2603300.tar.gz
 Lingua::FA::MacFarsi               0.20  S/SA/SADAHIRO/Lingua-FA-MacFarsi-0.20.tar.gz
 Lingua::FA::Number                 1.00  A/AH/AHMAD/Lingua-FA-Number-1.0.tar.gz
-Lingua::famibeib                 v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::ForeignWord    v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::Fragment       v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::Modifier       v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::NameGenerator  v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::Prefix         v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::Sentence       v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::Text           v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::Wellknown      v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
-Lingua::famibeib::Word           v0.8.0  L/LI/LION/Lingua-famibeib-v0.08.tar.gz
+Lingua::famibeib                 v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::ForeignWord    v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::Fragment       v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::Modifier       v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::NameGenerator  v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::Prefix         v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::Sentence       v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::Text           v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::Wellknown      v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
+Lingua::famibeib::Word           v0.9.0  L/LI/LION/Lingua-famibeib-v0.09.tar.gz
 Lingua::FAS::Num2Word          0.2603300  P/PE/PETAMEM/Lingua-FAS-Num2Word-0.2603300.tar.gz
 Lingua::FAS::Word2Num          0.2603300  P/PE/PETAMEM/Lingua-FAS-Word2Num-0.2603300.tar.gz
 Lingua::FeatureMatrix              0.05  K/KA/KAHN/Lingua-FeatureMatrix-0.05.tar.gz
@@ -152328,8 +152328,8 @@ Museum::TePapa                     0.02  R/RS/RSHEAT/Museum-TePapa-0.02.tar.gz
 Music::ABC::Archive                0.02  W/WE/WELTYJJ/Music-ABC-Archive-0.02.tar.gz
 Music::Abc::DT                     0.01  B/BM/BMA/Music-Abc-DT-0.01.tar.gz
 Music::ABC::Song                   0.01  W/WE/WELTYJJ/Music-ABC-Song-0.01.tar.gz
-Music::AirGuitar                 v0.4.0  L/LI/LION/Music-AirGuitar-v0.04.tar.gz
-Music::AirGuitar::Performance    v0.4.0  L/LI/LION/Music-AirGuitar-v0.04.tar.gz
+Music::AirGuitar                 v0.5.0  L/LI/LION/Music-AirGuitar-v0.05.tar.gz
+Music::AirGuitar::Performance    v0.5.0  L/LI/LION/Music-AirGuitar-v0.05.tar.gz
 Music::Album                      undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::Artist                     undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::AtonalUtil                  1.18  J/JM/JMATES/Music-AtonalUtil-1.18.tar.gz
