@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275541
-Last-Updated: Sun, 06 Dec 2026 08:17:02 GMT
+Last-Updated: Sun, 06 Dec 2026 08:54:18 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -238087,7 +238087,7 @@ Task::Padre::Plugin::Deps          0.12  F/FA/FAYLAND/Task-Padre-Plugin-Deps-0.1
 Task::Padre::Plugins               0.26  F/FA/FAYLAND/Task-Padre-Plugins-0.26.tar.gz
 Task::Perl::Critic                1.008  T/TH/THALJEF/Task-Perl-Critic-1.008.tar.gz
 Task::Perl::Critic::IncludingOptionalDependencies 1.005  E/EL/ELLIOTJS/Task-Perl-Critic-IncludingOptionalDependencies-1.005.tar.gz
-Task::PerlCriticAllPolicies        0.08  G/GU/GUGOD/Task-PerlCriticAllPolicies-0.08.tar.gz
+Task::PerlCriticAllPolicies        0.09  G/GU/GUGOD/Task-PerlCriticAllPolicies-0.09.tar.gz
 Task::PerlFormance                0.010  S/SC/SCHWIGON/Task-PerlFormance-0.010.tar.gz
 Task::PerlX                        0.01  G/GU/GUGOD/Task-PerlX-0.01.tar.gz
 Task::Plack                        0.28  M/MI/MIYAGAWA/Task-Plack-0.28.tar.gz
