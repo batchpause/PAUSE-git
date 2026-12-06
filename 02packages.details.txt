@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275556
-Last-Updated: Sun, 06 Dec 2026 15:41:02 GMT
+Line-Count:   275563
+Last-Updated: Sun, 06 Dec 2026 15:54:14 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -58451,27 +58451,27 @@ Data::Tabulate                     0.09  R/RE/RENEEB/Data-Tabulate-0.09.tar.gz
 Data::Tabulate::Plugin::ASCIITable 0.04  R/RE/RENEEB/Data-Tabulate-Plugin-ASCIITable-0.04.tar.gz
 Data::Tabulate::Plugin::HTMLTable  0.06  R/RE/RENEEB/Data-Tabulate-Plugin-HTMLTable-0.06.tar.gz
 Data::Tabulator                    0.03  R/RK/RKRIMEN/Data-Tabulator-0.03.tar.gz
-Data::TagDB                     v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Base               v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Cache              v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Cloudlet           v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Exporter           v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Factory            v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Interface::Includeable v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Interface::Plugin  v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Iterator           v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Link               v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::LinkIterator       v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Metadata           v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Migration          v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::MultiIterator      v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
+Data::TagDB                     v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Base               v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Cache              v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Cloudlet           v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Exporter           v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Factory            v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Interface::Includeable v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Interface::Plugin  v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Iterator           v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Link               v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::LinkIterator       v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Metadata           v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Migration          v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::MultiIterator      v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
 Data::TagDB::Plugin::Gamebook    v0.2.0  L/LI/LION/Data-TagDB-Plugin-Gamebook-v0.02.tar.gz
 Data::TagDB::Plugin::Gamebook::Exit v0.2.0  L/LI/LION/Data-TagDB-Plugin-Gamebook-v0.02.tar.gz
 Data::TagDB::Plugin::Person      v0.1.1  L/LI/LION/Data-TagDB-Plugin-Person-v0.01.01.tar.gz
-Data::TagDB::Relation           v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::Tag                v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::WeakBaseObject     v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
-Data::TagDB::WellKnown          v0.18.1  L/LI/LION/Data-TagDB-v0.18.01.tar.gz
+Data::TagDB::Relation           v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::Tag                v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::WeakBaseObject     v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
+Data::TagDB::WellKnown          v0.18.2  L/LI/LION/Data-TagDB-v0.18.02.tar.gz
 Data::TagHive                     0.005  R/RJ/RJBS/Data-TagHive-0.005.tar.gz
 Data::TagListMatcher             v0.2.0  L/LI/LION/Data-TagListMatcher-v0.02.tar.gz
 Data::TagMap                     v0.3.0  L/LI/LION/Data-TagMap-v0.03.tar.gz
@@ -201331,10 +201331,12 @@ PDL::Core::Dev                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::DateTime                     0.004  K/KM/KMX/PDL-DateTime-0.004.tar.gz
 PDL::Dbg                          undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos                        undef  E/ET/ETJ/PDL-2.106.tar.gz
+PDL::Demos::Arrow                 undef  C/CJ/CJCOLLIER/PDL-IO-Arrow-0.013.tar.gz
 PDL::Demos::BAD_demo              undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Cartography_demo      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::DSPWindows            0.103  E/ET/ETJ/PDL-DSP-Windows-0.103.tar.gz
 PDL::Demos::Ellipsometry          undef  J/JO/JOVAN/Physics-Ellipsometry-VASE-1.04.tar.gz
+PDL::Demos::FAISS                 undef  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.013.tar.gz
 PDL::Demos::Func_demo             undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::General               undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Gnuplot               undef  E/ET/ETJ/PDL-Graphics-Gnuplot-2.033.tar.gz
@@ -201528,7 +201530,7 @@ PDL::Image2D                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::ImageND                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::ImageRGB                     undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Install::Files               2.009  E/ET/ETJ/PDL-2.106.tar.gz
-PDL::IO::Arrow                     0.01  C/CJ/CJCOLLIER/Google-Cloud/PDL-IO-Arrow-0.01.tar.gz
+PDL::IO::Arrow                    0.013  C/CJ/CJCOLLIER/PDL-IO-Arrow-0.013.tar.gz
 PDL::IO::Browser                  0.001  E/ET/ETJ/PDL-IO-Browser-0.001.tar.gz
 PDL::IO::CSV                      0.011  K/KM/KMX/PDL-IO-CSV-0.011.tar.gz
 PDL::IO::DBI                      0.012  K/KM/KMX/PDL-IO-DBI-0.012.tar.gz
@@ -201537,6 +201539,7 @@ PDL::IO::Dcm::Plugins::MRISiemens undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.0
 PDL::IO::Dcm::Plugins::MRSSiemens undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.011.tar.gz
 PDL::IO::Dcm::Plugins::Primitive  undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.011.tar.gz
 PDL::IO::Dicom                    2.099  E/ET/ETJ/PDL-IO-Dicom-2.099.tar.gz
+PDL::IO::DuckDB                   0.013  C/CJ/CJCOLLIER/PDL-IO-DuckDB-0.013.tar.gz
 PDL::IO::Dumper                1.003002  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::ENVI                     2.099  E/ET/ETJ/PDL-IO-ENVI-2.099.tar.gz
 PDL::IO::FastRaw               0.000003  E/ET/ETJ/PDL-2.106.tar.gz
@@ -201599,6 +201602,7 @@ PDL::Matrix                         0.5  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::MatrixOps                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Meschach                      0.03  E/EG/EGROSS/Meschach-0.03.tar.gz
 PDL::Minuit                       0.002  E/ET/ETJ/PDL-Minuit-0.002.tar.gz
+PDL::ML::Engine::MLPack           0.013  C/CJ/CJCOLLIER/PDL-ML-Engine-MLPack-0.013.tar.gz
 PDL::ML::Engine::XGBoost          0.014  C/CJ/CJCOLLIER/PDL-ML-Engine-XGBoost-0.014.tar.gz
 PDL::ML::Gateway                  0.012  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.012.tar.gz
 PDL::ML::Hub                      0.012  C/CJ/CJCOLLIER/PDL-ML-Hub-0.012.tar.gz
@@ -201609,7 +201613,10 @@ PDL::ML::RAG                      0.012  C/CJ/CJCOLLIER/PDL-ML-RAG-0.012.tar.gz
 PDL::ML::RAG::Pipeline            0.012  C/CJ/CJCOLLIER/PDL-ML-RAG-0.012.tar.gz
 PDL::ML::RAG::Store               0.012  C/CJ/CJCOLLIER/PDL-ML-RAG-0.012.tar.gz
 PDL::ML::Serve                    0.012  C/CJ/CJCOLLIER/PDL-ML-Serve-0.012.tar.gz
+PDL::ML::Token::SentencePiece     0.013  C/CJ/CJCOLLIER/PDL-ML-Token-SentencePiece-0.013.tar.gz
 PDL::ML::Token::Tokenisers        0.012  C/CJ/CJCOLLIER/PDL-ML-Token-Tokenisers-0.012.tar.gz
+PDL::ML::Vector::FAISS            0.013  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.013.tar.gz
+PDL::ML::Vector::FAISS::Index     0.013  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.013.tar.gz
 PDL::NamedArgs                     0.12  C/CA/CAVANAUGH/PDL-NamedArgs-0.12.tar.gz
 PDL::NDBin                        0.029  E/ET/ETJ/PDL-NDBin-0.029.tar.gz
 PDL::NDBin::Action::Avg           0.029  E/ET/ETJ/PDL-NDBin-0.029.tar.gz
@@ -253270,10 +253277,10 @@ Video::FindEvent::Manual           0.01  H/HV/HVC/Video-Manip-0.03.tar.gz
 Video::Flvstreamer                 0.04  R/RC/RCL/Video-Flvstreamer-0.04.tar.gz
 Video::FourCC::Info               1.005  J/JA/JAWNSY/Video-FourCC-Info-1.005.tar.gz
 Video::FrameGrab                   0.07  M/MS/MSCHILLI/Video-FrameGrab-0.07.tar.gz
-Video::Frames                      0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
-Video::Frames::Player              0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
-Video::Frames::Reader              0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
-Video::Frames::Writer              0.02  L/LN/LNATION/Video-Frames-0.02.tar.gz
+Video::Frames                      0.03  L/LN/LNATION/Video-Frames-0.03.tar.gz
+Video::Frames::Player              0.03  L/LN/LNATION/Video-Frames-0.03.tar.gz
+Video::Frames::Reader              0.03  L/LN/LNATION/Video-Frames-0.03.tar.gz
+Video::Frames::Writer              0.03  L/LN/LNATION/Video-Frames-0.03.tar.gz
 Video::Frequencies                 0.01  M/ML/MLEHMANN/Video-Capture-V4l-0.902.tar.gz
 Video::Function                    0.01  H/HV/HVC/Video-Manip-0.03.tar.gz
 Video::Generator                    0.1  S/SK/SKIM/Video-Generator-0.10.tar.gz

@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683054
+Line-Count:  683063
 Written-By:  PAUSE version 1.005
-Date:        Sun, 06 Dec 2026 15:18:32 GMT
+Date:        Sun, 06 Dec 2026 15:55:47 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -438146,6 +438146,9 @@ PDL::Demos,KGB,c
 PDL::Demos,LUKKA,c
 PDL::Demos,PERLDL,c
 PDL::Demos,ZMUGHAL,c
+PDL::Demos::Arrow,CJCOLLIER,c
+PDL::Demos::Arrow,ETJ,f
+PDL::Demos::Arrow,ZMUGHAL,c
 PDL::Demos::BAD2_demo,CSOE,c
 PDL::Demos::BAD2_demo,DJERIUS,c
 PDL::Demos::BAD2_demo,ETJ,f
@@ -438170,6 +438173,7 @@ PDL::Demos::DSPWindows,ETJ,f
 PDL::Demos::DSPWindows,JJATRIA,c
 PDL::Demos::DSPWindows,JLAPEYRE,c
 PDL::Demos::Ellipsometry,JOVAN,f
+PDL::Demos::FAISS,CJCOLLIER,f
 PDL::Demos::Func_demo,CSOE,c
 PDL::Demos::Func_demo,DJERIUS,c
 PDL::Demos::Func_demo,ETJ,f
@@ -439567,6 +439571,7 @@ PDL::IO::Dicom,KGB,c
 PDL::IO::Dicom,LUKKA,c
 PDL::IO::Dicom,PERLDL,c
 PDL::IO::Dicom,ZMUGHAL,c
+PDL::IO::DuckDB,CJCOLLIER,f
 PDL::IO::Dumper,CSOE,c
 PDL::IO::Dumper,DJERIUS,c
 PDL::IO::Dumper,ETJ,f
@@ -439805,6 +439810,7 @@ PDL::Lvalue,KGB,c
 PDL::Lvalue,LUKKA,c
 PDL::Lvalue,PERLDL,c
 PDL::Lvalue,ZMUGHAL,c
+PDL::ML::Engine::MLPack,CJCOLLIER,f
 PDL::ML::Engine::XGBoost,CJCOLLIER,f
 PDL::ML::Gateway,CJCOLLIER,f
 PDL::ML::Hub,CJCOLLIER,f
@@ -439819,7 +439825,10 @@ PDL::ML::RAG,CJCOLLIER,f
 PDL::ML::RAG::Pipeline,CJCOLLIER,f
 PDL::ML::RAG::Store,CJCOLLIER,f
 PDL::ML::Serve,CJCOLLIER,f
+PDL::ML::Token::SentencePiece,CJCOLLIER,f
 PDL::ML::Token::Tokenisers,CJCOLLIER,f
+PDL::ML::Vector::FAISS,CJCOLLIER,f
+PDL::ML::Vector::FAISS::Index,CJCOLLIER,f
 PDL::Math,CSOE,c
 PDL::Math,DJERIUS,c
 PDL::Math,ETJ,f
