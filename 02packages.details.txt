@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275814
-Last-Updated: Mon, 07 Dec 2026 21:17:02 GMT
+Last-Updated: Mon, 07 Dec 2026 21:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -47125,7 +47125,7 @@ Code::TidyAll::Plugin::TestCount v0.0.2  S/SH/SHLOMIF/Code-TidyAll-Plugin-TestCo
 Code::TidyAll::Plugin::TSLint     0.001  S/SH/SHLOMIF/Code-TidyAll-Plugin-TSLint-0.001.tar.gz
 Code::TidyAll::Plugin::UniqueLines 0.000003  O/OA/OALDERS/Code-TidyAll-Plugin-UniqueLines-0.000003.tar.gz
 Code::TidyAll::Plugin::YAML    0.000001  O/OA/OALDERS/Code-TidyAll-Plugin-YAML-0.000001.tar.gz
-Code::TidyAll::Plugin::YAMLFrontMatter 1.000003  M/MA/MAXMIND/Code-TidyAll-Plugin-YAMLFrontMatter-1.000003.tar.gz
+Code::TidyAll::Plugin::YAMLFrontMatter 1.0100  G/GE/GEEKRUTH/Code-TidyAll-Plugin-YAMLFrontMatter-1.0100.tar.gz
 Code::TidyAll::Plugin::YAPF        0.18  O/OA/OALDERS/Code-TidyAll-Plugin-YAPF-0.000002.tar.gz
 Code::TidyAll::Result              0.85  D/DR/DROLSKY/Code-TidyAll-0.85.tar.gz
 Code::TidyAll::Role::GenericExecutable 0.85  D/DR/DROLSKY/Code-TidyAll-0.85.tar.gz
