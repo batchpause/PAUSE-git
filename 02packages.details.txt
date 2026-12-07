@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275753
-Last-Updated: Mon, 07 Dec 2026 14:17:02 GMT
+Last-Updated: Mon, 07 Dec 2026 14:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -13970,7 +13970,7 @@ App::perl::distrolint::Config      0.09  P/PE/PEVANS/App-perl-distrolint-0.09.ta
 App::Perl::Module::CopyrightYears  0.05  S/SK/SKIM/App-Perl-Module-CopyrightYears-0.05.tar.gz
 App::Perl::Module::Examples        0.04  S/SK/SKIM/App-Perl-Module-Examples-0.04.tar.gz
 App::Perl::Tags                   0.032  O/OS/OSFAMERON/Perl-Tags-0.32.tar.gz
-App::perlall                      undef  R/RU/RURBAN/App-perlall-0.51.tar.gz
+App::perlall                      undef  R/RU/RURBAN/App-perlall-0.52.tar.gz
 App::Perlambda                     0.01  M/MO/MOZNION/App-Perlambda-0.01.tar.gz
 App::Perlambda::CLI               undef  M/MO/MOZNION/App-Perlambda-0.01.tar.gz
 App::Perlambda::CLI::Create       undef  M/MO/MOZNION/App-Perlambda-0.01.tar.gz
@@ -66800,13 +66800,13 @@ Devel::PartialDump                 0.20  E/ET/ETHER/Devel-PartialDump-0.20.tar.g
 Devel::PatchPerl                   2.14  B/BI/BINGOS/Devel-PatchPerl-2.14.tar.gz
 Devel::PatchPerl::Hints            2.14  B/BI/BINGOS/Devel-PatchPerl-2.14.tar.gz
 Devel::PatchPerl::Plugin           2.14  B/BI/BINGOS/Devel-PatchPerl-2.14.tar.gz
-Devel::PatchPerl::Plugin::Asan    undef  R/RU/RURBAN/App-perlall-0.51.tar.gz
+Devel::PatchPerl::Plugin::Asan    undef  R/RU/RURBAN/App-perlall-0.52.tar.gz
 Devel::PatchPerl::Plugin::BenchmarkVirtualError 0.001  R/RS/RSRCHBOY/Devel-PatchPerl-Plugin-BenchmarkVirtualError-0.001.tar.gz
 Devel::PatchPerl::Plugin::Compiler 1.34  R/RU/RURBAN/App-perlall-0.51.tar.gz
 Devel::PatchPerl::Plugin::Cygwin 0.001000  Y/YA/YAKEX/Devel-PatchPerl-Plugin-Cygwin-v0.1.0.tar.gz
 Devel::PatchPerl::Plugin::Darwin v0.1.2  G/GU/GUCCHISK/Devel-PatchPerl-Plugin-Darwin-v0.1.2.tar.gz
 Devel::PatchPerl::Plugin::Darwin::getcwd 0.003  S/SK/SKAJI/Devel-PatchPerl-Plugin-Darwin-getcwd-0.003.tar.gz
-Devel::PatchPerl::Plugin::General undef  R/RU/RURBAN/App-perlall-0.51.tar.gz
+Devel::PatchPerl::Plugin::General undef  R/RU/RURBAN/App-perlall-0.52.tar.gz
 Devel::PatchPerl::Plugin::Legacy   0.03  H/HI/HIROSE/Devel-PatchPerl-Plugin-Legacy-0.03.tar.gz
 Devel::PDB                          1.7  K/KO/KOCEASY/Devel-PDB-1.7.tar.gz
 Devel::PDB::Dialog::FileBrowser     1.1  K/KO/KOCEASY/Devel-PDB-1.7.tar.gz
