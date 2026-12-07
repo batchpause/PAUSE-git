@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275751
-Last-Updated: Mon, 07 Dec 2026 09:17:01 GMT
+Last-Updated: Mon, 07 Dec 2026 10:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124472,14 +124472,14 @@ JSON::Pointer::Extend              0.02  V/VR/VRAG/JSON-Pointer-Extend-0.02.tar.
 JSON::Pointer::Marpa             v1.0.3  S/SV/SVW/JSON-Pointer-Marpa-v1.0.3.tar.gz
 JSON::Pointer::Marpa::Semantics   undef  S/SV/SVW/JSON-Pointer-Marpa-v1.0.3.tar.gz
 JSON::Pointer::Syntax              0.07  Z/ZI/ZIGOROU/JSON-Pointer-0.07.tar.gz
-JSON::PP                           4.18  I/IS/ISHIGAKI/JSON-PP-4.18.tar.gz
+JSON::PP                           4.19  I/IS/ISHIGAKI/JSON-PP-4.19.tar.gz
 JSON::PP5005                       1.10  M/MA/MAKAMAKA/JSON-2.27.tar.gz
 JSON::PP56                         1.08  M/MA/MAKAMAKA/JSON-2.27.tar.gz
 JSON::PP58                         1.03  M/MA/MAKAMAKA/JSON-2.27.tar.gz
-JSON::PP::Boolean                  4.18  I/IS/ISHIGAKI/JSON-PP-4.18.tar.gz
+JSON::PP::Boolean                  4.19  I/IS/ISHIGAKI/JSON-PP-4.19.tar.gz
 JSON::PP::Compat5005               1.10  M/MA/MAKAMAKA/JSON-PP-Compat5005-1.10.tar.gz
 JSON::PP::Compat5006               1.09  M/MA/MAKAMAKA/JSON-PP-Compat5006-1.09.tar.gz
-JSON::PP::IncrParser               4.18  I/IS/ISHIGAKI/JSON-PP-4.18.tar.gz
+JSON::PP::IncrParser               4.19  I/IS/ISHIGAKI/JSON-PP-4.19.tar.gz
 JSON::PP::Monkey                 v0.1.0  F/FE/FERREIRA/JSON-PP-Monkey-0.1.0.tar.gz
 JSON::Relaxed                     0.098  J/JV/JV/JSON-Relaxed-0.098.tar.gz
 JSON::Relaxed::ErrorCodes         0.098  J/JV/JV/JSON-Relaxed-0.098.tar.gz
@@ -152337,8 +152337,8 @@ Museum::TePapa                     0.02  R/RS/RSHEAT/Museum-TePapa-0.02.tar.gz
 Music::ABC::Archive                0.02  W/WE/WELTYJJ/Music-ABC-Archive-0.02.tar.gz
 Music::Abc::DT                     0.01  B/BM/BMA/Music-Abc-DT-0.01.tar.gz
 Music::ABC::Song                   0.01  W/WE/WELTYJJ/Music-ABC-Song-0.01.tar.gz
-Music::AirGuitar                 v0.6.0  L/LI/LION/Music-AirGuitar-v0.06.tar.gz
-Music::AirGuitar::Performance    v0.6.0  L/LI/LION/Music-AirGuitar-v0.06.tar.gz
+Music::AirGuitar                 v0.7.0  L/LI/LION/Music-AirGuitar-v0.07.tar.gz
+Music::AirGuitar::Performance    v0.7.0  L/LI/LION/Music-AirGuitar-v0.07.tar.gz
 Music::Album                      undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::Artist                     undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::AtonalUtil                  1.18  J/JM/JMATES/Music-AtonalUtil-1.18.tar.gz
