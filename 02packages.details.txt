@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275811
-Last-Updated: Mon, 07 Dec 2026 17:29:02 GMT
+Last-Updated: Mon, 07 Dec 2026 18:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -122153,8 +122153,8 @@ IO::Socket::TIPC                   1.09  I/IN/INFINOID/IO-Socket-TIPC-1.09.tar.g
 IO::Socket::TIPC::Sockaddr        undef  I/IN/INFINOID/IO-Socket-TIPC-1.09.tar.gz
 IO::Socket::UNIX                   1.55  T/TO/TODDR/IO-1.55.tar.gz
 IO::Socket::UNIX::Util             0.05  P/PE/PERLANCAR/IO-Socket-UNIX-Util-0.05.tar.gz
-IO::SocketAlarm                   0.003  N/NE/NERDVANA/IO-SocketAlarm-0.003.tar.gz
-IO::SocketAlarm::Util             0.003  N/NE/NERDVANA/IO-SocketAlarm-0.003.tar.gz
+IO::SocketAlarm                   0.004  N/NE/NERDVANA/IO-SocketAlarm-0.004.tar.gz
+IO::SocketAlarm::Util             0.004  N/NE/NERDVANA/IO-SocketAlarm-0.004.tar.gz
 IO::Spec::Cygwin                  undef  T/TO/TOKUHIROM/Seis-0.12.tar.gz
 IO::Spec::Unix                    undef  T/TO/TOKUHIROM/Seis-0.12.tar.gz
 IO::Spec::Win32                   undef  T/TO/TOKUHIROM/Seis-0.12.tar.gz
