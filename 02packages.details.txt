@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275590
-Last-Updated: Mon, 07 Dec 2026 00:17:01 GMT
+Last-Updated: Mon, 07 Dec 2026 00:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -217141,16 +217141,16 @@ RMI::Server                    0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::Server::ForkedPipes       0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::Server::Tcp               0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
 RMI::TestClass                    undef  S/SA/SAKOHT/RMI-v0.07.tar.gz
-RmlUi                              0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::_Handle                     0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::Application                 0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::Context                     0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::Document                    0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::Element                     0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::Input                       0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::Renderer                    0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::System                      0.05  H/HA/HAX/RmlUi-0.05.tar.gz
-RmlUi::Window                      0.05  H/HA/HAX/RmlUi-0.05.tar.gz
+RmlUi                              0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::_Handle                     0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::Application                 0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::Context                     0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::Document                    0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::Element                     0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::Input                       0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::Renderer                    0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::System                      0.06  H/HA/HAX/RmlUi-0.06.tar.gz
+RmlUi::Window                      0.06  H/HA/HAX/RmlUi-0.06.tar.gz
 RmqPublishFactory                 undef  J/JA/JASEI/Stor-1.5.2.tar.gz
 rms                                0.01  J/JC/JCTEBBAL/rms.zip
 RN::RealText                      0.893  C/CD/CDAWSON/Smil-0.898.tar.gz
@@ -245167,7 +245167,7 @@ Text::vCard::Precisely::V4::Node::Member undef  W/WO/WORTHMINE/Text-vCard-Precis
 Text::vCard::Precisely::V4::Node::N undef  W/WO/WORTHMINE/Text-vCard-Precisely-0.28.tar.gz
 Text::vCard::Precisely::V4::Node::Related undef  W/WO/WORTHMINE/Text-vCard-Precisely-0.28.tar.gz
 Text::vCard::Precisely::V4::Node::Tel undef  W/WO/WORTHMINE/Text-vCard-Precisely-0.28.tar.gz
-Text::VCardFast                    0.14  B/BR/BRONG/Text-VCardFast-0.14.tar.gz
+Text::VCardFast                    0.15  B/BR/BRONG/Text-VCardFast-0.15.tar.gz
 Text::VerticalTable                0.01  B/BA/BAYASHI/Text-VerticalTable-0.01.tar.gz
 Text::vFile                       undef  J/JL/JLAWRENC/Text-vFile-0.5.tar.gz
 Text::vFile::asData                0.08  R/RC/RCLAMP/Text-vFile-asData-0.08.tar.gz
