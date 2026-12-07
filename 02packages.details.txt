@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275590
-Last-Updated: Mon, 07 Dec 2026 03:54:25 GMT
+Line-Count:   275600
+Last-Updated: Mon, 07 Dec 2026 04:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -212129,12 +212129,22 @@ PXDE::DesktopEntry::Catalog       0.001  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
 PXDE::DesktopEntry::Exec          undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
 PXDE::DesktopEntry::Launch        undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
 PXDE::DesktopEntry::Monitor       undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
-PXDE::IconTheme                   0.001  H/HA/HAX/PXDE-IconTheme-0.001.tar.gz
-PXDE::IconTheme::Monitor          undef  H/HA/HAX/PXDE-IconTheme-0.001.tar.gz
+PXDE::IconTheme                   0.002  H/HA/HAX/PXDE-IconTheme-0.002.tar.gz
+PXDE::IconTheme::Monitor          undef  H/HA/HAX/PXDE-IconTheme-0.002.tar.gz
+PXDE::Service                     0.001  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Catalog            undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Client             undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Desktop            undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Endpoint           undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Icons              undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::IPC                undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Launcher           undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Protocol           undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Service::Server             undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
 PXDE::X11                         0.004  H/HA/HAX/PXDE-X11-0.004.tar.gz
 PXDE::X11::Client                 0.004  H/HA/HAX/PXDE-X11-0.004.tar.gz
-PXDE::XCB                         0.001  H/HA/HAX/PXDE-XCB-0.001.tar.gz
-PXDE::XCB::Request                0.001  H/HA/HAX/PXDE-XCB-0.001.tar.gz
+PXDE::XCB                         0.002  H/HA/HAX/PXDE-XCB-0.002.tar.gz
+PXDE::XCB::Request                0.002  H/HA/HAX/PXDE-XCB-0.002.tar.gz
 PXF::Util                         undef  D/DS/DSTROMA/PlackX-Framework-0.34.tar.gz
 PXML                              undef  P/PF/PFLANZE/FunctionalPerl-0.72.76.tar.gz
 PXML::_::XHTML                    undef  P/PF/PFLANZE/FunctionalPerl-0.72.76.tar.gz
