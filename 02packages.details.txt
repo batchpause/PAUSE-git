@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275613
-Last-Updated: Mon, 07 Dec 2026 06:17:02 GMT
+Last-Updated: Mon, 07 Dec 2026 07:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -141094,9 +141094,9 @@ Math::RatioResize                  0.03  C/CA/CAGAO/Math-RatioResize-0.03.tar.gz
 Math::Recaman                       1.6  S/SI/SIMONW/Math-Recaman-1.6.tar.gz
 Math::ReedSolomon::Encoder        0.001  P/PO/POLETTIX/Math-ReedSolomon-Encoder-0.001.tar.gz
 Math::Revhash                      0.03  Z/ZH/ZHMYLOVE/Math-Revhash-0.03.tar.gz
-Math::Rmath                        0.80  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
-Math::Rmath::Registry             undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
-Math::Rmath::RNG                  undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
+Math::Rmath                        0.80  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
+Math::Rmath::Registry             undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
+Math::Rmath::RNG                  undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 Math::RNG::Microsoft             v0.4.0  S/SH/SHLOMIF/Math-RNG-Microsoft-0.4.0.tar.gz
 Math::RNG::Microsoft::Base       v0.4.0  S/SH/SHLOMIF/Math-RNG-Microsoft-0.4.0.tar.gz
 Math::RNG::Microsoft::FCPro      v0.4.0  S/SH/SHLOMIF/Math-RNG-Microsoft-0.4.0.tar.gz
@@ -141298,7 +141298,7 @@ MathPerl::Fractal::Mandelbrot     0.004  W/WB/WBRASWELL/MathPerl-0.100000.tar.gz
 MathPerl::Fractal::Renderer2D     0.006  W/WB/WBRASWELL/MathPerl-0.100000.tar.gz
 MathPerl::GeometricAlgebra::Products 0.0002  W/WB/WBRASWELL/MathPerl-0.100000.tar.gz
 MathPerl::Geometry::PiDigits      0.002  W/WB/WBRASWELL/MathPerl-0.100000.tar.gz
-MathVector                        undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
+MathVector                        undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 MathWorks::componentDepItem       undef  A/AU/AULUSOY/XML-Pastor-0.6.0.tar.gz
 MathWorks::componentDepList       undef  A/AU/AULUSOY/XML-Pastor-0.6.0.tar.gz
 MathWorks::ownerInfo              undef  A/AU/AULUSOY/XML-Pastor-0.6.0.tar.gz
@@ -217151,7 +217151,7 @@ RiveScript::WD                 2.000004  K/KI/KIRSLE/RiveScript-v2.0.4.tar.gz
 rjbs                           20221231.000  R/RJ/RJBS/Task-BeLike-RJBS-20221231.000.tar.gz
 RL                                 0.09  J/JA/JACOBG/RL-0.09.tar.gz
 rlib                               0.02  G/GB/GBARR/rlib-0.02.tar.gz
-Rmath                             undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
+Rmath                             undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 RMI                                0.10  S/SA/SAKOHT/RMI-0.10.tar.gz
 RMI::Client                    0.001000  S/SA/SAKOHT/RMI-v0.07.tar.gz
 RMI::Client::ForkedPipes       0.001000  S/SA/SAKOHT/RMI-v0.08.tar.gz
@@ -270174,10 +270174,10 @@ X::Motif::ToggleButtonCallData      1.1  K/KE/KENFOX/X11-Motif-1.1b3.tar.gz
 X::Motif::TraverseObscuredCallData  1.1  K/KE/KENFOX/X11-Motif-1.1b3.tar.gz
 X::Osd                              0.7  G/GO/GOZER/X-Osd-0.7.tar.gz
 X::Pixmap                             1  K/KE/KENFOX/X11-Motif-1.1b3.tar.gz
-X::Rmath                          undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
-X::Rmath::Domain                  undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
-X::Rmath::InvalidArgument         undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
-X::Rmath::Unsupported             undef  S/SU/SUMAN/Perl6/Math-Rmath-0.80.tar.gz
+X::Rmath                          undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
+X::Rmath::Domain                  undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
+X::Rmath::InvalidArgument         undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
+X::Rmath::Unsupported             undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 X::Tiny                            0.22  F/FE/FELIPE/X-Tiny-0.22.tar.gz
 X::Tiny::Base                     undef  F/FE/FELIPE/X-Tiny-0.22.tar.gz
 X::Toolkit                            1  K/KE/KENFOX/X11-Motif-1.1b3.tar.gz
