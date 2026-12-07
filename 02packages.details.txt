@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275814
-Last-Updated: Mon, 07 Dec 2026 20:54:33 GMT
+Last-Updated: Mon, 07 Dec 2026 21:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -24532,7 +24532,7 @@ Benchmark::Report::GitHub         0.002  T/TO/TOBYINK/Benchmark-Report-GitHub-0.
 Benchmark::Stopwatch               0.05  E/EV/EVDB/Benchmark-Stopwatch-0.05.tar.gz
 Benchmark::Stopwatch::Pause        0.04  N/NO/NOTBENH/Benchmark-Stopwatch-Pause-0.04.tar.gz
 Benchmark::Thread::Size            0.10  L/LN/LNATION/Benchmark-Thread-Size-0.10.tar.gz
-Benchmark::Timer                 0.7200  D/DC/DCOPPIT/Benchmark-Timer-0.7200.tar.gz
+Benchmark::Timer                 0.7300  D/DC/DCOPPIT/Benchmark-Timer-0.7300.tar.gz
 Benchmark::Timer::Class            0.02  D/DN/DNEIL/Benchmark-Timer-Class-0.02.tar.gz
 Benchmark::Timer::ReportOnDestroy  0.03  M/MI/MIYAGAWA/Attribute-Profiled-0.03.tar.gz
 BenchmarkAnything::Config         0.003  S/SC/SCHWIGON/BenchmarkAnything-Config-0.003.tar.gz
