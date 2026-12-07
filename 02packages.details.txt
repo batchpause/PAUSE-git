@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275811
-Last-Updated: Mon, 07 Dec 2026 15:54:29 GMT
+Last-Updated: Mon, 07 Dec 2026 16:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203526,7 +203526,7 @@ Perl::Critic::Policy::Variables::ProhibitExcessiveNames 0.001005  B/BB/BBLACKM/P
 Perl::Critic::Policy::Variables::ProhibitLocalVars 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::ProhibitLoopOnHash 0.009  X/XS/XSAWYERX/Perl-Critic-Policy-Variables-ProhibitLoopOnHash-0.009.tar.gz
 Perl::Critic::Policy::Variables::ProhibitMatchVars 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
-Perl::Critic::Policy::Variables::ProhibitNumericNamesWithLeadingZero 0.003  W/WY/WYANT/Perl-Critic-Policy-Variables-ProhibitNumericNamesWithLeadingZero-0.003.tar.gz
+Perl::Critic::Policy::Variables::ProhibitNumericNamesWithLeadingZero 0.004  W/WY/WYANT/Perl-Critic-Policy-Variables-ProhibitNumericNamesWithLeadingZero-0.004.tar.gz
 Perl::Critic::Policy::Variables::ProhibitPackageVars 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::ProhibitPerl4PackageNames 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::ProhibitPunctuationVars 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
