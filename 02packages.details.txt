@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275751
-Last-Updated: Mon, 07 Dec 2026 10:17:01 GMT
+Last-Updated: Mon, 07 Dec 2026 10:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124354,7 +124354,7 @@ JSAN::Transport                    0.29  A/AD/ADAMK/JSAN-Client-0.29.tar.gz
 JSCalendar::Duration              0.006  R/RJ/RJBS/JSCalendar-Duration-0.006.tar.gz
 jsFind                             0.06  D/DP/DPAVLIN/jsFind-0.06.tar.gz
 jsFind::Node                       0.06  D/DP/DPAVLIN/jsFind-0.06.tar.gz
-JSON                               4.11  I/IS/ISHIGAKI/JSON-4.11.tar.gz
+JSON                               4.12  I/IS/ISHIGAKI/JSON-4.12.tar.gz
 JSON5                              0.01  K/KA/KARUPA/JSON5-0.01.tar.gz
 JSON5::Parser                     undef  K/KA/KARUPA/JSON5-0.01.tar.gz
 JSON::Any                          1.42  E/ET/ETHER/JSON-Any-1.42.tar.gz
@@ -124372,7 +124372,7 @@ JSON::API::v1::Roles::Links       0.002  W/WA/WATERKIP/JSON-API-v1-0.002.tar.gz
 JSON::API::v1::Roles::MetaObject  0.002  W/WA/WATERKIP/JSON-API-v1-0.002.tar.gz
 JSON::API::v1::Roles::TO_JSON     0.002  W/WA/WATERKIP/JSON-API-v1-0.002.tar.gz
 JSON::Assert                       0.08  S/SG/SGREEN/JSON-Assert-0.08.tar.gz
-JSON::Backend::PP                  4.11  I/IS/ISHIGAKI/JSON-4.11.tar.gz
+JSON::Backend::PP                  4.12  I/IS/ISHIGAKI/JSON-4.12.tar.gz
 JSON::backportPP::Boolean       2.27203  M/MA/MAKAMAKA/JSON-2.61.tar.gz
 JSON::Boolean                      2.90  M/MA/MAKAMAKA/JSON-2.90.tar.gz
 JSON::Builder                      0.04  K/KN/KNI/JSON-Builder-0.04.tar.gz
