@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275753
-Last-Updated: Mon, 07 Dec 2026 15:17:02 GMT
+Last-Updated: Mon, 07 Dec 2026 15:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -41935,9 +41935,9 @@ CGI::Bus::upws                    undef  M/MA/MAKAROW/CGI-Bus-0.62.tar.gz
 CGI::Bus::wg                      undef  M/MA/MAKAROW/CGI-Bus-0.62.tar.gz
 CGI::BusCgiPrint                   0.62  M/MA/MAKAROW/CGI-Bus-0.62.tar.gz
 CGI::BusLauncher                   0.62  M/MA/MAKAROW/CGI-Bus-0.62.tar.gz
-CGI::Cache                       1.4214  D/DC/DCOPPIT/CGI-Cache-1.4214.tar.gz
-CGI::Cache::CatchSTDOUT          1.4214  D/DC/DCOPPIT/CGI-Cache-1.4214.tar.gz
-CGI::Cache::MonitorSTDERR        1.4214  D/DC/DCOPPIT/CGI-Cache-1.4214.tar.gz
+CGI::Cache                       1.4300  D/DC/DCOPPIT/CGI-Cache-1.4300.tar.gz
+CGI::Cache::CatchSTDOUT          1.4300  D/DC/DCOPPIT/CGI-Cache-1.4300.tar.gz
+CGI::Cache::MonitorSTDERR        1.4300  D/DC/DCOPPIT/CGI-Cache-1.4300.tar.gz
 CGI::Capture                       1.15  E/ET/ETHER/CGI-Capture-1.15.tar.gz
 CGI::Capture::TieSTDIN             1.15  E/ET/ETHER/CGI-Capture-1.15.tar.gz
 CGI::Carp                          5.02  L/LE/LEEJO/CGI-5.02.tar.gz
