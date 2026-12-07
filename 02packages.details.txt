@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275813
-Last-Updated: Mon, 07 Dec 2026 18:29:02 GMT
+Line-Count:   275814
+Last-Updated: Mon, 07 Dec 2026 18:54:32 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -137643,12 +137643,13 @@ Mail::Make::Stream             0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
 Mail::Make::Stream::Base64     0.003000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
 Mail::Make::Stream::QuotedPrint 0.003001  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
 Mail::Maps::Lookup                 0.02  M/MC/MCANTONI/Mail-Maps-Lookup-0.02.tar.gz
-Mail::Mbox::MessageParser        1.5111  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5111.tar.gz
-Mail::Mbox::MessageParser::Cache 1.3002  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5111.tar.gz
-Mail::Mbox::MessageParser::Config 0.0102  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5111.tar.gz
-Mail::Mbox::MessageParser::Grep  1.7005  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5111.tar.gz
-Mail::Mbox::MessageParser::MetaInfo 0.0200  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5111.tar.gz
-Mail::Mbox::MessageParser::Perl  1.6005  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5111.tar.gz
+Mail::Mbox::MessageParser        1.5200  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5200.tar.gz
+Mail::Mbox::MessageParser::Cache 1.3003  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5200.tar.gz
+Mail::Mbox::MessageParser::Config 0.0103  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5200.tar.gz
+Mail::Mbox::MessageParser::Config::Programs 0.0103  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5200.tar.gz
+Mail::Mbox::MessageParser::Grep  1.7006  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5200.tar.gz
+Mail::Mbox::MessageParser::MetaInfo 0.0201  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5200.tar.gz
+Mail::Mbox::MessageParser::Perl  1.6006  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5200.tar.gz
 Mail::MboxParser                   0.55  V/VP/VPARSEVAL/Mail-MboxParser-0.55.tar.gz
 Mail::MboxParser::Base             0.07  V/VP/VPARSEVAL/Mail-MboxParser-0.55.tar.gz
 Mail::MboxParser::Mail             0.45  V/VP/VPARSEVAL/Mail-MboxParser-0.55.tar.gz
@@ -205473,9 +205474,9 @@ Pickles::View::MicroTemplate      undef  D/DM/DMAKI/Pickles-0.10.tar.gz
 Pickles::View::TT                 undef  D/DM/DMAKI/Pickles-0.10.tar.gz
 Pickles::View::Xslate             undef  D/DM/DMAKI/Pickles-0.10.tar.gz
 Pickles::WebApp                   undef  D/DM/DMAKI/Pickles-0.10.tar.gz
-Picture::Lock                      0.02  L/LN/LNATION/Picture-Lock-0.02.tar.gz
-Picture::Lock::CLI                 0.02  L/LN/LNATION/Picture-Lock-0.02.tar.gz
-Picture::Lock::Picker              0.02  L/LN/LNATION/Picture-Lock-0.02.tar.gz
+Picture::Lock                      0.03  L/LN/LNATION/Picture-Lock-0.03.tar.gz
+Picture::Lock::CLI                 0.03  L/LN/LNATION/Picture-Lock-0.03.tar.gz
+Picture::Lock::Picker              0.03  L/LN/LNATION/Picture-Lock-0.03.tar.gz
 PID::File                          0.32  C/CA/CAGAO/PID-File-0.32.tar.gz
 Pid::File::Flock                   0.08  L/LO/LONERR/Pid-File-Flock-0.08.tar.gz
 PID::File::Guard                  undef  C/CA/CAGAO/PID-File-0.32.tar.gz
