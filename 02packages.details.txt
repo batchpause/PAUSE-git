@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275600
-Last-Updated: Mon, 07 Dec 2026 04:29:01 GMT
+Line-Count:   275612
+Last-Updated: Mon, 07 Dec 2026 04:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -212131,6 +212131,16 @@ PXDE::DesktopEntry::Launch        undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
 PXDE::DesktopEntry::Monitor       undef  H/HA/HAX/PXDE-DesktopEntry-0.001.tar.gz
 PXDE::IconTheme                   0.002  H/HA/HAX/PXDE-IconTheme-0.002.tar.gz
 PXDE::IconTheme::Monitor          undef  H/HA/HAX/PXDE-IconTheme-0.002.tar.gz
+PXDE::Launcher                    0.001  H/HA/HAX/PXDE-Launcher-0.001.tar.gz
+PXDE::Launcher::Remote            undef  H/HA/HAX/PXDE-Launcher-0.001.tar.gz
+PXDE::Launcher::Remote::Entry     undef  H/HA/HAX/PXDE-Launcher-0.001.tar.gz
+PXDE::Launcher::View              undef  H/HA/HAX/PXDE-Launcher-0.001.tar.gz
+PXDE::Launcher::Window            undef  H/HA/HAX/PXDE-Launcher-0.001.tar.gz
+PXDE::Panel                        0.01  H/HA/HAX/PXDE-Panel-0.01.tar.gz
+PXDE::Panel::Geometry             undef  H/HA/HAX/PXDE-Panel-0.01.tar.gz
+PXDE::Panel::Remote               undef  H/HA/HAX/PXDE-Panel-0.01.tar.gz
+PXDE::Panel::View                 undef  H/HA/HAX/PXDE-Panel-0.01.tar.gz
+PXDE::Panel::X11                  undef  H/HA/HAX/PXDE-Panel-0.01.tar.gz
 PXDE::Service                     0.001  H/HA/HAX/PXDE-Service-0.001.tar.gz
 PXDE::Service::Catalog            undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
 PXDE::Service::Client             undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
@@ -212141,6 +212151,8 @@ PXDE::Service::IPC                undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
 PXDE::Service::Launcher           undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
 PXDE::Service::Protocol           undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
 PXDE::Service::Server             undef  H/HA/HAX/PXDE-Service-0.001.tar.gz
+PXDE::Session                     0.001  H/HA/HAX/PXDE-Session-0.001.tar.gz
+PXDE::Session::Config             0.001  H/HA/HAX/PXDE-Session-0.001.tar.gz
 PXDE::X11                         0.004  H/HA/HAX/PXDE-X11-0.004.tar.gz
 PXDE::X11::Client                 0.004  H/HA/HAX/PXDE-X11-0.004.tar.gz
 PXDE::XCB                         0.002  H/HA/HAX/PXDE-XCB-0.002.tar.gz

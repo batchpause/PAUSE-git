@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683100
+Line-Count:  683112
 Written-By:  PAUSE version 1.005
-Date:        Mon, 07 Dec 2026 04:29:15 GMT
+Date:        Mon, 07 Dec 2026 04:41:52 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -449879,6 +449879,16 @@ PXDE::DesktopEntry::Launch,HAX,f
 PXDE::DesktopEntry::Monitor,HAX,f
 PXDE::IconTheme,HAX,f
 PXDE::IconTheme::Monitor,HAX,f
+PXDE::Launcher,HAX,f
+PXDE::Launcher::Remote,HAX,f
+PXDE::Launcher::Remote::Entry,HAX,f
+PXDE::Launcher::View,HAX,f
+PXDE::Launcher::Window,HAX,f
+PXDE::Panel,HAX,f
+PXDE::Panel::Geometry,HAX,f
+PXDE::Panel::Remote,HAX,f
+PXDE::Panel::View,HAX,f
+PXDE::Panel::X11,HAX,f
 PXDE::Service,HAX,f
 PXDE::Service::Catalog,HAX,f
 PXDE::Service::Client,HAX,f
@@ -449889,6 +449899,8 @@ PXDE::Service::Icons,HAX,f
 PXDE::Service::Launcher,HAX,f
 PXDE::Service::Protocol,HAX,f
 PXDE::Service::Server,HAX,f
+PXDE::Session,HAX,f
+PXDE::Session::Config,HAX,f
 PXDE::X11,HAX,f
 PXDE::X11::Client,HAX,f
 PXDE::XCB,HAX,f
