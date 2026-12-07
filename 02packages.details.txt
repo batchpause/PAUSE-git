@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275751
-Last-Updated: Mon, 07 Dec 2026 11:29:02 GMT
+Last-Updated: Mon, 07 Dec 2026 11:54:32 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -85601,7 +85601,7 @@ Gcode::Interpreter                    1  C/CO/COOFERCAT/Gcode-Interpreter-1.0.ta
 Gcode::Interpreter::Ultimaker         1  C/CO/COOFERCAT/Gcode-Interpreter-1.0.1.tar.gz
 GCrypt                              0.3  R/RO/ROBBE/gcrypt-0.3.tar.gz
 GCT::XSP::ActionTaglib             0.02  A/AD/ADZZ/GCT-XSP-ActionTaglib-0.02.tar.gz
-GD                                 2.91  R/RU/RURBAN/GD-2.91.tar.gz
+GD                                 2.92  R/RU/RURBAN/GD-2.92.tar.gz
 GD::3DBarGrapher               0.009006  S/SW/SWARHURST/GD-3DBarGrapher-0.9.6.tar.gz
 GD::Arrow                          0.01  T/TC/TCAINE/GD-Arrow-0.01.tar.gz
 GD::Arrow::Full                    0.01  T/TC/TCAINE/GD-Arrow-0.01.tar.gz
@@ -85681,10 +85681,10 @@ GD::Graph::utils                    1.7  B/BP/BPS/GDGraph-1.56.tar.gz
 GD::Graph::xylines                    1  G/GA/GAFFER/GDGraph-XY-0.92.tar.gz
 GD::Graph::xylinespoints              1  G/GA/GAFFER/GDGraph-XY-0.92.tar.gz
 GD::Graph::xypoints                   1  G/GA/GAFFER/GDGraph-XY-0.92.tar.gz
-GD::Group                             1  R/RU/RURBAN/GD-2.91.tar.gz
+GD::Group                          2.92  R/RU/RURBAN/GD-2.92.tar.gz
 GD::Icons                          0.04  P/PC/PCANARAN/GD-Icons-0.04.tar.gz
 GD::Icons::Config                  0.04  P/PC/PCANARAN/GD-Icons-0.04.tar.gz
-GD::Image                          2.91  R/RU/RURBAN/GD-2.91.tar.gz
+GD::Image                          2.92  R/RU/RURBAN/GD-2.92.tar.gz
 GD::Image::AnimatedGif             0.05  D/DM/DMUEY/GD-Image-AnimatedGif-0.05.tar.gz
 GD::Image::CopyIFS                 0.25  R/RK/RKOBES/GD-Image-CopyIFS-0.25.tar.gz
 GD::Image::Orientation             0.05  D/DM/DMUEY/GD-Image-Orientation-0.05.tar.gz
@@ -85695,8 +85695,8 @@ GD::Map::Mercator                  1.03  D/DA/DARNOLD/GD-Map-Mercator-1.03.tar.g
 GD::Map::Mercator::Projector       1.03  D/DA/DARNOLD/GD-Map-Mercator-1.03.tar.gz
 GD::OrgChart                       0.03  G/GA/GALGIER/GD-OrgChart-0.03.tar.gz
 GD::Persian                         0.9  M/MI/MILAD/GD-Persian-0.9.tar.gz
-GD::Polygon                        2.91  R/RU/RURBAN/GD-2.91.tar.gz
-GD::Polyline                        0.2  R/RU/RURBAN/GD-2.91.tar.gz
+GD::Polygon                        2.92  R/RU/RURBAN/GD-2.92.tar.gz
+GD::Polyline                       2.92  R/RU/RURBAN/GD-2.92.tar.gz
 GD::RPPNG                           0.9  S/SP/SPALE/gd-rppng-0.9.tar.gz
 GD::SecurityImage                  1.75  B/BU/BURAK/GD-SecurityImage-1.75.tar.gz
 GD::SecurityImage::AC              1.13  S/SN/SNOWHARE/GD-SecurityImage-AC-1.13.tar.gz
@@ -85704,7 +85704,7 @@ GD::SecurityImage::GD              1.75  B/BU/BURAK/GD-SecurityImage-1.75.tar.gz
 GD::SecurityImage::Magick          1.75  B/BU/BURAK/GD-SecurityImage-1.75.tar.gz
 GD::SecurityImage::Styles          1.75  B/BU/BURAK/GD-SecurityImage-1.75.tar.gz
 GD::SecurityImage::Utils           1.02  L/LE/LEOCHARRE/GD-SecurityImage-Utils-1.02.tar.gz
-GD::Simple                        undef  R/RU/RURBAN/GD-2.91.tar.gz
+GD::Simple                        undef  R/RU/RURBAN/GD-2.92.tar.gz
 GD::SIRDS                          0.02  C/CO/COGENT/GD-SIRDS-0.02.tar.gz
 GD::Sparkline                      0.05  R/RP/RPETTETT/GD-Sparkline-0.05.tar.gz
 GD::SVG                            0.33  T/TW/TWH/GD-SVG-0.33.tar.gz
