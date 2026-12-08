@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275817
-Last-Updated: Tue, 08 Dec 2026 04:17:01 GMT
+Last-Updated: Tue, 08 Dec 2026 05:54:26 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -137643,13 +137643,13 @@ Mail::Make::Stream             0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
 Mail::Make::Stream::Base64     0.003000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
 Mail::Make::Stream::QuotedPrint 0.003001  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
 Mail::Maps::Lookup                 0.02  M/MC/MCANTONI/Mail-Maps-Lookup-0.02.tar.gz
-Mail::Mbox::MessageParser        1.5201  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5201.tar.gz
-Mail::Mbox::MessageParser::Cache 1.3003  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5201.tar.gz
-Mail::Mbox::MessageParser::Config 0.0104  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5201.tar.gz
-Mail::Mbox::MessageParser::Config::Programs 0.0104  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5201.tar.gz
-Mail::Mbox::MessageParser::Grep  1.7006  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5201.tar.gz
-Mail::Mbox::MessageParser::MetaInfo 0.0201  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5201.tar.gz
-Mail::Mbox::MessageParser::Perl  1.6007  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5201.tar.gz
+Mail::Mbox::MessageParser        1.5300  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5300.tar.gz
+Mail::Mbox::MessageParser::Cache 1.3004  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5300.tar.gz
+Mail::Mbox::MessageParser::Config 0.0104  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5300.tar.gz
+Mail::Mbox::MessageParser::Config::Programs 0.0104  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5300.tar.gz
+Mail::Mbox::MessageParser::Grep  1.7006  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5300.tar.gz
+Mail::Mbox::MessageParser::MetaInfo 0.0202  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5300.tar.gz
+Mail::Mbox::MessageParser::Perl  1.6008  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5300.tar.gz
 Mail::MboxParser                   0.55  V/VP/VPARSEVAL/Mail-MboxParser-0.55.tar.gz
 Mail::MboxParser::Base             0.07  V/VP/VPARSEVAL/Mail-MboxParser-0.55.tar.gz
 Mail::MboxParser::Mail             0.45  V/VP/VPARSEVAL/Mail-MboxParser-0.55.tar.gz
