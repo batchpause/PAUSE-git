@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275817
-Last-Updated: Tue, 08 Dec 2026 07:17:02 GMT
+Line-Count:   275818
+Last-Updated: Tue, 08 Dec 2026 09:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -252252,21 +252252,22 @@ User::Identity::Collection::Users  4.00  M/MA/MARKOV/User-Identity-4.00.tar.gz
 User::Identity::Item               4.00  M/MA/MARKOV/User-Identity-4.00.tar.gz
 User::Identity::Location           4.00  M/MA/MARKOV/User-Identity-4.00.tar.gz
 User::Identity::System             4.00  M/MA/MARKOV/User-Identity-4.00.tar.gz
-User::Information                v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Base          v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Path          v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source        v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::Aggregate v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::CGI   v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::Defaults v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::Env   v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::Git   v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::Local v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::LocalNodeMisc v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::POSIX v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::Tagpool v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::VFS   v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
-User::Information::Source::XDG   v0.5.0  L/LI/LION/User-Information-v0.05.tar.gz
+User::Information                v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Base          v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Path          v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source        v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::Aggregate v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::CGI   v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::Defaults v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::Env   v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::Git   v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::LibreOffice v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::Local v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::LocalNodeMisc v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::POSIX v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::Tagpool v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::VFS   v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
+User::Information::Source::XDG   v0.6.0  L/LI/LION/User-Information-v0.06.tar.gz
 User::pwent                        1.03  S/SH/SHAY/perl-5.42.3.tar.gz
 User::Utmp                          1.8  M/MP/MPIOTR/User-Utmp-1.8.tar.gz
 UserAgent::Any                     0.05  M/MA/MATHIAS/Dist-Setup/UserAgent-Any-0.05.tar.gz
