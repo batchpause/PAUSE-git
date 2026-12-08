@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275517
-Last-Updated: Tue, 08 Dec 2026 20:54:58 GMT
+Last-Updated: Tue, 08 Dec 2026 21:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -55464,17 +55464,17 @@ Data::HashMap::IA                  0.11  E/EG/EGOR/Data-HashMap-0.11.tar.gz
 Data::HashMap::II                  0.11  E/EG/EGOR/Data-HashMap-0.11.tar.gz
 Data::HashMap::IS                  0.11  E/EG/EGOR/Data-HashMap-0.11.tar.gz
 Data::HashMap::SA                  0.11  E/EG/EGOR/Data-HashMap-0.11.tar.gz
-Data::HashMap::Shared              0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::I16         0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::I16S        0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::I32         0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::I32S        0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::II          0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::IS          0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::SI          0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::SI16        0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::SI32        0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
-Data::HashMap::Shared::SS          0.23  E/EG/EGOR/Data-HashMap-Shared-0.23.tar.gz
+Data::HashMap::Shared              0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::I16         0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::I16S        0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::I32         0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::I32S        0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::II          0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::IS          0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::SI          0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::SI16        0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::SI32        0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
+Data::HashMap::Shared::SS          0.24  E/EG/EGOR/Data-HashMap-Shared-0.24.tar.gz
 Data::HashMap::SI                  0.11  E/EG/EGOR/Data-HashMap-0.11.tar.gz
 Data::HashMap::SI16                0.11  E/EG/EGOR/Data-HashMap-0.11.tar.gz
 Data::HashMap::SI32                0.11  E/EG/EGOR/Data-HashMap-0.11.tar.gz
