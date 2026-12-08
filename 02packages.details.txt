@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275517
-Last-Updated: Tue, 08 Dec 2026 23:17:02 GMT
+Last-Updated: Tue, 08 Dec 2026 23:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -131342,7 +131342,7 @@ Lingua::TLH::Numbers               0.01  P/PA/PATCH/Lingua-Conlang-Numbers-0.04.
 Lingua::tlhInganHol::yIghun    20090601  M/MS/MSCHWERN/Lingua-tlhInganHol-yIghun-20090601.tar.gz
 Lingua::TokenParse               0.1602  G/GE/GENE/Lingua-TokenParse-0.1602.tar.gz
 Lingua::TokiPona::Numbers          0.03  P/PA/PATCH/Lingua-Conlang-Numbers-0.04.tar.gz
-Lingua::TokiPona::Word           v0.5.0  L/LI/LION/Lingua-TokiPona-Word-v0.05.tar.gz
+Lingua::TokiPona::Word           v0.6.0  L/LI/LION/Lingua-TokiPona-Word-v0.06.tar.gz
 Lingua::TR::ASCII                  0.16  B/BU/BURAK/Lingua-TR-ASCII-0.16.tar.gz
 Lingua::TR::ASCII::Data            0.16  B/BU/BURAK/Lingua-TR-ASCII-0.16.tar.gz
 Lingua::TR::Hyphenate              0.01  E/EN/ENGIN/Lingua-TR-Hyphenate-0.01.tar.gz
