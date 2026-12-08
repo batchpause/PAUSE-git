@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275820
-Last-Updated: Tue, 08 Dec 2026 17:54:33 GMT
+Last-Updated: Tue, 08 Dec 2026 19:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -274345,7 +274345,7 @@ YAML::Tidy::Node::Collection    v0.11.0  T/TI/TINITA/YAML-Tidy-v0.11.0.tar.gz
 YAML::Tidy::Node::Leaf          v0.11.0  T/TI/TINITA/YAML-Tidy-v0.11.0.tar.gz
 YAML::Tidy::Node::Scalar        v0.11.0  T/TI/TINITA/YAML-Tidy-v0.11.0.tar.gz
 YAML::Tidy::Run                 v0.11.0  T/TI/TINITA/YAML-Tidy-v0.11.0.tar.gz
-YAML::Tiny                         1.76  E/ET/ETHER/YAML-Tiny-1.76.tar.gz
+YAML::Tiny                         1.77  E/ET/ETHER/YAML-Tiny-1.77.tar.gz
 YAML::Tiny::Color                  0.04  S/SH/SHARYANTO/YAML-Tiny-Color-0.04.tar.gz
 YAML::Tiny::LikeJSON             0.0011  R/RO/ROKR/YAML-Tiny-LikeJSON-0.0011.tar.gz
 YAML::Tiny::Stream                 0.01  A/AD/ADAMK/YAML-Tiny-Stream-0.01.tar.gz
