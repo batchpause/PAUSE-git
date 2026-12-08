@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275817
-Last-Updated: Tue, 08 Dec 2026 06:41:02 GMT
+Last-Updated: Tue, 08 Dec 2026 07:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4620,7 +4620,7 @@ Alien::libtermkey                  0.22  P/PE/PEVANS/Alien-libtermkey-0.22.tar.g
 Alien::libtickit                   0.16  P/PE/PEVANS/Alien-libtickit-0.16.tar.gz
 Alien::libtiff                     1.02  S/SL/SLAFFAN/Alien-libtiff-1.02.tar.gz
 Alien::libtool                     0.15  P/PL/PLICEASE/Alien-libtool-0.15.tar.gz
-Alien::LibTorch                   0.002  C/CJ/CJCOLLIER/Alien-LibTorch-0.002.tar.gz
+Alien::LibTorch                   0.003  C/CJ/CJCOLLIER/Alien-LibTorch-0.003.tar.gz
 Alien::libudev                     0.15  A/AT/ATHREEF/Alien-libudev-0.15.tar.gz
 Alien::libui                       0.03  S/SA/SANKO/Alien-libui-0.03.tar.gz
 Alien::liburing                   0.103  S/SI/SIMCOP/Alien-liburing-0.103.tar.gz
