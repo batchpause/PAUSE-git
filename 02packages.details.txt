@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275820
-Last-Updated: Tue, 08 Dec 2026 16:29:01 GMT
+Last-Updated: Tue, 08 Dec 2026 17:54:33 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -273622,7 +273622,7 @@ Yaadgom                            0.09  R/RE/RENTOCRON/Yaadgom-0.09.tar.gz
 YADA                              0.049  S/SY/SYP/AnyEvent-Net-Curl-Queued-0.049.tar.gz
 YADA::Worker                      0.049  S/SY/SYP/AnyEvent-Net-Curl-Queued-0.049.tar.gz
 Yada::Yada::Yada                   1.00  T/TM/TMTM/Yada-Yada-Yada-1.00.tar.gz
-yagg                             1.4100  D/DC/DCOPPIT/yagg-1.4100.tar.gz
+yagg                             1.4200  D/DC/DCOPPIT/yagg-1.4200.tar.gz
 yagg::Config                       0.01  D/DC/DCOPPIT/yagg-1.4004.tar.gz
 yagg::Grammar                     undef  D/DC/DCOPPIT/yagg-1.4004.tar.gz
 yagg::NonterminalParser           undef  D/DC/DCOPPIT/yagg-1.4004.tar.gz
