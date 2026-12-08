@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275815
-Last-Updated: Tue, 08 Dec 2026 00:17:02 GMT
+Last-Updated: Tue, 08 Dec 2026 00:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -201407,7 +201407,7 @@ PDL::Demos::BAD_demo              undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Cartography_demo      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::DSPWindows            0.103  E/ET/ETJ/PDL-DSP-Windows-0.103.tar.gz
 PDL::Demos::Ellipsometry          undef  J/JO/JOVAN/Physics-Ellipsometry-VASE-1.04.tar.gz
-PDL::Demos::FAISS                 undef  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.013.tar.gz
+PDL::Demos::FAISS                 undef  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.014.tar.gz
 PDL::Demos::Func_demo             undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::General               undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Gnuplot               undef  E/ET/ETJ/PDL-Graphics-Gnuplot-2.033.tar.gz
@@ -201685,9 +201685,9 @@ PDL::ML::RAG::Pipeline            0.013  C/CJ/CJCOLLIER/PDL-ML-RAG-0.013.tar.gz
 PDL::ML::RAG::Store               0.013  C/CJ/CJCOLLIER/PDL-ML-RAG-0.013.tar.gz
 PDL::ML::Serve                    0.013  C/CJ/CJCOLLIER/PDL-ML-Serve-0.013.tar.gz
 PDL::ML::Token::SentencePiece     0.014  C/CJ/CJCOLLIER/PDL-ML-Token-SentencePiece-0.014.tar.gz
-PDL::ML::Token::Tokenisers        0.012  C/CJ/CJCOLLIER/PDL-ML-Token-Tokenisers-0.012.tar.gz
-PDL::ML::Vector::FAISS            0.013  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.013.tar.gz
-PDL::ML::Vector::FAISS::Index     0.013  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.013.tar.gz
+PDL::ML::Token::Tokenisers        0.013  C/CJ/CJCOLLIER/PDL-ML-Token-Tokenisers-0.013.tar.gz
+PDL::ML::Vector::FAISS            0.014  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.014.tar.gz
+PDL::ML::Vector::FAISS::Index     0.014  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.014.tar.gz
 PDL::NamedArgs                     0.12  C/CA/CAVANAUGH/PDL-NamedArgs-0.12.tar.gz
 PDL::NDBin                        0.029  E/ET/ETJ/PDL-NDBin-0.029.tar.gz
 PDL::NDBin::Action::Avg           0.029  E/ET/ETJ/PDL-NDBin-0.029.tar.gz
