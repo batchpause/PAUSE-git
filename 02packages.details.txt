@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275820
-Last-Updated: Tue, 08 Dec 2026 12:54:28 GMT
+Last-Updated: Tue, 08 Dec 2026 13:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203405,7 +203405,7 @@ Perl::Critic::Policy::References::RequireSigils 0.001005  B/BB/BBLACKM/Perl-Crit
 Perl::Critic::Policy::RegularExpressions::PreventUselessMetacharacterEscapes 1.000  T/TE/TEODESIAN/Perl-Critic-Policy-RegularExpressions-PreventUselessMetacharacterEscapes-1.000.tar.gz
 Perl::Critic::Policy::RegularExpressions::ProhibitCaptureWithoutTest 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::RegularExpressions::ProhibitComplexRegexes 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
-Perl::Critic::Policy::RegularExpressions::ProhibitEmptyAlternatives 0.006  W/WY/WYANT/Perl-Critic-Policy-RegularExpressions-ProhibitEmptyAlternatives-0.006.tar.gz
+Perl::Critic::Policy::RegularExpressions::ProhibitEmptyAlternatives 0.007  W/WY/WYANT/Perl-Critic-Policy-RegularExpressions-ProhibitEmptyAlternatives-0.007.tar.gz
 Perl::Critic::Policy::RegularExpressions::ProhibitEnumeratedClasses 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::RegularExpressions::ProhibitEscapedMetacharacters 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::RegularExpressions::ProhibitFixedStringMatches 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
