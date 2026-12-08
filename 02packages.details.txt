@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275817
-Last-Updated: Tue, 08 Dec 2026 03:17:02 GMT
+Last-Updated: Tue, 08 Dec 2026 03:54:40 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4846,7 +4846,7 @@ Alien::Xrepo::PackageInfo       v1.0.10  S/SA/SANKO/Alien-Xrepo-v1.0.11.tar.gz
 Alien::Xrepo::Runtime           v1.0.10  S/SA/SANKO/Alien-Xrepo-v1.0.11.tar.gz
 Alien::Xrepo::Runtime::Alt      v1.0.10  S/SA/SANKO/Alien-Xrepo-v1.0.11.tar.gz
 Alien::xz                          0.09  P/PL/PLICEASE/Alien-xz-0.09.tar.gz
-Alien::YAMLScript              0.003008  I/IN/INGY/Alien-YAMLScript-0.3.8.tar.gz
+Alien::YAMLScript              0.003009  I/IN/INGY/Alien-YAMLScript-0.3.9.tar.gz
 Alien::YARA                      v0.0.1  M/MA/MANWAR/Alien-YARA-v0.0.6.tar.gz
 Alien::Z3                         0.002  S/SI/SIMCOP/Alien-Z3-0.002.tar.gz
 Alien::Zcash                      undef  L/LE/LETO/Alien-Zcash-0.01.tar.gz
@@ -22285,38 +22285,38 @@ AWS::Lambda::ResponseWriter       undef  S/SH/SHOGO/AWS-Lambda-0.11.2.tar.gz
 AWS::Networks                      0.01  J/JL/JLMARTIN/AWS-Networks-0.01.tar.gz
 Aws::Polly::Select             20171217  P/PR/PRBRENAN/Aws-Polly-Select-20171217.tar.gz
 Aws::Polly::Select::Speaker       undef  P/PR/PRBRENAN/Aws-Polly-Select-20171217.tar.gz
-AWS::S3                            3.00  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Bucket                   undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::File                     undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::FileIterator             undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::HTTPRequest              undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Owner                    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3                            3.01  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Bucket                   undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::File                     undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::FileIterator             undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::HTTPRequest              undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Owner                    undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
 AWS::S3::Request                  undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::Request::CreateBucket    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::DeleteBucket    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::DeleteFile      undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::DeleteMulti     undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::GetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::GetBucketLocationConstraint undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::GetBucketPolicy undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::GetFileContents undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::GetFileInfo     undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::CreateBucket    undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::DeleteBucket    undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::DeleteFile      undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::DeleteMulti     undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::GetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::GetBucketLocationConstraint undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::GetBucketPolicy undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::GetFileContents undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::GetFileInfo     undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
 AWS::S3::Request::GetObjectAccessControl undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::Request::GetPreSignedUrl undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::ListAllMyBuckets undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::ListBucket      undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::SetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::GetPreSignedUrl undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::ListAllMyBuckets undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::ListBucket      undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::SetBucketAccessControl undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
 AWS::S3::Request::SetBucketLocationConstraint undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::Request::SetBucketPolicy undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Request::SetFileContents undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Request::SetBucketPolicy undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Request::SetFileContents undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
 AWS::S3::Response                 undef  J/JO/JOHND/AWS-S3-0.002.tar.gz
-AWS::S3::ResponseParser           undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Roles::Bucket            undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Roles::BucketAction      undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Roles::Request           undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::ResponseParser           undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Roles::Bucket            undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Roles::BucketAction      undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Roles::Request           undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
 AWS::S3::Signer                   undef  L/LE/LEEJO/AWS-S3-2.00.tar.gz
-AWS::S3::Signer::V4               undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
-AWS::S3::Types                    undef  L/LE/LEEJO/AWS-S3-3.00.tar.gz
+AWS::S3::Signer::V4               undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
+AWS::S3::Types                    undef  L/LE/LEEJO/AWS-S3-3.01.tar.gz
 AWS::Signature4                    1.02  L/LD/LDS/AWS-Signature4-1.02.tar.gz
 AWS::Signature::V2                 0.01  K/KA/KABLAMO/AWS-Signature-V2-0.01.tar.gz
 AWS::Signature::V4                0.004  P/PO/POLETTIX/AWS-Signature-V4-0.004.tar.gz
@@ -274361,8 +274361,8 @@ YAML::yq::Helper               0.002000  V/VV/VVELOX/YAML-yq-Helper-0.2.0.tar.gz
 yaml_mapping                      undef  T/TI/TINITA/YAML-1.321.tar.gz
 yaml_scalar                       undef  T/TI/TINITA/YAML-1.321.tar.gz
 yaml_sequence                     undef  T/TI/TINITA/YAML-1.321.tar.gz
-YAMLScript                     0.003008  I/IN/INGY/YAMLScript-0.3.8.tar.gz
-YAMLScript::Alien                 undef  I/IN/INGY/YAMLScript-0.3.8.tar.gz
+YAMLScript                     0.003009  I/IN/INGY/YAMLScript-0.3.9.tar.gz
+YAMLScript::Alien                 undef  I/IN/INGY/YAMLScript-0.3.9.tar.gz
 YAMLScript::Base                  undef  I/IN/INGY/YAMLScript-0.0.7.tar.gz
 YAMLScript::Call                  undef  I/IN/INGY/YAMLScript-0.0.16.tar.gz
 YAMLScript::CLI                   undef  I/IN/INGY/YAMLScript-0.1.3.tar.gz
