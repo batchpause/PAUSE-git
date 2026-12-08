@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275817
-Last-Updated: Tue, 08 Dec 2026 01:29:02 GMT
+Last-Updated: Tue, 08 Dec 2026 01:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -33238,7 +33238,7 @@ Calendar::Functions                1.02  B/BA/BARBIE/Calendar-List-1.02.tar.gz
 Calendar::Gregorian                0.25  M/MA/MANWAR/Calendar-Gregorian-0.25.tar.gz
 Calendar::Hebrew                   0.15  M/MA/MANWAR/Calendar-Hebrew-0.15.tar.gz
 Calendar::Hijri                    0.43  M/MA/MANWAR/Calendar-Hijri-0.43.tar.gz
-Calendar::Indonesia::Holiday      0.355  P/PE/PERLANCAR/Calendar-Indonesia-Holiday-0.355.tar.gz
+Calendar::Indonesia::Holiday      0.356  P/PE/PERLANCAR/Calendar-Indonesia-Holiday-0.356.tar.gz
 Calendar::Japanese::Acme::Syukujitsu 0.01  M/MU/MUTO/Calendar-Japanese-Acme-Syukujitsu-0.01.tar.gz
 Calendar::Japanese::Holiday        0.07  K/KZ/KZTOMITA/Calendar-Japanese-Holiday-0.07.tar.gz
 Calendar::Julian                   0.17  M/MA/MANWAR/Calendar-Julian-0.17.tar.gz
