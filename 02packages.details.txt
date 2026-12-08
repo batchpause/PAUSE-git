@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275820
-Last-Updated: Tue, 08 Dec 2026 16:17:01 GMT
+Last-Updated: Tue, 08 Dec 2026 16:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -16729,27 +16729,27 @@ App::tchart                       0.062  P/PE/PERLANCAR/App-tchart-0.062.tar.gz
 App::tcpproxy                     0.005  G/GE/GETTY/App-tcpproxy-0.005.tar.gz
 App::td                           0.112  P/PE/PERLANCAR/App-td-0.112.tar.gz
 App::TDWTF                        0.003  M/MG/MGV/WebService-TDWTF-0.003.tar.gz
-App::teai                          0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Address                 0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Bus                     0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Config                  0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Dash                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Dash::Ctx               0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Dash::Mail              0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Dash::Rounds            0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Dash::Sessions          0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Dash::Threads           0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Err                     0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Exec                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Hook                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Lead                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Lock                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::MCP                     0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::MCP::Tools              0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Presence                0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Round                   0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Session                 0.08  E/EG/EGOR/App-teai-0.08.tar.gz
-App::teai::Wire                    0.08  E/EG/EGOR/App-teai-0.08.tar.gz
+App::teai                          0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Address                 0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Bus                     0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Config                  0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Dash                    0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Dash::Ctx               0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Dash::Mail              0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Dash::Rounds            0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Dash::Sessions          0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Dash::Threads           0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Err                     0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Exec                    0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Hook                    0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Lead                    0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Lock                    0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::MCP                     0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::MCP::Tools              0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Presence                0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Round                   0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Session                 0.09  E/EG/EGOR/App-teai-0.09.tar.gz
+App::teai::Wire                    0.09  E/EG/EGOR/App-teai-0.09.tar.gz
 App::Tel                       0.201601  R/RD/RDRAKE/App-Tel-0.201601.tar.gz
 App::Tel::Color                   undef  R/RD/RDRAKE/App-Tel-0.201601.tar.gz
 App::Tel::Color::Base               0.2  R/RD/RDRAKE/App-Tel-0.201601.tar.gz
