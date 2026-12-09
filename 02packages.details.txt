@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275526
-Last-Updated: Wed, 09 Dec 2026 16:54:28 GMT
+Line-Count:   275528
+Last-Updated: Wed, 09 Dec 2026 17:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -68829,6 +68829,7 @@ Dist::Zilla::MintingProfile::JSAN  0.06  N/NP/NPLATONOV/Dist-Zilla-Plugin-JSAN-0
 Dist::Zilla::MintingProfile::MapMetro::Map 0.1501  C/CS/CSSON/Dist-Zilla-MintingProfile-MapMetro-Map-0.1501.tar.gz
 Dist::Zilla::MintingProfile::Milla undef  M/MI/MIYAGAWA/Dist-Milla-v1.0.22.tar.gz
 Dist::Zilla::MintingProfile::MooseXDeclare 0.200  D/DB/DBR/Dist-Zilla-MintingProfile-MooseXDeclare-0.200.tar.gz
+Dist::Zilla::MintingProfile::PerlFoundry 1.0002  G/GE/GEEKRUTH/Dist-Zilla-PluginBundle-PerlFoundry-1.0002.tar.gz
 Dist::Zilla::MintingProfile::PLTK v0.2.0  D/DB/DBR/Dist-Zilla-MintingProfile-PLTK-0.2.0.tar.gz
 Dist::Zilla::MintingProfile::Project::OSM v0.2.0  D/DB/DBR/Dist-Zilla-MintingProfile-Project-OSM-0.2.0.tar.gz
 Dist::Zilla::MintingProfile::RTx   0.15  B/BP/BPS/Dist-Zilla-MintingProfile-RTx-0.15.tar.gz
@@ -69765,6 +69766,7 @@ Dist::Zilla::PluginBundle::NUFFIN  0.01  N/NU/NUFFIN/Dist-Zilla-PluginBundle-NUF
 Dist::Zilla::PluginBundle::ODYNIEC 0.021  O/OD/ODYNIEC/Dist-Zilla-PluginBundle-ODYNIEC-0.021.tar.gz
 Dist::Zilla::PluginBundle::OYOULE v2.1.1  O/OY/OYOULE/Dist-Zilla-PluginBundle-OYOULE-2.1.1.tar.gz
 Dist::Zilla::PluginBundle::PDONELAN 1.201  P/PD/PDONELAN/Dist-Zilla-PluginBundle-PDONELAN-1.201.tar.gz
+Dist::Zilla::PluginBundle::PerlFoundry 1.0002  G/GE/GEEKRUTH/Dist-Zilla-PluginBundle-PerlFoundry-1.0002.tar.gz
 Dist::Zilla::PluginBundle::PERLSRVDE v1.1.1  P/PE/PERLSRVDE/Dist-Zilla-PERLSRVDE-1.1.1.tar.gz
 Dist::Zilla::PluginBundle::Prereqs 0.93  B/BB/BBYRD/Dist-Zilla-PluginBundle-Prereqs-0.93.tar.gz
 Dist::Zilla::PluginBundle::Prophet 0.001  I/IO/IOANR/Prophet-Devel-0.001.tar.gz
@@ -130725,12 +130727,12 @@ Lingua::GA::Gramadoir::Languages::zh undef  S/SC/SCANNELL/Lingua-GA-Gramadoir-0.
 Lingua::Generic::Information     v0.1.0  L/LI/LION/Lingua-Generic-Information-v0.01.tar.gz
 Lingua::Generic::Information::Data v0.1.0  L/LI/LION/Lingua-Generic-Information-v0.01.tar.gz
 Lingua::Generic::Information::Language v0.1.0  L/LI/LION/Lingua-Generic-Information-v0.01.tar.gz
-Lingua::Generic::Interface       v0.3.0  L/LI/LION/Lingua-Generic-Interface-v0.03.tar.gz
-Lingua::Generic::Interface::Base v0.3.0  L/LI/LION/Lingua-Generic-Interface-v0.03.tar.gz
-Lingua::Generic::Interface::Element v0.3.0  L/LI/LION/Lingua-Generic-Interface-v0.03.tar.gz
-Lingua::Generic::Interface::Fragment v0.3.0  L/LI/LION/Lingua-Generic-Interface-v0.03.tar.gz
-Lingua::Generic::Interface::Modifier v0.3.0  L/LI/LION/Lingua-Generic-Interface-v0.03.tar.gz
-Lingua::Generic::Interface::Word v0.3.0  L/LI/LION/Lingua-Generic-Interface-v0.03.tar.gz
+Lingua::Generic::Interface       v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
+Lingua::Generic::Interface::Base v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
+Lingua::Generic::Interface::Element v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
+Lingua::Generic::Interface::Fragment v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
+Lingua::Generic::Interface::Modifier v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
+Lingua::Generic::Interface::Word v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
 Lingua::GL::Stemmer                0.02  N/NE/NEILB/Lingua-PT-Stemmer-0.02.tar.gz
 Lingua::GLE::Num2Word          0.2603300  P/PE/PETAMEM/Lingua-GLE-Num2Word-0.2603300.tar.gz
 Lingua::GLE::Word2Num          0.2603300  P/PE/PETAMEM/Lingua-GLE-Word2Num-0.2603300.tar.gz
@@ -234658,7 +234660,7 @@ SubBusFrame                        0.01  D/DM/DMUSGR/Glade-Perl-0.57.tar.gz
 Subclass::Of                      0.009  T/TO/TOBYINK/Subclass-Of-0.009.tar.gz
 Subfileselection1                  0.01  D/DM/DMUSGR/Glade-Perl-0.57.tar.gz
 subimp                            undef  G/GR/GRICHTER/Embperl-3.0.1.tar.gz
-Sublike::Extended                  0.42  P/PE/PEVANS/XS-Parse-Sublike-0.42.tar.gz
+Sublike::Extended                  0.43  P/PE/PEVANS/XS-Parse-Sublike-0.43.tar.gz
 Submodules                       1.0015  Z/ZA/ZARABOZO/Submodules-1.0015.tar.gz
 Submodules::Result               1.0015  Z/ZA/ZARABOZO/Submodules-1.0015.tar.gz
 subroutines                       0.001  P/PE/PERLANCAR/subroutines-0.001.tar.gz
@@ -273138,8 +273140,8 @@ XS::Parse::Infix::FromPerl         0.10  P/PE/PEVANS/XS-Parse-Keyword-FromPerl-0
 XS::Parse::Keyword                 0.51  P/PE/PEVANS/XS-Parse-Keyword-0.51.tar.gz
 XS::Parse::Keyword::Builder        0.51  P/PE/PEVANS/XS-Parse-Keyword-0.51.tar.gz
 XS::Parse::Keyword::FromPerl       0.10  P/PE/PEVANS/XS-Parse-Keyword-FromPerl-0.10.tar.gz
-XS::Parse::Sublike                 0.42  P/PE/PEVANS/XS-Parse-Sublike-0.42.tar.gz
-XS::Parse::Sublike::Builder        0.42  P/PE/PEVANS/XS-Parse-Sublike-0.42.tar.gz
+XS::Parse::Sublike                 0.43  P/PE/PEVANS/XS-Parse-Sublike-0.43.tar.gz
+XS::Parse::Sublike::Builder        0.43  P/PE/PEVANS/XS-Parse-Sublike-0.43.tar.gz
 XS::STL::ErrorCategory            undef  S/SY/SYBER/XS-Framework-1.6.2.tar.gz
 XS::STL::ErrorCode                undef  S/SY/SYBER/XS-Framework-1.6.2.tar.gz
 XS::TCC                            0.05  S/SM/SMUELLER/XS-TCC-0.05.tar.gz

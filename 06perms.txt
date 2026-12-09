@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683592
+Line-Count:  683594
 Written-By:  PAUSE version 1.005
-Date:        Wed, 09 Dec 2026 15:56:02 GMT
+Date:        Wed, 09 Dec 2026 17:17:54 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -132721,6 +132721,7 @@ Dist::Zilla::MintingProfile::MooseXDeclare,DBR,f
 Dist::Zilla::MintingProfile::Moz,REDICAPS,f
 Dist::Zilla::MintingProfile::PLTK,DBR,f
 Dist::Zilla::MintingProfile::Pcore,ZDM,f
+Dist::Zilla::MintingProfile::PerlFoundry,GEEKRUTH,f
 Dist::Zilla::MintingProfile::Project::OSM,DBR,f
 Dist::Zilla::MintingProfile::RTx,ALEXMV,c
 Dist::Zilla::MintingProfile::RTx,BPS,f
@@ -134072,6 +134073,7 @@ Dist::Zilla::PluginBundle::PDONELAN,PDONELAN,f
 Dist::Zilla::PluginBundle::PERLSRVDE,PERLSRVDE,f
 Dist::Zilla::PluginBundle::PadrePlugin,AZAWAWI,f
 Dist::Zilla::PluginBundle::Pcore,ZDM,f
+Dist::Zilla::PluginBundle::PerlFoundry,GEEKRUTH,f
 Dist::Zilla::PluginBundle::Prereqs,BBYRD,f
 Dist::Zilla::PluginBundle::Prophet,IOANR,f
 Dist::Zilla::PluginBundle::QBit,MADSKILL,f
