@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275526
-Last-Updated: Wed, 09 Dec 2026 02:17:02 GMT
+Last-Updated: Wed, 09 Dec 2026 02:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -118484,7 +118484,7 @@ Image::Libpuzzle                   0.07  E/ES/ESTRABD/Image-Libpuzzle-0.07.tar.g
 Image::LibRaw                      0.03  T/TO/TOKUHIROM/Image-LibRaw-0.03.tar.gz
 Image::LibRSVG                     0.07  T/TO/TOMSON/Image-LibRSVG-0.07.tar.gz
 Image::libsiftfast                 0.03  M/MI/MIKI/Image-libsiftfast-0.03.tar.gz
-Image::Magick                  7.001001  J/JC/JCRISTY/Image-Magick-7.1.2-3.tar.gz
+Image::Magick                    v7.1.2  J/JC/JCRISTY/Image-Magick-7.1.2-38.tar.gz
 Image::Magick::Brand               0.01  A/AR/AROTH/Image-Magick-Brand-0.01.tar.gz
 Image::Magick::Chart               1.07  R/RS/RSAVAGE/Image-Magick-Chart-1.07.tgz
 Image::Magick::Chart::HorizontalBars 1.07  R/RS/RSAVAGE/Image-Magick-Chart-1.07.tgz
