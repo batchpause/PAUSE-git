@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275528
-Last-Updated: Wed, 09 Dec 2026 18:17:02 GMT
+Line-Count:   275529
+Last-Updated: Wed, 09 Dec 2026 19:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -240974,6 +240974,7 @@ Test::Clustericious::Log::Appender 1.29  P/PL/PLICEASE/Clustericious-1.29.tar.gz
 Test::Cmd                          1.09  N/NE/NEILB/Test-Cmd-1.09.tar.gz
 Test::Cmd::Common                  1.09  N/NE/NEILB/Test-Cmd-1.09.tar.gz
 Test::Code::TidyAll                0.85  D/DR/DROLSKY/Code-TidyAll-0.85.tar.gz
+Test::CodeAudit                   0.031  T/TM/TMHALL/Test-CodeAudit-0.031.tar.gz
 Test::CodeGen::Protection          0.06  O/OV/OVID/CodeGen-Protection-0.06.tar.gz
 Test::Collectd::Config           0.1001  F/FA/FAXMODEM/Test-Collectd-Plugins-0.1009.tar.gz
 Test::Collectd::Plugins          0.1009  F/FA/FAXMODEM/Test-Collectd-Plugins-0.1009.tar.gz
