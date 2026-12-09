@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275528
-Last-Updated: Wed, 09 Dec 2026 17:17:02 GMT
+Last-Updated: Wed, 09 Dec 2026 17:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124717,7 +124717,7 @@ JSON::Schema::Modern::Vocabulary::Validation 0.655  E/ET/ETHER/JSON-Schema-Moder
 JSON::Schema::Null                0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
 JSON::Schema::Result              0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
 JSON::Schema::Shorthand          v0.0.2  Y/YA/YANICK/JSON-Schema-Shorthand-0.0.2.tar.gz
-JSON::Schema::Tiny                0.037  E/ET/ETHER/JSON-Schema-Tiny-0.037.tar.gz
+JSON::Schema::Tiny                0.038  E/ET/ETHER/JSON-Schema-Tiny-0.038.tar.gz
 JSON::Schema::ToJSON               0.20  L/LE/LEEJO/JSON-Schema-ToJSON-0.20.tar.gz
 JSON::Schema::Types               0.001  E/ET/ETHER/JSON-Schema-Types-0.001.tar.gz
 JSON::Schema::Validate         0.009002  J/JD/JDEGUEST/JSON-Schema-Validate-v0.9.2.tar.gz
