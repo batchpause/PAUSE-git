@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275526
-Last-Updated: Wed, 09 Dec 2026 15:17:03 GMT
+Last-Updated: Wed, 09 Dec 2026 15:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -225070,8 +225070,8 @@ Sereal::Path::Constants           4.004  I/IK/IKRUGLOV/Sereal-Path-4.004.tar.gz
 Sereal::Path::Iterator            4.004  I/IK/IKRUGLOV/Sereal-Path-4.004.tar.gz
 Sereal::Path::Tie                 4.004  I/IK/IKRUGLOV/Sereal-Path-4.004.tar.gz
 Sereal::Performance               undef  Y/YV/YVES/Sereal-Decoder-7.011.tar.gz
-Sereal::Splitter                  0.840  D/DA/DAMS/Sereal-Splitter-0.840.tar.gz
-Sereal::Splitter::Constants       0.830  D/DA/DAMS/Sereal-Splitter-0.840.tar.gz
+Sereal::Splitter                  7.011  Y/YV/YVES/Sereal-Splitter-7.011.tar.gz
+Sereal::Splitter::Constants       7.011  Y/YV/YVES/Sereal-Splitter-7.011.tar.gz
 SerealX::Store                    0.003  G/GV/GVL/SerealX-Store-0.003.tar.gz
 Serengeti                          0.00  C/CL/CLAESJAC/Serengeti-0.00.tar.gz
 Serengeti::Backend::Native        undef  C/CL/CLAESJAC/Serengeti-0.00.tar.gz
