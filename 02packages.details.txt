@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275538
-Last-Updated: Wed, 09 Dec 2026 20:41:02 GMT
+Last-Updated: Wed, 09 Dec 2026 21:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -225067,21 +225067,21 @@ Sepia::Xref                        0.65  S/SE/SEANO/Sepia-0.992.tar.gz
 Seq::Iter                         0.001  P/PE/PERLANCAR/Seq-Iter-0.001.tar.gz
 SeqDiff                           undef  B/BL/BLUECURIO/SeqDiff/SeqDiff-v0.1.tar.gz
 Ser::BinRPC                        0.01  T/TM/TMA/Ser-BinRPC-0.01.tar.gz
-Sereal                            7.011  Y/YV/YVES/Sereal-7.011.tar.gz
+Sereal                            7.012  Y/YV/YVES/Sereal-7.012.tar.gz
 Sereal::Dclone                    0.003  D/DB/DBOOK/Sereal-Dclone-0.003.tar.gz
-Sereal::Decoder                   7.011  Y/YV/YVES/Sereal-Decoder-7.011.tar.gz
-Sereal::Decoder::Constants        7.011  Y/YV/YVES/Sereal-Decoder-7.011.tar.gz
-Sereal::Encoder                   7.011  Y/YV/YVES/Sereal-Encoder-7.011.tar.gz
-Sereal::Encoder::Constants        7.011  Y/YV/YVES/Sereal-Encoder-7.011.tar.gz
-Sereal::Merger                    7.011  Y/YV/YVES/Sereal-Merger-7.011.tar.gz
-Sereal::Merger::Constants         7.011  Y/YV/YVES/Sereal-Merger-7.011.tar.gz
-Sereal::Path                      7.011  Y/YV/YVES/Sereal-Path-7.011.tar.gz
-Sereal::Path::Constants           7.011  Y/YV/YVES/Sereal-Path-7.011.tar.gz
-Sereal::Path::Iterator            7.011  Y/YV/YVES/Sereal-Path-7.011.tar.gz
-Sereal::Path::Tie                 7.011  Y/YV/YVES/Sereal-Path-7.011.tar.gz
-Sereal::Performance               undef  Y/YV/YVES/Sereal-Decoder-7.011.tar.gz
-Sereal::Splitter                  7.011  Y/YV/YVES/Sereal-Splitter-7.011.tar.gz
-Sereal::Splitter::Constants       7.011  Y/YV/YVES/Sereal-Splitter-7.011.tar.gz
+Sereal::Decoder                   7.012  Y/YV/YVES/Sereal-Decoder-7.012.tar.gz
+Sereal::Decoder::Constants        7.012  Y/YV/YVES/Sereal-Decoder-7.012.tar.gz
+Sereal::Encoder                   7.012  Y/YV/YVES/Sereal-Encoder-7.012.tar.gz
+Sereal::Encoder::Constants        7.012  Y/YV/YVES/Sereal-Encoder-7.012.tar.gz
+Sereal::Merger                    7.012  Y/YV/YVES/Sereal-Merger-7.012.tar.gz
+Sereal::Merger::Constants         7.012  Y/YV/YVES/Sereal-Merger-7.012.tar.gz
+Sereal::Path                      7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
+Sereal::Path::Constants           7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
+Sereal::Path::Iterator            7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
+Sereal::Path::Tie                 7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
+Sereal::Performance               undef  Y/YV/YVES/Sereal-Decoder-7.012.tar.gz
+Sereal::Splitter                  7.012  Y/YV/YVES/Sereal-Splitter-7.012.tar.gz
+Sereal::Splitter::Constants       7.012  Y/YV/YVES/Sereal-Splitter-7.012.tar.gz
 SerealX::Store                    0.003  G/GV/GVL/SerealX-Store-0.003.tar.gz
 Serengeti                          0.00  C/CL/CLAESJAC/Serengeti-0.00.tar.gz
 Serengeti::Backend::Native        undef  C/CL/CLAESJAC/Serengeti-0.00.tar.gz
@@ -273340,7 +273340,7 @@ Yaadgom                            0.09  R/RE/RENTOCRON/Yaadgom-0.09.tar.gz
 YADA                              0.049  S/SY/SYP/AnyEvent-Net-Curl-Queued-0.049.tar.gz
 YADA::Worker                      0.049  S/SY/SYP/AnyEvent-Net-Curl-Queued-0.049.tar.gz
 Yada::Yada::Yada                   1.00  T/TM/TMTM/Yada-Yada-Yada-1.00.tar.gz
-yagg                             1.4200  D/DC/DCOPPIT/yagg-1.4200.tar.gz
+yagg                             1.4300  D/DC/DCOPPIT/yagg-1.4300.tar.gz
 yagg::Config                       0.01  D/DC/DCOPPIT/yagg-1.4004.tar.gz
 yagg::Grammar                     undef  D/DC/DCOPPIT/yagg-1.4004.tar.gz
 yagg::NonterminalParser           undef  D/DC/DCOPPIT/yagg-1.4004.tar.gz
