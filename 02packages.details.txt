@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275526
-Last-Updated: Wed, 09 Dec 2026 10:29:01 GMT
+Last-Updated: Wed, 09 Dec 2026 10:54:18 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -125222,8 +125222,8 @@ Keybinder                          0.03  D/DM/DMOL/Keybinder-0.03.tar.gz
 KeyedMutex                         0.06  K/KA/KAZUHO/KeyedMutex-0.06.tar.gz
 KeyedMutex::Lock                  undef  K/KA/KAZUHO/KeyedMutex-0.06.tar.gz
 KeyedMutex::Memcached              0.05  K/KA/KARUPA/KeyedMutex-Memcached-0.05.tar.gz
-KeyNub::LicDongle              1.001001  A/AB/ABTOOLS/KeyNub-LicDongle-1.1.1.tar.gz
-KeyNub::LicDongle::Error       1.001001  A/AB/ABTOOLS/KeyNub-LicDongle-1.1.1.tar.gz
+KeyNub::LicDongle              1.002000  A/AB/ABTOOLS/KeyNub-LicDongle-1.2.0.tar.gz
+KeyNub::LicDongle::Error       1.002000  A/AB/ABTOOLS/KeyNub-LicDongle-1.2.0.tar.gz
 KeyspecRecorder                4.000007  T/TS/TSIBLEY/App-RecordStream-4.0.7.tar.gz
 Keystone::ContentURL::Elsevier    undef  M/MI/MIRK/Keystone-Resolver-1.23.tar.gz
 Keystone::Resolver                 1.23  M/MI/MIRK/Keystone-Resolver-1.23.tar.gz
