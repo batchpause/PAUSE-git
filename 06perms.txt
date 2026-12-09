@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683579
+Line-Count:  683584
 Written-By:  PAUSE version 1.005
-Date:        Wed, 09 Dec 2026 00:42:26 GMT
+Date:        Wed, 09 Dec 2026 01:30:24 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -581422,6 +581422,9 @@ SPVM::Go::Context::Value,KIMOTO,f
 SPVM::Go::Coroutine,KIMOTO,f
 SPVM::Go::Duration_1l,KIMOTO,f
 SPVM::Go::Error::IOTimeout,KIMOTO,f
+SPVM::Go::Exec,KIMOTO,f
+SPVM::Go::Exec::Cmd,KIMOTO,f
+SPVM::Go::File,KIMOTO,f
 SPVM::Go::Fsnotify,KIMOTO,f
 SPVM::Go::Fsnotify::Event,KIMOTO,f
 SPVM::Go::Goroutine,KIMOTO,f
@@ -581440,6 +581443,7 @@ SPVM::Go::Schedule::Task,KIMOTO,f
 SPVM::Go::Select,KIMOTO,f
 SPVM::Go::Select::Case,KIMOTO,f
 SPVM::Go::Select::Result,KIMOTO,f
+SPVM::Go::Signal,KIMOTO,f
 SPVM::Go::Sync::WaitGroup,KIMOTO,f
 SPVM::Go::Time,KIMOTO,f
 SPVM::Go::UV,KIMOTO,f
@@ -581464,6 +581468,7 @@ SPVM::Go::UV::Handle::Timer,KIMOTO,f
 SPVM::Go::UV::Loop,KIMOTO,f
 SPVM::Go::UV::Request,KIMOTO,f
 SPVM::Go::UV::Request::Write,KIMOTO,f
+SPVM::Go::WaitGroup,KIMOTO,f
 SPVM::HTTP::Minimal,KIMOTO,f
 SPVM::HTTP::Minimal::Headers,KIMOTO,f
 SPVM::HTTP::Minimal::Message,KIMOTO,f
