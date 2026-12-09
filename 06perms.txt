@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683604
+Line-Count:  683607
 Written-By:  PAUSE version 1.005
-Date:        Wed, 09 Dec 2026 20:17:57 GMT
+Date:        Wed, 09 Dec 2026 22:42:25 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -356327,6 +356327,7 @@ Langertha::Output,GETTY,f
 Langertha::Output::Tools,GETTY,f
 Langertha::Plugin,GETTY,f
 Langertha::Plugin::Langfuse,GETTY,f
+Langertha::Plugin::OTel,GETTY,f
 Langertha::Pricing,GETTY,f
 Langertha::PromptCache,GETTY,f
 Langertha::Raid,GETTY,f
@@ -356479,6 +356480,7 @@ Langertha::Role::ThinkTag,GETTY,f
 Langertha::Role::ToolResultImages,GETTY,f
 Langertha::Role::ToolResultPDF,GETTY,f
 Langertha::Role::Tools,GETTY,f
+Langertha::Role::TracePlugin,GETTY,f
 Langertha::Role::Transcription,GETTY,f
 Langertha::RunContext,GETTY,f
 Langertha::Runtime::Knobs,GETTY,f
@@ -356529,6 +356531,7 @@ Langertha::Tool,GETTY,f
 Langertha::ToolCall,GETTY,f
 Langertha::ToolChoice,GETTY,f
 Langertha::ToolResult,GETTY,f
+Langertha::Trace::OTLP,GETTY,f
 Langertha::Usage,GETTY,f
 Langertha::UsageRecord,GETTY,f
 Langertha::VLLMHook::Config,GETTY,f
