@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275526
-Last-Updated: Wed, 09 Dec 2026 13:41:02 GMT
+Last-Updated: Wed, 09 Dec 2026 14:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -116811,7 +116811,7 @@ HTTP::Headers::Fast::XS           0.001  X/XS/XSAWYERX/HTTP-Headers-Fast-XS-0.00
 HTTP::Headers::Patch::DontUseStorable 0.062  P/PE/PERLANCAR/HTTP-Headers-Patch-DontUseStorable-0.062.tar.gz
 HTTP::Headers::UserAgent           3.09  N/NE/NEILB/HTTP-Headers-UserAgent-3.09.tar.gz
 HTTP::Headers::Util                7.04  O/OA/OALDERS/HTTP-Message-7.04.tar.gz
-HTTP::libsfparse               0.000009  R/RR/RRWO/HTTP-libsfparse-v0.0.9.tar.gz
+HTTP::libsfparse               0.000010  R/RR/RRWO/HTTP-libsfparse-v0.0.10.tar.gz
 HTTP::Link                        0.001  Z/ZU/ZURBORG/HTTP-Link-0.001.tar.gz
 HTTP::Link::Parser                0.200  T/TO/TOBYINK/HTTP-Link-Parser-0.200.tar.gz
 HTTP::Link::Parser::PlainLiteral  0.103  T/TO/TOBYINK/HTTP-Link-Parser-0.103.tar.gz
@@ -117179,7 +117179,7 @@ HTTP::Status::Const            0.003000  R/RR/RRWO/HTTP-Status-Const-v0.3.0.tar.
 HTTP::StreamParser                0.101  T/TE/TEAM/HTTP-StreamParser-0.101.tar.gz
 HTTP::StreamParser::Request       0.101  T/TE/TEAM/HTTP-StreamParser-0.101.tar.gz
 HTTP::StreamParser::Response      0.101  T/TE/TEAM/HTTP-StreamParser-0.101.tar.gz
-HTTP::StructuredField          0.000009  R/RR/RRWO/HTTP-libsfparse-v0.0.9.tar.gz
+HTTP::StructuredField          0.000010  R/RR/RRWO/HTTP-libsfparse-v0.0.10.tar.gz
 HTTP::StructuredFieldValues        0.01  A/AR/ARGRATH/HTTP-StructuredFieldValues-0.01.tar.gz
 HTTP::Thin                        0.006  P/PE/PERIGRIN/HTTP-Thin-0.006.tar.gz
 HTTP::Thin::UserAgent             0.016  P/PE/PERIGRIN/HTTP-Thin-UserAgent-0.016.tar.gz
@@ -233374,7 +233374,7 @@ Stats::Fermi::FermiDiracStats     undef  K/KO/KOBOLDWIZ/Perl5/Stats-Fermi-0.1.7.
 Stats::Hawking                 0.001003  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
 Stats::Hawking::HawkingTemperature undef  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
 Stats::Hawking::HTRandom          undef  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
-Stats::LikeR                     0.3504  D/DC/DCON/Stats-LikeR-0.3504.tar.gz
+Stats::LikeR                     0.3505  D/DC/DCON/Stats-LikeR-0.3505.tar.gz
 Stats::LikeR::col                  0.28  D/DC/DCON/Stats-LikeR-0.28.tar.gz
 Stats::LikeR::Pred                 0.16  D/DC/DCON/Stats-LikeR-0.16.tar.gz
 Stats::LikeR::Usage              0.3413  D/DC/DCON/Stats-LikeR-0.3413.tar.gz
