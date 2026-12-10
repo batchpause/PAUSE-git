@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683607
+Line-Count:  683613
 Written-By:  PAUSE version 1.005
-Date:        Wed, 09 Dec 2026 22:42:25 GMT
+Date:        Thu, 10 Dec 2026 00:18:30 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -143664,6 +143664,7 @@ Failure::Function,MUENALAN,f
 Failure::Type,MUENALAN,f
 Fair::Profile::SerializableProperty,MARKW,f
 Fake::Encode,INA,f
+Fake::Export::Lib,EXODIST,f
 Fake::Our,INA,f
 FakeApp,GETTY,c
 FakeApp,VANSTYN,f
@@ -562601,6 +562602,9 @@ QColor,AWIN,f
 QColorGroup,AWIN,f
 QComboBox,AWIN,f
 QCursor,AWIN,f
+QDB::DriverBody,EXODIST,f
+QDB::FakeDriver,EXODIST,f
+QDB::Installs,EXODIST,f
 QDBM_File,YAMATO,f
 QDBM_File::InvertedIndex,YAMATO,f
 QDBM_File::InvertedIndex::Document,YAMATO,f
@@ -621428,6 +621432,7 @@ Test::Pod::Spelling,LGODDARD,f
 Test::Pod::Spelling::CommonMistakes,APOCAL,f
 Test::Pod::_parser,DWHEELER,f
 Test::Pod::_parser,ETHER,c
+Test::Pool,EXODIST,f
 Test::Portability::Files,ABRAXXA,c
 Test::Portability::Files,SAPER,f
 Test::PostgreSQL,JJNAPIORK,f
@@ -671331,6 +671336,7 @@ YUM::RepoQuery::Schema::Primary::Version10::Requires,RSRCHBOY,f
 YVDHOVE::List,YVDHOVE,f
 YVDHOVE::String,YVDHOVE,f
 YVDHOVE::System,YVDHOVE,f
+YYY,EXODIST,f
 YYZ,HANDOFF,c
 YYZ,MSCHWERN,f
 Yaadgom,RENTOCRON,f
