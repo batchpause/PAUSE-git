@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275550
-Last-Updated: Thu, 10 Dec 2026 08:17:02 GMT
+Last-Updated: Thu, 10 Dec 2026 08:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -13053,7 +13053,7 @@ App::MultiModule::Test::SmartMerge 1.161240  D/DI/DIEDERICH/App-MultiModule-Task
 App::MultiModule::Test::SMTPGateway 1.162230  D/DI/DIEDERICH/App-MultiModule-Tasks-SMTPGateway-1.162230.tar.gz
 App::MultiModule::Test::StatefulStream 1.171870  D/DI/DIEDERICH/App-MultiModule-1.171870.tar.gz
 App::MultiSsh                      0.26  I/IV/IVANWILLS/App-MultiSsh-0.26.tar.gz
-App::Music::ChordPro           v6.101.0  J/JV/JV/App-Music-ChordPro-6.101.0.tar.gz
+App::Music::ChordPro           v6.110.0  J/JV/JV/App-Music-ChordPro-6.110.0.tar.gz
 App::Music::PlayTab               2.904  J/JV/JV/App-Music-PlayTab-2.904.tar.gz
 App::Music::PlayTab::PostScript::Preamble 1.003  J/JV/JV/App-Music-PlayTab-2.027.tar.gz
 App::MusicExpo                    1.003  M/MG/MGV/App-MusicExpo-1.003.tar.gz
@@ -44662,7 +44662,7 @@ Chloro::Types                      0.07  D/DR/DROLSKY/Chloro-0.07.tar.gz
 Chloro::Types::Internal            0.07  D/DR/DROLSKY/Chloro-0.07.tar.gz
 Choice                            undef  S/ST/STDCRM/ZZZ-SDK-0.0.2.tar.gz
 Chooser                             2.0  V/VV/VVELOX/Chooser-2.0.0.tar.gz
-chordpro                       v6.101.0  J/JV/JV/App-Music-ChordPro-6.101.0.tar.gz
+chordpro                       v6.110.0  J/JV/JV/App-Music-ChordPro-6.110.0.tar.gz
 Chorus::Sample::Cursors            1.03  I/IV/IVORRACH/Chorus/Chorus-Expert-1.03.tar.gz
 Chouette                          0.102  F/FR/FRACTAL/Chouette-0.102.tar.gz
 Chouette::Context                 undef  F/FR/FRACTAL/Chouette-0.102.tar.gz
