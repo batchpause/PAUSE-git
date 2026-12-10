@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275550
-Last-Updated: Thu, 10 Dec 2026 07:41:02 GMT
+Last-Updated: Thu, 10 Dec 2026 08:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -61689,15 +61689,15 @@ DBD::File::st                      0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Statement               0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Table                   0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::TableSource::FileSystem 0.45  H/HM/HMBRAND/DBI-1.652.tgz
-DBD::Firebird                      1.48  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::db                  1.48  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::dr                  1.48  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::st                  1.48  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
-DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.48.tar.gz
+DBD::Firebird                      1.49  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::db                  1.49  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::dr                  1.49  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::st                  1.49  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
+DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.49.tar.gz
 DBD::Fulcrum                       0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::db                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::dr                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
@@ -130734,12 +130734,12 @@ Lingua::GA::Gramadoir::Languages::zh undef  S/SC/SCANNELL/Lingua-GA-Gramadoir-0.
 Lingua::Generic::Information     v0.1.0  L/LI/LION/Lingua-Generic-Information-v0.01.tar.gz
 Lingua::Generic::Information::Data v0.1.0  L/LI/LION/Lingua-Generic-Information-v0.01.tar.gz
 Lingua::Generic::Information::Language v0.1.0  L/LI/LION/Lingua-Generic-Information-v0.01.tar.gz
-Lingua::Generic::Interface       v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
-Lingua::Generic::Interface::Base v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
-Lingua::Generic::Interface::Element v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
-Lingua::Generic::Interface::Fragment v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
-Lingua::Generic::Interface::Modifier v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
-Lingua::Generic::Interface::Word v0.4.0  L/LI/LION/Lingua-Generic-Interface-v0.04.tar.gz
+Lingua::Generic::Interface       v0.5.0  L/LI/LION/Lingua-Generic-Interface-v0.05.tar.gz
+Lingua::Generic::Interface::Base v0.5.0  L/LI/LION/Lingua-Generic-Interface-v0.05.tar.gz
+Lingua::Generic::Interface::Element v0.5.0  L/LI/LION/Lingua-Generic-Interface-v0.05.tar.gz
+Lingua::Generic::Interface::Fragment v0.5.0  L/LI/LION/Lingua-Generic-Interface-v0.05.tar.gz
+Lingua::Generic::Interface::Modifier v0.5.0  L/LI/LION/Lingua-Generic-Interface-v0.05.tar.gz
+Lingua::Generic::Interface::Word v0.5.0  L/LI/LION/Lingua-Generic-Interface-v0.05.tar.gz
 Lingua::GL::Stemmer                0.02  N/NE/NEILB/Lingua-PT-Stemmer-0.02.tar.gz
 Lingua::GLE::Num2Word          0.2603300  P/PE/PETAMEM/Lingua-GLE-Num2Word-0.2603300.tar.gz
 Lingua::GLE::Word2Num          0.2603300  P/PE/PETAMEM/Lingua-GLE-Word2Num-0.2603300.tar.gz
