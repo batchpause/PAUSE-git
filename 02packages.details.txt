@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275548
-Last-Updated: Thu, 10 Dec 2026 02:17:01 GMT
+Last-Updated: Thu, 10 Dec 2026 02:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -10886,33 +10886,33 @@ App::FileSummoner::CreateFile     0.005  M/MA/MAIO/App-FileSummoner-0.005.tar.gz
 App::FileSummoner::Register       0.005  M/MA/MAIO/App-FileSummoner-0.005.tar.gz
 App::FileSummoner::Register::Rules 0.005  M/MA/MAIO/App-FileSummoner-0.005.tar.gz
 App::FileSummoner::SkeletonDirsFinder 0.005  M/MA/MAIO/App-FileSummoner-0.005.tar.gz
-App::FileSync                  0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Admin           0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Args            0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Base            0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::CLI             0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Client          0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Config          0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Constants       0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Delta           0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::I18N            0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::I18N::en        0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Ignore          0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::IO              0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Lock            0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Merge           0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Platform        0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Process         0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Protocol        0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Scan            0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Server          0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Settings        0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Snapshot        0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Store           0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Transport::Local 0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Transport::SSH  0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Trash           0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
-App::FileSync::Verify          0.004000  N/NH/NHORNE/App-FileSync-0.004.0.tar.gz
+App::FileSync                  0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Admin           0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Args            0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Base            0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::CLI             0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Client          0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Config          0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Constants       0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Delta           0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::I18N            0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::I18N::en        0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Ignore          0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::IO              0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Lock            0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Merge           0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Platform        0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Process         0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Protocol        0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Scan            0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Server          0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Settings        0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Snapshot        0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Store           0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Transport::Local 0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Transport::SSH  0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Trash           0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
+App::FileSync::Verify          0.004001  N/NH/NHORNE/App-FileSync-0.004.1.tar.gz
 App::FileTestUtils                0.005  P/PE/PERLANCAR/App-FileTestUtils-0.005.tar.gz
 App::FileTools::BulkRename::Common 0.07  S/SW/SWESTRUP/App-FileTools-BulkRename-0.07.tar.gz
 App::FileTools::BulkRename::Docs   0.07  S/SW/SWESTRUP/App-FileTools-BulkRename-0.07.tar.gz
@@ -50889,7 +50889,7 @@ Crypt::LE                          0.39  L/LE/LEADER/Crypt-LE-0.39.tar.gz
 Crypt::LE::Challenge::Simple       0.39  L/LE/LEADER/Crypt-LE-0.39.tar.gz
 Crypt::LE::Complete::Simple        0.39  L/LE/LEADER/Crypt-LE-0.39.tar.gz
 Crypt::Libmcrypt               1.000005  L/LZ/LZH/Crypt-Libmcrypt-1.0.5.tar.gz
-Crypt::Liboqs::Sign                0.01  G/GU/GUL/Crypt-Liboqs-Sign-0.01.tar.gz
+Crypt::Liboqs::Sign                0.02  G/GU/GUL/Crypt-Liboqs-Sign-0.02.tar.gz
 Crypt::LibSCEP                     0.09  M/MR/MRSCOTTY/Crypt-LibSCEP-0.09.tar.gz
 Crypt::License                     2.04  M/MI/MIKER/Crypt-License-2.04.tar.gz
 Crypt::License::Notice             1.00  M/MI/MIKER/Crypt-License-2.04.tar.gz
@@ -111898,7 +111898,7 @@ Grep::Query::Parser::QOPS::conj   1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::disj   1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::field_op_value_test 1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::unary  1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
-grepmail                         5.3300  D/DC/DCOPPIT/grepmail-5.3300.tar.gz
+grepmail                         5.3400  D/DC/DCOPPIT/grepmail-5.3400.tar.gz
 GRID::Cluster                      0.04  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
 GRID::Cluster::Handle             undef  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
 GRID::Cluster::Result             undef  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
