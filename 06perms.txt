@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683619
+Line-Count:  683727
 Written-By:  PAUSE version 1.005
-Date:        Thu, 10 Dec 2026 15:42:30 GMT
+Date:        Thu, 10 Dec 2026 16:29:41 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -5444,6 +5444,9 @@ Acme::Presume,NMELNICK,f
 Acme::PrettyCure,MAKAMAKA,c
 Acme::PrettyCure,MIKIHOSHI,f
 Acme::PrettyCure,YAPPO,c
+Acme::PrettyCure::CLI,MAKAMAKA,c
+Acme::PrettyCure::CLI,MIKIHOSHI,f
+Acme::PrettyCure::CLI,YAPPO,c
 Acme::PrettyCure::CureAqua,MAKAMAKA,c
 Acme::PrettyCure::CureAqua,MIKIHOSHI,f
 Acme::PrettyCure::CureAqua,YAPPO,c
@@ -5510,6 +5513,18 @@ Acme::PrettyCure::Fairy,YAPPO,c
 Acme::PrettyCure::Girl,MAKAMAKA,c
 Acme::PrettyCure::Girl,MIKIHOSHI,f
 Acme::PrettyCure::Girl,YAPPO,c
+Acme::PrettyCure::Girl::AngelBerry,MAKAMAKA,c
+Acme::PrettyCure::Girl::AngelBerry,MIKIHOSHI,f
+Acme::PrettyCure::Girl::AngelBerry,YAPPO,c
+Acme::PrettyCure::Girl::AngelPassion,MAKAMAKA,c
+Acme::PrettyCure::Girl::AngelPassion,MIKIHOSHI,f
+Acme::PrettyCure::Girl::AngelPassion,YAPPO,c
+Acme::PrettyCure::Girl::AngelPeach,MAKAMAKA,c
+Acme::PrettyCure::Girl::AngelPeach,MIKIHOSHI,f
+Acme::PrettyCure::Girl::AngelPeach,YAPPO,c
+Acme::PrettyCure::Girl::AngelPine,MAKAMAKA,c
+Acme::PrettyCure::Girl::AngelPine,MIKIHOSHI,f
+Acme::PrettyCure::Girl::AngelPine,YAPPO,c
 Acme::PrettyCure::Girl::CureAce,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureAce,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureAce,YAPPO,c
@@ -5528,6 +5543,9 @@ Acme::PrettyCure::Girl::CureAqua,YAPPO,c
 Acme::PrettyCure::Girl::CureArcana,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureArcana,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureArcana,YAPPO,c
+Acme::PrettyCure::Girl::CureArcanaShadow,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureArcanaShadow,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureArcanaShadow,YAPPO,c
 Acme::PrettyCure::Girl::CureBeat,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureBeat,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureBeat,YAPPO,c
@@ -5555,6 +5573,9 @@ Acme::PrettyCure::Girl::CureBright,YAPPO,c
 Acme::PrettyCure::Girl::CureButterfly,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureButterfly,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureButterfly,YAPPO,c
+Acme::PrettyCure::Girl::CureCandy,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureCandy,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureCandy,YAPPO,c
 Acme::PrettyCure::Girl::CureChocolat,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureChocolat,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureChocolat,YAPPO,c
@@ -5630,6 +5651,9 @@ Acme::PrettyCure::Girl::CureHoney,YAPPO,c
 Acme::PrettyCure::Girl::CureIdol,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureIdol,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureIdol,YAPPO,c
+Acme::PrettyCure::Girl::CureInfini,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureInfini,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureInfini,YAPPO,c
 Acme::PrettyCure::Girl::CureKiss,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureKiss,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureKiss,YAPPO,c
@@ -5681,6 +5705,12 @@ Acme::PrettyCure::Girl::CureMint,YAPPO,c
 Acme::PrettyCure::Girl::CureMiracle,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureMiracle,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureMiracle,YAPPO,c
+Acme::PrettyCure::Girl::CureMirage,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureMirage,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureMirage,YAPPO,c
+Acme::PrettyCure::Girl::CureMofurun,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureMofurun,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureMofurun,YAPPO,c
 Acme::PrettyCure::Girl::CureMoonlight,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureMoonlight,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureMoonlight,YAPPO,c
@@ -5690,9 +5720,15 @@ Acme::PrettyCure::Girl::CureMuse,YAPPO,c
 Acme::PrettyCure::Girl::CureMystic,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureMystic,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureMystic,YAPPO,c
+Acme::PrettyCure::Girl::CureNoble,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureNoble,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureNoble,YAPPO,c
 Acme::PrettyCure::Girl::CureNyammy,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureNyammy,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureNyammy,YAPPO,c
+Acme::PrettyCure::Girl::CureOasis,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureOasis,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureOasis,YAPPO,c
 Acme::PrettyCure::Girl::CurePapaya,MAKAMAKA,c
 Acme::PrettyCure::Girl::CurePapaya,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CurePapaya,YAPPO,c
@@ -5720,6 +5756,9 @@ Acme::PrettyCure::Girl::CurePrincess,YAPPO,c
 Acme::PrettyCure::Girl::CurePrism,MAKAMAKA,c
 Acme::PrettyCure::Girl::CurePrism,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CurePrism,YAPPO,c
+Acme::PrettyCure::Girl::CurePuka,MAKAMAKA,c
+Acme::PrettyCure::Girl::CurePuka,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CurePuka,YAPPO,c
 Acme::PrettyCure::Girl::CureRhythm,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureRhythm,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureRhythm,YAPPO,c
@@ -5759,9 +5798,18 @@ Acme::PrettyCure::Girl::CureSunny,YAPPO,c
 Acme::PrettyCure::Girl::CureSunshine,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureSunshine,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureSunshine,YAPPO,c
+Acme::PrettyCure::Girl::CureSupreme,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureSupreme,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureSupreme,YAPPO,c
 Acme::PrettyCure::Girl::CureSword,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureSword,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureSword,YAPPO,c
+Acme::PrettyCure::Girl::CureTender,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureTender,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureTender,YAPPO,c
+Acme::PrettyCure::Girl::CureTomorrow,MAKAMAKA,c
+Acme::PrettyCure::Girl::CureTomorrow,MIKIHOSHI,f
+Acme::PrettyCure::Girl::CureTomorrow,YAPPO,c
 Acme::PrettyCure::Girl::CureTwinkle,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureTwinkle,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureTwinkle,YAPPO,c
@@ -5795,9 +5843,27 @@ Acme::PrettyCure::Girl::CureYumYum,YAPPO,c
 Acme::PrettyCure::Girl::CureZukyoon,MAKAMAKA,c
 Acme::PrettyCure::Girl::CureZukyoon,MIKIHOSHI,f
 Acme::PrettyCure::Girl::CureZukyoon,YAPPO,c
+Acme::PrettyCure::Girl::ForeverLovely,MAKAMAKA,c
+Acme::PrettyCure::Girl::ForeverLovely,MIKIHOSHI,f
+Acme::PrettyCure::Girl::ForeverLovely,YAPPO,c
 Acme::PrettyCure::Girl::MilkyRose,MAKAMAKA,c
 Acme::PrettyCure::Girl::MilkyRose,MIKIHOSHI,f
 Acme::PrettyCure::Girl::MilkyRose,YAPPO,c
+Acme::PrettyCure::Girl::PrincessBeauty,MAKAMAKA,c
+Acme::PrettyCure::Girl::PrincessBeauty,MIKIHOSHI,f
+Acme::PrettyCure::Girl::PrincessBeauty,YAPPO,c
+Acme::PrettyCure::Girl::PrincessHappy,MAKAMAKA,c
+Acme::PrettyCure::Girl::PrincessHappy,MIKIHOSHI,f
+Acme::PrettyCure::Girl::PrincessHappy,YAPPO,c
+Acme::PrettyCure::Girl::PrincessMarch,MAKAMAKA,c
+Acme::PrettyCure::Girl::PrincessMarch,MIKIHOSHI,f
+Acme::PrettyCure::Girl::PrincessMarch,YAPPO,c
+Acme::PrettyCure::Girl::PrincessPeace,MAKAMAKA,c
+Acme::PrettyCure::Girl::PrincessPeace,MIKIHOSHI,f
+Acme::PrettyCure::Girl::PrincessPeace,YAPPO,c
+Acme::PrettyCure::Girl::PrincessSunny,MAKAMAKA,c
+Acme::PrettyCure::Girl::PrincessSunny,MIKIHOSHI,f
+Acme::PrettyCure::Girl::PrincessSunny,YAPPO,c
 Acme::PrettyCure::Girl::Role,MAKAMAKA,c
 Acme::PrettyCure::Girl::Role,MIKIHOSHI,f
 Acme::PrettyCure::Girl::Role,YAPPO,c
@@ -5825,6 +5891,42 @@ Acme::PrettyCure::Girl::Role::Suite,YAPPO,c
 Acme::PrettyCure::Girl::ShinyLuminous,MAKAMAKA,c
 Acme::PrettyCure::Girl::ShinyLuminous,MIKIHOSHI,f
 Acme::PrettyCure::Girl::ShinyLuminous,YAPPO,c
+Acme::PrettyCure::Girl::SuperCureBlossom,MAKAMAKA,c
+Acme::PrettyCure::Girl::SuperCureBlossom,MIKIHOSHI,f
+Acme::PrettyCure::Girl::SuperCureBlossom,YAPPO,c
+Acme::PrettyCure::Girl::SuperCureMarine,MAKAMAKA,c
+Acme::PrettyCure::Girl::SuperCureMarine,MIKIHOSHI,f
+Acme::PrettyCure::Girl::SuperCureMarine,YAPPO,c
+Acme::PrettyCure::Girl::SuperCureMoonlight,MAKAMAKA,c
+Acme::PrettyCure::Girl::SuperCureMoonlight,MIKIHOSHI,f
+Acme::PrettyCure::Girl::SuperCureMoonlight,YAPPO,c
+Acme::PrettyCure::Girl::SuperCureSunshine,MAKAMAKA,c
+Acme::PrettyCure::Girl::SuperCureSunshine,MIKIHOSHI,f
+Acme::PrettyCure::Girl::SuperCureSunshine,YAPPO,c
+Acme::PrettyCure::Girl::UltraBeauty,MAKAMAKA,c
+Acme::PrettyCure::Girl::UltraBeauty,MIKIHOSHI,f
+Acme::PrettyCure::Girl::UltraBeauty,YAPPO,c
+Acme::PrettyCure::Girl::UltraHappy,MAKAMAKA,c
+Acme::PrettyCure::Girl::UltraHappy,MIKIHOSHI,f
+Acme::PrettyCure::Girl::UltraHappy,YAPPO,c
+Acme::PrettyCure::Girl::UltraMarch,MAKAMAKA,c
+Acme::PrettyCure::Girl::UltraMarch,MIKIHOSHI,f
+Acme::PrettyCure::Girl::UltraMarch,YAPPO,c
+Acme::PrettyCure::Girl::UltraPeace,MAKAMAKA,c
+Acme::PrettyCure::Girl::UltraPeace,MIKIHOSHI,f
+Acme::PrettyCure::Girl::UltraPeace,YAPPO,c
+Acme::PrettyCure::Girl::UltraSunny,MAKAMAKA,c
+Acme::PrettyCure::Girl::UltraSunny,MIKIHOSHI,f
+Acme::PrettyCure::Girl::UltraSunny,YAPPO,c
+Acme::PrettyCure::I18N,MAKAMAKA,c
+Acme::PrettyCure::I18N,MIKIHOSHI,f
+Acme::PrettyCure::I18N,YAPPO,c
+Acme::PrettyCure::I18N::en,MAKAMAKA,c
+Acme::PrettyCure::I18N::en,MIKIHOSHI,f
+Acme::PrettyCure::I18N::en,YAPPO,c
+Acme::PrettyCure::I18N::ja,MAKAMAKA,c
+Acme::PrettyCure::I18N::ja,MIKIHOSHI,f
+Acme::PrettyCure::I18N::ja,YAPPO,c
 Acme::PrettyCure::Image,MAKAMAKA,c
 Acme::PrettyCure::Image,MIKIHOSHI,f
 Acme::PrettyCure::Image,YAPPO,c
@@ -5852,12 +5954,18 @@ Acme::PrettyCure::Image::Terminal::Sixel,YAPPO,c
 Acme::PrettyCure::MilkyRose,MAKAMAKA,c
 Acme::PrettyCure::MilkyRose,MIKIHOSHI,f
 Acme::PrettyCure::MilkyRose,YAPPO,c
+Acme::PrettyCure::Movie,MAKAMAKA,c
+Acme::PrettyCure::Movie,MIKIHOSHI,f
+Acme::PrettyCure::Movie,YAPPO,c
 Acme::PrettyCure::Role,MAKAMAKA,c
 Acme::PrettyCure::Role,MIKIHOSHI,f
 Acme::PrettyCure::Role,YAPPO,c
 Acme::PrettyCure::ShinyLuminous,MAKAMAKA,c
 Acme::PrettyCure::ShinyLuminous,MIKIHOSHI,f
 Acme::PrettyCure::ShinyLuminous,YAPPO,c
+Acme::PrettyCure::SuperMove,MAKAMAKA,c
+Acme::PrettyCure::SuperMove,MIKIHOSHI,f
+Acme::PrettyCure::SuperMove,YAPPO,c
 Acme::PrettyCure::Team,MAKAMAKA,c
 Acme::PrettyCure::Team,MIKIHOSHI,f
 Acme::PrettyCure::Team,YAPPO,c
