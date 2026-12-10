@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683613
+Line-Count:  683615
 Written-By:  PAUSE version 1.005
-Date:        Thu, 10 Dec 2026 00:18:30 GMT
+Date:        Thu, 10 Dec 2026 00:30:15 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -378105,6 +378105,8 @@ Mail::TLSRPT::Policy,ADAVIS,c
 Mail::TLSRPT::Policy,MBRADSHAW,f
 Mail::TLSRPT::Pragmas,ADAVIS,c
 Mail::TLSRPT::Pragmas,MBRADSHAW,f
+Mail::TLSRPT::Record,ADAVIS,c
+Mail::TLSRPT::Record,MBRADSHAW,f
 Mail::TLSRPT::Report,ADAVIS,c
 Mail::TLSRPT::Report,MBRADSHAW,f
 Mail::TempAddress,CHROMATIC,f
