@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275550
-Last-Updated: Thu, 10 Dec 2026 05:29:02 GMT
+Last-Updated: Thu, 10 Dec 2026 05:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -111900,7 +111900,7 @@ Grep::Query::Parser::QOPS::conj   1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::disj   1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::field_op_value_test 1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::unary  1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
-grepmail                         5.3400  D/DC/DCOPPIT/grepmail-5.3400.tar.gz
+grepmail                         5.3500  D/DC/DCOPPIT/grepmail-5.3500.tar.gz
 GRID::Cluster                      0.04  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
 GRID::Cluster::Handle             undef  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
 GRID::Cluster::Result             undef  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
