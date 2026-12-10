@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683615
+Line-Count:  683617
 Written-By:  PAUSE version 1.005
-Date:        Thu, 10 Dec 2026 00:30:15 GMT
+Date:        Thu, 10 Dec 2026 02:56:14 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -131106,6 +131106,7 @@ Device::Firmata::Protocol,NTRUCHSES,f
 Device::GBA,ATHREEF,f
 Device::GPIB,MIKEM,f
 Device::GPIB::Advantest::TR4131,MIKEM,f
+Device::GPIB::Agilent::AgilentN1996A,MIKEM,f
 Device::GPIB::Controller,MIKEM,f
 Device::GPIB::Controllers::LinuxGpib,MIKEM,f
 Device::GPIB::Controllers::Prologix,MIKEM,f
@@ -131117,6 +131118,7 @@ Device::GPIB::HP::HP3577A,MIKEM,f
 Device::GPIB::HP::HP5342A,MIKEM,f
 Device::GPIB::HP::HP8904A,MIKEM,f
 Device::GPIB::Prologix,MIKEM,f
+Device::GPIB::SCPI,MIKEM,f
 Device::GPIB::Tektronix,MIKEM,f
 Device::GPIB::Tektronix::AFG310,MIKEM,f
 Device::GPIB::Tektronix::AFG5101,MIKEM,f
