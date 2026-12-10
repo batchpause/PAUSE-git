@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275608
-Last-Updated: Thu, 10 Dec 2026 22:29:02 GMT
+Last-Updated: Thu, 10 Dec 2026 23:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -61725,15 +61725,15 @@ DBD::File::st                      0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Statement               0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Table                   0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::TableSource::FileSystem 0.45  H/HM/HMBRAND/DBI-1.652.tgz
-DBD::Firebird                      1.53  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::db                  1.53  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::dr                  1.53  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::st                  1.53  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
-DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.53.tar.gz
+DBD::Firebird                      1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::db                  1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::dr                  1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::st                  1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
 DBD::Fulcrum                       0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::db                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::dr                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
@@ -225115,21 +225115,21 @@ Sepia::Xref                        0.65  S/SE/SEANO/Sepia-0.992.tar.gz
 Seq::Iter                         0.001  P/PE/PERLANCAR/Seq-Iter-0.001.tar.gz
 SeqDiff                           undef  B/BL/BLUECURIO/SeqDiff/SeqDiff-v0.1.tar.gz
 Ser::BinRPC                        0.01  T/TM/TMA/Ser-BinRPC-0.01.tar.gz
-Sereal                            7.012  Y/YV/YVES/Sereal-7.012.tar.gz
+Sereal                            7.013  Y/YV/YVES/Sereal-7.013.tar.gz
 Sereal::Dclone                    0.003  D/DB/DBOOK/Sereal-Dclone-0.003.tar.gz
-Sereal::Decoder                   7.012  Y/YV/YVES/Sereal-Decoder-7.012.tar.gz
-Sereal::Decoder::Constants        7.012  Y/YV/YVES/Sereal-Decoder-7.012.tar.gz
-Sereal::Encoder                   7.012  Y/YV/YVES/Sereal-Encoder-7.012.tar.gz
-Sereal::Encoder::Constants        7.012  Y/YV/YVES/Sereal-Encoder-7.012.tar.gz
-Sereal::Merger                    7.012  Y/YV/YVES/Sereal-Merger-7.012.tar.gz
-Sereal::Merger::Constants         7.012  Y/YV/YVES/Sereal-Merger-7.012.tar.gz
-Sereal::Path                      7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
-Sereal::Path::Constants           7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
-Sereal::Path::Iterator            7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
-Sereal::Path::Tie                 7.012  Y/YV/YVES/Sereal-Path-7.012.tar.gz
-Sereal::Performance               undef  Y/YV/YVES/Sereal-Decoder-7.012.tar.gz
-Sereal::Splitter                  7.012  Y/YV/YVES/Sereal-Splitter-7.012.tar.gz
-Sereal::Splitter::Constants       7.012  Y/YV/YVES/Sereal-Splitter-7.012.tar.gz
+Sereal::Decoder                   7.013  Y/YV/YVES/Sereal-Decoder-7.013.tar.gz
+Sereal::Decoder::Constants        7.013  Y/YV/YVES/Sereal-Decoder-7.013.tar.gz
+Sereal::Encoder                   7.013  Y/YV/YVES/Sereal-Encoder-7.013.tar.gz
+Sereal::Encoder::Constants        7.013  Y/YV/YVES/Sereal-Encoder-7.013.tar.gz
+Sereal::Merger                    7.013  Y/YV/YVES/Sereal-Merger-7.013.tar.gz
+Sereal::Merger::Constants         7.013  Y/YV/YVES/Sereal-Merger-7.013.tar.gz
+Sereal::Path                      7.013  Y/YV/YVES/Sereal-Path-7.013.tar.gz
+Sereal::Path::Constants           7.013  Y/YV/YVES/Sereal-Path-7.013.tar.gz
+Sereal::Path::Iterator            7.013  Y/YV/YVES/Sereal-Path-7.013.tar.gz
+Sereal::Path::Tie                 7.013  Y/YV/YVES/Sereal-Path-7.013.tar.gz
+Sereal::Performance               undef  Y/YV/YVES/Sereal-Decoder-7.013.tar.gz
+Sereal::Splitter                  7.013  Y/YV/YVES/Sereal-Splitter-7.013.tar.gz
+Sereal::Splitter::Constants       7.013  Y/YV/YVES/Sereal-Splitter-7.013.tar.gz
 SerealX::Store                    0.003  G/GV/GVL/SerealX-Store-0.003.tar.gz
 Serengeti                          0.00  C/CL/CLAESJAC/Serengeti-0.00.tar.gz
 Serengeti::Backend::Native        undef  C/CL/CLAESJAC/Serengeti-0.00.tar.gz
