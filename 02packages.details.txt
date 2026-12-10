@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275550
-Last-Updated: Thu, 10 Dec 2026 11:29:02 GMT
+Last-Updated: Thu, 10 Dec 2026 11:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -234350,7 +234350,7 @@ String::Strip                      1.02  P/PH/PHRED/String-Strip-1.02.tar.gz
 String::Substitute                0.007  N/NM/NMBOOKER/String-Substitute-0.007.tar.gz
 String::Substitution              1.002  R/RW/RWSTAUNER/String-Substitution-1.002.tar.gz
 String::Substrings                 0.02  B/BI/BIGJ/String-Substrings-0.02.tar.gz
-String::Super                    v0.3.0  L/LI/LION/String-Super-v0.03.tar.gz
+String::Super                    v0.4.0  L/LI/LION/String-Super-v0.04.tar.gz
 String::Switches                  0.001  R/RJ/RJBS/String-Switches-0.001.tar.gz
 String::Tagged                     0.24  P/PE/PEVANS/String-Tagged-0.24.tar.gz
 String::Tagged::Extent             0.24  P/PE/PEVANS/String-Tagged-0.24.tar.gz
