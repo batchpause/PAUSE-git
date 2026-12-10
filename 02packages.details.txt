@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275548
-Last-Updated: Thu, 10 Dec 2026 01:54:50 GMT
+Last-Updated: Thu, 10 Dec 2026 02:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -42826,7 +42826,7 @@ Char::Latin7                       1.15  I/IN/INA/Char/Latin7/Char-Latin7-1.15.t
 Char::Latin8                       1.15  I/IN/INA/Char/Latin8/Char-Latin8-1.15.tar.gz
 Char::Latin9                       1.15  I/IN/INA/Char/Latin9/Char-Latin9-1.15.tar.gz
 Char::OldUTF8                      1.15  I/IN/INA/Char/OldUTF8/Char-OldUTF8-1.15.tar.gz
-Char::Replace                     0.007  A/AT/ATOOMIC/Char-Replace-0.007.tar.gz
+Char::Replace                     0.008  A/AT/ATOOMIC/Char-Replace-0.008.tar.gz
 Char::Sjis                         1.15  I/IN/INA/Char/Sjis/Char-Sjis-1.15.tar.gz
 Char::TIS620                       1.15  I/IN/INA/Char/TIS620/Char-TIS620-1.15.tar.gz
 Char::UHC                          1.15  I/IN/INA/Char/UHC/Char-UHC-1.15.tar.gz
@@ -52308,7 +52308,7 @@ Cucumber::TagExpressions::LiteralNode v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressi
 Cucumber::TagExpressions::Node  v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11.2.0.tar.gz
 Cucumber::TagExpressions::NotNode v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11.2.0.tar.gz
 Cucumber::TagExpressions::OrNode v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11.2.0.tar.gz
-Cucumber::Test::Release::Automation undef  C/CU/CUKEBOT/Cucumber-Test-Release-Automation-v0.0.192.tar.gz
+Cucumber::Test::Release::Automation undef  C/CU/CUKEBOT/Cucumber-Test-Release-Automation-v0.0.193.tar.gz
 CUDA::DriverAPI                  v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
 CUDA::DriverAPI::Buffer          v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
 CUDA::DriverAPI::Constants       v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
