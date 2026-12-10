@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275550
-Last-Updated: Thu, 10 Dec 2026 08:41:02 GMT
+Last-Updated: Thu, 10 Dec 2026 09:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -46487,24 +46487,24 @@ Clearcase::Vobs                   undef  D/DE/DEFARIA/Clearcase-1.02.tar.gz
 ClearCase::Wrapper                 1.19  D/DS/DSB/ClearCase-Wrapper-1.19.tar.gz
 ClearCase::Wrapper::DSB            1.14  D/DS/DSB/ClearCase-Wrapper-DSB-1.14.tar.gz
 ClearCase::Wrapper::MGi            1.00  M/MG/MGI/ClearCase-Wrapper-MGi-1.00.tar.gz
-ClearPress                     v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::authdecor          v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::authenticator      v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::authenticator::db  v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::authenticator::ldap v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::authenticator::passwd v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::authenticator::session v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::controller         v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::decorator          v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::driver             v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::driver::mysql      v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::driver::Pg         v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::driver::SQLite     v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::Localize           v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::model              v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::util               v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::view               v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
-ClearPress::view::error        v2026.12.9  R/RP/RPETTETT/ClearPress-v2026.12.9.tar.gz
+ClearPress                     v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::authdecor          v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::authenticator      v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::authenticator::db  v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::authenticator::ldap v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::authenticator::passwd v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::authenticator::session v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::controller         v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::decorator          v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::driver             v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::driver::mysql      v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::driver::Pg         v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::driver::SQLite     v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::Localize           v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::model              v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::util               v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::view               v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
+ClearPress::view::error        v2026.12.10  R/RP/RPETTETT/ClearPress-v2026.12.10.tar.gz
 Clearquest                         1.02  D/DE/DEFARIA/Clearquest-1.02.tar.gz
 Clearquest::Utils                 undef  D/DE/DEFARIA/Clearquest-1.02.tar.gz
 CLI                               undef  C/CP/CPHIL/CLI-0.24.tar.gz
