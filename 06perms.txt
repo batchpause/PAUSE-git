@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683727
+Line-Count:  683747
 Written-By:  PAUSE version 1.005
-Date:        Thu, 10 Dec 2026 16:29:41 GMT
+Date:        Thu, 10 Dec 2026 20:29:43 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -602674,6 +602674,26 @@ Stepford::Trait::StepDependency,MAXMIND,f
 Stepford::Trait::StepProduction,MAXMIND,f
 Stepford::Types,MAXMIND,f
 Stepford::Types::Internal,MAXMIND,f
+Steriol,DRUUD,f
+Steriol::Bytes,DRUUD,f
+Steriol::Decoder,DRUUD,f
+Steriol::Decoder::PP,DRUUD,f
+Steriol::Decoder::XS,DRUUD,f
+Steriol::Dump,DRUUD,f
+Steriol::Encoder,DRUUD,f
+Steriol::Encoder::PP,DRUUD,f
+Steriol::Encoder::XS,DRUUD,f
+Steriol::Exact,DRUUD,f
+Steriol::Hash::Ordered,DRUUD,f
+Steriol::Packed,DRUUD,f
+Steriol::Plugin,DRUUD,f
+Steriol::Reader,DRUUD,f
+Steriol::Registry,DRUUD,f
+Steriol::Sint,DRUUD,f
+Steriol::State,DRUUD,f
+Steriol::Typed,DRUUD,f
+Steriol::Writer,DRUUD,f
+Steriol::XS,DRUUD,f
 Stewbeef::TestModule,STEWBEEF,f
 Stlgen,GSLONDON,f
 StompTestApp::Controller::TestController,BOBTFISH,c
