@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275550
-Last-Updated: Thu, 10 Dec 2026 02:54:55 GMT
+Last-Updated: Thu, 10 Dec 2026 04:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -240992,7 +240992,7 @@ Test::Clustericious::Log::Appender 1.29  P/PL/PLICEASE/Clustericious-1.29.tar.gz
 Test::Cmd                          1.09  N/NE/NEILB/Test-Cmd-1.09.tar.gz
 Test::Cmd::Common                  1.09  N/NE/NEILB/Test-Cmd-1.09.tar.gz
 Test::Code::TidyAll                0.85  D/DR/DROLSKY/Code-TidyAll-0.85.tar.gz
-Test::CodeAudit                   0.031  T/TM/TMHALL/Test-CodeAudit-0.031.tar.gz
+Test::CodeAudit                   0.035  T/TM/TMHALL/Test-CodeAudit-0.035.tar.gz
 Test::CodeGen::Protection          0.06  O/OV/OVID/CodeGen-Protection-0.06.tar.gz
 Test::Collectd::Config           0.1001  F/FA/FAXMODEM/Test-Collectd-Plugins-0.1009.tar.gz
 Test::Collectd::Plugins          0.1009  F/FA/FAXMODEM/Test-Collectd-Plugins-0.1009.tar.gz
@@ -273149,7 +273149,7 @@ XS::librangeV3                 1.012000  S/SY/SYBER/XS-librangeV3-1.12.0.tar.gz
 XS::libuv                      1.049002000  S/SY/SYBER/XS-libuv-1.49.2.0.tar.gz
 XS::Loader                        undef  S/SY/SYBER/XS-Install-1.5.2.tar.gz
 XS::Log                            1.18  H/HQ/HQWANG/XS-Log-1.18.tar.gz
-XS::Logger                        0.005  A/AT/ATOOMIC/XS-Logger-0.005.tar.gz
+XS::Logger                        0.006  A/AT/ATOOMIC/XS-Logger-0.006.tar.gz
 XS::MagicExt                       0.05  G/GF/GFUJI/XS-MagicExt-0.05.tar.gz
 XS::Manifesto                  1.000003  D/DM/DMOL/XS-Manifesto-1.0.3.tar.gz
 XS::MRO::Compat                    0.14  G/GF/GFUJI/XS-MRO-Compat-0.14.tar.gz
