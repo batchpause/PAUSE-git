@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275608
-Last-Updated: Fri, 11 Dec 2026 00:41:01 GMT
+Line-Count:   275609
+Last-Updated: Fri, 11 Dec 2026 01:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -201469,6 +201469,7 @@ PDL::Demos::GSL_CDF               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
 PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
 PDL::Demos::ML                    0.002  C/CJ/CJCOLLIER/PDL-ML-0.002.tar.gz
 PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.014.tar.gz
+PDL::Demos::OpenCV                undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
 PDL::Demos::PGPLOT                undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
 PDL::Demos::PGPLOT_OO             undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
 PDL::Demos::PLplot                undef  E/ET/ETJ/PDL-Graphics-PLplot-0.842.tar.gz
@@ -201764,13 +201765,13 @@ PDL::NetCDF                        4.26  E/ET/ETJ/PDL-NetCDF-4.26.tar.gz
 PDL::Ngrams                        0.12  M/MO/MOOCOW/PDL-Ngrams-0.12.tar.gz
 PDL::Ngrams::Utils                 0.12  M/MO/MOOCOW/PDL-Ngrams-0.12.tar.gz
 PDL::NiceSlice                    1.001  E/ET/ETJ/PDL-2.106.tar.gz
-PDL::OpenCV                       0.001  E/ET/ETJ/PDL-OpenCV-0.001.tar.gz
-PDL::OpenCV::Highgui              undef  E/ET/ETJ/PDL-OpenCV-0.001.tar.gz
-PDL::OpenCV::Imgcodecs            undef  E/ET/ETJ/PDL-OpenCV-0.001.tar.gz
-PDL::OpenCV::Imgproc              undef  E/ET/ETJ/PDL-OpenCV-0.001.tar.gz
-PDL::OpenCV::Objdetect            undef  E/ET/ETJ/PDL-OpenCV-0.001.tar.gz
-PDL::OpenCV::Tracking             undef  E/ET/ETJ/PDL-OpenCV-0.001.tar.gz
-PDL::OpenCV::Videoio              undef  E/ET/ETJ/PDL-OpenCV-0.001.tar.gz
+PDL::OpenCV                       0.002  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
+PDL::OpenCV::Highgui              undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
+PDL::OpenCV::Imgcodecs            undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
+PDL::OpenCV::Imgproc              undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
+PDL::OpenCV::Objdetect            undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
+PDL::OpenCV::Tracking             undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
+PDL::OpenCV::Videoio              undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
 PDL::Ops                          undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Opt::GLPK                     0.08  S/SO/SOMMREY/PDL-Opt-GLPK-0.08.tar.gz
 PDL::Opt::NonLinear                0.09  E/ET/ETJ/PDL-Opt-NonLinear-0.09.tar.gz
@@ -233432,7 +233433,7 @@ Stats::Fermi::FermiDiracStats     undef  K/KO/KOBOLDWIZ/Perl5/Stats-Fermi-0.1.7.
 Stats::Hawking                 0.001003  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
 Stats::Hawking::HawkingTemperature undef  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
 Stats::Hawking::HTRandom          undef  K/KO/KOBOLDWIZ/Perl5/Stats-Hawking-0.1.3.tar.gz
-Stats::LikeR                     0.3505  D/DC/DCON/Stats-LikeR-0.3505.tar.gz
+Stats::LikeR                     0.3506  D/DC/DCON/Stats-LikeR-0.3506.tar.gz
 Stats::LikeR::col                  0.28  D/DC/DCON/Stats-LikeR-0.28.tar.gz
 Stats::LikeR::Pred                 0.16  D/DC/DCON/Stats-LikeR-0.16.tar.gz
 Stats::LikeR::Usage              0.3413  D/DC/DCON/Stats-LikeR-0.3413.tar.gz
