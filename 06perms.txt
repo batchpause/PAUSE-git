@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683751
+Line-Count:  683755
 Written-By:  PAUSE version 1.005
-Date:        Fri, 11 Dec 2026 05:29:11 GMT
+Date:        Fri, 11 Dec 2026 08:41:17 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -28187,6 +28187,9 @@ App::ansifold,UTASHIRO,f
 App::ansipic,UTASHIRO,f
 App::ansiprintf,UTASHIRO,f
 App::ansiprintf::Util,UTASHIRO,f
+App::ansised,UTASHIRO,f
+App::ansised::ERE,UTASHIRO,f
+App::ansisubstr,UTASHIRO,f
 App::ape,TEODESIAN,f
 App::ape::plan,TEODESIAN,f
 App::ape::test,TEODESIAN,f
@@ -625187,6 +625190,7 @@ Text::ANSI::Image,UTASHIRO,f
 Text::ANSI::Image::kitty,UTASHIRO,f
 Text::ANSI::NonWideUtil,PERLANCAR,f
 Text::ANSI::Printf,UTASHIRO,f
+Text::ANSI::Sed,UTASHIRO,f
 Text::ANSI::Tabs,UTASHIRO,f
 Text::ANSI::Util,PERLANCAR,f
 Text::ANSI::WideUtil,PERLANCAR,f
