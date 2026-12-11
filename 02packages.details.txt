@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275631
-Last-Updated: Fri, 11 Dec 2026 15:54:55 GMT
+Last-Updated: Fri, 11 Dec 2026 18:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -49596,7 +49596,7 @@ CPAN::Meta::Spec               2.150015  E/ET/ETHER/CPAN-Meta-2.150015.tar.gz
 CPAN::Meta::Validator          2.150015  E/ET/ETHER/CPAN-Meta-2.150015.tar.gz
 CPAN::Meta::X                     0.010  P/PE/PERLANCAR/CPAN-Meta-X-0.010.tar.gz
 CPAN::Meta::X::Old                0.010  P/PE/PERLANCAR/CPAN-Meta-X-0.010.tar.gz
-CPAN::Meta::YAML                  0.021  E/ET/ETHER/CPAN-Meta-YAML-0.021.tar.gz
+CPAN::Meta::YAML                  0.022  E/ET/ETHER/CPAN-Meta-YAML-0.022.tar.gz
 CPAN::MetaCurator                  1.34  R/RS/RSAVAGE/CPAN-MetaCurator-1.34.tgz
 CPAN::MetaCurator::Config          1.34  R/RS/RSAVAGE/CPAN-MetaCurator-1.34.tgz
 CPAN::MetaCurator::Create          1.34  R/RS/RSAVAGE/CPAN-MetaCurator-1.34.tgz
