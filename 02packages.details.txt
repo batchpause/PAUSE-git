@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275643
-Last-Updated: Fri, 11 Dec 2026 09:54:38 GMT
+Last-Updated: Fri, 11 Dec 2026 10:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14703,7 +14703,7 @@ App::PureProxy                   0.0200  D/DE/DEXTER/App-PureProxy-0.0200.tar.gz
 App::puzzl                         0.01  A/AS/ASR/App-puzzl-0.01.tar.gz
 App::puzzl::new                   undef  A/AS/ASR/App-puzzl-0.01.tar.gz
 App::puzzl::run                   undef  A/AS/ASR/App-puzzl-0.01.tar.gz
-App::Pvim                      0.001015  O/OO/OODLER/App-Pvim-0.1.15.tar.gz
+App::Pvim                      0.001016  O/OO/OODLER/App-Pvim-0.1.16.tar.gz
 App::pwhich                        1.17  P/PL/PLICEASE/App-pwhich-1.17.tar.gz
 App::PythonToPerl                 0.021  W/WB/WBRASWELL/App-PythonToPerl-0.001.tar.gz
 App::PYX2XML                       0.06  S/SK/SKIM/App-PYX2XML-0.06.tar.gz
@@ -233670,26 +233670,26 @@ Stepford::Trait::StepDependency 0.006001  M/MA/MAXMIND/Stepford-0.006001.tar.gz
 Stepford::Trait::StepProduction 0.006001  M/MA/MAXMIND/Stepford-0.006001.tar.gz
 Stepford::Types                0.006001  M/MA/MAXMIND/Stepford-0.006001.tar.gz
 Stepford::Types::Internal      0.006001  M/MA/MAXMIND/Stepford-0.006001.tar.gz
-Steriol                           0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Bytes                    0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Decoder                  0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Decoder::PP              0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Decoder::XS              0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Dump                     0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Encoder                  0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Encoder::PP              0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Encoder::XS              0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Exact                    0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Hash::Ordered            0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Packed                   0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Plugin                   0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Reader                   0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Registry                 0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Sint                     0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::State                    0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Typed                    0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::Writer                   0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
-Steriol::XS                       0.001  D/DR/DRUUD/Steriol-0.001.tar.gz
+Steriol                           0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Bytes                    0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Decoder                  0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Decoder::PP              0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Decoder::XS              0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Dump                     0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Encoder                  0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Encoder::PP              0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Encoder::XS              0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Exact                    0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Hash::Ordered            0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Packed                   0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Plugin                   0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Reader                   0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Registry                 0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Sint                     0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::State                    0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Typed                    0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::Writer                   0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
+Steriol::XS                       0.002  D/DR/DRUUD/Steriol-0.002.tar.gz
 STF::Dispatcher::Impl::File       undef  D/DM/DMAKI/STF-Dispatcher-PSGI-1.12.tar.gz
 STF::Dispatcher::Impl::Hash       undef  D/DM/DMAKI/STF-Dispatcher-PSGI-1.12.tar.gz
 STF::Dispatcher::PSGI              1.12  D/DM/DMAKI/STF-Dispatcher-PSGI-1.12.tar.gz
