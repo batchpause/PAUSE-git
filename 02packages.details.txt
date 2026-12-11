@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275633
-Last-Updated: Fri, 11 Dec 2026 20:41:02 GMT
+Line-Count:   275663
+Last-Updated: Fri, 11 Dec 2026 21:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -117338,12 +117338,12 @@ HTTP::Tiny::SPDY                  0.020  O/OD/ODYNIEC/HTTP-Tiny-SPDY-0.020.tar.g
 HTTP::Tiny::UA                    0.006  D/DA/DAGOLDEN/HTTP-Tiny-UA-0.006.tar.gz
 HTTP::Tiny::UA::Response          0.006  D/DA/DAGOLDEN/HTTP-Tiny-UA-0.006.tar.gz
 HTTP::Tiny::UNIX                  0.051  P/PE/PERLANCAR/HTTP-Tiny-UNIX-0.051.tar.gz
-HTTP::Tinyish                      0.20  M/MI/MIYAGAWA/HTTP-Tinyish-0.20.tar.gz
-HTTP::Tinyish::Base               undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.20.tar.gz
-HTTP::Tinyish::Curl               undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.20.tar.gz
-HTTP::Tinyish::HTTPTiny           undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.20.tar.gz
-HTTP::Tinyish::LWP                undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.20.tar.gz
-HTTP::Tinyish::Wget               undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.20.tar.gz
+HTTP::Tinyish                      0.21  M/MI/MIYAGAWA/HTTP-Tinyish-0.21.tar.gz
+HTTP::Tinyish::Base               undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.21.tar.gz
+HTTP::Tinyish::Curl               undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.21.tar.gz
+HTTP::Tinyish::HTTPTiny           undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.21.tar.gz
+HTTP::Tinyish::LWP                undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.21.tar.gz
+HTTP::Tinyish::Wget               undef  M/MI/MIYAGAWA/HTTP-Tinyish-0.21.tar.gz
 HTTP::UA::Parser                  0.008  M/MA/MAMOD/HTTP-UA-Parser-0.008.tar.gz
 HTTP::UA::Parser::Base            0.008  M/MA/MAMOD/HTTP-UA-Parser-0.008.tar.gz
 HTTP::UA::Parser::Device          0.008  M/MA/MAMOD/HTTP-UA-Parser-0.008.tar.gz
@@ -227924,6 +227924,36 @@ SimpleDB::Client::Exception      1.0600  R/RI/RIZEN/SimpleDB-Client-1.0600.tar.g
 SimpleDB::POSIX                     1.0  B/BE/BENL/SimpleCDB-1.0.tar.gz
 SimpleDBI                          0.02  A/AB/ABBYPAN/SimpleDBI-0.02.tar.gz
 SimpleDBI::mysql                  undef  A/AB/ABBYPAN/SimpleDBI-0.02.tar.gz
+SimpleDNSPlus                      4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::API::V1             4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::API::V2             4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Arguments           4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Error               4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Error::HTTP         4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Error::Invalid      4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Error::Parse        4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Error::Transport    4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Error::Unsupported  4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations          4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::DNSSEC  4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::Hosts   4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::Records 4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::Server  4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::ZoneFiles 4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::ZoneGroups 4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::Zones   4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Operations::ZoneVersions 4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Record              4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::RecordTypes         4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Response            4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Server              4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Settings            4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::Transport           4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::UserAgent           4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::XML                 4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::XML::Element        4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::ZoneFile            4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
+SimpleDNSPlus::ZoneFile::Lexer     4.00  Z/ZA/ZARABOZO/SimpleDNSPlus-4.00.tar.gz
 SimpleException                   0.103  C/CA/CAPOEIRAB/Exceptions-0.103.tar.gz
 SimpleFlake                        0.11  J/JE/JEGADE/SimpleFlake-0.11.tar.gz
 SimpleFlow                       0.1962  D/DC/DCON/SimpleFlow-0.1962.tar.gz
