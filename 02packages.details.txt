@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275633
-Last-Updated: Fri, 11 Dec 2026 19:29:01 GMT
+Last-Updated: Fri, 11 Dec 2026 20:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -32046,7 +32046,7 @@ Business::IS::PIN                  0.06  A/AV/AVAR/Business-IS-PIN-0.06.tar.gz
 Business::ISBN                    3.014  B/BR/BRIANDFOY/Business-ISBN-3.014.tar.gz
 Business::ISBN10                  3.014  B/BR/BRIANDFOY/Business-ISBN-3.014.tar.gz
 Business::ISBN13                  3.014  B/BR/BRIANDFOY/Business-ISBN-3.014.tar.gz
-Business::ISBN::Data           20261209.001  B/BR/BRIANDFOY/Business-ISBN-Data-20261209.001.tar.gz
+Business::ISBN::Data           20261211.001  B/BR/BRIANDFOY/Business-ISBN-Data-20261211.001.tar.gz
 Business::ISIN                     0.20  D/DI/DIVEC/Business-ISIN-0.20.tgz
 Business::ISMN                    1.205  B/BR/BRIANDFOY/Business-ISMN-1.205.tar.gz
 Business::ISMN::Data              1.205  B/BR/BRIANDFOY/Business-ISMN-1.205.tar.gz
@@ -270252,7 +270252,7 @@ XAO::DO::FS::Global               2.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::FS::Glue                 2.021  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::FS::Glue::Base           2.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::FS::Glue::Base_MySQL     2.011  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::DO::FS::Glue::Connect_DBI    2.003  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
+XAO::DO::FS::Glue::Connect_DBI    2.003  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::DO::FS::Glue::Connect_SQL    2.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::FS::Glue::MySQL_DBI      2.012  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::FS::Hash                  2.01  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
@@ -270293,7 +270293,7 @@ XAO::DO::Web::TextTable           2.001  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::DO::Web::URL                 2.002  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::DO::Web::Utility             2.003  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::Errors                       2.001  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::FS                            1.27  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
+XAO::FS                            1.28  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::ImageCache                    1.22  A/AM/AMALTSEV/XAO-ImageCache-1.22.tar.gz
 XAO::Indexer                       1.05  A/AM/AMALTSEV/XAO-Indexer-1.05.tar.gz
 XAO::IndexerSupport               1.005  A/AM/AMALTSEV/XAO-Indexer-1.05.tar.gz
@@ -270305,20 +270305,20 @@ XAO::Projects                     2.001  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
 XAO::SimpleHash                   2.001  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
 XAO::Templates                    2.001  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::testcases::base              undef  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::testcases::FS::base          undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::basic         undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::blobs         undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::charsets      undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::collection    undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::config        undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::fields        undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::index         undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::linkage       undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::lists         undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::placeholders  undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::qstart        undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::search        undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::testcases::FS::transact      undef  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
+XAO::testcases::FS::base          undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::basic         undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::blobs         undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::charsets      undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::collection    undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::config        undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::fields        undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::index         undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::linkage       undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::lists         undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::placeholders  undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::qstart        undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::search        undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
+XAO::testcases::FS::transact      undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::testcases::Web::base         undef  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::TestUtils                    2.002  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
 XAO::Utils                          2.7  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
