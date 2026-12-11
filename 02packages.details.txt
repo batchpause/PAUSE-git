@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275664
-Last-Updated: Fri, 11 Dec 2026 21:41:02 GMT
+Last-Updated: Fri, 11 Dec 2026 22:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -51786,7 +51786,7 @@ Crypt::Stream::XChaCha            0.091  M/MI/MIK/CryptX-0.091.tar.gz
 Crypt::Stream::XSalsa20           0.091  M/MI/MIK/CryptX-0.091.tar.gz
 Crypt::Symmetric::Primitives       0.03  L/LN/LNATION/Crypt-Symmetric-Primitives-0.03.tar.gz
 Crypt::Symmetric::Primitives::BLAKE2b 0.03  L/LN/LNATION/Crypt-Symmetric-Primitives-0.03.tar.gz
-Crypt::SysRandom                  0.008  L/LE/LEONT/Crypt-SysRandom-0.008.tar.gz
+Crypt::SysRandom                  0.009  L/LE/LEONT/Crypt-SysRandom-0.009.tar.gz
 Crypt::SysRandom::XS              0.011  L/LE/LEONT/Crypt-SysRandom-XS-0.011.tar.gz
 Crypt::TC18                         1.0  J/JC/JCDUQUE/Crypt-TC18-1.0.0.tar.gz
 Crypt::TEA                         1.26  A/AM/AMS/Crypt-TEA-1.26.tar.gz
