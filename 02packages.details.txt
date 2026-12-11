@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275610
-Last-Updated: Fri, 11 Dec 2026 01:41:02 GMT
+Last-Updated: Fri, 11 Dec 2026 01:54:56 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4636,7 +4636,7 @@ Alien::libmariadbclient            0.01  H/HU/HUGMEIR/Alien-libmariadbclient-0.0
 Alien::libmaxminddb               2.005  V/VO/VOEGELAS/Alien-libmaxminddb-2.005.tar.gz
 Alien::Libmcrypt                  0.002  L/LZ/LZH/Alien-Libmcrypt-0.002.tar.gz
 Alien::libnewrelic                 0.09  P/PL/PLICEASE/Alien-libnewrelic-0.09.tar.gz
-Alien::libonnxruntime             0.014  C/CJ/CJCOLLIER/Alien-libonnxruntime-0.014.tar.gz
+Alien::libonnxruntime             0.015  C/CJ/CJCOLLIER/Alien-libonnxruntime-0.015.tar.gz
 Alien::libpcre                     0.02  P/PL/PLICEASE/Alien-libpcre-0.02.tar.gz
 Alien::libpid                     0.033  A/AT/ATHREEF/Alien-libpid-0.033.tar.gz
 Alien::libpopt                     0.01  S/SK/SKIM/Alien-libpopt-0.01.tar.gz
@@ -201457,7 +201457,7 @@ PDL::Core::Dev                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::DateTime                     0.004  K/KM/KMX/PDL-DateTime-0.004.tar.gz
 PDL::Dbg                          undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos                        undef  E/ET/ETJ/PDL-2.106.tar.gz
-PDL::Demos::Arrow                 undef  C/CJ/CJCOLLIER/PDL-IO-Arrow-0.015.tar.gz
+PDL::Demos::Arrow                 undef  C/CJ/CJCOLLIER/PDL-IO-Arrow-0.016.tar.gz
 PDL::Demos::BAD_demo              undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Cartography_demo      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::DSPWindows            0.103  E/ET/ETJ/PDL-DSP-Windows-0.103.tar.gz
@@ -201468,8 +201468,8 @@ PDL::Demos::General               undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Gnuplot               undef  E/ET/ETJ/PDL-Graphics-Gnuplot-2.033.tar.gz
 PDL::Demos::GSL_CDF               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
 PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::Demos::ML                    0.002  C/CJ/CJCOLLIER/PDL-ML-0.002.tar.gz
-PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.014.tar.gz
+PDL::Demos::ML                    0.003  C/CJ/CJCOLLIER/PDL-ML-0.003.tar.gz
+PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.015.tar.gz
 PDL::Demos::OpenCV                undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
 PDL::Demos::PGPLOT                undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
 PDL::Demos::PGPLOT_OO             undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
@@ -201658,7 +201658,7 @@ PDL::Image2D                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::ImageND                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::ImageRGB                     undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Install::Files               2.009  E/ET/ETJ/PDL-2.106.tar.gz
-PDL::IO::Arrow                    0.015  C/CJ/CJCOLLIER/PDL-IO-Arrow-0.015.tar.gz
+PDL::IO::Arrow                    0.016  C/CJ/CJCOLLIER/PDL-IO-Arrow-0.016.tar.gz
 PDL::IO::Browser                  0.001  E/ET/ETJ/PDL-IO-Browser-0.001.tar.gz
 PDL::IO::CSV                      0.011  K/KM/KMX/PDL-IO-CSV-0.011.tar.gz
 PDL::IO::DBI                      0.012  K/KM/KMX/PDL-IO-DBI-0.012.tar.gz
@@ -201667,14 +201667,14 @@ PDL::IO::Dcm::Plugins::MRISiemens undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.0
 PDL::IO::Dcm::Plugins::MRSSiemens undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.011.tar.gz
 PDL::IO::Dcm::Plugins::Primitive  undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.011.tar.gz
 PDL::IO::Dicom                    2.099  E/ET/ETJ/PDL-IO-Dicom-2.099.tar.gz
-PDL::IO::DuckDB                   0.015  C/CJ/CJCOLLIER/PDL-IO-DuckDB-0.015.tar.gz
+PDL::IO::DuckDB                   0.016  C/CJ/CJCOLLIER/PDL-IO-DuckDB-0.016.tar.gz
 PDL::IO::Dumper                1.003002  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::ENVI                     2.099  E/ET/ETJ/PDL-IO-ENVI-2.099.tar.gz
 PDL::IO::FastRaw               0.000003  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::FITS                      0.92  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::FlexRaw                  undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::GD                       undef  E/ET/ETJ/PDL-IO-GD-2.103.tar.gz
-PDL::IO::GGUF                     0.014  C/CJ/CJCOLLIER/PDL-IO-GGUF-0.014.tar.gz
+PDL::IO::GGUF                     0.015  C/CJ/CJCOLLIER/PDL-IO-GGUF-0.015.tar.gz
 PDL::IO::Grib                         2  J/JE/JEDWARDS/PDL-IO-Grib-2.0.tar.gz
 PDL::IO::Grib::Field              undef  J/JE/JEDWARDS/PDL-IO-Grib-2.0.tar.gz
 PDL::IO::HDF                      2.005  E/ET/ETJ/PDL-IO-HDF-2.005.tar.gz
@@ -201689,11 +201689,11 @@ PDL::IO::MDIF                     undef  E/EW/EWHEELER/PDL-IO-Touchstone-1.016.t
 PDL::IO::Misc                     undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::NDF                       1.07  G/GS/GSB/PDL-IO-NDF-1.07.tar.gz
 PDL::IO::Nifti                     0.73  F/FA/FANTASMA/PDL-IO-Nifti/PDL-IO-Nifti-0.73.tar.gz
-PDL::IO::ONNX                     0.014  C/CJ/CJCOLLIER/PDL-IO-ONNX-0.014.tar.gz
+PDL::IO::ONNX                     0.015  C/CJ/CJCOLLIER/PDL-IO-ONNX-0.015.tar.gz
 PDL::IO::Pic                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::Pnm                      undef  E/ET/ETJ/PDL-2.106.tar.gz
-PDL::IO::Protobuf                 0.014  C/CJ/CJCOLLIER/PDL-IO-Protobuf-0.014.tar.gz
-PDL::IO::Safetensors              0.015  C/CJ/CJCOLLIER/PDL-IO-Safetensors-0.015.tar.gz
+PDL::IO::Protobuf                 0.015  C/CJ/CJCOLLIER/PDL-IO-Protobuf-0.015.tar.gz
+PDL::IO::Safetensors              0.016  C/CJ/CJCOLLIER/PDL-IO-Safetensors-0.016.tar.gz
 PDL::IO::Sereal                   0.003  K/KM/KMX/PDL-IO-Sereal-0.003.tar.gz
 PDL::IO::STL                      0.001  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::Storable                 2.096  E/ET/ETJ/PDL-2.106.tar.gz
@@ -201730,19 +201730,19 @@ PDL::Matrix                         0.5  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::MatrixOps                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Meschach                      0.03  E/EG/EGROSS/Meschach-0.03.tar.gz
 PDL::Minuit                       0.002  E/ET/ETJ/PDL-Minuit-0.002.tar.gz
-PDL::ML                           0.002  C/CJ/CJCOLLIER/PDL-ML-0.002.tar.gz
+PDL::ML                           0.003  C/CJ/CJCOLLIER/PDL-ML-0.003.tar.gz
 PDL::ML::Engine::LibTorch         0.014  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.014.tar.gz
 PDL::ML::Engine::LiteRT           0.014  C/CJ/CJCOLLIER/PDL-ML-Engine-LiteRT-0.014.tar.gz
 PDL::ML::Engine::MLPack           0.016  C/CJ/CJCOLLIER/PDL-ML-Engine-MLPack-0.016.tar.gz
 PDL::ML::Engine::ONNX             0.016  C/CJ/CJCOLLIER/PDL-ML-Engine-ONNX-0.016.tar.gz
 PDL::ML::Engine::TensorRT         0.014  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-0.014.tar.gz
 PDL::ML::Engine::TensorRT::EdgeLLM 0.014  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-EdgeLLM-0.014.tar.gz
-PDL::ML::Engine::Trivial          0.002  C/CJ/CJCOLLIER/PDL-ML-0.002.tar.gz
+PDL::ML::Engine::Trivial          0.003  C/CJ/CJCOLLIER/PDL-ML-0.003.tar.gz
 PDL::ML::Engine::XGBoost          0.016  C/CJ/CJCOLLIER/PDL-ML-Engine-XGBoost-0.016.tar.gz
 PDL::ML::Gateway                  0.013  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.013.tar.gz
 PDL::ML::Hub                      0.014  C/CJ/CJCOLLIER/PDL-ML-Hub-0.014.tar.gz
-PDL::ML::Metrics                  0.014  C/CJ/CJCOLLIER/PDL-ML-Metrics-0.014.tar.gz
-PDL::ML::Preprocess               0.014  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.014.tar.gz
+PDL::ML::Metrics                  0.015  C/CJ/CJCOLLIER/PDL-ML-Metrics-0.015.tar.gz
+PDL::ML::Preprocess               0.015  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.015.tar.gz
 PDL::ML::Quantize                 0.014  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.014.tar.gz
 PDL::ML::RAG                      0.014  C/CJ/CJCOLLIER/PDL-ML-RAG-0.014.tar.gz
 PDL::ML::RAG::Pipeline            0.014  C/CJ/CJCOLLIER/PDL-ML-RAG-0.014.tar.gz
@@ -242176,7 +242176,7 @@ Test::Pcuke::StepDefinition       undef  C/CR/CRUSOE/Test-Pcuke-0.000006.tar.gz
 Test::Pcuke::World                undef  C/CR/CRUSOE/Test-Pcuke-0.000006.tar.gz
 Test::PDF                          0.01  S/ST/STEVAN/Test-PDF-0.01.tar.gz
 Test::PDL                          0.22  E/ET/ETJ/PDL-2.106.tar.gz
-Test::PDL::ML                     0.002  C/CJ/CJCOLLIER/PDL-ML-0.002.tar.gz
+Test::PDL::ML                     0.003  C/CJ/CJCOLLIER/PDL-ML-0.003.tar.gz
 Test::Perinci::CmdLine            1.484  P/PE/PERLANCAR/Test-Perinci-CmdLine-1.484.tar.gz
 Test::Perinci::Sub::Wrapper       0.853  P/PE/PERLANCAR/Perinci-Sub-Wrapper-0.853.tar.gz
 Test::Perinci::Tx::Manager        0.580  P/PE/PERLANCAR/Perinci-Tx-Manager-0.580.tar.gz
