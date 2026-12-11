@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683783
+Line-Count:  683785
 Written-By:  PAUSE version 1.005
-Date:        Fri, 11 Dec 2026 09:56:02 GMT
+Date:        Fri, 11 Dec 2026 11:17:18 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -594043,6 +594043,8 @@ Sentry::Internal::Client::EventPipeline::Capture,BJMDT,c
 Sentry::Internal::Client::EventPipeline::Capture,PMB,f
 Sentry::Internal::Client::EventPipeline::Failure,BJMDT,c
 Sentry::Internal::Client::EventPipeline::Failure,PMB,f
+Sentry::Internal::Client::ExceptionEvent,BJMDT,c
+Sentry::Internal::Client::ExceptionEvent,PMB,f
 Sentry::Internal::Client::Integrations,BJMDT,c
 Sentry::Internal::Client::Integrations,PMB,f
 Sentry::Internal::Client::Sender,BJMDT,c
