@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275642
-Last-Updated: Fri, 11 Dec 2026 08:54:56 GMT
+Line-Count:   275643
+Last-Updated: Fri, 11 Dec 2026 09:54:38 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14703,7 +14703,7 @@ App::PureProxy                   0.0200  D/DE/DEXTER/App-PureProxy-0.0200.tar.gz
 App::puzzl                         0.01  A/AS/ASR/App-puzzl-0.01.tar.gz
 App::puzzl::new                   undef  A/AS/ASR/App-puzzl-0.01.tar.gz
 App::puzzl::run                   undef  A/AS/ASR/App-puzzl-0.01.tar.gz
-App::Pvim                      0.001013  O/OO/OODLER/App-Pvim-0.1.13.tar.gz
+App::Pvim                      0.001015  O/OO/OODLER/App-Pvim-0.1.15.tar.gz
 App::pwhich                        1.17  P/PL/PLICEASE/App-pwhich-1.17.tar.gz
 App::PythonToPerl                 0.021  W/WB/WBRASWELL/App-PythonToPerl-0.001.tar.gz
 App::PYX2XML                       0.06  S/SK/SKIM/App-PYX2XML-0.06.tar.gz
@@ -61729,15 +61729,16 @@ DBD::File::st                      0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Statement               0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Table                   0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::TableSource::FileSystem 0.45  H/HM/HMBRAND/DBI-1.652.tgz
-DBD::Firebird                      1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::db                  1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::dr                  1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::st                  1.54  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
-DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.54.tar.gz
+DBD::Firebird                      1.55  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::Blob                1.55  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::db                  1.55  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::dr                  1.55  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::st                  1.55  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
+DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.55.tar.gz
 DBD::Fulcrum                       0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::db                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::dr                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
