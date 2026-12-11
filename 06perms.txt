@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683755
+Line-Count:  683781
 Written-By:  PAUSE version 1.005
-Date:        Fri, 11 Dec 2026 08:41:17 GMT
+Date:        Fri, 11 Dec 2026 08:56:21 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -442792,6 +442792,32 @@ PERLANCAR::warnings::all,PERLANCAR,f
 PERLCORE::Predicates::IsEven,ECARROLL,f
 PERL_FRAGMENTS,ASTEWART,f
 PESEL::Generator,STRZELEC,f
+PETSGI,OODLER,f
+PETSGI::Adapter::CGITiny,OODLER,f
+PETSGI::Adapter::X16CGI,OODLER,f
+PETSGI::App::Demo,OODLER,f
+PETSGI::App::Files,OODLER,f
+PETSGI::Application,OODLER,f
+PETSGI::BASIC::CursorMenu,OODLER,f
+PETSGI::BASIC::Program,OODLER,f
+PETSGI::Binding::Meatloaf,OODLER,f
+PETSGI::Binding::PETdiskMax,OODLER,f
+PETSGI::Context,OODLER,f
+PETSGI::Directory::Entry,OODLER,f
+PETSGI::Materializer::File,OODLER,f
+PETSGI::Page,OODLER,f
+PETSGI::Reader,OODLER,f
+PETSGI::Request,OODLER,f
+PETSGI::Resource,OODLER,f
+PETSGI::Response,OODLER,f
+PETSGI::Session::File,OODLER,f
+PETSGI::Target::C64,OODLER,f
+PETSGI::Target::PET40,OODLER,f
+PETSGI::Target::X16,OODLER,f
+PETSGI::Target::X16::CursorMenu,OODLER,f
+PETSGI::Target::X16::Reader,OODLER,f
+PETSGI::Test::Meatloaf,OODLER,f
+PETSGI::Test::PETdiskMax,OODLER,f
 PException,MOUNS,f
 PFIX,MUGUET,f
 PFIX::Dictionary,MUGUET,f
