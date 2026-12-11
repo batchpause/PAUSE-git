@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275631
-Last-Updated: Fri, 11 Dec 2026 18:17:02 GMT
+Line-Count:   275633
+Last-Updated: Fri, 11 Dec 2026 19:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -114411,6 +114411,7 @@ HTML::Entities::ConvertPictogramMobileJp::KDDITABLE undef  T/TO/TOKUHIROM/HTML-E
 HTML::Entities::ImodePictogram     0.06  M/MI/MIYAGAWA/HTML-Entities-ImodePictogram-0.06.tar.gz
 HTML::Entities::Interpolate        1.10  R/RS/RSAVAGE/HTML-Entities-Interpolate-1.10.tgz
 HTML::Entities::Latin2             0.04  M/MM/MMATHEWS/HTML-Entities-Latin2-0.04.tar.gz
+HTML::Entities::Lite              2.1.2  B/BI/BIGFOOT/Markdown-Render-2.1.2.tar.gz
 HTML::Entities::Numbered           0.04  T/TA/TANIGUCHI/HTML-Entities-Numbered-0.04.tar.gz
 HTML::Entities::Numbered::Table    0.01  T/TA/TANIGUCHI/HTML-Entities-Numbered-0.04.tar.gz
 HTML::Entities::Recursive          0.01  P/PU/PUNYTAN/HTML-Entities-Recursive-0.01.tar.gz
@@ -139234,7 +139235,8 @@ Markdown::Publish::Docusaurus     1.004  A/AS/ASPEER/Markdown-Publish-1.005.tar.
 Markdown::Publish::MkDocs         1.004  A/AS/ASPEER/Markdown-Publish-1.005.tar.gz
 Markdown::Publish::Starlight      1.004  A/AS/ASPEER/Markdown-Publish-1.005.tar.gz
 Markdown::Publish::VitePress      1.004  A/AS/ASPEER/Markdown-Publish-1.005.tar.gz
-Markdown::Render                 v2.0.4  B/BI/BIGFOOT/Markdown-Render-2.0.4.tar.gz
+Markdown::Render                  2.1.2  B/BI/BIGFOOT/Markdown-Render-2.1.2.tar.gz
+Markdown::Render::CLI             2.1.2  B/BI/BIGFOOT/Markdown-Render-2.1.2.tar.gz
 Markdown::Simple                   0.23  L/LN/LNATION/Markdown-Simple-0.23.tar.gz
 Markdown::Table                    0.04  P/PE/PERLSRVDE/Markdown-Table-0.04.tar.gz
 Markdown::To::POD                  0.06  P/PE/PERLANCAR/Markdown-To-POD-0.06.tar.gz

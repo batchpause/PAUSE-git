@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683785
+Line-Count:  683787
 Written-By:  PAUSE version 1.005
-Date:        Fri, 11 Dec 2026 11:17:18 GMT
+Date:        Fri, 11 Dec 2026 19:29:09 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -324316,6 +324316,7 @@ HTML::Entities::ConvertPictogramMobileJp::KDDITABLE,TOKUHIROM,f
 HTML::Entities::ImodePictogram,MIYAGAWA,f
 HTML::Entities::Interpolate,RSAVAGE,f
 HTML::Entities::Latin2,MMATHEWS,f
+HTML::Entities::Lite,BIGFOOT,f
 HTML::Entities::Numbered,TANIGUCHI,f
 HTML::Entities::Numbered::Extra,TANIGUCHI,f
 HTML::Entities::Numbered::Table,TANIGUCHI,f
@@ -379235,6 +379236,7 @@ Markdown::Publish::MkDocs,ASPEER,f
 Markdown::Publish::Starlight,ASPEER,f
 Markdown::Publish::VitePress,ASPEER,f
 Markdown::Render,BIGFOOT,f
+Markdown::Render::CLI,BIGFOOT,f
 Markdown::Simple,LNATION,f
 Markdown::TOC,IMAGO,f
 Markdown::TOC,REGRU,c
