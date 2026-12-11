@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683749
+Line-Count:  683751
 Written-By:  PAUSE version 1.005
-Date:        Fri, 11 Dec 2026 01:41:24 GMT
+Date:        Fri, 11 Dec 2026 05:29:11 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -139771,10 +139771,12 @@ Error::TypeTiny,HAARG,c
 Error::TypeTiny,TOBYINK,f
 Error::TypeTiny::Assertion,HAARG,c
 Error::TypeTiny::Assertion,TOBYINK,f
+Error::TypeTiny::Assertion::ReturnValue,MPOLIIU,f
 Error::TypeTiny::Compilation,HAARG,c
 Error::TypeTiny::Compilation,TOBYINK,f
 Error::TypeTiny::WrongNumberOfParameters,HAARG,c
 Error::TypeTiny::WrongNumberOfParameters,TOBYINK,f
+Error::TypeTiny::WrongNumberOfParameters::ReturnValue,MPOLIIU,f
 Error::Unhandled,TEVERETT,f
 Error::Wait,GRAZZ,f
 Error::Wait::_overload,GRAZZ,f
