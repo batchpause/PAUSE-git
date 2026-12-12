@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683838
+Line-Count:  683839
 Written-By:  PAUSE version 1.005
-Date:        Sat, 12 Dec 2026 18:17:27 GMT
+Date:        Sat, 12 Dec 2026 20:17:49 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -556969,6 +556969,7 @@ Playwright::ModuleList,TEODESIAN,f
 Playwright::Mouse,TEODESIAN,f
 Playwright::Page,TEODESIAN,f
 Playwright::PageAssertions,TEODESIAN,f
+Playwright::PlaywrightAssertionException,TEODESIAN,f
 Playwright::PlaywrightAssertions,TEODESIAN,f
 Playwright::PlaywrightException,TEODESIAN,f
 Playwright::Request,TEODESIAN,f
