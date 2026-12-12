@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275674
-Last-Updated: Sat, 12 Dec 2026 01:29:01 GMT
+Last-Updated: Sat, 12 Dec 2026 01:54:50 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -141695,20 +141695,20 @@ MCP::Run::Compress                0.107  G/GE/GETTY/MCP-Run-0.107.tar.gz
 MCP::Run::Compress::Filters       0.107  G/GE/GETTY/MCP-Run-0.107.tar.gz
 MCP::Server                       undef  S/SR/SRI/MCP-0.15.tar.gz
 MCP::Server::Context              undef  S/SR/SRI/MCP-0.15.tar.gz
-MCP::Server::KnowledgeStore       0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::Command::agent 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::Command::rebuild_vectors 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::Command::token 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::ResourceTemplates 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::Store 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::TermWeight 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::Tools 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::Tools::Agent 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Agent-0.001.tar.gz
-MCP::Server::KnowledgeStore::Tools::Memory 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Memory-0.001.tar.gz
-MCP::Server::KnowledgeStore::Tools::Revisioned 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
-MCP::Server::KnowledgeStore::Tools::Skill 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Skill-0.001.tar.gz
-MCP::Server::KnowledgeStore::Tools::Spec 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Spec-0.001.tar.gz
-MCP::Server::KnowledgeStore::Tools::Support 0.001  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.001.tar.gz
+MCP::Server::KnowledgeStore       0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::Command::agent 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::Command::rebuild_vectors 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::Command::token 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::ResourceTemplates 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::Store 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::TermWeight 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::Tools 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::Tools::Agent 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Agent-0.002.tar.gz
+MCP::Server::KnowledgeStore::Tools::Memory 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Memory-0.002.tar.gz
+MCP::Server::KnowledgeStore::Tools::Revisioned 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
+MCP::Server::KnowledgeStore::Tools::Skill 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Skill-0.002.tar.gz
+MCP::Server::KnowledgeStore::Tools::Spec 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-Tools-Spec-0.002.tar.gz
+MCP::Server::KnowledgeStore::Tools::Support 0.002  W/WA/WATERKIP/MCP-Server-KnowledgeStore-0.002.tar.gz
 MCP::Server::Legacy               undef  S/SR/SRI/MCP-0.15.tar.gz
 MCP::Server::Session              undef  S/SR/SRI/MCP-0.13.tar.gz
 MCP::Server::Subscription         undef  S/SR/SRI/MCP-0.15.tar.gz
