@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275676
-Last-Updated: Sat, 12 Dec 2026 10:17:02 GMT
+Last-Updated: Sat, 12 Dec 2026 11:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -137420,34 +137420,34 @@ Mail::DeliveryStatus::Report      1.543  R/RJ/RJBS/Mail-DeliveryStatus-BouncePar
 Mail::Dir                          0.03  X/XA/XAN/Mail-Dir-0.03.tar.gz
 Mail::Dir::Message                undef  X/XA/XAN/Mail-Dir-0.03.tar.gz
 Mail::DKIM                     1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
-Mail::DKIM2                        0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Address               0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::BodyHasher            0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::BodyPlan              0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Canon                 0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Chain                 0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Chain::_Reader        0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Common                0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Digest                0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::DSN                   0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Fold                  0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Gate                  0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::HeaderParser          0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::HeaderPlan            0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Hop                   0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Key                   0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::MessageInstance       0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::MessageStore          0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::RecipeJSON            0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Reflector             0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Signature             0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Signer                0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Split                 0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::TagValueList          0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Util                  0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Validate              0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Verifier              0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::DKIM2::Wrap                  0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
+Mail::DKIM2                        0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Address               0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::BodyHasher            0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::BodyPlan              0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Canon                 0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Chain                 0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Chain::_Reader        0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Common                0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Digest                0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::DSN                   0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Fold                  0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Gate                  0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::HeaderParser          0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::HeaderPlan            0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Hop                   0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Key                   0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::MessageInstance       0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::MessageStore          0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::RecipeJSON            0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Reflector             0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Signature             0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Signer                0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Split                 0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::TagValueList          0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Util                  0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Validate              0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Verifier              0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::DKIM2::Wrap                  0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
 Mail::DKIM::Algorithm::Base    1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
 Mail::DKIM::Algorithm::dk_rsa_sha1 1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
 Mail::DKIM::Algorithm::ed25519_sha256 1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
@@ -137795,8 +137795,8 @@ Mail::Milter::Authentication::Handler::BIMI 4.20261122  M/MB/MBRADSHAW/Mail-Milt
 Mail::Milter::Authentication::Handler::Blocker 4.20261122  M/MB/MBRADSHAW/Mail-Milter-Authentication-4.20261122.tar.gz
 Mail::Milter::Authentication::Handler::ClamAV 2.20180611  M/MB/MBRADSHAW/Mail-Milter-Authentication-Extra-2.20180611.tar.gz
 Mail::Milter::Authentication::Handler::DKIM 4.20261122  M/MB/MBRADSHAW/Mail-Milter-Authentication-4.20261122.tar.gz
-Mail::Milter::Authentication::Handler::DKIM2Sign 0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
-Mail::Milter::Authentication::Handler::DKIM2Verify 0.36  B/BR/BRONG/Mail-DKIM2-0.36.tar.gz
+Mail::Milter::Authentication::Handler::DKIM2Sign 0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
+Mail::Milter::Authentication::Handler::DKIM2Verify 0.37  B/BR/BRONG/Mail-DKIM2-0.37.tar.gz
 Mail::Milter::Authentication::Handler::DMARC 4.20261122  M/MB/MBRADSHAW/Mail-Milter-Authentication-4.20261122.tar.gz
 Mail::Milter::Authentication::Handler::IPRev 4.20261122  M/MB/MBRADSHAW/Mail-Milter-Authentication-4.20261122.tar.gz
 Mail::Milter::Authentication::Handler::LocalIP 4.20261122  M/MB/MBRADSHAW/Mail-Milter-Authentication-4.20261122.tar.gz
@@ -210306,7 +210306,7 @@ PRANG::Util                        0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PRANG::XMLSchema::Types            0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PRANG::XMLSchema::Whatever         0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PrankCall                         0.004  L/LO/LOGIE/PrankCall-0.004.tar.gz
-Praxo::Core                     v0.11.2  H/HA/HANHUIWEN/Praxo-Core-0.11.2.tar.gz
+Praxo::Core                     v0.12.3  H/HA/HANHUIWEN/Praxo-Core-0.12.3.tar.gz
 Predicate                         undef  A/AY/AYMULYAR/SemMed-Interface-0.05.tar.gz
 pref                              undef  T/TO/TOMC/scripts/ADVLABS/rprint/pref.pm.gz
 PrefixCompiler                        0  M/MA/MARKLEEUW/SVN-TeamTools-Indexer-0.002.tar.gz
