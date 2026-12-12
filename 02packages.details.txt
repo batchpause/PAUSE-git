@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275677
-Last-Updated: Sat, 12 Dec 2026 15:29:01 GMT
+Line-Count:   275681
+Last-Updated: Sat, 12 Dec 2026 15:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -167830,6 +167830,10 @@ P2P::pDonkey::Meta                 0.05  K/KL/KLIMKIN/P2P-pDonkey-0.05.tar.gz
 P2P::pDonkey::Meta_v04             0.05  K/KL/KLIMKIN/P2P-pDonkey-0.05.tar.gz
 P2P::pDonkey::Packet               0.05  K/KL/KLIMKIN/P2P-pDonkey-0.05.tar.gz
 P2P::pDonkey::Util                 0.05  K/KL/KLIMKIN/P2P-pDonkey-0.05.tar.gz
+P2P::qBittorrent                   0.01  S/SH/SHDB/P2P-qBittorrent-0.01.tar.gz
+P2P::qBittorrent::Client           0.01  S/SH/SHDB/P2P-qBittorrent-0.01.tar.gz
+P2P::qBittorrent::File             0.01  S/SH/SHDB/P2P-qBittorrent-0.01.tar.gz
+P2P::qBittorrent::Torrent          0.01  S/SH/SHDB/P2P-qBittorrent-0.01.tar.gz
 P2P::Transmission::Remote          0.02  M/MI/MIYAGAWA/P2P-Transmission-Remote-0.02.tar.gz
 P3                                0.002  P/PE/PERLANCAR/Bencher-Scenarios-LocaleTextDomainIfEnv-0.002.tar.gz
 P4::Server                         0.11  S/SR/SRVANCE/P4-Server-0.11.1.tgz

@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683833
+Line-Count:  683837
 Written-By:  PAUSE version 1.005
-Date:        Sat, 12 Dec 2026 15:30:33 GMT
+Date:        Sat, 12 Dec 2026 15:42:33 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -432908,6 +432908,10 @@ P2P::pDonkey::Meta,KLIMKIN,f
 P2P::pDonkey::Meta_v04,KLIMKIN,f
 P2P::pDonkey::Packet,KLIMKIN,f
 P2P::pDonkey::Util,KLIMKIN,f
+P2P::qBittorrent,SHDB,f
+P2P::qBittorrent::Client,SHDB,f
+P2P::qBittorrent::File,SHDB,f
+P2P::qBittorrent::Torrent,SHDB,f
 P3,PERLANCAR,f
 P4,SMEE,f
 P4::C4,WSNYDER,f
