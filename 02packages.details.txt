@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275720
-Last-Updated: Sun, 13 Dec 2026 03:54:18 GMT
+Line-Count:   275721
+Last-Updated: Sun, 13 Dec 2026 05:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -59793,7 +59793,7 @@ Date::Holidays::TW               v0.9.0  G/GU/GUGOD/Date-Holidays-TW-v0.9.0.tar.
 Date::Holidays::UA                 0.02  D/DB/DBOYS/Date-Holidays-UA-0.02.tar.gz
 Date::Holidays::UK                 0.01  R/RC/RCLAMP/Date-Holidays-UK-0.01.tar.gz
 Date::Holidays::UK::EnglandAndWales 0.04  L/LG/LGODDARD/Date-Holidays-UK-EnglandAndWales-0.04.tar.gz
-Date::Holidays::US                 0.09  M/MR/MRDVT/Date-Holidays-US-0.09.tar.gz
+Date::Holidays::US                 0.10  M/MR/MRDVT/Date-Holidays-US-0.10.tar.gz
 Date::Holidays::USExtended       0.0300  G/GE/GENE/Date-Holidays-USExtended-0.0300.tar.gz
 Date::Holidays::USFederal           1.0  M/MO/MORRISNIH/Date-Holidays-USFederal-1.0.tar.gz
 Date::Horoscope                     2.2  T/TB/TBONE/Date-Horoscope-2.2.tar.gz
@@ -201495,8 +201495,8 @@ PDL::Demos::FAISS                 undef  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.01
 PDL::Demos::Func_demo             undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::General               undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Gnuplot               undef  E/ET/ETJ/PDL-Graphics-Gnuplot-2.033.tar.gz
-PDL::Demos::GSL_CDF               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
+PDL::Demos::GSL_CDF               undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
 PDL::Demos::ML                    0.003  C/CJ/CJCOLLIER/PDL-ML-0.003.tar.gz
 PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.015.tar.gz
 PDL::Demos::OpenCV                undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
@@ -201673,15 +201673,16 @@ PDL::Graphics::VRMLNode           undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::VRMLPdlNode        undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::VRMLProto          undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::X::Fits             0.01  H/HB/HBABCOCK/PDL-Graphics-X-Fits-0.01.tar.gz
-PDL::GSL                          2.103  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::CDF                     undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::DIFF                    undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::INTEG                   undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::INTERP                  undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::LINALG                  undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::MROOT                   undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::RNG                     undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
-PDL::GSL::SF                      undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
+PDL::GSL                          2.104  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::Bspline                 undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::CDF                     undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::DIFF                    undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::INTEG                   undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::INTERP                  undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::LINALG                  undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::MROOT                   undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::RNG                     undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
+PDL::GSL::SF                      undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
 PDL::HMM                        0.06010  M/MO/MOOCOW/PDL-HMM-0.06010.tar.gz
 PDL::Image2D                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::ImageND                      undef  E/ET/ETJ/PDL-2.106.tar.gz
@@ -201834,7 +201835,7 @@ PDL::Slatec                       2.098  E/ET/ETJ/PDL-Slatec-2.098.tar.gz
 PDL::Slices                       undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Stats                        0.856  E/ET/ETJ/PDL-Stats-0.856.tar.gz
 PDL::Stats::Basic                 undef  E/ET/ETJ/PDL-Stats-0.856.tar.gz
-PDL::Stats::Distr                 undef  E/ET/ETJ/PDL-GSL-2.103.tar.gz
+PDL::Stats::Distr                 undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
 PDL::Stats::GLM                   undef  E/ET/ETJ/PDL-Stats-0.856.tar.gz
 PDL::Stats::Kmeans                undef  E/ET/ETJ/PDL-Stats-0.856.tar.gz
 PDL::Stats::TS                    undef  E/ET/ETJ/PDL-Stats-0.856.tar.gz
