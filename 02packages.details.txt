@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275697
-Last-Updated: Sun, 13 Dec 2026 01:54:25 GMT
+Line-Count:   275720
+Last-Updated: Sun, 13 Dec 2026 03:54:18 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -29356,6 +29356,29 @@ Blog::Article                     undef  J/JS/JSWARTZ/Poet-0.16.tar.gz
 Blog::BlogML::Reader               1.03  M/MM/MMATHEWS/Blog-BlogML-Reader-1.03.tar.gz
 Blog::Blosxom                      0.10  A/AL/ALTREUS/Blog-Blosxom-0.10.tar.gz
 Blog::DB                          undef  J/JS/JSWARTZ/Poet-0.16.tar.gz
+Blog::Release                     0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI                0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::Init          0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::Lingua        0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::Main          0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::Publish       0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::Role::Base    0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::RSS           0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::Schedule      0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::CLI::Validate      0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Config             0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Database           0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::FileMap            0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Git                0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Notifier::SEO      0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Post               0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Post::Lingua       0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Publisher          0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Publisher::CleanPublicationRSS 0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Scheduler          0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Shortcode::Color   0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Shortcode::Details 0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
+Blog::Release::Shortcode::Links   0.001  W/WA/WATERKIP/Blog-Release-0.001.tar.gz
 Blog::Simple::HTMLOnly             0.05  L/LG/LGODDARD/Blog-Simple-HTMLOnly-0.05.tar.gz
 Bloom16                            0.01  I/IW/IWOODHEAD/Bloom16-0.01.tar.gz
 Bloom::Faster                       1.7  P/PA/PALVARO/Bloom-Faster-1.7.tar.gz
@@ -137489,38 +137512,38 @@ Mail::DKIM::Signer             1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.t
 Mail::DKIM::SignerPolicy       1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
 Mail::DKIM::TextWrap           1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
 Mail::DKIM::Verifier           1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
-Mail::DMARC                    2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Base              2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::HTTP              2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
+Mail::DMARC                    2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Base              2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::HTTP              2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
 Mail::DMARC::Iterator             0.014  S/SU/SULLR/Mail-DMARC-Iterator-0.014.tar.gz
 Mail::DMARC::opendmarc             0.11  S/SH/SHARI/Mail-DMARC-opendmarc-0.11.tar.gz
 Mail::DMARC::opendmarc::Constants::C::Symbols 0.11  S/SH/SHARI/Mail-DMARC-opendmarc-0.11.tar.gz
-Mail::DMARC::Policy            2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::PurePerl          2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report            2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Metadata 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Record 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Auth_Results 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Auth_Results::DKIM 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Auth_Results::SPF 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Identifiers 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Row 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Row::Policy_Evaluated 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Receive   2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Send      2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Send::HTTP 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Send::SMTP 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Sender       undef  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Store     2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Store::SQL 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Store::SQL::Grammars::MySQL 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Store::SQL::Grammars::PostgreSQL 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::Store::SQL::Grammars::SQLite 2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Report::URI       2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Result            2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Result::Reason    2.20261110  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
-Mail::DMARC::Test::Transport      undef  M/MS/MSIMERSON/Mail-DMARC-2.20261110.tar.gz
+Mail::DMARC::Policy            2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::PurePerl          2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report            2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Metadata 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Record 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Auth_Results 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Auth_Results::DKIM 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Auth_Results::SPF 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Identifiers 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Row 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Row::Policy_Evaluated 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Receive   2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Send      2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Send::HTTP 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Send::SMTP 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Sender       undef  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Store     2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Store::SQL 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Store::SQL::Grammars::MySQL 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Store::SQL::Grammars::PostgreSQL 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::Store::SQL::Grammars::SQLite 2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Report::URI       2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Result            2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Result::Reason    2.20261212  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
+Mail::DMARC::Test::Transport      undef  M/MS/MSIMERSON/Mail-DMARC-2.20261212.tar.gz
 Mail::DomainKeys                    1.0  A/AN/ANTHONYU/Mail-DomainKeys-1.0.tar.gz
 Mail::DomainKeys::Header           0.88  A/AN/ANTHONYU/Mail-DomainKeys-1.0.tar.gz
 Mail::DomainKeys::Key              0.88  A/AN/ANTHONYU/Mail-DomainKeys-1.0.tar.gz

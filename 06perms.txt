@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683856
+Line-Count:  683879
 Written-By:  PAUSE version 1.005
-Date:        Sat, 12 Dec 2026 23:55:49 GMT
+Date:        Sun, 13 Dec 2026 03:55:39 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -58070,6 +58070,29 @@ Blog::Normalize::MovableType,DAMOG,f
 Blog::Normalize::TextMotion,DAMOG,f
 Blog::Normalize::Tumblr,DAMOG,f
 Blog::Normalize::Wordpress,DAMOG,f
+Blog::Release,WATERKIP,f
+Blog::Release::CLI,WATERKIP,f
+Blog::Release::CLI::Init,WATERKIP,f
+Blog::Release::CLI::Lingua,WATERKIP,f
+Blog::Release::CLI::Main,WATERKIP,f
+Blog::Release::CLI::Publish,WATERKIP,f
+Blog::Release::CLI::RSS,WATERKIP,f
+Blog::Release::CLI::Role::Base,WATERKIP,f
+Blog::Release::CLI::Schedule,WATERKIP,f
+Blog::Release::CLI::Validate,WATERKIP,f
+Blog::Release::Config,WATERKIP,f
+Blog::Release::Database,WATERKIP,f
+Blog::Release::FileMap,WATERKIP,f
+Blog::Release::Git,WATERKIP,f
+Blog::Release::Notifier::SEO,WATERKIP,f
+Blog::Release::Post,WATERKIP,f
+Blog::Release::Post::Lingua,WATERKIP,f
+Blog::Release::Publisher,WATERKIP,f
+Blog::Release::Publisher::CleanPublicationRSS,WATERKIP,f
+Blog::Release::Scheduler,WATERKIP,f
+Blog::Release::Shortcode::Color,WATERKIP,f
+Blog::Release::Shortcode::Details,WATERKIP,f
+Blog::Release::Shortcode::Links,WATERKIP,f
 Blog::Simple,GILAD,f
 Blog::Simple::HTMLOnly,LGODDARD,f
 Blog::Spam,SKX,c
