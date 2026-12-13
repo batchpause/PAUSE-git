@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275790
-Last-Updated: Sun, 13 Dec 2026 16:41:02 GMT
+Last-Updated: Sun, 13 Dec 2026 16:54:04 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -132682,31 +132682,31 @@ Locale::CLDR::Locales::Be       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Be-v0.46.
 Locale::CLDR::Locales::Be::Cyrl v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Be-v0.46.1.tar.gz
 Locale::CLDR::Locales::Be::Cyrl::By v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Be-v0.46.1.tar.gz
 Locale::CLDR::Locales::Be::Tarask v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Be-v0.46.1.tar.gz
-Locale::CLDR::Locales::Bem      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bem-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bem::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bem-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bem::Latn::Zm v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bem-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bew      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bew-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bew::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bew-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bew::Latn::Id v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bew-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bez      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bez-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bez::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bez-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bez::Latn::Tz v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bez-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bg       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bg-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bg::Cyrl v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bg-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bg::Cyrl::Bg v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bg-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgc      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgc-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgc::Deva v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgc-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgc::Deva::In v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgc-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgn      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgn::Arab v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgn::Arab::Ae v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgn::Arab::Af v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgn::Arab::Ir v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgn::Arab::Om v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bgn::Arab::Pk v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bho      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bho-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bho::Deva v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bho-v0.46.0.tar.gz
-Locale::CLDR::Locales::Bho::Deva::In v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Bho-v0.46.0.tar.gz
+Locale::CLDR::Locales::Bem      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bem-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bem::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bem-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bem::Latn::Zm v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bem-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bew      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bew-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bew::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bew-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bew::Latn::Id v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bew-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bez      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bez-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bez::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bez-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bez::Latn::Tz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bez-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bg       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bg-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bg::Cyrl v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bg-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bg::Cyrl::Bg v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bg-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgc      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgc-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgc::Deva v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgc-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgc::Deva::In v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgc-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgn      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgn::Arab v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgn::Arab::Ae v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgn::Arab::Af v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgn::Arab::Ir v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgn::Arab::Om v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bgn::Arab::Pk v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bgn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bho      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bho-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bho::Deva v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bho-v0.46.1.tar.gz
+Locale::CLDR::Locales::Bho::Deva::In v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Bho-v0.46.1.tar.gz
 Locale::CLDR::Locales::Blo      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Blo-v0.46.0.tar.gz
 Locale::CLDR::Locales::Blo::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Blo-v0.46.0.tar.gz
 Locale::CLDR::Locales::Blo::Latn::Bj v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Blo-v0.46.0.tar.gz
