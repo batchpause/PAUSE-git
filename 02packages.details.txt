@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275733
-Last-Updated: Sun, 13 Dec 2026 12:17:01 GMT
+Last-Updated: Sun, 13 Dec 2026 12:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -42188,8 +42188,8 @@ CGI::Ex::Template::XS              0.06  R/RH/RHANDOM/CGI-Ex-Template-XS-0.06.ta
 CGI::Ex::Validate                  2.55  R/RH/RHANDOM/CGI-Ex-2.55.tar.gz
 CGI::Ex::Validate::Error           2.55  R/RH/RHANDOM/CGI-Ex-2.55.tar.gz
 CGI::Ex::Var                      undef  R/RH/RHANDOM/CGI-Ex-2.01.tar.gz
-CGI::ExceptionManager              0.07  T/TO/TOKUHIROM/CGI-ExceptionManager-0.07.tar.gz
-CGI::ExceptionManager::StackTrace undef  T/TO/TOKUHIROM/CGI-ExceptionManager-0.07.tar.gz
+CGI::ExceptionManager              0.08  T/TO/TOKUHIROM/CGI-ExceptionManager-0.08.tar.gz
+CGI::ExceptionManager::StackTrace undef  T/TO/TOKUHIROM/CGI-ExceptionManager-0.08.tar.gz
 CGI::Expand                        2.05  B/BO/BOWMANBS/CGI-Expand-2.05.tar.gz
 CGI::ExtDirect                     3.24  T/TO/TOKAREV/CGI-ExtDirect-3.24.tar.gz
 CGI::EZForm                    2002.0403  S/ST/STHOMAS/CGI-EZForm-2002.0403.tar.gz
