@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275790
-Last-Updated: Sun, 13 Dec 2026 19:17:02 GMT
+Last-Updated: Sun, 13 Dec 2026 19:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -133166,27 +133166,27 @@ Locale::CLDR::Locales::Hr::Latn::Hr v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hr-v0
 Locale::CLDR::Locales::Hsb      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hsb-v0.46.1.tar.gz
 Locale::CLDR::Locales::Hsb::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hsb-v0.46.1.tar.gz
 Locale::CLDR::Locales::Hsb::Latn::De v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hsb-v0.46.1.tar.gz
-Locale::CLDR::Locales::Hu       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Hu-v0.46.0.tar.gz
-Locale::CLDR::Locales::Hu::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Hu-v0.46.0.tar.gz
-Locale::CLDR::Locales::Hu::Latn::Hu v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Hu-v0.46.0.tar.gz
-Locale::CLDR::Locales::Hy       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Hy-v0.46.0.tar.gz
-Locale::CLDR::Locales::Hy::Armn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Hy-v0.46.0.tar.gz
-Locale::CLDR::Locales::Hy::Armn::Am v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Hy-v0.46.0.tar.gz
+Locale::CLDR::Locales::Hu       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hu-v0.46.1.tar.gz
+Locale::CLDR::Locales::Hu::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hu-v0.46.1.tar.gz
+Locale::CLDR::Locales::Hu::Latn::Hu v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hu-v0.46.1.tar.gz
+Locale::CLDR::Locales::Hy       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hy-v0.46.1.tar.gz
+Locale::CLDR::Locales::Hy::Armn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hy-v0.46.1.tar.gz
+Locale::CLDR::Locales::Hy::Armn::Am v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Hy-v0.46.1.tar.gz
 Locale::CLDR::Locales::Ia       v0.34.1  S/ST/STRANGE/Locale-CLDR-Locales-Ia-v0.34.1.tar.gz
 Locale::CLDR::Locales::Ia::Any  v0.34.1  S/ST/STRANGE/Locale-CLDR-Locales-Ia-v0.34.1.tar.gz
 Locale::CLDR::Locales::Ia::Any::001 v0.34.1  S/ST/STRANGE/Locale-CLDR-Locales-Ia-v0.34.1.tar.gz
-Locale::CLDR::Locales::Id       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Id-v0.46.0.tar.gz
-Locale::CLDR::Locales::Id::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Id-v0.46.0.tar.gz
-Locale::CLDR::Locales::Id::Latn::Id v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Id-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ie       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ie-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ie::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ie-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ie::Latn::Ee v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ie-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ig       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ig-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ig::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ig-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ig::Latn::Ng v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ig-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ii       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ii-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ii::Yiii v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ii-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ii::Yiii::Cn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ii-v0.46.0.tar.gz
+Locale::CLDR::Locales::Id       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Id-v0.46.1.tar.gz
+Locale::CLDR::Locales::Id::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Id-v0.46.1.tar.gz
+Locale::CLDR::Locales::Id::Latn::Id v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Id-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ie       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ie-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ie::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ie-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ie::Latn::Ee v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ie-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ig       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ig-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ig::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ig-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ig::Latn::Ng v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ig-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ii       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ii-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ii::Yiii v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ii-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ii::Yiii::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ii-v0.46.1.tar.gz
 Locale::CLDR::Locales::Io       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Io-v0.46.0.tar.gz
 Locale::CLDR::Locales::Io::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Io-v0.46.0.tar.gz
 Locale::CLDR::Locales::Io::Latn::001 v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Io-v0.46.0.tar.gz
@@ -234917,7 +234917,7 @@ SubBusFrame                        0.01  D/DM/DMUSGR/Glade-Perl-0.57.tar.gz
 Subclass::Of                      0.009  T/TO/TOBYINK/Subclass-Of-0.009.tar.gz
 Subfileselection1                  0.01  D/DM/DMUSGR/Glade-Perl-0.57.tar.gz
 subimp                            undef  G/GR/GRICHTER/Embperl-3.0.1.tar.gz
-Sublike::Extended                  0.43  P/PE/PEVANS/XS-Parse-Sublike-0.43.tar.gz
+Sublike::Extended                  0.44  P/PE/PEVANS/XS-Parse-Sublike-0.44.tar.gz
 Submodules                       1.0015  Z/ZA/ZARABOZO/Submodules-1.0015.tar.gz
 Submodules::Result               1.0015  Z/ZA/ZARABOZO/Submodules-1.0015.tar.gz
 subroutines                       0.001  P/PE/PERLANCAR/subroutines-0.001.tar.gz
@@ -273401,8 +273401,8 @@ XS::Parse::Infix::FromPerl         0.10  P/PE/PEVANS/XS-Parse-Keyword-FromPerl-0
 XS::Parse::Keyword                 0.52  P/PE/PEVANS/XS-Parse-Keyword-0.52.tar.gz
 XS::Parse::Keyword::Builder        0.52  P/PE/PEVANS/XS-Parse-Keyword-0.52.tar.gz
 XS::Parse::Keyword::FromPerl       0.10  P/PE/PEVANS/XS-Parse-Keyword-FromPerl-0.10.tar.gz
-XS::Parse::Sublike                 0.43  P/PE/PEVANS/XS-Parse-Sublike-0.43.tar.gz
-XS::Parse::Sublike::Builder        0.43  P/PE/PEVANS/XS-Parse-Sublike-0.43.tar.gz
+XS::Parse::Sublike                 0.44  P/PE/PEVANS/XS-Parse-Sublike-0.44.tar.gz
+XS::Parse::Sublike::Builder        0.44  P/PE/PEVANS/XS-Parse-Sublike-0.44.tar.gz
 XS::STL::ErrorCategory            undef  S/SY/SYBER/XS-Framework-1.6.2.tar.gz
 XS::STL::ErrorCode                undef  S/SY/SYBER/XS-Framework-1.6.2.tar.gz
 XS::TCC                            0.05  S/SM/SMUELLER/XS-TCC-0.05.tar.gz
