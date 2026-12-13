@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275790
-Last-Updated: Sun, 13 Dec 2026 21:41:02 GMT
+Last-Updated: Sun, 13 Dec 2026 21:54:35 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -133409,29 +133409,29 @@ Locale::CLDR::Locales::Mhn::Latn::It v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mhn-
 Locale::CLDR::Locales::Mi       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mi-v0.46.1.tar.gz
 Locale::CLDR::Locales::Mi::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mi-v0.46.1.tar.gz
 Locale::CLDR::Locales::Mi::Latn::Nz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mi-v0.46.1.tar.gz
-Locale::CLDR::Locales::Mic      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mic-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mic::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mic-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mic::Latn::Ca v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mic-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mk       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mk::Cyrl v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mk::Cyrl::Mk v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ml       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ml-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ml::Mlym v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ml-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ml::Mlym::In v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ml-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mn       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mn::Cyrl v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mn::Cyrl::Mn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mn::Mong v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mn::Mong::Cn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mn::Mong::Mn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mni      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mni::Beng v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mni::Beng::In v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mni::Mtei v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.0.tar.gz
-Locale::CLDR::Locales::Mni::Mtei::In v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.0.tar.gz
-Locale::CLDR::Locales::Moh      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Moh-v0.46.0.tar.gz
-Locale::CLDR::Locales::Moh::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Moh-v0.46.0.tar.gz
-Locale::CLDR::Locales::Moh::Latn::Ca v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Moh-v0.46.0.tar.gz
+Locale::CLDR::Locales::Mic      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mic-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mic::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mic-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mic::Latn::Ca v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mic-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mk       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mk::Cyrl v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mk::Cyrl::Mk v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ml       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ml-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ml::Mlym v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ml-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ml::Mlym::In v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ml-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mn       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mn::Cyrl v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mn::Cyrl::Mn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mn::Mong v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mn::Mong::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mn::Mong::Mn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mn-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mni      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mni::Beng v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mni::Beng::In v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mni::Mtei v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.1.tar.gz
+Locale::CLDR::Locales::Mni::Mtei::In v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Mni-v0.46.1.tar.gz
+Locale::CLDR::Locales::Moh      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Moh-v0.46.1.tar.gz
+Locale::CLDR::Locales::Moh::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Moh-v0.46.1.tar.gz
+Locale::CLDR::Locales::Moh::Latn::Ca v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Moh-v0.46.1.tar.gz
 Locale::CLDR::Locales::Mr       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mr-v0.46.0.tar.gz
 Locale::CLDR::Locales::Mr::Deva v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mr-v0.46.0.tar.gz
 Locale::CLDR::Locales::Mr::Deva::In v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Mr-v0.46.0.tar.gz
@@ -146589,7 +146589,7 @@ Module::List::Tiny::Patch::Hide   0.002  P/PE/PERLANCAR/Module-List-Tiny-Patch-H
 Module::List::Wildcard         0.004009  P/PE/PERLANCAR/Module-List-Wildcard-0.004009.tar.gz
 Module::List::Wildcard::Patch::Hide 0.002  P/PE/PERLANCAR/Module-List-Wildcard-Patch-Hide-0.002.tar.gz
 Module::List::WithPath         0.003002  P/PE/PERLANCAR/Module-List-WithPath-0.003002.tar.gz
-Module::Load                       0.36  B/BI/BINGOS/Module-Load-0.36.tar.gz
+Module::Load                       0.38  B/BI/BINGOS/Module-Load-0.38.tar.gz
 Module::Load::Conditional          0.74  B/BI/BINGOS/Module-Load-Conditional-0.74.tar.gz
 Module::Load::DiffINC             0.001  P/PE/PERLANCAR/Module-Load-DiffINC-0.001.tar.gz
 Module::Load::In::INIT            0.005  P/PE/PERLANCAR/Module-Load-In-INIT-0.005.tar.gz
