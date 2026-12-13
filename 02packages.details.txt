@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275790
-Last-Updated: Sun, 13 Dec 2026 14:53:38 GMT
+Last-Updated: Sun, 13 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -132578,14 +132578,14 @@ Locale::Babelfish::Phrase::Pluralizer 2.13  M/MG/MGUBIN/Locale-Babelfish-2.13.ta
 Locale::Babelfish::Phrase::Variable 2.13  M/MG/MGUBIN/Locale-Babelfish-2.13.tar.gz
 Locale::BR                         0.02  G/GA/GARU/Locale-BR-0.02.tar.gz
 Locale::CA                         0.10  N/NH/NHORNE/Locale-CA-0.10.tar.gz
-Locale::CLDR                    v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::CalendarPreferences v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::Collator          v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::CollatorBase      v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::Currencies        v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::EraBoundries      v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::LanguageMatching  v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::LikelySubtags     v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
+Locale::CLDR                    v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::CalendarPreferences v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::Collator          v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::CollatorBase      v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::Currencies        v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::EraBoundries      v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::LanguageMatching  v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::LikelySubtags     v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::Locales::Aa       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Aa-v0.46.0.tar.gz
 Locale::CLDR::Locales::Aa::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Aa-v0.46.0.tar.gz
 Locale::CLDR::Locales::Aa::Latn::Dj v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Aa-v0.46.0.tar.gz
@@ -132849,10 +132849,10 @@ Locale::CLDR::Locales::El::Grek v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-El-v0.46.
 Locale::CLDR::Locales::El::Grek::Cy v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-El-v0.46.0.tar.gz
 Locale::CLDR::Locales::El::Grek::Gr v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-El-v0.46.0.tar.gz
 Locale::CLDR::Locales::El::Polyton v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-El-v0.46.0.tar.gz
-Locale::CLDR::Locales::En       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
+Locale::CLDR::Locales::En       v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::Locales::En::Dsrt v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
 Locale::CLDR::Locales::En::Dsrt::Us v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
-Locale::CLDR::Locales::En::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
+Locale::CLDR::Locales::En::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::Locales::En::Latn::001 v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
 Locale::CLDR::Locales::En::Latn::150 v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
 Locale::CLDR::Locales::En::Latn::Ae v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
@@ -132951,7 +132951,7 @@ Locale::CLDR::Locales::En::Latn::Tv v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0
 Locale::CLDR::Locales::En::Latn::Tz v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
 Locale::CLDR::Locales::En::Latn::Ug v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
 Locale::CLDR::Locales::En::Latn::Um v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
-Locale::CLDR::Locales::En::Latn::Us v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
+Locale::CLDR::Locales::En::Latn::Us v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::Locales::En::Latn::Us::Posix v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
 Locale::CLDR::Locales::En::Latn::Vc v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
 Locale::CLDR::Locales::En::Latn::Vg v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-En-v0.46.0.tar.gz
@@ -133608,7 +133608,7 @@ Locale::CLDR::Locales::Ro::Latn::Ro v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ro-v0
 Locale::CLDR::Locales::Rof      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Rof-v0.46.0.tar.gz
 Locale::CLDR::Locales::Rof::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Rof-v0.46.0.tar.gz
 Locale::CLDR::Locales::Rof::Latn::Tz v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Rof-v0.46.0.tar.gz
-Locale::CLDR::Locales::Root     v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
+Locale::CLDR::Locales::Root     v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::Locales::Ru       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ru-v0.46.0.tar.gz
 Locale::CLDR::Locales::Ru::Cyrl v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ru-v0.46.0.tar.gz
 Locale::CLDR::Locales::Ru::Cyrl::By v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ru-v0.46.0.tar.gz
@@ -133939,11 +133939,11 @@ Locale::CLDR::Locales::Zh::Latn::Cn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0
 Locale::CLDR::Locales::Zu       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.0.tar.gz
 Locale::CLDR::Locales::Zu::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.0.tar.gz
 Locale::CLDR::Locales::Zu::Latn::Za v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.0.tar.gz
-Locale::CLDR::MeasurementSystem v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::NumberFormatter   v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::NumberingSystems  v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::Plurals           v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::RegionContainment v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
+Locale::CLDR::MeasurementSystem v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::NumberFormatter   v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::NumberingSystems  v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::Plurals           v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::RegionContainment v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::Transformations     undef  J/JG/JGNI/Locale-CLDR-Transformations-v0.46.0.tar.gz
 Locale::CLDR::Transformations::Aethiopi::Ethi::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Transformations-v0.46.0.tar.gz
 Locale::CLDR::Transformations::Aethiopi::Latn::Ethi v0.46.0  J/JG/JGNI/Locale-CLDR-Transformations-v0.46.0.tar.gz
@@ -134369,8 +134369,8 @@ Locale::CLDR::Transformations::Williamson::Ethi::Latn v0.46.0  J/JG/JGNI/Locale-
 Locale::CLDR::Transformations::Williamson::Latn::Ethi v0.46.0  J/JG/JGNI/Locale-CLDR-Transformations-v0.46.0.tar.gz
 Locale::CLDR::Transformations::Xaleget::Byn_ethi::Byn_latn v0.46.0  J/JG/JGNI/Locale-CLDR-Transformations-v0.46.0.tar.gz
 Locale::CLDR::Transformations::Xaleget::Byn_latn::Byn_ethi v0.46.0  J/JG/JGNI/Locale-CLDR-Transformations-v0.46.0.tar.gz
-Locale::CLDR::ValidCodes        v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
-Locale::CLDR::WeekData          v0.46.0  J/JG/JGNI/Locale-CLDR-v0.46.0.tar.gz
+Locale::CLDR::ValidCodes        v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
+Locale::CLDR::WeekData          v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::Codes                      3.92  S/SB/SBECK/Locale-Codes-3.92.tar.gz
 Locale::Codes::Constants           3.92  S/SB/SBECK/Locale-Codes-3.92.tar.gz
 Locale::Codes::Country             3.92  S/SB/SBECK/Locale-Codes-3.92.tar.gz
@@ -253499,10 +253499,10 @@ Video::FindEvent::Manual           0.01  H/HV/HVC/Video-Manip-0.03.tar.gz
 Video::Flvstreamer                 0.04  R/RC/RCL/Video-Flvstreamer-0.04.tar.gz
 Video::FourCC::Info               1.005  J/JA/JAWNSY/Video-FourCC-Info-1.005.tar.gz
 Video::FrameGrab                   0.07  M/MS/MSCHILLI/Video-FrameGrab-0.07.tar.gz
-Video::Frames                      0.05  L/LN/LNATION/Video-Frames-0.05.tar.gz
-Video::Frames::Player              0.05  L/LN/LNATION/Video-Frames-0.05.tar.gz
-Video::Frames::Reader              0.05  L/LN/LNATION/Video-Frames-0.05.tar.gz
-Video::Frames::Writer              0.05  L/LN/LNATION/Video-Frames-0.05.tar.gz
+Video::Frames                      0.06  L/LN/LNATION/Video-Frames-0.06.tar.gz
+Video::Frames::Player              0.06  L/LN/LNATION/Video-Frames-0.06.tar.gz
+Video::Frames::Reader              0.06  L/LN/LNATION/Video-Frames-0.06.tar.gz
+Video::Frames::Writer              0.06  L/LN/LNATION/Video-Frames-0.06.tar.gz
 Video::Frequencies                 0.01  M/ML/MLEHMANN/Video-Capture-V4l-0.902.tar.gz
 Video::Function                    0.01  H/HV/HVC/Video-Manip-0.03.tar.gz
 Video::Generator                    0.1  S/SK/SKIM/Video-Generator-0.10.tar.gz
