@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275790
-Last-Updated: Sun, 13 Dec 2026 19:54:29 GMT
+Last-Updated: Sun, 13 Dec 2026 20:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124776,7 +124776,7 @@ JSON::Schema::Helper              0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
 JSON::Schema::Modern              0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Modern::Annotation  0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Modern::Document    0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Document::OpenAPI 0.153  E/ET/ETHER/OpenAPI-Modern-0.153.tar.gz
+JSON::Schema::Modern::Document::OpenAPI 0.154  E/ET/ETHER/OpenAPI-Modern-0.154.tar.gz
 JSON::Schema::Modern::Error       0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Modern::Result      0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Modern::ResultNode  0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
@@ -124788,8 +124788,8 @@ JSON::Schema::Modern::Vocabulary::Core 0.656  E/ET/ETHER/JSON-Schema-Modern-0.65
 JSON::Schema::Modern::Vocabulary::FormatAnnotation 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Modern::Vocabulary::FormatAssertion 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Modern::Vocabulary::MetaData 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::OpenAPI 0.153  E/ET/ETHER/OpenAPI-Modern-0.153.tar.gz
-JSON::Schema::Modern::Vocabulary::OpenAPI_3_0 0.153  E/ET/ETHER/OpenAPI-Modern-0.153.tar.gz
+JSON::Schema::Modern::Vocabulary::OpenAPI 0.154  E/ET/ETHER/OpenAPI-Modern-0.154.tar.gz
+JSON::Schema::Modern::Vocabulary::OpenAPI_3_0 0.154  E/ET/ETHER/OpenAPI-Modern-0.154.tar.gz
 JSON::Schema::Modern::Vocabulary::Unevaluated 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Modern::Vocabulary::Validation 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
 JSON::Schema::Null                0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
@@ -133230,41 +133230,41 @@ Locale::CLDR::Locales::Kaa::Latn::Uz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kaa-
 Locale::CLDR::Locales::Kab      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kab-v0.46.1.tar.gz
 Locale::CLDR::Locales::Kab::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kab-v0.46.1.tar.gz
 Locale::CLDR::Locales::Kab::Latn::Dz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kab-v0.46.1.tar.gz
-Locale::CLDR::Locales::Kaj      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kaj-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kaj::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kaj-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kaj::Latn::Ng v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kaj-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kam      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kam-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kam::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kam-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kam::Latn::Ke v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kam-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kcg      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kcg-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kcg::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kcg-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kcg::Latn::Ng v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kcg-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kde      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kde-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kde::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kde-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kde::Latn::Tz v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kde-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kea      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kea-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kea::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kea-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kea::Latn::Cv v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kea-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ken      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ken-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ken::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ken-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ken::Latn::Cm v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ken-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kgp      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kgp-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kgp::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kgp-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kgp::Latn::Br v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kgp-v0.46.0.tar.gz
-Locale::CLDR::Locales::Khq      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Khq-v0.46.0.tar.gz
-Locale::CLDR::Locales::Khq::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Khq-v0.46.0.tar.gz
-Locale::CLDR::Locales::Khq::Latn::Ml v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Khq-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ki       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ki-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ki::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ki-v0.46.0.tar.gz
-Locale::CLDR::Locales::Ki::Latn::Ke v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Ki-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kk       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kk::Arab v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kk::Arab::Cn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kk::Cyrl v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kk::Cyrl::Kz v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kkj      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kkj-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kkj::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kkj-v0.46.0.tar.gz
-Locale::CLDR::Locales::Kkj::Latn::Cm v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kkj-v0.46.0.tar.gz
+Locale::CLDR::Locales::Kaj      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kaj-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kaj::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kaj-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kaj::Latn::Ng v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kaj-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kam      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kam-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kam::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kam-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kam::Latn::Ke v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kam-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kcg      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kcg-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kcg::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kcg-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kcg::Latn::Ng v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kcg-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kde      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kde-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kde::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kde-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kde::Latn::Tz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kde-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kea      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kea-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kea::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kea-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kea::Latn::Cv v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kea-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ken      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ken-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ken::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ken-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ken::Latn::Cm v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ken-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kgp      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kgp-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kgp::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kgp-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kgp::Latn::Br v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kgp-v0.46.1.tar.gz
+Locale::CLDR::Locales::Khq      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Khq-v0.46.1.tar.gz
+Locale::CLDR::Locales::Khq::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Khq-v0.46.1.tar.gz
+Locale::CLDR::Locales::Khq::Latn::Ml v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Khq-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ki       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ki-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ki::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ki-v0.46.1.tar.gz
+Locale::CLDR::Locales::Ki::Latn::Ke v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ki-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kk       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kk::Arab v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kk::Arab::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kk::Cyrl v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kk::Cyrl::Kz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kk-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kkj      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kkj-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kkj::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kkj-v0.46.1.tar.gz
+Locale::CLDR::Locales::Kkj::Latn::Cm v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Kkj-v0.46.1.tar.gz
 Locale::CLDR::Locales::Kl       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kl-v0.46.0.tar.gz
 Locale::CLDR::Locales::Kl::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kl-v0.46.0.tar.gz
 Locale::CLDR::Locales::Kl::Latn::Gl v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Kl-v0.46.0.tar.gz
@@ -166007,8 +166007,8 @@ OpenAPI::Generator::From::Pod     undef  D/DO/DOOJONIO/OpenAPI-Generator-0.06.ta
 OpenAPI::Generator::Util          undef  D/DO/DOOJONIO/OpenAPI-Generator-0.06.tar.gz
 OpenAPI::Linter                    0.19  M/MA/MANWAR/OpenAPI-Linter-0.19.tar.gz
 OpenAPI::Linter::Location          0.19  M/MA/MANWAR/OpenAPI-Linter-0.19.tar.gz
-OpenAPI::Modern                   0.153  E/ET/ETHER/OpenAPI-Modern-0.153.tar.gz
-OpenAPI::Modern::Utilities        0.153  E/ET/ETHER/OpenAPI-Modern-0.153.tar.gz
+OpenAPI::Modern                   0.154  E/ET/ETHER/OpenAPI-Modern-0.154.tar.gz
+OpenAPI::Modern::Utilities        0.154  E/ET/ETHER/OpenAPI-Modern-0.154.tar.gz
 OpenAPI::PerlGenerator             0.02  C/CO/CORION/OpenAPI-PerlGenerator-0.02.tar.gz
 OpenAPI::PerlGenerator::Template   0.02  C/CO/CORION/OpenAPI-PerlGenerator-0.02.tar.gz
 OpenAPI::PerlGenerator::Template::Mojo 0.02  C/CO/CORION/OpenAPI-PerlGenerator-0.02.tar.gz
