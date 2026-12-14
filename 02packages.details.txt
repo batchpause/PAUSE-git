@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275800
-Last-Updated: Mon, 14 Dec 2026 09:41:02 GMT
+Last-Updated: Mon, 14 Dec 2026 09:54:45 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -146592,7 +146592,7 @@ Module::List::Tiny::Patch::Hide   0.002  P/PE/PERLANCAR/Module-List-Tiny-Patch-H
 Module::List::Wildcard         0.004009  P/PE/PERLANCAR/Module-List-Wildcard-0.004009.tar.gz
 Module::List::Wildcard::Patch::Hide 0.002  P/PE/PERLANCAR/Module-List-Wildcard-Patch-Hide-0.002.tar.gz
 Module::List::WithPath         0.003002  P/PE/PERLANCAR/Module-List-WithPath-0.003002.tar.gz
-Module::Load                       0.38  B/BI/BINGOS/Module-Load-0.38.tar.gz
+Module::Load                       0.40  B/BI/BINGOS/Module-Load-0.40.tar.gz
 Module::Load::Conditional          0.74  B/BI/BINGOS/Module-Load-Conditional-0.74.tar.gz
 Module::Load::DiffINC             0.001  P/PE/PERLANCAR/Module-Load-DiffINC-0.001.tar.gz
 Module::Load::In::INIT            0.005  P/PE/PERLANCAR/Module-Load-In-INIT-0.005.tar.gz
