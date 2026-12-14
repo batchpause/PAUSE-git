@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275804
-Last-Updated: Mon, 14 Dec 2026 15:29:02 GMT
+Last-Updated: Mon, 14 Dec 2026 15:54:45 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -5260,12 +5260,12 @@ Ambassador::API::V2::Error        0.001  D/DR/DREAMHOST/Ambassador-API-V2-0.001.
 Ambassador::API::V2::Result       0.001  D/DR/DREAMHOST/Ambassador-API-V2-0.001.tar.gz
 Ambassador::API::V2::Role::HasJSON 0.001  D/DR/DREAMHOST/Ambassador-API-V2-0.001.tar.gz
 Ambassador::API::V2::Role::Response 0.001  D/DR/DREAMHOST/Ambassador-API-V2-0.001.tar.gz
-AmberDB                        5.026006  M/MC/MCETIN/AmberDB-5.26.6.tar.gz
-AmberDB::Array                 5.026006  M/MC/MCETIN/AmberDB-5.26.6.tar.gz
-AmberDB::Date                  5.026006  M/MC/MCETIN/AmberDB-5.26.6.tar.gz
-AmberDB::Locale                5.026006  M/MC/MCETIN/AmberDB-5.26.6.tar.gz
+AmberDB                        5.026007  M/MC/MCETIN/AmberDB-5.26.7.tar.gz
+AmberDB::Array                 5.026007  M/MC/MCETIN/AmberDB-5.26.7.tar.gz
+AmberDB::Date                  5.026007  M/MC/MCETIN/AmberDB-5.26.7.tar.gz
+AmberDB::Locale                5.026007  M/MC/MCETIN/AmberDB-5.26.7.tar.gz
 AmberDB::String                5.024000  M/MC/MCETIN/AmberDB-5.24.0.tar.gz
-AmberDB::Tools                 5.026006  M/MC/MCETIN/AmberDB-5.26.6.tar.gz
+AmberDB::Tools                 5.026007  M/MC/MCETIN/AmberDB-5.26.7.tar.gz
 AmberDB::Tools::Index          5.026000  M/MC/MCETIN/AmberDB-5.26.0.tar.gz
 AmberDB::Tools::Maintain       5.026000  M/MC/MCETIN/AmberDB-5.26.0.tar.gz
 AmberDB::Tools::Update         5.026000  M/MC/MCETIN/AmberDB-5.26.0.tar.gz
@@ -13578,7 +13578,7 @@ App::NumberUtilRangeUtils         0.003  P/PE/PERLANCAR/App-NumberUtilRangeUtils
 App::numero2bgc                   0.021  T/TU/TULAMILI/App-numero2bgc-0.021.tar.gz
 App::numseq                       0.002  P/PE/PERLANCAR/App-numseq-0.002.tar.gz
 App::numspeed                     0.001  P/PE/PERLANCAR/App-numspeed-0.001.tar.gz
-App::nup                           2.00  U/UT/UTASHIRO/App-nup-2.00.tar.gz
+App::nup                           2.01  U/UT/UTASHIRO/App-nup-2.01.tar.gz
 App::NutrientUtils                0.001  P/PE/PERLANCAR/App-NutrientUtils-0.001.tar.gz
 App::NYTProfUtils                 0.001  P/PE/PERLANCAR/App-NYTProfUtils-0.001.tar.gz
 App::oaf                          undef  S/SH/SHAW/App-oaf-0.04.tar.gz
@@ -13775,7 +13775,7 @@ App::optex::textconv::tika         1.08  U/UT/UTASHIRO/App-optex-textconv-1.08.t
 App::optex::textconv::xls          1.08  U/UT/UTASHIRO/App-optex-textconv-1.08.tar.gz
 App::optex::textconv::Zip         undef  U/UT/UTASHIRO/App-optex-textconv-0.09.tar.gz
 App::optex::Tmpfile               undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
-App::optex::up                     2.00  U/UT/UTASHIRO/App-nup-2.00.tar.gz
+App::optex::up                     2.01  U/UT/UTASHIRO/App-nup-2.01.tar.gz
 App::optex::util                  undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
 App::optex::util::argv            undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
 App::optex::util::filter          undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
