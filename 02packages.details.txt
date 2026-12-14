@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275833
-Last-Updated: Mon, 14 Dec 2026 17:41:02 GMT
+Line-Count:   275834
+Last-Updated: Mon, 14 Dec 2026 18:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -141282,6 +141282,7 @@ Math::RatioResize                  0.03  C/CA/CAGAO/Math-RatioResize-0.03.tar.gz
 Math::Recaman                       1.6  S/SI/SIMONW/Math-Recaman-1.6.tar.gz
 Math::ReedSolomon::Encoder        0.001  P/PO/POLETTIX/Math-ReedSolomon-Encoder-0.001.tar.gz
 Math::Revhash                      0.03  Z/ZH/ZHMYLOVE/Math-Revhash-0.03.tar.gz
+Math::RiceMath                 0.001001  K/KE/KEVINRICE/Math-RiceMath-v0.1.1.tar.gz
 Math::Rmath                        0.80  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 Math::Rmath::Registry             undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 Math::Rmath::RNG                  undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
@@ -217441,7 +217442,7 @@ Robotics::Tecan::Genesis::Liha    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.
 Robotics::Tecan::Genesis::Roma    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Genesis::Session undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Server            0.22  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
-Robots::Validate                 v0.5.3  R/RR/RRWO/Robots-Validate-v0.5.3.tar.gz
+Robots::Validate                 v0.6.0  R/RR/RRWO/Robots-Validate-v0.6.0.tar.gz
 Rocket::Touchdown                  0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
 Rocket::Touchdown::CLI             0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
 Rocket::Touchdown::CLI::Craft      0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
