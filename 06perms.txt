@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684006
+Line-Count:  684013
 Written-By:  PAUSE version 1.005
-Date:        Sun, 13 Dec 2026 23:55:52 GMT
+Date:        Mon, 14 Dec 2026 05:42:17 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -581656,6 +581656,7 @@ SPVM::Go,KIMOTO,f
 SPVM::Go::Channel,KIMOTO,f
 SPVM::Go::Channel::Info,KIMOTO,f
 SPVM::Go::Channel::Wait,KIMOTO,f
+SPVM::Go::Cmd,KIMOTO,f
 SPVM::Go::Context,KIMOTO,f
 SPVM::Go::Context::CanncelCallback,KIMOTO,f
 SPVM::Go::Context::Derived,KIMOTO,f
@@ -581669,8 +581670,13 @@ SPVM::Go::Error::IOTimeout,KIMOTO,f
 SPVM::Go::Exec,KIMOTO,f
 SPVM::Go::Exec::Cmd,KIMOTO,f
 SPVM::Go::File,KIMOTO,f
+SPVM::Go::File::Raw,KIMOTO,f
+SPVM::Go::File::Stream,KIMOTO,f
+SPVM::Go::File::Stream::Pipe,KIMOTO,f
+SPVM::Go::File::Stream::TCP,KIMOTO,f
 SPVM::Go::Fsnotify,KIMOTO,f
 SPVM::Go::Fsnotify::Event,KIMOTO,f
+SPVM::Go::Fsnotify::Info,KIMOTO,f
 SPVM::Go::Goroutine,KIMOTO,f
 SPVM::Go::OS::Exec,KIMOTO,f
 SPVM::Go::OS::Exec::Cmd,KIMOTO,f
@@ -581688,6 +581694,7 @@ SPVM::Go::Select,KIMOTO,f
 SPVM::Go::Select::Case,KIMOTO,f
 SPVM::Go::Select::Result,KIMOTO,f
 SPVM::Go::Signal,KIMOTO,f
+SPVM::Go::Signal::Info,KIMOTO,f
 SPVM::Go::Sync::WaitGroup,KIMOTO,f
 SPVM::Go::Time,KIMOTO,f
 SPVM::Go::UV,KIMOTO,f
