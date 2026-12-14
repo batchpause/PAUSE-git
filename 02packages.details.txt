@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275791
-Last-Updated: Mon, 14 Dec 2026 02:41:02 GMT
+Last-Updated: Mon, 14 Dec 2026 02:54:30 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -31002,41 +31002,41 @@ Bundle::libnet                     1.00  G/GB/GBARR/Bundle-libnet-1.00.tar.gz
 Bundle::libservlet             0.009003  I/IX/IX/Bundle-libservlet-0.9.3.tar.gz
 Bundle::libwin32                   0.31  J/JD/JDB/Bundle-libwin32-0.31.tar.gz
 Bundle::Link_Controller            1.10  M/MI/MIKEDLR/Link_Controller-0.037.tar.gz
-Bundle::Locale::CLDR::Africa    v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Africa-0.46.0.tar.gz
+Bundle::Locale::CLDR::Africa    v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Africa-0.46.1.tar.gz
 Bundle::Locale::CLDR::Americas  v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Americas-0.46.1.tar.gz
 Bundle::Locale::CLDR::Asia      v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Asia-0.46.0.tar.gz
 Bundle::Locale::CLDR::Australasia v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Australasia-0.46.1.tar.gz
 Bundle::Locale::CLDR::Caribbean v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Caribbean-0.46.1.tar.gz
 Bundle::Locale::CLDR::Centralamerica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Centralamerica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Centralasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Centralasia-0.46.0.tar.gz
-Bundle::Locale::CLDR::Easternafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Easternafrica-0.46.0.tar.gz
+Bundle::Locale::CLDR::Easternafrica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Easternafrica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Easternasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Easternasia-0.46.0.tar.gz
-Bundle::Locale::CLDR::Easterneurope v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Easterneurope-0.46.0.tar.gz
-Bundle::Locale::CLDR::Europe    v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Europe-0.46.0.tar.gz
+Bundle::Locale::CLDR::Easterneurope v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Easterneurope-0.46.1.tar.gz
+Bundle::Locale::CLDR::Europe    v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Europe-0.46.1.tar.gz
 Bundle::Locale::CLDR::Europeanunion v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Europeanunion-0.46.1.tar.gz
 Bundle::Locale::CLDR::Eurozone  v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Eurozone-0.46.1.tar.gz
 Bundle::Locale::CLDR::Everything v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Everything-0.46.0.tar.gz
 Bundle::Locale::CLDR::Latinamerica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Latinamerica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Melanesia v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Melanesia-0.46.1.tar.gz
 Bundle::Locale::CLDR::Micronesianregion v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Micronesianregion-0.46.1.tar.gz
-Bundle::Locale::CLDR::Middleafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Middleafrica-0.46.0.tar.gz
+Bundle::Locale::CLDR::Middleafrica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Middleafrica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Northamerica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Northamerica-0.46.1.tar.gz
-Bundle::Locale::CLDR::Northernafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Northernafrica-0.46.0.tar.gz
+Bundle::Locale::CLDR::Northernafrica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Northernafrica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Northernamerica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Northernamerica-0.46.1.tar.gz
-Bundle::Locale::CLDR::Northerneurope v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Northerneurope-0.46.0.tar.gz
+Bundle::Locale::CLDR::Northerneurope v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Northerneurope-0.46.1.tar.gz
 Bundle::Locale::CLDR::Oceania   v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Oceania-0.46.1.tar.gz
 Bundle::Locale::CLDR::Outlyingoceania v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Outlyingoceania-0.46.1.tar.gz
 Bundle::Locale::CLDR::Polynesia v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Polynesia-0.46.1.tar.gz
 Bundle::Locale::CLDR::Southamerica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Southamerica-0.46.1.tar.gz
-Bundle::Locale::CLDR::Southeastasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Southeastasia-0.46.0.tar.gz
-Bundle::Locale::CLDR::Southernafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Southernafrica-0.46.0.tar.gz
-Bundle::Locale::CLDR::Southernasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Southernasia-0.46.0.tar.gz
+Bundle::Locale::CLDR::Southeastasia v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Southeastasia-0.46.1.tar.gz
+Bundle::Locale::CLDR::Southernafrica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Southernafrica-0.46.1.tar.gz
+Bundle::Locale::CLDR::Southernasia v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Southernasia-0.46.1.tar.gz
 Bundle::Locale::CLDR::Southerneurope v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Southerneurope-0.46.1.tar.gz
-Bundle::Locale::CLDR::Subsaharanafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Subsaharanafrica-0.46.0.tar.gz
+Bundle::Locale::CLDR::Subsaharanafrica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Subsaharanafrica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Unitednations v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Unitednations-0.46.1.tar.gz
-Bundle::Locale::CLDR::Westernafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Westernafrica-0.46.0.tar.gz
+Bundle::Locale::CLDR::Westernafrica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Westernafrica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Westernasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Westernasia-0.46.0.tar.gz
-Bundle::Locale::CLDR::Westerneurope v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Westerneurope-0.46.0.tar.gz
+Bundle::Locale::CLDR::Westerneurope v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Westerneurope-0.46.1.tar.gz
 Bundle::Locale::CLDR::World     v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-World-0.46.0.tar.gz
 Bundle::LWP                       5.835  G/GA/GAAS/libwww-perl-5.837.tar.gz
 Bundle::LWP5_837                   0.01  S/SP/SPROUT/Bundle-LWP5_837-0.01.tar.gz
