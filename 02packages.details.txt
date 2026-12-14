@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275798
-Last-Updated: Mon, 14 Dec 2026 06:54:36 GMT
+Last-Updated: Mon, 14 Dec 2026 07:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -86728,7 +86728,7 @@ Geo::Inverse                       0.09  M/MR/MRDVT/Geo-Inverse-0.09.tar.gz
 Geo::IP                            1.51  M/MA/MAXMIND/Geo-IP-1.51.tar.gz
 Geo::IP2Location                   8.80  L/LO/LOCATION/Geo-IP2Location-8.80.tar.gz
 Geo::IP2Location::Lite             0.13  L/LE/LEEJO/Geo-IP2Location-Lite-0.13.tar.gz
-Geo::IP2Proxy                      3.61  L/LO/LOCATION/Geo-IP2Proxy-3.61.tar.gz
+Geo::IP2Proxy                      3.62  L/LO/LOCATION/Geo-IP2Proxy-3.62.tar.gz
 Geo::IP6                            1.0  G/GC/GCORE/Geo-IP6-1.0.tar.gz
 Geo::IP::PurePerl                  1.26  M/MA/MAXMIND/Geo-IP-PurePerl-1.26.tar.gz
 Geo::IP::Record                    1.51  M/MA/MAXMIND/Geo-IP-1.51.tar.gz
