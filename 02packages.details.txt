@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275800
-Last-Updated: Mon, 14 Dec 2026 13:41:02 GMT
+Line-Count:   275804
+Last-Updated: Mon, 14 Dec 2026 13:54:51 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -22085,9 +22085,9 @@ Authen::U2F::Tester::Role::Keystore 0.03  M/MS/MSCHOUT/Authen-U2F-Tester-0.03.ta
 Authen::U2F::Tester::Role::Response 0.03  M/MS/MSCHOUT/Authen-U2F-Tester-0.03.tar.gz
 Authen::U2F::Tester::SignResponse  0.03  M/MS/MSCHOUT/Authen-U2F-Tester-0.03.tar.gz
 Authen::Users                      0.17  B/BI/BILLH/Authen-Users-0.17.tar.gz
-Authen::WebAuthn                  0.005  M/MB/MBESSON/Authen-WebAuthn-0.005.tar.gz
-Authen::WebAuthn::SSLeayChainVerifier 0.005  M/MB/MBESSON/Authen-WebAuthn-0.005.tar.gz
-Authen::WebAuthn::Test            0.005  M/MB/MBESSON/Authen-WebAuthn-0.005.tar.gz
+Authen::WebAuthn                  0.006  M/MB/MBESSON/Authen-WebAuthn-0.006.tar.gz
+Authen::WebAuthn::SSLeayChainVerifier 0.006  M/MB/MBESSON/Authen-WebAuthn-0.006.tar.gz
+Authen::WebAuthn::Test            0.006  M/MB/MBESSON/Authen-WebAuthn-0.006.tar.gz
 AuthenNZRealMeEncTestHelper       undef  A/AJ/AJM/Authen-NZRealMe-1.22.tar.gz
 AuthenNZRealMeSigTestHelper       undef  A/AJ/AJM/Authen-NZRealMe-1.22.tar.gz
 AuthenNZRealMeTestHelper          undef  A/AJ/AJM/Authen-NZRealMe-1.22.tar.gz
@@ -111972,7 +111972,11 @@ Grep::Query::Parser::QOPS::conj   1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::disj   1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::field_op_value_test 1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
 Grep::Query::Parser::QOPS::unary  1.011  K/KN/KNTH/Grep-Query-1.011.tar.gz
-grepmail                         5.3500  D/DC/DCOPPIT/grepmail-5.3500.tar.gz
+grepmail                         5.3501  D/DC/DCOPPIT/grepmail-5.3501.tar.gz
+Grepmail::DateSpec               1.0000  D/DC/DCOPPIT/grepmail-5.3501.tar.gz
+Grepmail::MaildirReader          1.0000  D/DC/DCOPPIT/grepmail-5.3501.tar.gz
+Grepmail::MIME                   1.0000  D/DC/DCOPPIT/grepmail-5.3501.tar.gz
+Grepmail::TarArchive             1.0000  D/DC/DCOPPIT/grepmail-5.3501.tar.gz
 GRID::Cluster                      0.04  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
 GRID::Cluster::Handle             undef  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
 GRID::Cluster::Result             undef  E/ED/EDUSEGRE/GRID-Cluster-0.04.tar.gz
