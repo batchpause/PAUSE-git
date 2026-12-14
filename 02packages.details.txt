@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275791
-Last-Updated: Mon, 14 Dec 2026 01:41:02 GMT
+Last-Updated: Mon, 14 Dec 2026 01:54:33 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124773,25 +124773,25 @@ JSON::Schema::Fast::Compiled       0.10  L/LN/LNATION/JSON-Schema-Fast-0.10.tar.
 JSON::Schema::Fit                  0.07  L/LI/LIOSHA/JSON-Schema-Fit-0.07.tar.gz
 JSON::Schema::Generate             0.15  L/LN/LNATION/JSON-Schema-Generate-0.15.tar.gz
 JSON::Schema::Helper              0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
-JSON::Schema::Modern              0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Annotation  0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Document    0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
+JSON::Schema::Modern              0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Annotation  0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Document    0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
 JSON::Schema::Modern::Document::OpenAPI 0.155  E/ET/ETHER/OpenAPI-Modern-0.155.tar.gz
-JSON::Schema::Modern::Error       0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Result      0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::ResultNode  0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Utilities   0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary  0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::Applicator 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::Content 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::Core 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::FormatAnnotation 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::FormatAssertion 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::MetaData 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
+JSON::Schema::Modern::Error       0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Result      0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::ResultNode  0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Utilities   0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary  0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary::Applicator 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary::Content 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary::Core 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary::FormatAnnotation 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary::FormatAssertion 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary::MetaData 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
 JSON::Schema::Modern::Vocabulary::OpenAPI 0.155  E/ET/ETHER/OpenAPI-Modern-0.155.tar.gz
 JSON::Schema::Modern::Vocabulary::OpenAPI_3_0 0.155  E/ET/ETHER/OpenAPI-Modern-0.155.tar.gz
-JSON::Schema::Modern::Vocabulary::Unevaluated 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
-JSON::Schema::Modern::Vocabulary::Validation 0.656  E/ET/ETHER/JSON-Schema-Modern-0.656.tar.gz
+JSON::Schema::Modern::Vocabulary::Unevaluated 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
+JSON::Schema::Modern::Vocabulary::Validation 0.657  E/ET/ETHER/JSON-Schema-Modern-0.657.tar.gz
 JSON::Schema::Null                0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
 JSON::Schema::Result              0.016  T/TO/TOBYINK/JSON-Schema-0.016.tar.gz
 JSON::Schema::Shorthand          v0.0.2  Y/YA/YANICK/JSON-Schema-Shorthand-0.0.2.tar.gz
@@ -133859,24 +133859,24 @@ Locale::CLDR::Locales::Ve::Latn::Za v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Ve-v0
 Locale::CLDR::Locales::Vec      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vec-v0.46.1.tar.gz
 Locale::CLDR::Locales::Vec::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vec-v0.46.1.tar.gz
 Locale::CLDR::Locales::Vec::Latn::It v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vec-v0.46.1.tar.gz
-Locale::CLDR::Locales::Vi       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vi-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vi::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vi-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vi::Latn::Vn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vi-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vmw      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vmw-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vmw::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vmw-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vmw::Latn::Mz v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vmw-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vo       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vo-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vo::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vo-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vo::Latn::001 v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vo-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vun      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vun-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vun::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vun-v0.46.0.tar.gz
-Locale::CLDR::Locales::Vun::Latn::Tz v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Vun-v0.46.0.tar.gz
-Locale::CLDR::Locales::Wa       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wa-v0.46.0.tar.gz
-Locale::CLDR::Locales::Wa::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wa-v0.46.0.tar.gz
-Locale::CLDR::Locales::Wa::Latn::Be v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wa-v0.46.0.tar.gz
-Locale::CLDR::Locales::Wae      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wae-v0.46.0.tar.gz
-Locale::CLDR::Locales::Wae::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wae-v0.46.0.tar.gz
-Locale::CLDR::Locales::Wae::Latn::Ch v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wae-v0.46.0.tar.gz
+Locale::CLDR::Locales::Vi       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vi-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vi::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vi-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vi::Latn::Vn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vi-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vmw      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vmw-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vmw::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vmw-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vmw::Latn::Mz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vmw-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vo       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vo-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vo::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vo-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vo::Latn::001 v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vo-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vun      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vun-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vun::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vun-v0.46.1.tar.gz
+Locale::CLDR::Locales::Vun::Latn::Tz v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Vun-v0.46.1.tar.gz
+Locale::CLDR::Locales::Wa       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Wa-v0.46.1.tar.gz
+Locale::CLDR::Locales::Wa::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Wa-v0.46.1.tar.gz
+Locale::CLDR::Locales::Wa::Latn::Be v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Wa-v0.46.1.tar.gz
+Locale::CLDR::Locales::Wae      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Wae-v0.46.1.tar.gz
+Locale::CLDR::Locales::Wae::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Wae-v0.46.1.tar.gz
+Locale::CLDR::Locales::Wae::Latn::Ch v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Wae-v0.46.1.tar.gz
 Locale::CLDR::Locales::Wal      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wal-v0.46.0.tar.gz
 Locale::CLDR::Locales::Wal::Ethi v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wal-v0.46.0.tar.gz
 Locale::CLDR::Locales::Wal::Ethi::Et v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Wal-v0.46.0.tar.gz
