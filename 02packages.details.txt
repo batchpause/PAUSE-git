@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275800
-Last-Updated: Mon, 14 Dec 2026 11:29:02 GMT
+Last-Updated: Mon, 14 Dec 2026 11:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -243660,12 +243660,12 @@ Text::ANSI::Fold                   2.44  U/UT/UTASHIRO/Text-ANSI-Fold-2.44.tar.g
 Text::ANSI::Fold::Japanese::W3C   undef  U/UT/UTASHIRO/Text-ANSI-Fold-2.44.tar.gz
 Text::ANSI::Fold::Japanese::Wikipedia undef  U/UT/UTASHIRO/Text-ANSI-Fold-2.44.tar.gz
 Text::ANSI::Fold::Util             1.06  U/UT/UTASHIRO/Text-ANSI-Fold-Util-1.06.tar.gz
-Text::ANSI::Highlight              0.04  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
-Text::ANSI::Highlight::Block::embedz undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
-Text::ANSI::Highlight::IO         undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
-Text::ANSI::Highlight::pandoc     undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
-Text::ANSI::Highlight::skylighting undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
-Text::ANSI::Highlight::sourcehighlight undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.04.tar.gz
+Text::ANSI::Highlight              0.05  U/UT/UTASHIRO/Text-ANSI-Highlight-0.05.tar.gz
+Text::ANSI::Highlight::Block::embedz undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.05.tar.gz
+Text::ANSI::Highlight::IO         undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.05.tar.gz
+Text::ANSI::Highlight::pandoc     undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.05.tar.gz
+Text::ANSI::Highlight::skylighting undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.05.tar.gz
+Text::ANSI::Highlight::sourcehighlight undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.05.tar.gz
 Text::ANSI::Image                  0.07  U/UT/UTASHIRO/Text-ANSI-Image-0.07.tar.gz
 Text::ANSI::Image::kitty          undef  U/UT/UTASHIRO/Text-ANSI-Image-0.07.tar.gz
 Text::ANSI::Printf                 2.08  U/UT/UTASHIRO/Text-ANSI-Printf-2.08.tar.gz
