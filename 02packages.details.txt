@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275804
-Last-Updated: Mon, 14 Dec 2026 14:41:02 GMT
+Last-Updated: Mon, 14 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -61755,18 +61755,18 @@ DBD::File::st                      0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Statement               0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Table                   0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::TableSource::FileSystem 0.45  H/HM/HMBRAND/DBI-1.652.tgz
-DBD::Firebird                      1.64  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::Blob                1.64  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::db                  1.64  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::dr                  1.64  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::st                  1.64  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
-DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.64.tar.gz
+DBD::Firebird                      1.65  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::Blob                1.65  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::db                  1.65  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::dr                  1.65  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::st                  1.65  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
+DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.65.tar.gz
 DBD::Fulcrum                       0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::db                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::dr                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
@@ -216430,7 +216430,7 @@ RetryTimer                            0  L/LD/LDS/VM-EC2-1.25.tar.gz
 Return::DataButBool            0.000003  D/DM/DMUEY/Return-DataButBool-0.0.3.tar.gz
 Return::Deep                      1.005  C/CI/CINDY/Return-Deep-1.005.tar.gz
 Return::MultiLevel                 0.08  P/PL/PLICEASE/Return-MultiLevel-0.08.tar.gz
-Return::Set                        0.05  N/NH/NHORNE/Return-Set-0.05.tar.gz
+Return::Set                        0.06  N/NH/NHORNE/Return-Set-0.06.tar.gz
 return::thence                    0.003  T/TO/TOBYINK/return-thence-0.003.tar.gz
 Return::Type                      0.007  T/TO/TOBYINK/Return-Type-0.007.tar.gz
 Return::Type::Lexical             0.002  C/CC/CCM/Return-Type-Lexical-0.002.tar.gz
