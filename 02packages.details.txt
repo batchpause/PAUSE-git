@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275834
-Last-Updated: Mon, 14 Dec 2026 19:17:02 GMT
+Line-Count:   275835
+Last-Updated: Mon, 14 Dec 2026 20:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -24603,8 +24603,9 @@ Benchmark::Report::GitHub         0.002  T/TO/TOBYINK/Benchmark-Report-GitHub-0.
 Benchmark::Stopwatch               0.05  E/EV/EVDB/Benchmark-Stopwatch-0.05.tar.gz
 Benchmark::Stopwatch::Pause        0.04  N/NO/NOTBENH/Benchmark-Stopwatch-Pause-0.04.tar.gz
 Benchmark::Thread::Size            0.10  L/LN/LNATION/Benchmark-Thread-Size-0.10.tar.gz
-Benchmark::Timer                 0.7301  D/DC/DCOPPIT/Benchmark-Timer-0.7301.tar.gz
+Benchmark::Timer                 0.7400  D/DC/DCOPPIT/Benchmark-Timer-0.7400.tar.gz
 Benchmark::Timer::Class            0.02  D/DN/DNEIL/Benchmark-Timer-Class-0.02.tar.gz
+Benchmark::Timer::Compare        0.7400  D/DC/DCOPPIT/Benchmark-Timer-0.7400.tar.gz
 Benchmark::Timer::ReportOnDestroy  0.03  M/MI/MIYAGAWA/Attribute-Profiled-0.03.tar.gz
 BenchmarkAnything::Config         0.003  S/SC/SCHWIGON/BenchmarkAnything-Config-0.003.tar.gz
 BenchmarkAnything::Evaluations    0.005  S/SC/SCHWIGON/BenchmarkAnything-Evaluations-0.005.tar.gz
@@ -116609,14 +116610,14 @@ HTTP::AnyUA::Middleware::RequestHeaders 0.904  C/CC/CCM/HTTP-AnyUA-0.904.tar.gz
 HTTP::AnyUA::Middleware::Runtime  0.904  C/CC/CCM/HTTP-AnyUA-0.904.tar.gz
 HTTP::AnyUA::Util                 0.904  C/CC/CCM/HTTP-AnyUA-0.904.tar.gz
 HTTP::API::Client                  1.26  M/MI/MICVU/HTTP-API-Client-1.26.tar.gz
-HTTP::API::Core                    1.17  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
-HTTP::API::Core::_Query           undef  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
-HTTP::API::Core::Auth             undef  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
-HTTP::API::Core::Error            undef  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
-HTTP::API::Core::Form             undef  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
-HTTP::API::Core::Pagination       undef  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
-HTTP::API::Core::RateLimit        undef  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
-HTTP::API::Core::Response         undef  S/SH/SHINGO/HTTP-API-Core-1.17.tar.gz
+HTTP::API::Core                    1.18  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
+HTTP::API::Core::_Query           undef  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
+HTTP::API::Core::Auth             undef  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
+HTTP::API::Core::Error            undef  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
+HTTP::API::Core::Form             undef  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
+HTTP::API::Core::Pagination       undef  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
+HTTP::API::Core::RateLimit        undef  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
+HTTP::API::Core::Response         undef  S/SH/SHINGO/HTTP-API-Core-1.18.tar.gz
 HTTP::API::DataTypeMarker          1.26  M/MI/MICVU/HTTP-API-Client-1.26.tar.gz
 HTTP::AppServer                    0.04  K/KI/KITOMER/HTTP-AppServer-0.04.tar.gz
 HTTP::AppServer::Base              0.01  K/KI/KITOMER/HTTP-AppServer-0.04.tar.gz
