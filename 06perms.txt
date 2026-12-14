@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684019
+Line-Count:  684048
 Written-By:  PAUSE version 1.005
-Date:        Mon, 14 Dec 2026 13:41:31 GMT
+Date:        Mon, 14 Dec 2026 17:17:16 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -2121,6 +2121,35 @@ AWS::Lambda::AL2,SHOGO,f
 AWS::Lambda::AL2023,SHOGO,f
 AWS::Lambda::Bootstrap,SHOGO,f
 AWS::Lambda::Context,SHOGO,f
+AWS::Lambda::DurableExecution,SHOGO,f
+AWS::Lambda::DurableExecution::BatchResult,SHOGO,f
+AWS::Lambda::DurableExecution::Callback,SHOGO,f
+AWS::Lambda::DurableExecution::Client,SHOGO,f
+AWS::Lambda::DurableExecution::Context,SHOGO,f
+AWS::Lambda::DurableExecution::Error,SHOGO,f
+AWS::Lambda::DurableExecution::Error::Callback,SHOGO,f
+AWS::Lambda::DurableExecution::Error::Checkpoint,SHOGO,f
+AWS::Lambda::DurableExecution::Error::ChildContext,SHOGO,f
+AWS::Lambda::DurableExecution::Error::Execution,SHOGO,f
+AWS::Lambda::DurableExecution::Error::GetExecutionState,SHOGO,f
+AWS::Lambda::DurableExecution::Error::Invocation,SHOGO,f
+AWS::Lambda::DurableExecution::Error::Invoke,SHOGO,f
+AWS::Lambda::DurableExecution::Error::NonDeterministic,SHOGO,f
+AWS::Lambda::DurableExecution::Error::Step,SHOGO,f
+AWS::Lambda::DurableExecution::Error::StepInterrupted,SHOGO,f
+AWS::Lambda::DurableExecution::Error::Validation,SHOGO,f
+AWS::Lambda::DurableExecution::Error::WaitForCondition,SHOGO,f
+AWS::Lambda::DurableExecution::Retry,SHOGO,f
+AWS::Lambda::DurableExecution::Serdes,SHOGO,f
+AWS::Lambda::DurableExecution::State,SHOGO,f
+AWS::Lambda::DurableExecution::StepContext,SHOGO,f
+AWS::Lambda::DurableExecution::Suspend,SHOGO,f
+AWS::Lambda::DurableExecution::Test::CloudRunner,SHOGO,f
+AWS::Lambda::DurableExecution::Test::History,SHOGO,f
+AWS::Lambda::DurableExecution::Test::LocalRunner,SHOGO,f
+AWS::Lambda::DurableExecution::Test::MemoryService,SHOGO,f
+AWS::Lambda::DurableExecution::Test::Operation,SHOGO,f
+AWS::Lambda::DurableExecution::Test::Result,SHOGO,f
 AWS::Lambda::PSGI,SHOGO,f
 AWS::Lambda::Quick,MARKF,f
 AWS::Lambda::Quick::CreateZip,MARKF,f
