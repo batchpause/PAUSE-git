@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   275791
-Last-Updated: Mon, 14 Dec 2026 02:17:02 GMT
+Last-Updated: Mon, 14 Dec 2026 02:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -31013,16 +31013,16 @@ Bundle::Locale::CLDR::Easternafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Easter
 Bundle::Locale::CLDR::Easternasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Easternasia-0.46.0.tar.gz
 Bundle::Locale::CLDR::Easterneurope v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Easterneurope-0.46.0.tar.gz
 Bundle::Locale::CLDR::Europe    v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Europe-0.46.0.tar.gz
-Bundle::Locale::CLDR::Europeanunion v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Europeanunion-0.46.0.tar.gz
-Bundle::Locale::CLDR::Eurozone  v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Eurozone-0.46.0.tar.gz
+Bundle::Locale::CLDR::Europeanunion v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Europeanunion-0.46.1.tar.gz
+Bundle::Locale::CLDR::Eurozone  v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Eurozone-0.46.1.tar.gz
 Bundle::Locale::CLDR::Everything v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Everything-0.46.0.tar.gz
 Bundle::Locale::CLDR::Latinamerica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Latinamerica-0.46.0.tar.gz
 Bundle::Locale::CLDR::Melanesia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Melanesia-0.46.0.tar.gz
 Bundle::Locale::CLDR::Micronesianregion v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Micronesianregion-0.46.0.tar.gz
 Bundle::Locale::CLDR::Middleafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Middleafrica-0.46.0.tar.gz
-Bundle::Locale::CLDR::Northamerica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Northamerica-0.46.0.tar.gz
+Bundle::Locale::CLDR::Northamerica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Northamerica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Northernafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Northernafrica-0.46.0.tar.gz
-Bundle::Locale::CLDR::Northernamerica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Northernamerica-0.46.0.tar.gz
+Bundle::Locale::CLDR::Northernamerica v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Northernamerica-0.46.1.tar.gz
 Bundle::Locale::CLDR::Northerneurope v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Northerneurope-0.46.0.tar.gz
 Bundle::Locale::CLDR::Oceania   v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Oceania-0.46.0.tar.gz
 Bundle::Locale::CLDR::Outlyingoceania v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Outlyingoceania-0.46.0.tar.gz
@@ -31033,7 +31033,7 @@ Bundle::Locale::CLDR::Southernafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-South
 Bundle::Locale::CLDR::Southernasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Southernasia-0.46.0.tar.gz
 Bundle::Locale::CLDR::Southerneurope v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Southerneurope-0.46.0.tar.gz
 Bundle::Locale::CLDR::Subsaharanafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Subsaharanafrica-0.46.0.tar.gz
-Bundle::Locale::CLDR::Unitednations v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Unitednations-0.46.0.tar.gz
+Bundle::Locale::CLDR::Unitednations v0.46.1  J/JG/JGNI/Bundle-Locale-CLDR-Unitednations-0.46.1.tar.gz
 Bundle::Locale::CLDR::Westernafrica v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Westernafrica-0.46.0.tar.gz
 Bundle::Locale::CLDR::Westernasia v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Westernasia-0.46.0.tar.gz
 Bundle::Locale::CLDR::Westerneurope v0.46.0  J/JG/JGNI/Bundle-Locale-CLDR-Westerneurope-0.46.0.tar.gz
@@ -133916,12 +133916,12 @@ Locale::CLDR::Locales::Yue::Hans::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Yue-
 Locale::CLDR::Locales::Yue::Hant v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Yue-v0.46.1.tar.gz
 Locale::CLDR::Locales::Yue::Hant::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Yue-v0.46.1.tar.gz
 Locale::CLDR::Locales::Yue::Hant::Hk v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Yue-v0.46.1.tar.gz
-Locale::CLDR::Locales::Za       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Za-v0.46.0.tar.gz
-Locale::CLDR::Locales::Za::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Za-v0.46.0.tar.gz
-Locale::CLDR::Locales::Za::Latn::Cn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Za-v0.46.0.tar.gz
-Locale::CLDR::Locales::Zgh      v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zgh-v0.46.0.tar.gz
-Locale::CLDR::Locales::Zgh::Tfng v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zgh-v0.46.0.tar.gz
-Locale::CLDR::Locales::Zgh::Tfng::Ma v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zgh-v0.46.0.tar.gz
+Locale::CLDR::Locales::Za       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Za-v0.46.1.tar.gz
+Locale::CLDR::Locales::Za::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Za-v0.46.1.tar.gz
+Locale::CLDR::Locales::Za::Latn::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Za-v0.46.1.tar.gz
+Locale::CLDR::Locales::Zgh      v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zgh-v0.46.1.tar.gz
+Locale::CLDR::Locales::Zgh::Tfng v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zgh-v0.46.1.tar.gz
+Locale::CLDR::Locales::Zgh::Tfng::Ma v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zgh-v0.46.1.tar.gz
 Locale::CLDR::Locales::Zh       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0.46.1.tar.gz
 Locale::CLDR::Locales::Zh::Hans v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0.46.1.tar.gz
 Locale::CLDR::Locales::Zh::Hans::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0.46.1.tar.gz
@@ -133936,9 +133936,9 @@ Locale::CLDR::Locales::Zh::Hant::My v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0
 Locale::CLDR::Locales::Zh::Hant::Tw v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0.46.1.tar.gz
 Locale::CLDR::Locales::Zh::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0.46.1.tar.gz
 Locale::CLDR::Locales::Zh::Latn::Cn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zh-v0.46.1.tar.gz
-Locale::CLDR::Locales::Zu       v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.0.tar.gz
-Locale::CLDR::Locales::Zu::Latn v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.0.tar.gz
-Locale::CLDR::Locales::Zu::Latn::Za v0.46.0  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.0.tar.gz
+Locale::CLDR::Locales::Zu       v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.1.tar.gz
+Locale::CLDR::Locales::Zu::Latn v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.1.tar.gz
+Locale::CLDR::Locales::Zu::Latn::Za v0.46.1  J/JG/JGNI/Locale-CLDR-Locales-Zu-v0.46.1.tar.gz
 Locale::CLDR::MeasurementSystem v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::NumberFormatter   v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
 Locale::CLDR::NumberingSystems  v0.46.1  J/JG/JGNI/Locale-CLDR-v0.46.1.tar.gz
