@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276102
-Last-Updated: Tue, 15 Dec 2026 15:29:02 GMT
+Last-Updated: Tue, 15 Dec 2026 15:54:22 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -236990,7 +236990,7 @@ Syntax::Keyword::Junction::One 0.003009  H/HA/HAARG/Syntax-Keyword-Junction-0.00
 Syntax::Keyword::Match             0.15  P/PE/PEVANS/Syntax-Keyword-Match-0.15.tar.gz
 Syntax::Keyword::Match::Deparse    0.15  P/PE/PEVANS/Syntax-Keyword-Match-0.15.tar.gz
 Syntax::Keyword::MultiSub          0.05  P/PE/PEVANS/Syntax-Keyword-MultiSub-0.05.tar.gz
-Syntax::Keyword::PhaserExpression  0.01  P/PE/PEVANS/Syntax-Keyword-PhaserExpression-0.01.tar.gz
+Syntax::Keyword::PhaserExpression  0.02  P/PE/PEVANS/Syntax-Keyword-PhaserExpression-0.02.tar.gz
 Syntax::Keyword::RawQuote          0.04  A/AR/ARODLAND/Syntax-Keyword-RawQuote-0.04.tar.gz
 Syntax::Keyword::Try               0.31  P/PE/PEVANS/Syntax-Keyword-Try-0.31.tar.gz
 Syntax::Keyword::Try::Deparse      0.31  P/PE/PEVANS/Syntax-Keyword-Try-0.31.tar.gz
