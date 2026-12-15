@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275835
-Last-Updated: Mon, 14 Dec 2026 23:54:16 GMT
+Line-Count:   275836
+Last-Updated: Tue, 15 Dec 2026 00:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -55107,6 +55107,7 @@ Data::Diff                         0.01  G/GC/GCAMPBELL/Data-Diff-0.01.tar.gz
 Data::Difference               0.113002  R/RJ/RJBS/Data-Difference-0.113002.tar.gz
 Data::Differences                 undef  C/CO/CORNELIS/Data-Utilities-0.04.tar.gz
 Data::Difflet                      0.11  T/TO/TOKUHIROM/Data-Difflet-0.11.tar.gz
+Data::Dig                         0.026  T/TM/TMHALL/Data-Dig-0.026.tar.gz
 Data::Digest                       1.04  A/AD/ADAMK/Data-Digest-1.04.tar.gz
 Data::DigestPath                   0.04  B/BA/BAYASHI/Data-DigestPath-0.04.tar.gz
 Data::Dimensions                   0.05  A/AJ/AJGOUGH/Data-Dimensions-0.05.tar.gz
