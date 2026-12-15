@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276102
-Last-Updated: Tue, 15 Dec 2026 14:17:02 GMT
+Last-Updated: Tue, 15 Dec 2026 14:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -117736,7 +117736,7 @@ I18NFool::ExtractorMerger         undef  B/BP/BPOSTLE/I18NFool-0.31.tar.gz
 i2c_lpt                            1.00  I/IG/IGERLACH/i2c-0.1.tar.gz
 i2c_ser                            1.00  I/IG/IGERLACH/i2c-0.1.tar.gz
 iabtcfv2                          0.530  P/PA/PACMAN/GDPR-IAB-TCFv2-0.530.tar.gz
-IBGE::Municipios                   0.02  G/GA/GARU/IBGE-Municipios-0.02.tar.gz
+IBGE::Municipios                   0.03  G/GA/GARU/IBGE-Municipios-0.03.tar.gz
 IBM::LoadLeveler                   1.09  H/HA/HAWKINSM/IBM-LoadLeveler-1.09.tar.gz
 IBM::SONAS                         0.20  L/LT/LTP/IBM-SONAS-0.20.tar.gz
 IBM::StorageSystem                0.045  L/LT/LTP/IBM-StorageSystem-0.045.tar.gz
