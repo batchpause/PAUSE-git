@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276100
-Last-Updated: Tue, 15 Dec 2026 12:17:02 GMT
+Last-Updated: Tue, 15 Dec 2026 12:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -170474,7 +170474,7 @@ Parse::JCONF::Error::IO            0.03  O/OL/OLEG/Parse-JCONF-0.05.tar.gz
 Parse::JCONF::Error::Parser        0.03  O/OL/OLEG/Parse-JCONF-0.05.tar.gz
 Parse::KeyValue::Shellish          0.01  M/MO/MOZNION/Parse-KeyValue-Shellish-0.01.tar.gz
 Parse::KeyValue::Shellish::Parser undef  M/MO/MOZNION/Parse-KeyValue-Shellish-0.01.tar.gz
-Parse::Keyword                     0.11  H/HA/HAARG/Parse-Keyword-0.11.tar.gz
+Parse::Keyword                     0.12  H/HA/HAARG/Parse-Keyword-0.12.tar.gz
 Parse::KeywordX                   0.039  T/TO/TOBYINK/Kavorka-0.039.tar.gz
 Parse::Lex                         2.21  P/PS/PSCUST/ParseLex-2.21.tar.gz
 Parse::LexEvent                    2.21  P/PS/PSCUST/ParseLex-2.21.tar.gz
