@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276098
-Last-Updated: Tue, 15 Dec 2026 08:41:02 GMT
+Line-Count:   276100
+Last-Updated: Tue, 15 Dec 2026 09:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -244772,6 +244772,8 @@ Text::Morse                        0.07  B/BE/BENNIE/Text-Morse-0.07.tar.gz
 Text::MostFreqKDistance            0.10  M/MA/MANWAR/Text-MostFreqKDistance-0.10.tar.gz
 Text::Mrkdwn::Escape               0.01  D/DL/DLAMBLEY/Text-Mrkdwn-Escape-0.01.tar.gz
 Text::MultiMarkdown               1.005  B/BR/BRIANDFOY/Text-MultiMarkdown-1.005.tar.gz
+Text::MultiMarkdown6::XS          6.001  B/BR/BRIANDFOY/Text-MultiMarkdown6-XS-6.001.tar.gz
+Text::MultiMarkdown7::XS          7.001  B/BR/BRIANDFOY/Text-MultiMarkdown7-XS-7.001.tar.gz
 Text::MultiMarkdown::ApacheHandler 0.01  K/KU/KULP/Text-MultiMarkdown-ApacheHandler-0.01.tar.gz
 Text::MultiPhone                   0.01  H/HE/HEIKOK/Text-MultiPhone-0.01.tar.gz
 Text::MultiPhone::de           1.010101  H/HE/HEIKOK/Text-MultiPhone-0.01.tar.gz
