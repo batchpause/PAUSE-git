@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276081
-Last-Updated: Tue, 15 Dec 2026 06:54:19 GMT
+Line-Count:   276098
+Last-Updated: Tue, 15 Dec 2026 07:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -130305,6 +130305,22 @@ LibZip::Scan                       0.01  G/GM/GMPASSOS/LibZip-0.06.tar.gz
 LibZip::ScanPack                   2.03  G/GM/GMPASSOS/tinyperl-1.0-580-win32.zip
 License::SPDX                      0.07  S/SK/SKIM/License-SPDX-0.07.tar.gz
 License::Syntax                    0.13  J/JN/JNW/License-Syntax-0.13.tar.gz
+LicenseChain::ApiClient             1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::AuthenticationException undef  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::BaseException       undef  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::Configuration         1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::ConfigurationException undef  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::Exceptions          undef  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::LicenseAssertion      1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::NetworkException    undef  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::SDK              1.000002  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::Services::LicenseService 1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::Services::ProductService 1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::Services::UserService 1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::Services::WebhookService 1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::Utils                 1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::ValidationException undef  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
+LicenseChain::WebhookHandler        1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
 Licensing                         undef  J/JO/JONASS/String-License-v0.1.0.tar.gz
 Lido::XML                          0.07  H/HO/HOCHSTEN/Lido-XML-0.07.tar.gz
 Lido::XML::Error                  undef  H/HO/HOCHSTEN/Lido-XML-0.07.tar.gz
@@ -259412,6 +259428,7 @@ WebGPU::Direct::Texture           undef  A/AT/ATRODO/WebGPU-Direct-0.16.tar.gz
 WebGPU::Direct::TextureView       undef  A/AT/ATRODO/WebGPU-Direct-0.16.tar.gz
 WebGUI::PSGI::Middleware::Session   0.2  F/FR/FRODWITH/WebGUI-PSGI-0.2.tar.gz
 WebGUI::URL::PSGI                   0.2  F/FR/FRODWITH/WebGUI-PSGI-0.2.tar.gz
+WebhookEvents                       1.0  L/LC/LCHAIN/LicenseChain-SDK-1.0.2.tar.gz
 Webinject                          1.94  N/NI/NIERLEIN/Webinject-1.94.tar.gz
 Webinject::Gui                     1.56  N/NI/NIERLEIN/Webinject-Gui-1.56.tar.gz
 Weblogic::UserAdmin                1.03  D/DA/DAVIDP/Weblogic-UserAdmin-1.03.tar.gz

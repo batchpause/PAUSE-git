@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684298
+Line-Count:  684315
 Written-By:  PAUSE version 1.005
-Date:        Tue, 15 Dec 2026 03:18:35 GMT
+Date:        Tue, 15 Dec 2026 07:30:01 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -359223,6 +359223,22 @@ Libssh::Session,QGARNIER,f
 Libssh::Sftp,QGARNIER,f
 License::SPDX,SKIM,f
 License::Syntax,JNW,f
+LicenseChain::ApiClient,LCHAIN,f
+LicenseChain::AuthenticationException,LCHAIN,f
+LicenseChain::BaseException,LCHAIN,f
+LicenseChain::Configuration,LCHAIN,f
+LicenseChain::ConfigurationException,LCHAIN,f
+LicenseChain::Exceptions,LCHAIN,f
+LicenseChain::LicenseAssertion,LCHAIN,f
+LicenseChain::NetworkException,LCHAIN,f
+LicenseChain::SDK,LCHAIN,f
+LicenseChain::Services::LicenseService,LCHAIN,f
+LicenseChain::Services::ProductService,LCHAIN,f
+LicenseChain::Services::UserService,LCHAIN,f
+LicenseChain::Services::WebhookService,LCHAIN,f
+LicenseChain::Utils,LCHAIN,f
+LicenseChain::ValidationException,LCHAIN,f
+LicenseChain::WebhookHandler,LCHAIN,f
 Licensing,JONASS,f
 Lido::XML,HOCHSTEN,f
 Lido::XML::Error,HOCHSTEN,f
@@ -659560,6 +659576,7 @@ WebWorker,SCOTTW,f
 Webalizer::Hist,ADOPTME,f
 Webalizer::Hist,YORHEL,c
 Webby::Server,BRADH,f
+WebhookEvents,LCHAIN,f
 Webinject,NIERLEIN,f
 Webinject::Gui,NIERLEIN,f
 Webject,SEMENOVF,f
