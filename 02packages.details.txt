@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276141
-Last-Updated: Tue, 15 Dec 2026 20:54:37 GMT
+Last-Updated: Tue, 15 Dec 2026 21:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -61702,14 +61702,14 @@ DBD::Chart::db                     0.82  D/DA/DARNOLD/DBD-Chart-0.82.tar.gz
 DBD::Chart::dr                     0.82  D/DA/DARNOLD/DBD-Chart-0.82.tar.gz
 DBD::Chart::Plot                   0.81  D/DA/DARNOLD/DBD-Chart-0.82.tar.gz
 DBD::Chart::st                     0.82  D/DA/DARNOLD/DBD-Chart-0.82.tar.gz
-DBD::ClickHouse                    0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
-DBD::ClickHouse::db                0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
-DBD::ClickHouse::dr                0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
-DBD::ClickHouse::Format            0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
-DBD::ClickHouse::HTTP              0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
-DBD::ClickHouse::Parser            0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
-DBD::ClickHouse::st                0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
-DBD::ClickHouse::Types             0.13  M/MS/MSCHIENLE/DBD-ClickHouse-0.13.tar.gz
+DBD::ClickHouse                    0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
+DBD::ClickHouse::db                0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
+DBD::ClickHouse::dr                0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
+DBD::ClickHouse::Format            0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
+DBD::ClickHouse::HTTP              0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
+DBD::ClickHouse::Parser            0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
+DBD::ClickHouse::st                0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
+DBD::ClickHouse::Types             0.14  M/MS/MSCHIENLE/DBD-ClickHouse-0.14.tar.gz
 DBD::Crate                     0.000003  M/MA/MAMOD/DBD-Crate-0.0.3.tar.gz
 DBD::Crate::db                 0.000003  M/MA/MAMOD/DBD-Crate-0.0.3.tar.gz
 DBD::Crate::dr                 0.000003  M/MA/MAMOD/DBD-Crate-0.0.3.tar.gz
