@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276079
-Last-Updated: Tue, 15 Dec 2026 02:41:02 GMT
+Line-Count:   276081
+Last-Updated: Tue, 15 Dec 2026 03:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -48969,13 +48969,14 @@ CookBookB::Opaque                  0.01  D/DM/DMR/CookBookB-19960430.tar.gz
 CookBookB::Struct1                 0.01  D/DM/DMR/CookBookB-19960430.tar.gz
 CookBookB::Struct2                 0.01  D/DM/DMR/CookBookB-19960430.tar.gz
 CookBookB::Struct3                 0.01  D/DM/DMR/CookBookB-19960430.tar.gz
-Cookie                         0.004001  J/JD/JDEGUEST/Cookie-v0.4.1.tar.gz
+Cookie                         0.005000  J/JD/JDEGUEST/Cookie-v0.5.0.tar.gz
 Cookie::Baker                      0.14  K/KA/KAZEBURO/Cookie-Baker-0.14.tar.gz
 Cookie::Baker::XS                  0.14  K/KA/KAZEBURO/Cookie-Baker-XS-0.14.tar.gz
-Cookie::Domain                 0.001009  J/JD/JDEGUEST/Cookie-v0.4.1.tar.gz
-Cookie::Jar                    0.004000  J/JD/JDEGUEST/Cookie-v0.4.1.tar.gz
+Cookie::Crypto                 0.001000  J/JD/JDEGUEST/Cookie-v0.5.0.tar.gz
+Cookie::Domain                 0.002000  J/JD/JDEGUEST/Cookie-v0.5.0.tar.gz
+Cookie::Jar                    0.005000  J/JD/JDEGUEST/Cookie-v0.5.0.tar.gz
 Cookie::XS                         0.11  A/AG/AGENT/Cookie-XS-0.11.tar.gz
-Cookies                        0.004001  J/JD/JDEGUEST/Cookie-v0.4.1.tar.gz
+Cookies                        0.004001  J/JD/JDEGUEST/Cookie-v0.5.0.tar.gz
 Cookies::Roundtrip                 0.01  B/BL/BLIAKO/Cookies-Roundtrip-0.01.tar.gz
 CookLang                           0.12  K/KA/KAARE/Cooklang-0.12.tar.gz
 Cool                               0.01  H/HV/HVC/Video-Manip-0.02.tar.gz
@@ -262602,6 +262603,7 @@ WebService::KakakuCom::Parser     undef  N/NA/NAOYA/WebService-KakakuCom-0.05.ta
 WebService::KakakuCom::Product    undef  N/NA/NAOYA/WebService-KakakuCom-0.05.tar.gz
 WebService::KakakuCom::ResultSet  undef  N/NA/NAOYA/WebService-KakakuCom-0.05.tar.gz
 WebService::Kaolabo            0.000003  A/AK/AKIHITO/WebService-Kaolabo-v0.0.3.tar.gz
+WebService::Kavel                  0.20  K/KA/KAVELSDK/WebService-Kavel-0.20.tar.gz
 Webservice::KeyVal::API        0.009010  O/OO/OODLER/Webservice-KeyVal-API-0.9.10.tar.gz
 WebService::Kizasi             0.002000  D/DA/DAIBA/WebService-Kizasi-v0.02.tar.gz
 WebService::Kizasi::Item          undef  D/DA/DAIBA/WebService-Kizasi-v0.02.tar.gz

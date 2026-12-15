@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684295
+Line-Count:  684298
 Written-By:  PAUSE version 1.005
-Date:        Tue, 15 Dec 2026 01:56:08 GMT
+Date:        Tue, 15 Dec 2026 03:18:35 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -101465,6 +101465,8 @@ Cookie,JDEGUEST,f
 Cookie,SOCK,c
 Cookie::Baker,KAZEBURO,f
 Cookie::Baker::XS,KAZEBURO,f
+Cookie::Crypto,JDEGUEST,f
+Cookie::Crypto,SOCK,c
 Cookie::Domain,JDEGUEST,f
 Cookie::Domain,SOCK,c
 Cookie::Jar,JDEGUEST,f
@@ -657839,6 +657841,7 @@ WebService::KakakuCom::Parser,NAOYA,f
 WebService::KakakuCom::Product,NAOYA,f
 WebService::KakakuCom::ResultSet,NAOYA,f
 WebService::Kaolabo,AKIHITO,f
+WebService::Kavel,KAVELSDK,f
 WebService::Kizasi,DAIBA,f
 WebService::Kizasi::Item,DAIBA,f
 WebService::Kizasi::Items,DAIBA,f
