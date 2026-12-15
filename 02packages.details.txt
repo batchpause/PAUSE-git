@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276141
-Last-Updated: Tue, 15 Dec 2026 21:41:02 GMT
+Last-Updated: Tue, 15 Dec 2026 21:54:23 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -152879,7 +152879,7 @@ Music::RhythmSet::Util             0.06  J/JM/JMATES/Music-RhythmSet-0.06.tar.gz
 Music::RhythmSet::Voice            0.06  J/JM/JMATES/Music-RhythmSet-0.06.tar.gz
 Music::Scala                       1.08  J/JM/JMATES/Music-Scala-1.08.tar.gz
 Music::ScaleNote                 0.0905  G/GE/GENE/Music-ScaleNote-0.0905.tar.gz
-Music::Scales                      0.14  G/GE/GENE/Music-Scales-0.14.tar.gz
+Music::Scales                      0.15  G/GE/GENE/Music-Scales-0.15.tar.gz
 Music::SimpleDrumMachine         0.0802  G/GE/GENE/Music-SimpleDrumMachine-0.0802.tar.gz
 Music::Song                       undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::Tag                       0.4103  E/EA/EALLENIII/Music-Tag-0.4103.tar.gz
