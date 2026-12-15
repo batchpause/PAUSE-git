@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276081
-Last-Updated: Tue, 15 Dec 2026 05:29:02 GMT
+Last-Updated: Tue, 15 Dec 2026 06:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -134741,12 +134741,12 @@ Locale::RecodeData::VISCII        undef  G/GU/GUIDO/libintl-perl-1.37.tar.gz
 Locale::Scope                      0.04  K/KA/KARUPA/Locale-Scope-0.04.tar.gz
 Locale::Script                     3.92  S/SB/SBECK/Locale-Codes-3.92.tar.gz
 Locale::Set                        0.77  P/PE/PERLANCAR/Locale-Set-0.77.tar.gz
-Locale::Simple                    0.200  G/GE/GETTY/Locale-Simple-0.200.tar.gz
-Locale::Simple::CLI               0.200  G/GE/GETTY/Locale-Simple-0.200.tar.gz
-Locale::Simple::PO2JSON           0.200  G/GE/GETTY/Locale-Simple-0.200.tar.gz
-Locale::Simple::Scraper           0.200  G/GE/GETTY/Locale-Simple-0.200.tar.gz
-Locale::Simple::Scraper::Parser   0.200  G/GE/GETTY/Locale-Simple-0.200.tar.gz
-Locale::Simple::Scraper::ParserShortcuts 0.200  G/GE/GETTY/Locale-Simple-0.200.tar.gz
+Locale::Simple                    0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
+Locale::Simple::CLI               0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
+Locale::Simple::PO2JSON           0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
+Locale::Simple::Scraper           0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
+Locale::Simple::Scraper::Parser   0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
+Locale::Simple::Scraper::ParserShortcuts 0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
 Locale::SubCountry                 2.07  K/KI/KIMRYAN/Locale-SubCountry-2.07.tar.gz
 Locale::SubCountry::Codes         undef  K/KI/KIMRYAN/Locale-SubCountry-2.07.tar.gz
 Locale::SubCountry::World          2.07  K/KI/KIMRYAN/Locale-SubCountry-2.07.tar.gz
