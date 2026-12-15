@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276105
-Last-Updated: Tue, 15 Dec 2026 18:17:02 GMT
+Last-Updated: Tue, 15 Dec 2026 18:54:35 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -204608,23 +204608,23 @@ PERLANCAR::Text::Levenshtein       0.02  P/PE/PERLANCAR/PERLANCAR-Text-Levenshte
 PERLANCAR::Tree::Examples      1.000006  P/PE/PERLANCAR/PERLANCAR-Tree-Examples-1.0.6.tar.gz
 PERLANCAR::warnings::all          undef  P/PE/PERLANCAR/PERLANCAR-warnings-all-0.01.tar.gz
 PERLANCAR::YAML::Any              0.001  P/PE/PERLANCAR/PERLANCAR-YAML-Any-0.001.tar.gz
-Perlanet                         v3.3.5  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
+Perlanet                         v3.4.0  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
 Perlanet::DBIx::Class             undef  C/CY/CYCLES/Perlanet-DBIx-Class-0.02.tar.gz
 Perlanet::DBIx::Class::Role::FeedResultSet undef  C/CY/CYCLES/Perlanet-DBIx-Class-0.02.tar.gz
 Perlanet::DBIx::Class::Role::PostResultSet undef  C/CY/CYCLES/Perlanet-DBIx-Class-0.02.tar.gz
 Perlanet::DBIx::Class::Types      undef  C/CY/CYCLES/Perlanet-DBIx-Class-0.02.tar.gz
-Perlanet::Entry                   undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Feed                    undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Role::Config            undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Simple                  undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Trait::Cache            undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Trait::FeedFile         undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Trait::OPML             undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Trait::Scrubber         undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Trait::TemplateToolkit  undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Trait::Tidy             undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Trait::YAMLConfig       undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
-Perlanet::Types                   undef  D/DA/DAVECROSS/Perlanet-v3.3.5.tar.gz
+Perlanet::Entry                   undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Feed                    undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Role::Config            undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Simple                  undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Trait::Cache            undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Trait::FeedFile         undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Trait::OPML             undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Trait::Scrubber         undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Trait::TemplateToolkit  undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Trait::Tidy             undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Trait::YAMLConfig       undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
+Perlanet::Types                   undef  D/DA/DAVECROSS/Perlanet-v3.4.0.tar.gz
 Perlbal                            1.80  D/DO/DORMANDO/Perlbal-1.80.tar.gz
 Perlbal::AIO                      undef  D/DO/DORMANDO/Perlbal-1.80.tar.gz
 Perlbal::BackendHTTP              undef  D/DO/DORMANDO/Perlbal-1.80.tar.gz
