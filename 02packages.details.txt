@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276141
-Last-Updated: Tue, 15 Dec 2026 21:54:23 GMT
+Last-Updated: Tue, 15 Dec 2026 22:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -204785,28 +204785,28 @@ PerlGuard::Agent::Output          undef  J/JO/JONTAYLOR/PerlGuard-Agent-0.15.tar
 PerlGuard::Agent::Output::PerlGuardServer undef  J/JO/JONTAYLOR/PerlGuard-Agent-0.15.tar.gz
 PerlGuard::Agent::Output::StandardError undef  J/JO/JONTAYLOR/PerlGuard-Agent-0.15.tar.gz
 PerlGuard::Agent::Profile         undef  J/JO/JONTAYLOR/PerlGuard-Agent-0.15.tar.gz
-Perlier                          v1.3.1  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Cache                    undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Config                   undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Doc                      undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::BareList         undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Binary           undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Call             undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Control          undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Generic          undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::List             undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Literal          undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Node             undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Postfix          undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Format::Statements       undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Formatter                undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Glob                     undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Ignore                   undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Pod                      undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Printer                  undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Result                   undef  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Tree                    v1.3.1  P/PM/PMB/Perlier-1.3.1.tar.gz
-Perlier::Verify                   undef  P/PM/PMB/Perlier-1.3.1.tar.gz
+Perlier                          v1.3.2  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Cache                    undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Config                   undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Doc                      undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::BareList         undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Binary           undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Call             undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Control          undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Generic          undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::List             undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Literal          undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Node             undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Postfix          undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Format::Statements       undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Formatter                undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Glob                     undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Ignore                   undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Pod                      undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Printer                  undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Result                   undef  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Tree                    v1.3.2  P/PM/PMB/Perlier-1.3.2.tar.gz
+Perlier::Verify                   undef  P/PM/PMB/Perlier-1.3.2.tar.gz
 Perlilog                            1.0  B/BI/BILLAUER/Perlilog-1.0.tar.gz
 Perlilog::PLerror                 undef  B/BI/BILLAUER/Perlilog-1.0.tar.gz
 PerlIO                             1.12  S/SH/SHAY/perl-5.42.3.tar.gz
