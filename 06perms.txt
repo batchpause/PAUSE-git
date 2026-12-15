@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684052
+Line-Count:  684096
 Written-By:  PAUSE version 1.005
-Date:        Tue, 15 Dec 2026 00:18:32 GMT
+Date:        Tue, 15 Dec 2026 01:29:11 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -382734,6 +382734,50 @@ Math::Recaman,SIMONW,f
 Math::ReedSolomon::Encoder,POLETTIX,f
 Math::Revhash,ZHMYLOVE,f
 Math::RiceMath,KEVINRICE,f
+Math::RiceMath::EllipticModular,KEVINRICE,f
+Math::RiceMath::EllipticModular::Complete,KEVINRICE,f
+Math::RiceMath::EllipticModular::Complex,KEVINRICE,f
+Math::RiceMath::EllipticModular::Error,KEVINRICE,f
+Math::RiceMath::EllipticModular::Error::InvalidInput,KEVINRICE,f
+Math::RiceMath::EllipticModular::Error::NoConvergence,KEVINRICE,f
+Math::RiceMath::EllipticModular::Error::NoValue,KEVINRICE,f
+Math::RiceMath::EllipticModular::Error::Unsupported,KEVINRICE,f
+Math::RiceMath::EllipticModular::Eta,KEVINRICE,f
+Math::RiceMath::EllipticModular::Jacobi,KEVINRICE,f
+Math::RiceMath::EllipticModular::JacobiComplex,KEVINRICE,f
+Math::RiceMath::EllipticModular::Modular,KEVINRICE,f
+Math::RiceMath::EllipticModular::ModularGroup,KEVINRICE,f
+Math::RiceMath::EllipticModular::ModularGroup::Reduced,KEVINRICE,f
+Math::RiceMath::EllipticModular::Nome,KEVINRICE,f
+Math::RiceMath::EllipticModular::Theta,KEVINRICE,f
+Math::RiceMath::Expmath,KEVINRICE,f
+Math::RiceMath::Expmath::Contfrac,KEVINRICE,f
+Math::RiceMath::Expmath::Error,KEVINRICE,f
+Math::RiceMath::Expmath::Error::InvalidInput,KEVINRICE,f
+Math::RiceMath::Expmath::Error::NoValue,KEVINRICE,f
+Math::RiceMath::Expmath::Identify,KEVINRICE,f
+Math::RiceMath::Expmath::Lll,KEVINRICE,f
+Math::RiceMath::Expmath::Pade,KEVINRICE,f
+Math::RiceMath::Expmath::Pslq,KEVINRICE,f
+Math::RiceMath::Expmath::Quadratic,KEVINRICE,f
+Math::RiceMath::Expmath::Rational,KEVINRICE,f
+Math::RiceMath::Sequences,KEVINRICE,f
+Math::RiceMath::Sequences::Arithmetic,KEVINRICE,f
+Math::RiceMath::Sequences::BerlekampMassey,KEVINRICE,f
+Math::RiceMath::Sequences::Combinatorial,KEVINRICE,f
+Math::RiceMath::Sequences::Elementary,KEVINRICE,f
+Math::RiceMath::Sequences::Error,KEVINRICE,f
+Math::RiceMath::Sequences::Error::InvalidInput,KEVINRICE,f
+Math::RiceMath::Sequences::Error::NoValue,KEVINRICE,f
+Math::RiceMath::Sequences::Error::Overflow,KEVINRICE,f
+Math::RiceMath::Sequences::EulerTransform,KEVINRICE,f
+Math::RiceMath::Sequences::Fibonacci,KEVINRICE,f
+Math::RiceMath::Sequences::Guess,KEVINRICE,f
+Math::RiceMath::Sequences::LinearRecurrence,KEVINRICE,f
+Math::RiceMath::Sequences::Partitions,KEVINRICE,f
+Math::RiceMath::Sequences::Primes,KEVINRICE,f
+Math::RiceMath::Sequences::Transform,KEVINRICE,f
+Math::RiceMath::Sequences::Uint,KEVINRICE,f
 Math::Rmath,SUMAN,f
 Math::Rmath::RNG,SUMAN,f
 Math::Rmath::Registry,SUMAN,f

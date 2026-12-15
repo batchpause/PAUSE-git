@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   275836
-Last-Updated: Tue, 15 Dec 2026 00:17:02 GMT
+Line-Count:   275880
+Last-Updated: Tue, 15 Dec 2026 01:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -141285,6 +141285,50 @@ Math::Recaman                       1.6  S/SI/SIMONW/Math-Recaman-1.6.tar.gz
 Math::ReedSolomon::Encoder        0.001  P/PO/POLETTIX/Math-ReedSolomon-Encoder-0.001.tar.gz
 Math::Revhash                      0.03  Z/ZH/ZHMYLOVE/Math-Revhash-0.03.tar.gz
 Math::RiceMath                 0.001001  K/KE/KEVINRICE/Math-RiceMath-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Complete 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Complex 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Error 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Error::InvalidInput 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Error::NoConvergence 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Error::NoValue 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Error::Unsupported 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Eta 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Jacobi 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::JacobiComplex 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Modular 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::ModularGroup 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::ModularGroup::Reduced 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Nome 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::EllipticModular::Theta 0.001001  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.1.tar.gz
+Math::RiceMath::Expmath        0.001001  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Contfrac undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Error    undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Error::InvalidInput undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Error::NoValue undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Identify undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Lll      undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Pade     undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Pslq     undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Quadratic undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Expmath::Rational undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.1.tar.gz
+Math::RiceMath::Sequences      0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Arithmetic 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::BerlekampMassey 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Combinatorial 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Elementary 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Error 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Error::InvalidInput 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Error::NoValue 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Error::Overflow 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::EulerTransform 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Fibonacci 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Guess 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::LinearRecurrence 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Partitions 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Primes 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Transform 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
+Math::RiceMath::Sequences::Uint 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
 Math::Rmath                        0.80  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 Math::Rmath::Registry             undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
 Math::Rmath::RNG                  undef  S/SU/SUMAN/Math-Rmath-0.80.tar.gz
@@ -242165,11 +242209,11 @@ Test::Mockify::Sut                undef  C/CH/CHRISBR/Test-Mockify-2.4.tar.gz
 Test::Mockify::Tools              undef  C/CH/CHRISBR/Test-Mockify-2.4.tar.gz
 Test::Mockify::TypeTests          undef  C/CH/CHRISBR/Test-Mockify-2.4.tar.gz
 Test::Mockify::Verify             undef  C/CH/CHRISBR/Test-Mockify-2.4.tar.gz
-Test::Mockingbird                  0.14  N/NH/NHORNE/Test-Mockingbird-0.14.tar.gz
-Test::Mockingbird::Async           0.14  N/NH/NHORNE/Test-Mockingbird-0.14.tar.gz
-Test::Mockingbird::DeepMock        0.14  N/NH/NHORNE/Test-Mockingbird-0.14.tar.gz
-Test::Mockingbird::Guard           0.14  N/NH/NHORNE/Test-Mockingbird-0.14.tar.gz
-Test::Mockingbird::TimeTravel      0.14  N/NH/NHORNE/Test-Mockingbird-0.14.tar.gz
+Test::Mockingbird                  0.15  N/NH/NHORNE/Test-Mockingbird-0.15.tar.gz
+Test::Mockingbird::Async           0.15  N/NH/NHORNE/Test-Mockingbird-0.15.tar.gz
+Test::Mockingbird::DeepMock        0.15  N/NH/NHORNE/Test-Mockingbird-0.15.tar.gz
+Test::Mockingbird::Guard           0.15  N/NH/NHORNE/Test-Mockingbird-0.15.tar.gz
+Test::Mockingbird::TimeTravel      0.15  N/NH/NHORNE/Test-Mockingbird-0.15.tar.gz
 Test::MockModule               v0.185.3  G/GF/GFRANKS/Test-MockModule-v0.185.3.tar.gz
 Test::MockObject               1.20200122  C/CH/CHROMATIC/Test-MockObject-1.20200122.tar.gz
 Test::MockObject::Chain            1.00  J/JO/JONTAYLOR/Test-MockObject-Chain-1.00.zip
