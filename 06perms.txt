@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684317
+Line-Count:  684323
 Written-By:  PAUSE version 1.005
-Date:        Tue, 15 Dec 2026 09:41:10 GMT
+Date:        Tue, 15 Dec 2026 14:18:26 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -5536,6 +5536,9 @@ Acme::PrettyCure::CureWindy,YAPPO,c
 Acme::PrettyCure::Data,MAKAMAKA,c
 Acme::PrettyCure::Data,MIKIHOSHI,f
 Acme::PrettyCure::Data,YAPPO,c
+Acme::PrettyCure::Ensemble,MAKAMAKA,c
+Acme::PrettyCure::Ensemble,MIKIHOSHI,f
+Acme::PrettyCure::Ensemble,YAPPO,c
 Acme::PrettyCure::Fairy,MAKAMAKA,c
 Acme::PrettyCure::Fairy,MIKIHOSHI,f
 Acme::PrettyCure::Fairy,YAPPO,c
@@ -5992,6 +5995,9 @@ Acme::PrettyCure::Role,YAPPO,c
 Acme::PrettyCure::ShinyLuminous,MAKAMAKA,c
 Acme::PrettyCure::ShinyLuminous,MIKIHOSHI,f
 Acme::PrettyCure::ShinyLuminous,YAPPO,c
+Acme::PrettyCure::Style,MAKAMAKA,c
+Acme::PrettyCure::Style,MIKIHOSHI,f
+Acme::PrettyCure::Style,YAPPO,c
 Acme::PrettyCure::SuperMove,MAKAMAKA,c
 Acme::PrettyCure::SuperMove,MIKIHOSHI,f
 Acme::PrettyCure::SuperMove,YAPPO,c
