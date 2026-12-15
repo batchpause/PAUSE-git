@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684282
+Line-Count:  684295
 Written-By:  PAUSE version 1.005
-Date:        Tue, 15 Dec 2026 01:42:23 GMT
+Date:        Tue, 15 Dec 2026 01:56:08 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -382913,6 +382913,19 @@ Math::RiceMath::Knots::Pd::Roles,KEVINRICE,f
 Math::RiceMath::Knots::Poly,KEVINRICE,f
 Math::RiceMath::Knots::Poly::LaurentPoly,KEVINRICE,f
 Math::RiceMath::Knots::Poly::Poly2,KEVINRICE,f
+Math::RiceMath::Padic,KEVINRICE,f
+Math::RiceMath::Padic::Arith,KEVINRICE,f
+Math::RiceMath::Padic::Convert,KEVINRICE,f
+Math::RiceMath::Padic::Error,KEVINRICE,f
+Math::RiceMath::Padic::Error::InvalidInput,KEVINRICE,f
+Math::RiceMath::Padic::Error::NoValue,KEVINRICE,f
+Math::RiceMath::Padic::Expansion,KEVINRICE,f
+Math::RiceMath::Padic::Gamma,KEVINRICE,f
+Math::RiceMath::Padic::Hensel,KEVINRICE,f
+Math::RiceMath::Padic::Logexp,KEVINRICE,f
+Math::RiceMath::Padic::Padic,KEVINRICE,f
+Math::RiceMath::Padic::Roots,KEVINRICE,f
+Math::RiceMath::Padic::Valuation,KEVINRICE,f
 Math::RiceMath::Sequences,KEVINRICE,f
 Math::RiceMath::Sequences::Arithmetic,KEVINRICE,f
 Math::RiceMath::Sequences::BerlekampMassey,KEVINRICE,f

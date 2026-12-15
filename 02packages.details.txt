@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276066
-Last-Updated: Tue, 15 Dec 2026 01:41:01 GMT
+Line-Count:   276079
+Last-Updated: Tue, 15 Dec 2026 01:54:46 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -141464,6 +141464,19 @@ Math::RiceMath::Knots::Pd::Roles 0.001001  K/KE/KEVINRICE/Math-RiceMath-Knots-v0
 Math::RiceMath::Knots::Poly    0.001001  K/KE/KEVINRICE/Math-RiceMath-Knots-v0.1.1.tar.gz
 Math::RiceMath::Knots::Poly::LaurentPoly 0.001001  K/KE/KEVINRICE/Math-RiceMath-Knots-v0.1.1.tar.gz
 Math::RiceMath::Knots::Poly::Poly2 0.001001  K/KE/KEVINRICE/Math-RiceMath-Knots-v0.1.1.tar.gz
+Math::RiceMath::Padic          0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Arith   0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Convert 0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Error   0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Error::InvalidInput 0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Error::NoValue 0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Expansion 0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Gamma      undef  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Hensel  0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Logexp     undef  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Padic   0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Roots   0.001001  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
+Math::RiceMath::Padic::Valuation  undef  K/KE/KEVINRICE/Math-RiceMath-Padic-v0.1.1.tar.gz
 Math::RiceMath::Sequences      0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
 Math::RiceMath::Sequences::Arithmetic 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
 Math::RiceMath::Sequences::BerlekampMassey 0.001001  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.1.tar.gz
