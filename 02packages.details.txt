@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276155
-Last-Updated: Wed, 16 Dec 2026 18:17:01 GMT
+Line-Count:   276156
+Last-Updated: Wed, 16 Dec 2026 18:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124848,8 +124848,8 @@ JSON::Schema::Shorthand          v0.0.2  Y/YA/YANICK/JSON-Schema-Shorthand-0.0.2
 JSON::Schema::Tiny                0.038  E/ET/ETHER/JSON-Schema-Tiny-0.038.tar.gz
 JSON::Schema::ToJSON               0.20  L/LE/LEEJO/JSON-Schema-ToJSON-0.20.tar.gz
 JSON::Schema::Types               0.001  E/ET/ETHER/JSON-Schema-Types-0.001.tar.gz
-JSON::Schema::Validate         0.009002  J/JD/JDEGUEST/JSON-Schema-Validate-v0.9.2.tar.gz
-JSON::Schema::Validate::Error  0.009002  J/JD/JDEGUEST/JSON-Schema-Validate-v0.9.2.tar.gz
+JSON::Schema::Validate         0.009003  J/JD/JDEGUEST/JSON-Schema-Validate-v0.9.3.tar.gz
+JSON::Schema::Validate::Error  0.009003  J/JD/JDEGUEST/JSON-Schema-Validate-v0.9.3.tar.gz
 JSON::SchemaValidator              1.04  V/VT/VTI/JSON-SchemaValidator-1.04.tar.gz
 JSON::SchemaValidator::Pointer    undef  V/VT/VTI/JSON-SchemaValidator-1.04.tar.gz
 JSON::SchemaValidator::Result     undef  V/VT/VTI/JSON-SchemaValidator-1.04.tar.gz
@@ -138919,6 +138919,7 @@ Map::Tube::Rome                    1.03  G/GD/GDT/Map-Tube-Rome-1.03.tar.gz
 Map::Tube::Rome::Line::MA          1.03  G/GD/GDT/Map-Tube-Rome-1.03.tar.gz
 Map::Tube::Rome::Line::MB          1.03  G/GD/GDT/Map-Tube-Rome-1.03.tar.gz
 Map::Tube::Rome::Line::MC          1.03  G/GD/GDT/Map-Tube-Rome-1.03.tar.gz
+Map::Tube::Rostock               v0.1.0  G/GW/GWS/Map-Tube-Rostock-v0.1.0.tar.gz
 Map::Tube::Route                 v5.2.0  M/MA/MANWAR/Map-Tube-v5.2.0.tar.gz
 Map::Tube::SaintPetersburg         0.08  S/SK/SKIM/Map-Tube-SaintPetersburg-0.08.tar.gz
 Map::Tube::Samara                  0.08  S/SK/SKIM/Map-Tube-Samara-0.08.tar.gz
@@ -217725,7 +217726,7 @@ Robotics::Tecan::Genesis::Liha    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.
 Robotics::Tecan::Genesis::Roma    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Genesis::Session undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Server            0.22  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
-Robots::Validate                 v0.6.0  R/RR/RRWO/Robots-Validate-v0.6.0.tar.gz
+Robots::Validate                 v0.6.1  R/RR/RRWO/Robots-Validate-v0.6.1.tar.gz
 Rocket::Touchdown                  0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
 Rocket::Touchdown::CLI             0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
 Rocket::Touchdown::CLI::Craft      0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
