@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683183
+Line-Count:  683204
 Written-By:  PAUSE version 1.005
-Date:        Wed, 16 Dec 2026 14:42:24 GMT
+Date:        Wed, 16 Dec 2026 15:18:31 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -8222,7 +8222,8 @@ Alien::Gnuplot,ZOWIE,c
 Alien::Go,ZMUGHAL,f
 Alien::Google::GRPC,STALL,f
 Alien::Graphene,ZMUGHAL,f
-Alien::GtkNodes,JBARRETT,f
+Alien::GtkNodes,ADOPTME,f
+Alien::GtkNodes,JBARRETT,c
 Alien::GvaScript,DAMI,f
 Alien::GvaScript,MONA,c
 Alien::GvaScript,PJDEVOPS,c
@@ -8453,7 +8454,8 @@ Alien::SmokeQt,CBUREL,f
 Alien::Sodium,AJGB,f
 Alien::Sodium,CAPOEIRAB,c
 Alien::Sord,ZMUGHAL,f
-Alien::SunVox,JBARRETT,f
+Alien::SunVox,ADOPTME,f
+Alien::SunVox,JBARRETT,c
 Alien::SwaggerUI,PREACTION,f
 Alien::TALib,VIKAS,f
 Alien::TALib,ZMUGHAL,c
@@ -36712,7 +36714,8 @@ Audio::SoundFile::Writer,TAIY,f
 Audio::Sox,ADOPTME,f
 Audio::StreamGenerator,BRTASTIC,c
 Audio::StreamGenerator,OELE,f
-Audio::SunVox::FFI,JBARRETT,f
+Audio::SunVox::FFI,ADOPTME,f
+Audio::SunVox::FFI,JBARRETT,c
 Audio::SuperTag::Plugin,ACG,f
 Audio::SuperTag::Plugin::FLAC,ACG,f
 Audio::SuperTag::Plugin::MP3,ACG,f
@@ -338735,7 +338738,8 @@ IO::K8s::VolumeSnapshot::V1beta2::VolumeGroupSnapshotStatus,GETTY,c
 IO::K8s::VolumeSnapshot::V1beta2::VolumeGroupSnapshotStatus,JLMARTIN,f
 IO::K8s::VolumeSnapshot::V1beta2::VolumeSnapshotInfo,GETTY,c
 IO::K8s::VolumeSnapshot::V1beta2::VolumeSnapshotInfo,JLMARTIN,f
-IO::KQueue,JBARRETT,f
+IO::KQueue,ADOPTME,f
+IO::KQueue,JBARRETT,c
 IO::KQueue,MSERGEANT,c
 IO::LCDproc,JCMULLER,f
 IO::LCDproc::Client,JCMULLER,f
@@ -371258,23 +371262,40 @@ MIDI::Simple::Drummer::Rock,GENE,f
 MIDI::Simple::Drummer::Rudiments,GENE,f
 MIDI::SoundFont,ADOPTME,c
 MIDI::SoundFont,PJB,f
-MIDI::Stream,JBARRETT,f
-MIDI::Stream::Decoder,JBARRETT,f
-MIDI::Stream::Encoder,JBARRETT,f
-MIDI::Stream::Event,JBARRETT,f
-MIDI::Stream::Event::AfterTouch,JBARRETT,f
-MIDI::Stream::Event::Channel,JBARRETT,f
-MIDI::Stream::Event::ControlChange,JBARRETT,f
-MIDI::Stream::Event::Note,JBARRETT,f
-MIDI::Stream::Event::PitchBend,JBARRETT,f
-MIDI::Stream::Event::PolyTouch,JBARRETT,f
-MIDI::Stream::Event::ProgramChange,JBARRETT,f
-MIDI::Stream::Event::SongPosition,JBARRETT,f
-MIDI::Stream::Event::SongSelect,JBARRETT,f
-MIDI::Stream::Event::SysEx,JBARRETT,f
-MIDI::Stream::Event::TimeCode,JBARRETT,f
-MIDI::Stream::FIFO,JBARRETT,f
-MIDI::Stream::Tables,JBARRETT,f
+MIDI::Stream,ADOPTME,f
+MIDI::Stream,JBARRETT,c
+MIDI::Stream::Decoder,ADOPTME,f
+MIDI::Stream::Decoder,JBARRETT,c
+MIDI::Stream::Encoder,ADOPTME,f
+MIDI::Stream::Encoder,JBARRETT,c
+MIDI::Stream::Event,ADOPTME,f
+MIDI::Stream::Event,JBARRETT,c
+MIDI::Stream::Event::AfterTouch,ADOPTME,f
+MIDI::Stream::Event::AfterTouch,JBARRETT,c
+MIDI::Stream::Event::Channel,ADOPTME,f
+MIDI::Stream::Event::Channel,JBARRETT,c
+MIDI::Stream::Event::ControlChange,ADOPTME,f
+MIDI::Stream::Event::ControlChange,JBARRETT,c
+MIDI::Stream::Event::Note,ADOPTME,f
+MIDI::Stream::Event::Note,JBARRETT,c
+MIDI::Stream::Event::PitchBend,ADOPTME,f
+MIDI::Stream::Event::PitchBend,JBARRETT,c
+MIDI::Stream::Event::PolyTouch,ADOPTME,f
+MIDI::Stream::Event::PolyTouch,JBARRETT,c
+MIDI::Stream::Event::ProgramChange,ADOPTME,f
+MIDI::Stream::Event::ProgramChange,JBARRETT,c
+MIDI::Stream::Event::SongPosition,ADOPTME,f
+MIDI::Stream::Event::SongPosition,JBARRETT,c
+MIDI::Stream::Event::SongSelect,ADOPTME,f
+MIDI::Stream::Event::SongSelect,JBARRETT,c
+MIDI::Stream::Event::SysEx,ADOPTME,f
+MIDI::Stream::Event::SysEx,JBARRETT,c
+MIDI::Stream::Event::TimeCode,ADOPTME,f
+MIDI::Stream::Event::TimeCode,JBARRETT,c
+MIDI::Stream::FIFO,ADOPTME,f
+MIDI::Stream::FIFO,JBARRETT,c
+MIDI::Stream::Tables,ADOPTME,f
+MIDI::Stream::Tables,JBARRETT,c
 MIDI::Tab,GENE,c
 MIDI::Tab,RSYMES,f
 MIDI::Tools,CRENZ,f
