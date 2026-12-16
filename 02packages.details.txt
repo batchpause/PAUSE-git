@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276141
-Last-Updated: Wed, 16 Dec 2026 00:17:02 GMT
+Last-Updated: Wed, 16 Dec 2026 00:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -161339,29 +161339,29 @@ Net::SAJAX::Exception::MethodArguments 0.107  D/DO/DOUGDUDE/Net-SAJAX-0.107.tar.
 Net::SAJAX::Exception::RemoteError 0.107  D/DO/DOUGDUDE/Net-SAJAX-0.107.tar.gz
 Net::SAJAX::Exception::Response   0.107  D/DO/DOUGDUDE/Net-SAJAX-0.107.tar.gz
 Net::SAML                         undef  S/SA/SAMPO/zxid-1.42.tgz
-Net::SAML2                         0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::AttributeConsumingService 0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Binding::POST          0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Binding::Redirect      0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Binding::SOAP          0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::IdP                    0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Object::Response       0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Protocol::Artifact     0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Protocol::ArtifactResolve 0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Protocol::Assertion    0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Protocol::AuthnRequest 0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Protocol::LogoutRequest 0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Protocol::LogoutResponse 0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::RequestedAttribute     0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Role::ProtocolMessage  0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Role::VerifyXML        0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Role::XMLCertificate   0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Role::XMLLang          0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::SP                     0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Types                  0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::Util                   0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::XML::Sig               0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
-Net::SAML2::XML::Util              0.89  T/TI/TIMLEGGE/Net-SAML2-0.89.tar.gz
+Net::SAML2                         0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::AttributeConsumingService 0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Binding::POST          0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Binding::Redirect      0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Binding::SOAP          0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::IdP                    0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Object::Response       0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Protocol::Artifact     0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Protocol::ArtifactResolve 0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Protocol::Assertion    0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Protocol::AuthnRequest 0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Protocol::LogoutRequest 0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Protocol::LogoutResponse 0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::RequestedAttribute     0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Role::ProtocolMessage  0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Role::VerifyXML        0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Role::XMLCertificate   0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Role::XMLLang          0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::SP                     0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Types                  0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::Util                   0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::XML::Sig               0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
+Net::SAML2::XML::Util              0.90  T/TI/TIMLEGGE/Net-SAML2-0.90.tar.gz
 Net::SAML::stomp_hdr              undef  S/SA/SAMPO/zxid-1.42.tgz
 Net::SAML::zx_at_tok              undef  S/SA/SAMPO/zxid-1.42.tgz
 Net::SAML::zx_attr_s              undef  S/SA/SAMPO/zxid-1.42.tgz
