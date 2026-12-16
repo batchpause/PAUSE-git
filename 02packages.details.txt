@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276156
-Last-Updated: Wed, 16 Dec 2026 18:41:02 GMT
+Line-Count:   276160
+Last-Updated: Wed, 16 Dec 2026 19:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -74104,7 +74104,11 @@ Email::Abstract::MailMessage      3.010  R/RJ/RJBS/Email-Abstract-3.010.tar.gz
 Email::Abstract::MIMEEntity       3.010  R/RJ/RJBS/Email-Abstract-3.010.tar.gz
 Email::Abstract::Plugin           3.010  R/RJ/RJBS/Email-Abstract-3.010.tar.gz
 Email::Abstract::QpsmtpdTransaction 0.02  T/TO/TOMITA/Email-Abstract-QpsmtpdTransaction-0.02.tar.gz
-Email::Abuse::Investigator         0.14  N/NH/NHORNE/Email-Abuse-Investigator-0.14.tar.gz
+Email::Abuse::Investigator         0.15  N/NH/NHORNE/Email-Abuse-Investigator-0.15.tar.gz
+Email::Abuse::Investigator::DMARC  0.15  N/NH/NHORNE/Email-Abuse-Investigator-0.15.tar.gz
+Email::Abuse::Investigator::DMARC::XARF 0.15  N/NH/NHORNE/Email-Abuse-Investigator-0.15.tar.gz
+Email::Abuse::Investigator::Sender 0.15  N/NH/NHORNE/Email-Abuse-Investigator-0.15.tar.gz
+Email::Abuse::Investigator::Whois  0.15  N/NH/NHORNE/Email-Abuse-Investigator-0.15.tar.gz
 Email::Address                    1.913  R/RJ/RJBS/Email-Address-1.913.tar.gz
 Email::Address::Classify           0.02  F/FK/FKENTO/Email-Address-Classify-0.02.tar.gz
 Email::Address::JP::Mobile         0.08  T/TO/TOMITA/Email-Address-JP-Mobile-0.08.tar.gz
