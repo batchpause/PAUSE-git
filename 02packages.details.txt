@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276147
-Last-Updated: Wed, 16 Dec 2026 13:41:02 GMT
+Last-Updated: Wed, 16 Dec 2026 14:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -137777,24 +137777,24 @@ Mail::Mailer::smtps                2.22  M/MA/MARKOV/MailTools-2.22.tar.gz
 Mail::Mailer::smtps::pipe          2.22  M/MA/MARKOV/MailTools-2.22.tar.gz
 Mail::Mailer::testfile             2.22  M/MA/MARKOV/MailTools-2.22.tar.gz
 Mail::Mailer::testfile::pipe       2.22  M/MA/MARKOV/MailTools-2.22.tar.gz
-Mail::Make                     0.023000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Body               0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Body::File         0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Body::InCore       0.001002  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Entity             0.004002  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Exception          0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::GPG                0.001005  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Headers            0.009001  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Headers::ContentDisposition 0.001001  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Headers::ContentTransferEncoding 0.002000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Headers::ContentType 0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Headers::Generic   0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Headers::MessageID 0.002000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Headers::Subject   0.001001  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::SMIME              0.001003  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Stream             0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Stream::Base64     0.003000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-Mail::Make::Stream::QuotedPrint 0.003001  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
+Mail::Make                     0.024000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Body               0.001000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Body::File         0.001001  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Body::InCore       0.001002  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Entity             0.004003  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Exception          0.001000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::GPG                0.001006  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Headers            0.009001  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Headers::ContentDisposition 0.001001  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Headers::ContentTransferEncoding 0.002000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Headers::ContentType 0.001001  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Headers::Generic   0.001000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Headers::MessageID 0.002000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Headers::Subject   0.001001  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::SMIME              0.001004  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Stream             0.001000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Stream::Base64     0.003000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+Mail::Make::Stream::QuotedPrint 0.003001  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
 Mail::Maps::Lookup                 0.02  M/MC/MCANTONI/Mail-Maps-Lookup-0.02.tar.gz
 Mail::Mbox::MessageParser        1.5302  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5302.tar.gz
 Mail::Mbox::MessageParser::Cache 1.3006  D/DC/DCOPPIT/Mail-Mbox-MessageParser-1.5302.tar.gz
@@ -145979,9 +145979,9 @@ MLPerl::Classifier::KNeighbors::Neighbor2D 0.001  W/WB/WBRASWELL/MLPerl-0.101000
 MLPerl::Config                    0.002  W/WB/WBRASWELL/MLPerl-0.101000.tar.gz
 MLPerl::PythonShims               0.001  W/WB/WBRASWELL/MLPerl-0.101000.tar.gz
 MM                                 7.78  B/BI/BINGOS/ExtUtils-MakeMaker-7.78.tar.gz
-MM::Const                      0.001000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-MM::Table                      0.005000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
-MM::Table::Tie                 0.005000  J/JD/JDEGUEST/Mail-Make-v0.23.0.tar.gz
+MM::Const                      0.001000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+MM::Table                      0.005000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
+MM::Table::Tie                 0.005000  J/JD/JDEGUEST/Mail-Make-v0.24.0.tar.gz
 Mmap                               0.10  M/MI/MICB/Mmap-a2.tar.gz
 MMapDB                             0.15  O/OP/OPI/MMapDB-0.15.tar.gz
 MMapDB::Data                       0.15  O/OP/OPI/MMapDB-0.15.tar.gz
