@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276154
-Last-Updated: Wed, 16 Dec 2026 16:29:01 GMT
+Line-Count:   276155
+Last-Updated: Wed, 16 Dec 2026 16:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -1744,6 +1744,7 @@ Acme::Magpie                       0.06  R/RC/RCLAMP/Acme-Magpie-0.06.tar.gz
 Acme::Magpie::l33t                undef  R/RC/RCLAMP/Acme-Magpie-0.06.tar.gz
 Acme::Mahjong::Rule::CC            0.22  T/TR/TROTSKEY/Acme-Mahjong-Rule-CC-0.22.tar.gz
 Acme::MakeMoneyAtHome          1.004001  A/AV/AVENJ/Acme-MakeMoneyAtHome-1.004001.tar.gz
+Acme::MalwareTest              1.000000  O/OA/OALDERS/Acme-MalwareTest-1.000000.tar.gz
 Acme::Mandolion::Utils             0.01  M/MA/MANDOLION/Acme-Mandolion-Utils-0.01.tar.gz
 Acme::ManekiNeko                   0.03  G/GM/GMCCAR/Acme-ManekiNeko-0.03.tar.gz
 Acme::Markdown::Embarrassing        3.2  C/CO/CONTRA/Acme-Markdown-Embarrassing-3.2-reindex.tar.gz
