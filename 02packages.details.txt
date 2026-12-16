@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   276160
-Last-Updated: Wed, 16 Dec 2026 19:41:02 GMT
+Last-Updated: Wed, 16 Dec 2026 22:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -270749,15 +270749,15 @@ Xacobeo::UI::Window                   0  P/PO/POTYL/Xacobeo-0.15.tar.gz
 Xacobeo::UI::XPathEntry               0  P/PO/POTYL/Xacobeo-0.15.tar.gz
 Xacobeo::Utils                        0  P/PO/POTYL/Xacobeo-0.15.tar.gz
 Xacobeo::XS                           0  P/PO/POTYL/Xacobeo-0.15.tar.gz
-XAO::Base                          1.29  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::Cache                          2.1  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::DO::Atom                     undef  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::DO::Cache::Memcached         undef  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::DO::Cache::Memory              2.1  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::DO::Cache::Uncached          undef  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
+XAO::Base                          1.30  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
+XAO::Cache                          2.1  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
+XAO::DO::Atom                     undef  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
+XAO::DO::Cache::Memcached         undef  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
+XAO::DO::Cache::Memory              2.1  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
+XAO::DO::Cache::Uncached          undef  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
 XAO::DO::Catalogs                  1.04  A/AM/AMALTSEV/XAO-Catalogs-1.04.tar.gz
 XAO::DO::CGI                      undef  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
-XAO::DO::Config                   undef  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
+XAO::DO::Config                   undef  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
 XAO::DO::Context                  undef  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::DO::Data::Catalog            1.003  A/AM/AMALTSEV/XAO-Catalogs-1.04.tar.gz
 XAO::DO::Data::CatalogCategoryMap 1.002  A/AM/AMALTSEV/XAO-Catalogs-1.04.tar.gz
@@ -270772,7 +270772,7 @@ XAO::DO::Data::Level0             1.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::Data::Level1             1.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::Data::Order              2.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::Data::Product            2.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
-XAO::DO::Embeddable                 2.1  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
+XAO::DO::Embeddable                 2.1  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
 XAO::DO::FS::Collection           2.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::FS::Config               2.002  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
 XAO::DO::FS::Global               2.001  A/AM/AMALTSEV/XAO-FS-1.27.tar.gz
@@ -270824,14 +270824,14 @@ XAO::FS                            1.28  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::ImageCache                    1.22  A/AM/AMALTSEV/XAO-ImageCache-1.22.tar.gz
 XAO::Indexer                       1.05  A/AM/AMALTSEV/XAO-Indexer-1.05.tar.gz
 XAO::IndexerSupport               1.005  A/AM/AMALTSEV/XAO-Indexer-1.05.tar.gz
-XAO::Objects                      2.001  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
+XAO::Objects                      2.001  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
 XAO::PageSupport                    2.3  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::PluginUtils                  2.001  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::PreLoad                      2.001  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::Projects                     2.001  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
 XAO::SimpleHash                   2.001  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
 XAO::Templates                    2.001  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
-XAO::testcases::base              undef  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
+XAO::testcases::base              undef  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
 XAO::testcases::FS::base          undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::testcases::FS::basic         undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::testcases::FS::blobs         undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
@@ -270848,7 +270848,7 @@ XAO::testcases::FS::search        undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::testcases::FS::transact      undef  A/AM/AMALTSEV/XAO-FS-1.28.tar.gz
 XAO::testcases::Web::base         undef  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAO::TestUtils                    2.002  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
-XAO::Utils                          2.7  A/AM/AMALTSEV/XAO-Base-1.29.tar.gz
+XAO::Utils                          2.7  A/AM/AMALTSEV/XAO-Base-1.30.tar.gz
 XAO::Web                           1.94  A/AM/AMALTSEV/XAO-Web-1.94.tar.gz
 XAS                                0.15  K/KE/KESTEB/XAS-0.15.tar.gz
 XAS::Apps::Alert                   0.01  K/KE/KESTEB/XAS-0.15.tar.gz
