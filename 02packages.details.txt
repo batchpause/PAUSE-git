@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277007
-Last-Updated: Thu, 17 Dec 2026 17:41:02 GMT
+Last-Updated: Thu, 17 Dec 2026 18:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -166776,7 +166776,7 @@ OPC::Node                         undef  G/GR/GRIBUSER/OPC-0.05.tar.gz
 OPC::Part                         undef  G/GR/GRIBUSER/OPC-0.05.tar.gz
 OPC::Root                         undef  G/GR/GRIBUSER/OPC-0.05.tar.gz
 Opcode                             1.71  L/LE/LEONT/perl-5.44.0.tar.gz
-Opcodes                            0.17  R/RU/RURBAN/Opcodes-0.17.tar.gz
+Opcodes                            0.18  R/RU/RURBAN/Opcodes-0.18.tar.gz
 OPCUA::Open62541                   2.10  B/BL/BLUHM/OPCUA-Open62541-2.10.tar.gz
 OPCUA::Open62541::Client          undef  B/BL/BLUHM/OPCUA-Open62541-2.10.tar.gz
 OPCUA::Open62541::Constant         2.07  B/BL/BLUHM/OPCUA-Open62541-2.10.tar.gz
