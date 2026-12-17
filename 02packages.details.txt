@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276938
-Last-Updated: Thu, 17 Dec 2026 14:17:02 GMT
+Line-Count:   277006
+Last-Updated: Thu, 17 Dec 2026 14:54:03 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -141375,6 +141375,11 @@ Math::RiceMath::Cgt::Subtraction 0.001002  K/KE/KEVINRICE/Math-RiceMath-Cgt-v0.1
 Math::RiceMath::Cgt::Surreal   0.001002  K/KE/KEVINRICE/Math-RiceMath-Cgt-v0.1.2.tar.gz
 Math::RiceMath::Cgt::Thermograph 0.001002  K/KE/KEVINRICE/Math-RiceMath-Cgt-v0.1.2.tar.gz
 Math::RiceMath::Cgt::Wythoff   0.001002  K/KE/KEVINRICE/Math-RiceMath-Cgt-v0.1.2.tar.gz
+Math::RiceMath::ChemProps      0.001002  K/KE/KEVINRICE/Math-RiceMath-ChemProps-v0.1.2.tar.gz
+Math::RiceMath::ChemProps::Error 0.001002  K/KE/KEVINRICE/Math-RiceMath-ChemProps-v0.1.2.tar.gz
+Math::RiceMath::ChemProps::FFI 0.001002  K/KE/KEVINRICE/Math-RiceMath-ChemProps-v0.1.2.tar.gz
+Math::RiceMath::ChemProps::FFI::Detail 0.001002  K/KE/KEVINRICE/Math-RiceMath-ChemProps-v0.1.2.tar.gz
+Math::RiceMath::ChemProps::FFI::Record 0.001002  K/KE/KEVINRICE/Math-RiceMath-ChemProps-v0.1.2.tar.gz
 Math::RiceMath::Combustion     0.001002  K/KE/KEVINRICE/Math-RiceMath-Combustion-v0.1.2.tar.gz
 Math::RiceMath::Combustion::Error undef  K/KE/KEVINRICE/Math-RiceMath-Combustion-v0.1.2.tar.gz
 Math::RiceMath::Combustion::FFI   undef  K/KE/KEVINRICE/Math-RiceMath-Combustion-v0.1.2.tar.gz
@@ -141472,6 +141477,14 @@ Math::RiceMath::EllipticModular::ModularGroup 0.001002  K/KE/KEVINRICE/Math-Rice
 Math::RiceMath::EllipticModular::ModularGroup::Reduced 0.001002  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.2.tar.gz
 Math::RiceMath::EllipticModular::Nome 0.001002  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.2.tar.gz
 Math::RiceMath::EllipticModular::Theta 0.001002  K/KE/KEVINRICE/Math-RiceMath-EllipticModular-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic    0.001002  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic::Error undef  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic::FFI  undef  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic::FFI::Fit undef  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic::FFI::Fit32 undef  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic::FFI::Net undef  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
+Math::RiceMath::EnergyBasic::FFI::Net32 undef  K/KE/KEVINRICE/Math-RiceMath-EnergyBasic-v0.1.2.tar.gz
 Math::RiceMath::Expmath        0.001002  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.2.tar.gz
 Math::RiceMath::Expmath::Contfrac undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.2.tar.gz
 Math::RiceMath::Expmath::Error    undef  K/KE/KEVINRICE/Math-RiceMath-Expmath-v0.1.2.tar.gz
@@ -141661,6 +141674,16 @@ Math::RiceMath::MaterialsOptical::FFI::Detail 0.001002  K/KE/KEVINRICE/Math-Rice
 Math::RiceMath::MaterialsOptical::FFI::Formula 0.001002  K/KE/KEVINRICE/Math-RiceMath-MaterialsOptical-v0.1.2.tar.gz
 Math::RiceMath::MaterialsOptical::FFI::Formula_f32 0.001002  K/KE/KEVINRICE/Math-RiceMath-MaterialsOptical-v0.1.2.tar.gz
 Math::RiceMath::MaterialsOptical::FFI::Material 0.001002  K/KE/KEVINRICE/Math-RiceMath-MaterialsOptical-v0.1.2.tar.gz
+Math::RiceMath::Mie            0.001002  K/KE/KEVINRICE/Math-RiceMath-Mie-v0.1.2.tar.gz
+Math::RiceMath::Mie::Error     0.001002  K/KE/KEVINRICE/Math-RiceMath-Mie-v0.1.2.tar.gz
+Math::RiceMath::Mie::FFI       0.001002  K/KE/KEVINRICE/Math-RiceMath-Mie-v0.1.2.tar.gz
+Math::RiceMath::Mie::FFI::Complex 0.001002  K/KE/KEVINRICE/Math-RiceMath-Mie-v0.1.2.tar.gz
+Math::RiceMath::Mie::FFI::ComplexF32 0.001002  K/KE/KEVINRICE/Math-RiceMath-Mie-v0.1.2.tar.gz
+Math::RiceMath::Mie::FFI::Detail 0.001002  K/KE/KEVINRICE/Math-RiceMath-Mie-v0.1.2.tar.gz
+Math::RiceMath::Ode            0.001002  K/KE/KEVINRICE/Math-RiceMath-Ode-v0.1.2.tar.gz
+Math::RiceMath::Ode::Error        undef  K/KE/KEVINRICE/Math-RiceMath-Ode-v0.1.2.tar.gz
+Math::RiceMath::Ode::FFI          undef  K/KE/KEVINRICE/Math-RiceMath-Ode-v0.1.2.tar.gz
+Math::RiceMath::Ode::FFI::Detail  undef  K/KE/KEVINRICE/Math-RiceMath-Ode-v0.1.2.tar.gz
 Math::RiceMath::OptimSmall     0.001002  K/KE/KEVINRICE/Math-RiceMath-OptimSmall-v0.1.2.tar.gz
 Math::RiceMath::OptimSmall::Error undef  K/KE/KEVINRICE/Math-RiceMath-OptimSmall-v0.1.2.tar.gz
 Math::RiceMath::OptimSmall::FFI   undef  K/KE/KEVINRICE/Math-RiceMath-OptimSmall-v0.1.2.tar.gz
@@ -141741,6 +141764,18 @@ Math::RiceMath::Qmc::FFI          undef  K/KE/KEVINRICE/Math-RiceMath-Qmc-v0.1.2
 Math::RiceMath::Qmc::FFI::Detail  undef  K/KE/KEVINRICE/Math-RiceMath-Qmc-v0.1.2.tar.gz
 Math::RiceMath::Qmc::FFI::Fraction undef  K/KE/KEVINRICE/Math-RiceMath-Qmc-v0.1.2.tar.gz
 Math::RiceMath::Qmc::FFI::Table   undef  K/KE/KEVINRICE/Math-RiceMath-Qmc-v0.1.2.tar.gz
+Math::RiceMath::Quad           0.001002  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::Error       undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI         undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Extrapolation undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Extrapolation32 undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Integral undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Integral32 undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Options undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Options32 undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Rule   undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
+Math::RiceMath::Quad::FFI::Rule32 undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
 Math::RiceMath::Roots          0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
 Math::RiceMath::Roots::Error   0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
 Math::RiceMath::Roots::Error::InvalidInput 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
@@ -141782,6 +141817,9 @@ Math::RiceMath::Sequences::Partitions 0.001002  K/KE/KEVINRICE/Math-RiceMath-Seq
 Math::RiceMath::Sequences::Primes 0.001002  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.2.tar.gz
 Math::RiceMath::Sequences::Transform 0.001002  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.2.tar.gz
 Math::RiceMath::Sequences::Uint 0.001002  K/KE/KEVINRICE/Math-RiceMath-Sequences-v0.1.2.tar.gz
+Math::RiceMath::Sky            0.001002  K/KE/KEVINRICE/Math-RiceMath-Sky-v0.1.2.tar.gz
+Math::RiceMath::Sky::Error     0.001002  K/KE/KEVINRICE/Math-RiceMath-Sky-v0.1.2.tar.gz
+Math::RiceMath::Sky::FFI       0.001002  K/KE/KEVINRICE/Math-RiceMath-Sky-v0.1.2.tar.gz
 Math::RiceMath::Solar          0.001002  K/KE/KEVINRICE/Math-RiceMath-Solar-v0.1.2.tar.gz
 Math::RiceMath::Solar::Error      undef  K/KE/KEVINRICE/Math-RiceMath-Solar-v0.1.2.tar.gz
 Math::RiceMath::Solar::FFI        undef  K/KE/KEVINRICE/Math-RiceMath-Solar-v0.1.2.tar.gz
@@ -141807,6 +141845,10 @@ Math::RiceMath::Stability::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-Stabi
 Math::RiceMath::Steam          0.001002  K/KE/KEVINRICE/Math-RiceMath-Steam-v0.1.2.tar.gz
 Math::RiceMath::Steam::Error      undef  K/KE/KEVINRICE/Math-RiceMath-Steam-v0.1.2.tar.gz
 Math::RiceMath::Steam::FFI        undef  K/KE/KEVINRICE/Math-RiceMath-Steam-v0.1.2.tar.gz
+Math::RiceMath::Teos10         0.001002  K/KE/KEVINRICE/Math-RiceMath-Teos10-v0.1.2.tar.gz
+Math::RiceMath::Teos10::Error  0.001002  K/KE/KEVINRICE/Math-RiceMath-Teos10-v0.1.2.tar.gz
+Math::RiceMath::Teos10::FFI    0.001002  K/KE/KEVINRICE/Math-RiceMath-Teos10-v0.1.2.tar.gz
+Math::RiceMath::Teos10::FFI::Detail 0.001002  K/KE/KEVINRICE/Math-RiceMath-Teos10-v0.1.2.tar.gz
 Math::RiceMath::Thinfilm       0.001002  K/KE/KEVINRICE/Math-RiceMath-Thinfilm-v0.1.2.tar.gz
 Math::RiceMath::Thinfilm::Error 0.001002  K/KE/KEVINRICE/Math-RiceMath-Thinfilm-v0.1.2.tar.gz
 Math::RiceMath::Thinfilm::FFI  0.001002  K/KE/KEVINRICE/Math-RiceMath-Thinfilm-v0.1.2.tar.gz
@@ -141823,6 +141865,32 @@ Math::RiceMath::Uncertain::McResult undef  K/KE/KEVINRICE/Math-RiceMath-Uncertai
 Math::RiceMath::Uncertain::Uncertain undef  K/KE/KEVINRICE/Math-RiceMath-Uncertain-v0.1.2.tar.gz
 Math::RiceMath::Uncertain::UncertainN undef  K/KE/KEVINRICE/Math-RiceMath-Uncertain-v0.1.2.tar.gz
 Math::RiceMath::Uncertain::VarId  undef  K/KE/KEVINRICE/Math-RiceMath-Uncertain-v0.1.2.tar.gz
+Math::RiceMath::Unitary        0.001002  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::Error    undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::Error::InvalidInput undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::Error::LibraryNotFound undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::Error::NoValue undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::Error::NullPointer undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::Error::Panic undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::Error::UnknownError undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI      undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Chamber32 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Chamber64 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Complex32 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Complex64 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Eigen32 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Eigen64 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Euler32 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Euler64 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Kak32 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Kak64 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Local32 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Local64 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Mat232 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Mat264 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Mat432 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
+Math::RiceMath::Unitary::FFI::Mat464 undef  K/KE/KEVINRICE/Math-RiceMath-Unitary-v0.1.2.tar.gz
 Math::RiceMath::UnitsGlue      0.001002  K/KE/KEVINRICE/Math-RiceMath-UnitsGlue-v0.1.2.tar.gz
 Math::RiceMath::UnitsGlue::Algebra undef  K/KE/KEVINRICE/Math-RiceMath-UnitsGlue-v0.1.2.tar.gz
 Math::RiceMath::UnitsGlue::Argument undef  K/KE/KEVINRICE/Math-RiceMath-UnitsGlue-v0.1.2.tar.gz

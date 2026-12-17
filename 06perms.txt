@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683993
+Line-Count:  684061
 Written-By:  PAUSE version 1.005
-Date:        Thu, 17 Dec 2026 08:17:56 GMT
+Date:        Thu, 17 Dec 2026 14:55:30 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -381391,6 +381391,11 @@ Math::RiceMath::Cgt::Subtraction,KEVINRICE,f
 Math::RiceMath::Cgt::Surreal,KEVINRICE,f
 Math::RiceMath::Cgt::Thermograph,KEVINRICE,f
 Math::RiceMath::Cgt::Wythoff,KEVINRICE,f
+Math::RiceMath::ChemProps,KEVINRICE,f
+Math::RiceMath::ChemProps::Error,KEVINRICE,f
+Math::RiceMath::ChemProps::FFI,KEVINRICE,f
+Math::RiceMath::ChemProps::FFI::Detail,KEVINRICE,f
+Math::RiceMath::ChemProps::FFI::Record,KEVINRICE,f
 Math::RiceMath::Combustion,KEVINRICE,f
 Math::RiceMath::Combustion::Error,KEVINRICE,f
 Math::RiceMath::Combustion::FFI,KEVINRICE,f
@@ -381488,6 +381493,14 @@ Math::RiceMath::EllipticModular::ModularGroup,KEVINRICE,f
 Math::RiceMath::EllipticModular::ModularGroup::Reduced,KEVINRICE,f
 Math::RiceMath::EllipticModular::Nome,KEVINRICE,f
 Math::RiceMath::EllipticModular::Theta,KEVINRICE,f
+Math::RiceMath::EnergyBasic,KEVINRICE,f
+Math::RiceMath::EnergyBasic::Error,KEVINRICE,f
+Math::RiceMath::EnergyBasic::FFI,KEVINRICE,f
+Math::RiceMath::EnergyBasic::FFI::Detail,KEVINRICE,f
+Math::RiceMath::EnergyBasic::FFI::Fit,KEVINRICE,f
+Math::RiceMath::EnergyBasic::FFI::Fit32,KEVINRICE,f
+Math::RiceMath::EnergyBasic::FFI::Net,KEVINRICE,f
+Math::RiceMath::EnergyBasic::FFI::Net32,KEVINRICE,f
 Math::RiceMath::Expmath,KEVINRICE,f
 Math::RiceMath::Expmath::Contfrac,KEVINRICE,f
 Math::RiceMath::Expmath::Error,KEVINRICE,f
@@ -381677,6 +381690,16 @@ Math::RiceMath::MaterialsOptical::FFI::Detail,KEVINRICE,f
 Math::RiceMath::MaterialsOptical::FFI::Formula,KEVINRICE,f
 Math::RiceMath::MaterialsOptical::FFI::Formula_f32,KEVINRICE,f
 Math::RiceMath::MaterialsOptical::FFI::Material,KEVINRICE,f
+Math::RiceMath::Mie,KEVINRICE,f
+Math::RiceMath::Mie::Error,KEVINRICE,f
+Math::RiceMath::Mie::FFI,KEVINRICE,f
+Math::RiceMath::Mie::FFI::Complex,KEVINRICE,f
+Math::RiceMath::Mie::FFI::ComplexF32,KEVINRICE,f
+Math::RiceMath::Mie::FFI::Detail,KEVINRICE,f
+Math::RiceMath::Ode,KEVINRICE,f
+Math::RiceMath::Ode::Error,KEVINRICE,f
+Math::RiceMath::Ode::FFI,KEVINRICE,f
+Math::RiceMath::Ode::FFI::Detail,KEVINRICE,f
 Math::RiceMath::OptimSmall,KEVINRICE,f
 Math::RiceMath::OptimSmall::Error,KEVINRICE,f
 Math::RiceMath::OptimSmall::FFI,KEVINRICE,f
@@ -381757,6 +381780,18 @@ Math::RiceMath::Qmc::FFI,KEVINRICE,f
 Math::RiceMath::Qmc::FFI::Detail,KEVINRICE,f
 Math::RiceMath::Qmc::FFI::Fraction,KEVINRICE,f
 Math::RiceMath::Qmc::FFI::Table,KEVINRICE,f
+Math::RiceMath::Quad,KEVINRICE,f
+Math::RiceMath::Quad::Error,KEVINRICE,f
+Math::RiceMath::Quad::FFI,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Detail,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Extrapolation,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Extrapolation32,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Integral,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Integral32,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Options,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Options32,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Rule,KEVINRICE,f
+Math::RiceMath::Quad::FFI::Rule32,KEVINRICE,f
 Math::RiceMath::Roots,KEVINRICE,f
 Math::RiceMath::Roots::Error,KEVINRICE,f
 Math::RiceMath::Roots::Error::InvalidInput,KEVINRICE,f
@@ -381798,6 +381833,9 @@ Math::RiceMath::Sequences::Partitions,KEVINRICE,f
 Math::RiceMath::Sequences::Primes,KEVINRICE,f
 Math::RiceMath::Sequences::Transform,KEVINRICE,f
 Math::RiceMath::Sequences::Uint,KEVINRICE,f
+Math::RiceMath::Sky,KEVINRICE,f
+Math::RiceMath::Sky::Error,KEVINRICE,f
+Math::RiceMath::Sky::FFI,KEVINRICE,f
 Math::RiceMath::Solar,KEVINRICE,f
 Math::RiceMath::Solar::Error,KEVINRICE,f
 Math::RiceMath::Solar::FFI,KEVINRICE,f
@@ -381823,6 +381861,10 @@ Math::RiceMath::Stability::FFI::Detail,KEVINRICE,f
 Math::RiceMath::Steam,KEVINRICE,f
 Math::RiceMath::Steam::Error,KEVINRICE,f
 Math::RiceMath::Steam::FFI,KEVINRICE,f
+Math::RiceMath::Teos10,KEVINRICE,f
+Math::RiceMath::Teos10::Error,KEVINRICE,f
+Math::RiceMath::Teos10::FFI,KEVINRICE,f
+Math::RiceMath::Teos10::FFI::Detail,KEVINRICE,f
 Math::RiceMath::Thinfilm,KEVINRICE,f
 Math::RiceMath::Thinfilm::Error,KEVINRICE,f
 Math::RiceMath::Thinfilm::FFI,KEVINRICE,f
@@ -381839,6 +381881,32 @@ Math::RiceMath::Uncertain::McResult,KEVINRICE,f
 Math::RiceMath::Uncertain::Uncertain,KEVINRICE,f
 Math::RiceMath::Uncertain::UncertainN,KEVINRICE,f
 Math::RiceMath::Uncertain::VarId,KEVINRICE,f
+Math::RiceMath::Unitary,KEVINRICE,f
+Math::RiceMath::Unitary::Error,KEVINRICE,f
+Math::RiceMath::Unitary::Error::InvalidInput,KEVINRICE,f
+Math::RiceMath::Unitary::Error::LibraryNotFound,KEVINRICE,f
+Math::RiceMath::Unitary::Error::NoValue,KEVINRICE,f
+Math::RiceMath::Unitary::Error::NullPointer,KEVINRICE,f
+Math::RiceMath::Unitary::Error::Panic,KEVINRICE,f
+Math::RiceMath::Unitary::Error::UnknownError,KEVINRICE,f
+Math::RiceMath::Unitary::FFI,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Chamber32,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Chamber64,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Complex32,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Complex64,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Detail,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Eigen32,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Eigen64,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Euler32,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Euler64,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Kak32,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Kak64,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Local32,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Local64,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Mat232,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Mat264,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Mat432,KEVINRICE,f
+Math::RiceMath::Unitary::FFI::Mat464,KEVINRICE,f
 Math::RiceMath::UnitsGlue,KEVINRICE,f
 Math::RiceMath::UnitsGlue::Algebra,KEVINRICE,f
 Math::RiceMath::UnitsGlue::Argument,KEVINRICE,f
