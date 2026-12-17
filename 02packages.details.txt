@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276614
-Last-Updated: Thu, 17 Dec 2026 03:54:04 GMT
+Line-Count:   276640
+Last-Updated: Thu, 17 Dec 2026 04:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -18073,16 +18073,16 @@ Archive::Tar::Wrapper::IPC::Cmd    0.22  B/BI/BIESZCZAD/Archive-Tar-Wrapper-IPC-
 Archive::TarGzip                   0.03  S/SO/SOFTDIA/Archive-TarGzip-0.03.tar.gz
 Archive::Tyd                       0.02  K/KI/KIRSLE/Archive-Tyd-0.02.zip
 Archive::Unzip::Burst              0.09  E/ET/ETJ/Archive-Unzip-Burst-0.09.tar.gz
-Archive::Zip                       1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::Archive              1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::BufferedFileHandle   1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
+Archive::Zip                       1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::Archive              1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::BufferedFileHandle   1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
 Archive::Zip::Crypt                0.02  M/MB/MBETHKE/Archive-Zip-Crypt-0.02.tar.gz
-Archive::Zip::DirectoryMember      1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::FileMember           1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::Member               1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::MemberRead           1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::MockFileHandle       1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::NewFileMember        1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
+Archive::Zip::DirectoryMember      1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::FileMember           1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::Member               1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::MemberRead           1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::MockFileHandle       1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::NewFileMember        1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
 Archive::Zip::Parser             v0.0.3  H/HA/HAGGAI/Archive-Zip-Parser-v0.0.3.tar.gz
 Archive::Zip::Parser::CentralDirectoryEnd undef  H/HA/HAGGAI/Archive-Zip-Parser-v0.0.3.tar.gz
 Archive::Zip::Parser::Entry       undef  H/HA/HAGGAI/Archive-Zip-Parser-v0.0.3.tar.gz
@@ -18099,9 +18099,9 @@ Archive::Zip::SimpleZip::Handle   1.002  P/PM/PMQS/Archive-Zip-SimpleZip-1.002.t
 Archive::Zip::StreamedUnzip       1.002  P/PM/PMQS/Archive-Zip-SimpleZip-1.002.tar.gz
 Archive::Zip::StreamedUnzip::Handle 1.002  P/PM/PMQS/Archive-Zip-SimpleZip-1.002.tar.gz
 Archive::Zip::StreamedUnzip::Member 1.002  P/PM/PMQS/Archive-Zip-SimpleZip-1.002.tar.gz
-Archive::Zip::StringMember         1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::Tree                 1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
-Archive::Zip::ZipFileMember        1.69  P/PH/PHRED/Archive-Zip-1.69.tar.gz
+Archive::Zip::StringMember         1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::Tree                 1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
+Archive::Zip::ZipFileMember        1.70  P/PH/PHRED/Archive-Zip-1.70.tar.gz
 Archive::ZZip                      0.13  V/VS/VSPADER/Archive-ZZip-0.13.tar.gz
 Archlinux::Term                    0.03  J/JU/JUSTER/Archlinux-Term-0.03.tar.gz
 Arcus::Base                       undef  J/JA/JAMTWOIN/Arcus-Client-0.5.0.tar.gz
@@ -149699,6 +149699,29 @@ Monitoring::Sneck::Checks::zfs 0.000001  V/VV/VVELOX/Monitoring-Sneck-Checks-0.4
 Monitoring::Sneck::Config      1.007000  V/VV/VVELOX/Monitoring-Sneck-1.7.0.tar.gz
 Monitoring::Sneck::DangerNoodle 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-0.0.1.tar.gz
 Monitoring::Sneck::DangerNoodle::ACL 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::daemon 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::deploy 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::fatpack 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::inventory 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::once 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::register 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::selftest 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::sneck 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::status 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::CMDB 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Deploy 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::FatPack 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Inventory 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Inventory::ManagedFiles 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Inventory::SSHHostKeys 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Inventory::Trust 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::RcFiles 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Signing 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Stream 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
+Monitoring::Sneck::DangerNoodle::Agent::Text 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
 Monitoring::Sneck::DangerNoodle::AgentBuilds 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-0.0.1.tar.gz
 Monitoring::Sneck::DangerNoodle::AgentSections 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-0.0.1.tar.gz
 Monitoring::Sneck::DangerNoodle::App 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-0.0.1.tar.gz
@@ -237862,8 +237885,10 @@ System::Sub::AutoLoad          0.162800  D/DO/DOLMEN/System-Sub-0.162800.tar.gz
 System::Tasks                  0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Confirm         0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Type::ansible   0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
+System::Tasks::Type::api_key_update 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
 System::Tasks::Type::bmc_config 0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Type::boot_config 0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
+System::Tasks::Type::cmdb_push 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
 System::Tasks::Type::ensure    0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Type::files_deploy 0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Type::gen_config 0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
@@ -237881,6 +237906,7 @@ System::Tasks::Type::script    0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Type::service   0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Type::service_config 0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::Type::shell     0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
+System::Tasks::Type::sneck_fetch 0.000001  V/VV/VVELOX/Monitoring-Sneck-DangerNoodle-Agent-0.0.1.tar.gz
 System::Tasks::Type::user_config 0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Tasks::UnitConfig      0.000001  V/VV/VVELOX/System-Tasks-0.0.1.tar.gz
 System::Timeout                    0.07  C/CH/CHENGANG/System-Timeout-0.07.tar.gz

@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683669
+Line-Count:  683695
 Written-By:  PAUSE version 1.005
-Date:        Thu, 17 Dec 2026 03:55:29 GMT
+Date:        Thu, 17 Dec 2026 04:18:11 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -394231,6 +394231,29 @@ Monitoring::Sneck::Checks::zfs,VVELOX,f
 Monitoring::Sneck::Config,VVELOX,f
 Monitoring::Sneck::DangerNoodle,VVELOX,f
 Monitoring::Sneck::DangerNoodle::ACL,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::daemon,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::deploy,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::fatpack,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::inventory,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::once,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::register,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::selftest,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::sneck,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::App::Command::status,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::CMDB,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Deploy,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::FatPack,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Inventory,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Inventory::ManagedFiles,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Inventory::SSHHostKeys,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Inventory::Trust,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::RcFiles,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Signing,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Stream,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Agent::Text,VVELOX,f
 Monitoring::Sneck::DangerNoodle::AgentBuilds,VVELOX,f
 Monitoring::Sneck::DangerNoodle::AgentSections,VVELOX,f
 Monitoring::Sneck::DangerNoodle::App,VVELOX,f
@@ -605409,8 +605432,10 @@ System::Sub::AutoLoad,DOLMEN,f
 System::Tasks,VVELOX,f
 System::Tasks::Confirm,VVELOX,f
 System::Tasks::Type::ansible,VVELOX,f
+System::Tasks::Type::api_key_update,VVELOX,f
 System::Tasks::Type::bmc_config,VVELOX,f
 System::Tasks::Type::boot_config,VVELOX,f
+System::Tasks::Type::cmdb_push,VVELOX,f
 System::Tasks::Type::ensure,VVELOX,f
 System::Tasks::Type::files_deploy,VVELOX,f
 System::Tasks::Type::gen_config,VVELOX,f
@@ -605428,6 +605453,7 @@ System::Tasks::Type::script,VVELOX,f
 System::Tasks::Type::service,VVELOX,f
 System::Tasks::Type::service_config,VVELOX,f
 System::Tasks::Type::shell,VVELOX,f
+System::Tasks::Type::sneck_fetch,VVELOX,f
 System::Tasks::Type::user_config,VVELOX,f
 System::Tasks::UnitConfig,VVELOX,f
 System::Timeout,CHENGANG,f
