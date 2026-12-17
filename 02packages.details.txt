@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277007
-Last-Updated: Thu, 17 Dec 2026 19:17:02 GMT
+Last-Updated: Thu, 17 Dec 2026 20:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -59694,7 +59694,7 @@ Date::DayOfWeek::Birthday           1.4  R/RB/RBOW/Date-DayOfWeek-1.22.tar.gz
 Date::DayOfWeek::Nails              1.5  R/RB/RBOW/Date-DayOfWeek-1.22.tar.gz
 Date::DayOfWeek::Sneeze             1.4  R/RB/RBOW/Date-DayOfWeek-1.22.tar.gz
 Date::Decade                       0.33  M/MI/MIDI/Date-Decade-0.33.tar.gz
-Date::Discordian                   1.36  R/RB/RBOW/Date-Discordian-1.36.tar.gz
+Date::Discordian                   2.05  R/RB/RBOW/Date-Discordian-2.05.tar.gz
 Date::Doomsday                     1.12  R/RB/RBOW/Date-DayOfWeek-1.22.tar.gz
 Date::Easter                       1.22  R/RB/RBOW/Date-Easter-1.22.tar.gz
 Date::Easy                         0.10  B/BA/BAREFOOT/Date-Easy-0.10.tar.gz
