@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683221
+Line-Count:  683231
 Written-By:  PAUSE version 1.005
-Date:        Thu, 17 Dec 2026 02:17:48 GMT
+Date:        Thu, 17 Dec 2026 02:41:26 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -394170,6 +394170,12 @@ Monitoring::Sneck::Checks::file_age,VVELOX,f
 Monitoring::Sneck::Checks::file_content,VVELOX,f
 Monitoring::Sneck::Checks::file_handles,VVELOX,f
 Monitoring::Sneck::Checks::file_mode,VVELOX,f
+Monitoring::Sneck::Checks::freebsd_mbufs,VVELOX,f
+Monitoring::Sneck::Checks::freebsd_mca,VVELOX,f
+Monitoring::Sneck::Checks::freebsd_netisr_drops,VVELOX,f
+Monitoring::Sneck::Checks::freebsd_sesutil,VVELOX,f
+Monitoring::Sneck::Checks::freebsd_uma_failures,VVELOX,f
+Monitoring::Sneck::Checks::haproxy,VVELOX,f
 Monitoring::Sneck::Checks::hosts,VVELOX,f
 Monitoring::Sneck::Checks::http,VVELOX,f
 Monitoring::Sneck::Checks::http_json,VVELOX,f
@@ -394178,13 +394184,17 @@ Monitoring::Sneck::Checks::interface,VVELOX,f
 Monitoring::Sneck::Checks::jails,VVELOX,f
 Monitoring::Sneck::Checks::kernel_modules,VVELOX,f
 Monitoring::Sneck::Checks::ldap,VVELOX,f
+Monitoring::Sneck::Checks::linux_nic_drops,VVELOX,f
 Monitoring::Sneck::Checks::linux_ras,VVELOX,f
+Monitoring::Sneck::Checks::listen_queue,VVELOX,f
 Monitoring::Sneck::Checks::listening,VVELOX,f
 Monitoring::Sneck::Checks::load,VVELOX,f
 Monitoring::Sneck::Checks::log,VVELOX,f
 Monitoring::Sneck::Checks::mailq,VVELOX,f
 Monitoring::Sneck::Checks::memory,VVELOX,f
+Monitoring::Sneck::Checks::mfiutil,VVELOX,f
 Monitoring::Sneck::Checks::mount,VVELOX,f
+Monitoring::Sneck::Checks::mprutil,VVELOX,f
 Monitoring::Sneck::Checks::mtime,VVELOX,f
 Monitoring::Sneck::Checks::neighbors,VVELOX,f
 Monitoring::Sneck::Checks::ntp,VVELOX,f
