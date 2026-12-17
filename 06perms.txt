@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683546
+Line-Count:  683570
 Written-By:  PAUSE version 1.005
-Date:        Thu, 17 Dec 2026 03:18:31 GMT
+Date:        Thu, 17 Dec 2026 03:30:21 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -605307,6 +605307,30 @@ System::Process::Unit,TUSTINOVA,c
 System::Process::Unit,VSESPB,c
 System::Sub,DOLMEN,f
 System::Sub::AutoLoad,DOLMEN,f
+System::Tasks,VVELOX,f
+System::Tasks::Confirm,VVELOX,f
+System::Tasks::Type::ansible,VVELOX,f
+System::Tasks::Type::bmc_config,VVELOX,f
+System::Tasks::Type::boot_config,VVELOX,f
+System::Tasks::Type::ensure,VVELOX,f
+System::Tasks::Type::files_deploy,VVELOX,f
+System::Tasks::Type::gen_config,VVELOX,f
+System::Tasks::Type::inventory,VVELOX,f
+System::Tasks::Type::locale_config,VVELOX,f
+System::Tasks::Type::multi,VVELOX,f
+System::Tasks::Type::network_config,VVELOX,f
+System::Tasks::Type::package,VVELOX,f
+System::Tasks::Type::package_config,VVELOX,f
+System::Tasks::Type::package_upgrade,VVELOX,f
+System::Tasks::Type::reboot,VVELOX,f
+System::Tasks::Type::repo,VVELOX,f
+System::Tasks::Type::repo_config,VVELOX,f
+System::Tasks::Type::script,VVELOX,f
+System::Tasks::Type::service,VVELOX,f
+System::Tasks::Type::service_config,VVELOX,f
+System::Tasks::Type::shell,VVELOX,f
+System::Tasks::Type::user_config,VVELOX,f
+System::Tasks::UnitConfig,VVELOX,f
 System::Timeout,CHENGANG,f
 System::Wrapper,PSILVA,f
 System::Wrapper::Parallel,PSILVA,f
