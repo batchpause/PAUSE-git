@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  683570
+Line-Count:  683669
 Written-By:  PAUSE version 1.005
-Date:        Thu, 17 Dec 2026 03:30:21 GMT
+Date:        Thu, 17 Dec 2026 03:55:29 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -394229,6 +394229,105 @@ Monitoring::Sneck::Checks::vrrp,VVELOX,f
 Monitoring::Sneck::Checks::wireguard,VVELOX,f
 Monitoring::Sneck::Checks::zfs,VVELOX,f
 Monitoring::Sneck::Config,VVELOX,f
+Monitoring::Sneck::DangerNoodle,VVELOX,f
+Monitoring::Sneck::DangerNoodle::ACL,VVELOX,f
+Monitoring::Sneck::DangerNoodle::AgentBuilds,VVELOX,f
+Monitoring::Sneck::DangerNoodle::AgentSections,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::acl,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::agent,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::cmdb,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::completion,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::compliance,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::config,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::cron,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::daemon,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::evidence,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::extend,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::files,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::group,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::instance,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::inventory,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::job,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::key,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::migrate,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::package,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::regkey,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::secret,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::slug,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::sneck,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::task,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::template,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::trust,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::vuln,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::vuln_exception,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::waiver,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Command::whoami,VVELOX,f
+Monitoring::Sneck::DangerNoodle::App::Named,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Audit,VVELOX,f
+Monitoring::Sneck::DangerNoodle::CMDB,VVELOX,f
+Monitoring::Sneck::DangerNoodle::CMDB::Capture,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Client,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Cron,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Daemon,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Evidence,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Export,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Inventory,VVELOX,f
+Monitoring::Sneck::DangerNoodle::InventoryTables,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Jobs,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Keys,VVELOX,f
+Monitoring::Sneck::DangerNoodle::ManagedFiles,VVELOX,f
+Monitoring::Sneck::DangerNoodle::ManagedFiles::_Plugins,VVELOX,f
+Monitoring::Sneck::DangerNoodle::ManagedFiles::_Provider,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Migrations,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Names,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Prune,VVELOX,f
+Monitoring::Sneck::DangerNoodle::RepoJobs,VVELOX,f
+Monitoring::Sneck::DangerNoodle::RepoKeys,VVELOX,f
+Monitoring::Sneck::DangerNoodle::SBOM,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::ACL,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::AgentBuild,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::CmdbSystem,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::ComplianceResult,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::ComplianceScore,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::ComplianceWaiver,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Cron,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Evidence,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Group,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Instance,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::InventoryAreaRow,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::InventoryAreaSection,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::InventoryTable,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Job,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::ManagedSource,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::RegistrationKey,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Secret,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::SecretValue,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Slug,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::SneckCheck,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::SneckStatus,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Task,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::Template,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::UserKey,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::Result::VulnException,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Schema::ResultBase,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Secrets,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Sections,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Signing,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Sneck,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Syslog,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Target,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Templates,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Units,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Version,VVELOX,f
+Monitoring::Sneck::DangerNoodle::VulnExceptions,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Waivers,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Web,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Web::AccessLog,VVELOX,f
+Monitoring::Sneck::DangerNoodle::Web::Controller::Agent,VVELOX,f
+Monitoring::Sneck::DangerNoodle::YAML,VVELOX,f
 Monitoring::Spooler,TEX,f
 Monitoring::Spooler::Cmd,TEX,f
 Monitoring::Spooler::Cmd::Command,TEX,f
