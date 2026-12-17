@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684061
+Line-Count:  684062
 Written-By:  PAUSE version 1.005
-Date:        Thu, 17 Dec 2026 14:55:30 GMT
+Date:        Thu, 17 Dec 2026 17:42:09 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -101250,6 +101250,7 @@ Convert::Pheno::FHIR::Profile::MCode,MRUEDA,f
 Convert::Pheno::FHIR::ToBFF,MRUEDA,f
 Convert::Pheno::FHIR::Util,MRUEDA,f
 Convert::Pheno::HTTP::Jobs,MRUEDA,f
+Convert::Pheno::HTTP::Preview,MRUEDA,f
 Convert::Pheno::HTTP::Projects,MRUEDA,f
 Convert::Pheno::HTTP::Service,MRUEDA,f
 Convert::Pheno::HTTP::Service::Error,MRUEDA,f
