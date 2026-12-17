@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   276160
-Last-Updated: Thu, 17 Dec 2026 00:54:16 GMT
+Line-Count:   276161
+Last-Updated: Thu, 17 Dec 2026 01:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -55113,7 +55113,7 @@ Data::Diff                         0.01  G/GC/GCAMPBELL/Data-Diff-0.01.tar.gz
 Data::Difference               0.113002  R/RJ/RJBS/Data-Difference-0.113002.tar.gz
 Data::Differences                 undef  C/CO/CORNELIS/Data-Utilities-0.04.tar.gz
 Data::Difflet                      0.11  T/TO/TOKUHIROM/Data-Difflet-0.11.tar.gz
-Data::Dig                         0.027  T/TM/TMHALL/Data-Dig-0.027.tar.gz
+Data::Dig                         0.028  T/TM/TMHALL/Data-Dig-0.028.tar.gz
 Data::Digest                       1.04  A/AD/ADAMK/Data-Digest-1.04.tar.gz
 Data::DigestPath                   0.04  B/BA/BAYASHI/Data-DigestPath-0.04.tar.gz
 Data::Dimensions                   0.05  A/AJ/AJGOUGH/Data-Dimensions-0.05.tar.gz
@@ -231979,32 +231979,33 @@ SPVM::Format                      undef  K/KI/KIMOTO/SPVM-0.990209.tar.gz
 SPVM::Getopt::Long                0.004  K/KI/KIMOTO/SPVM-Getopt-Long-0.004.tar.gz
 SPVM::Getopt::Long::Spec          undef  K/KI/KIMOTO/SPVM-Getopt-Long-0.004.tar.gz
 SPVM::Global                      undef  K/KI/KIMOTO/SPVM-0.990209.tar.gz
-SPVM::Go                          0.078  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Channel                 undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Channel::Info           undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Channel::Wait           undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Cmd                     undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Context                 undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go                          0.080  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Callback::Start         undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Channel                 undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Channel::Info           undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Channel::Wait           undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Cmd                     undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Context                 undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::Context::CanncelCallback undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Context::Derived        undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Context::Error          undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Context::Error::Canceled undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Context::Error::DeadlineExceeded undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Context::Value          undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::Context::Derived        undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Context::Error          undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Context::Error::Canceled undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Context::Error::DeadlineExceeded undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Context::Value          undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::Coroutine               undef  K/KI/KIMOTO/SPVM-Go-0.030.tar.gz
-SPVM::Go::Duration_1l             undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::Duration_1l             undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::Error::IOTimeout        undef  K/KI/KIMOTO/SPVM-Go-0.060.tar.gz
 SPVM::Go::Exec                    undef  K/KI/KIMOTO/SPVM-Go-0.077.tar.gz
 SPVM::Go::Exec::Cmd               undef  K/KI/KIMOTO/SPVM-Go-0.077.tar.gz
-SPVM::Go::File                    undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::File::Raw               undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::File::Stream            undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::File::Stream::Pipe      undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::File::Stream::TCP       undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Fsnotify                undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Fsnotify::Event         undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Fsnotify::Info          undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Goroutine               undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::File                    undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::File::Raw               undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::File::Stream            undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::File::Stream::Pipe      undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::File::Stream::TCP       undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Fsnotify                undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Fsnotify::Event         undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Fsnotify::Info          undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Goroutine               undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::OS::Exec                undef  K/KI/KIMOTO/SPVM-Go-0.072.tar.gz
 SPVM::Go::OS::Exec::Cmd           undef  K/KI/KIMOTO/SPVM-Go-0.072.tar.gz
 SPVM::Go::OS::FD                  undef  K/KI/KIMOTO/SPVM-Go-0.053.tar.gz
@@ -232013,17 +232014,17 @@ SPVM::Go::OS::Poll                undef  K/KI/KIMOTO/SPVM-Go-0.072.tar.gz
 SPVM::Go::OS::Signal              undef  K/KI/KIMOTO/SPVM-Go-0.072.tar.gz
 SPVM::Go::Poll                    undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
 SPVM::Go::Resource::UV            undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
-SPVM::Go::Schedule                undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::Schedule                undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::Schedule::Callback::Finish undef  K/KI/KIMOTO/SPVM-Go-0.059.tar.gz
 SPVM::Go::Schedule::Info          undef  K/KI/KIMOTO/SPVM-Go-0.054.tar.gz
 SPVM::Go::Schedule::Task          undef  K/KI/KIMOTO/SPVM-Go-0.031.tar.gz
-SPVM::Go::Select                  undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::Select                  undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::Select::Case            undef  K/KI/KIMOTO/SPVM-Go-0.071.tar.gz
 SPVM::Go::Select::Result          undef  K/KI/KIMOTO/SPVM-Go-0.071.tar.gz
-SPVM::Go::Signal                  undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
-SPVM::Go::Signal::Info            undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::Signal                  undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
+SPVM::Go::Signal::Info            undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::Sync::WaitGroup         undef  K/KI/KIMOTO/SPVM-Go-0.072.tar.gz
-SPVM::Go::Time                    undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::Time                    undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Go::UV                      undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
 SPVM::Go::UV::Callback::Async     undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
 SPVM::Go::UV::Callback::Close     undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
@@ -232046,7 +232047,7 @@ SPVM::Go::UV::Handle::Timer       undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
 SPVM::Go::UV::Loop                undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
 SPVM::Go::UV::Request             undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
 SPVM::Go::UV::Request::Write      undef  K/KI/KIMOTO/SPVM-Go-0.044.tar.gz
-SPVM::Go::WaitGroup               undef  K/KI/KIMOTO/SPVM-Go-0.078.tar.gz
+SPVM::Go::WaitGroup               undef  K/KI/KIMOTO/SPVM-Go-0.080.tar.gz
 SPVM::Hash                        undef  K/KI/KIMOTO/SPVM-0.990209.tar.gz
 SPVM::Hash::Entry                 undef  K/KI/KIMOTO/SPVM-0.990209.tar.gz
 SPVM::HTTP::Tiny                  0.017  K/KI/KIMOTO/SPVM-HTTP-Tiny-0.017.tar.gz
