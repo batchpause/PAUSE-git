@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684379
+Line-Count:  684390
 Written-By:  PAUSE version 1.005
-Date:        Fri, 18 Dec 2026 20:55:43 GMT
+Date:        Fri, 18 Dec 2026 21:18:35 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -1144,7 +1144,8 @@ ALPM::PackageFree,APG,f
 ALPM::PackageFree,JUSTER,c
 ALPM::Transaction,APG,f
 ALPM::Transaction,JUSTER,c
-AM,EHUELS,f
+AM,ADOPTME,f
+AM,EHUELS,c
 AMF::Connection,AREGGIORI,f
 AMF::Connection::InputStream,AREGGIORI,f
 AMF::Connection::Message,AREGGIORI,f
@@ -154030,7 +154031,8 @@ GIS::Distance::Vincenty,BLUEFEET,f
 GISI,SORO,f
 GISI::MIFMID,SORO,f
 GISI::SHAPE,SORO,f
-GL,EHUELS,f
+GL,ADOPTME,f
+GL,EHUELS,c
 GLBox,AWIN,f
 GLBox,GGARAND,c
 GLOBAL,AVAR,c
@@ -333127,7 +333129,8 @@ IBM::ThinkPad::ACPI::Extras,GEBELE,f
 IBM::V7000,LTP,f
 IBM::V7000Unified,LTP,f
 IBM::XCLI,LTP,f
-IC,EHUELS,f
+IC,ADOPTME,f
+IC,EHUELS,c
 ICANN::RST,GBROWN,f
 ICANN::RST::Base,GBROWN,f
 ICANN::RST::Case,GBROWN,f
@@ -333457,7 +333460,8 @@ IEPM::PingER::Statistics::RTT,PERFSONAR,f
 IETF::ACE,JBRIGGS,f
 IFNGENO::GenoPheno::Utils,IFNGENO,f
 IHeartRadio::Streams,TURNERJW,f
-IIAA,EHUELS,f
+IIAA,ADOPTME,f
+IIAA,EHUELS,c
 IIIF,VOJ,f
 IIIF::ImageAPI,VOJ,f
 IIIF::Magick,VOJ,f
@@ -340018,7 +340022,8 @@ IPsonar,GBUDD,f
 IPv4,SAMUEL,f
 IPv4Subnet,ADUITSIS,f
 IPv6::Address,ADUITSIS,f
-IR,EHUELS,f
+IR,ADOPTME,f
+IR,EHUELS,c
 IRC::Bot,BWSMITH,f
 IRC::Bot::Auth,BWSMITH,f
 IRC::Bot::Hangman,PDENIS,f
@@ -340108,7 +340113,8 @@ IRC::Utils,HINRIK,f
 IRCDHelp,SCILLEY,c
 IRI,GWILLIAMS,f
 IRR,TCAINE,f
-IS,EHUELS,f
+IS,ADOPTME,f
+IS,EHUELS,c
 IS::Conf,STEVEGT,f
 IS::Init,STEVEGT,f
 ISAL::Crypto,BURII,f
@@ -426593,7 +426599,8 @@ OData::QueryParams::DBIC,PERLSRVDE,f
 OData::QueryParams::DBIC,RENEEB,c
 OData::QueryParams::DBIC::FilterUtils,PERLSRVDE,f
 OData::QueryParams::DBIC::FilterUtils,RENEEB,c
-OE,EHUELS,f
+OE,ADOPTME,f
+OE,EHUELS,c
 OEIS,ABIGAIL,f
 OEIS::A000045,ABIGAIL,f
 OGDL::Graph,HZHOU,f
@@ -442462,7 +442469,8 @@ PDT::Server::Util::Transactions,EXODIST,f
 PDT::Server::Validator,EXODIST,f
 PDT::Server::Validator::Basic,EXODIST,f
 PDT::Server::View::Mason,EXODIST,f
-PE,EHUELS,f
+PE,ADOPTME,f
+PE,EHUELS,c
 PEF::CacheLRU,PEFSECURE,f
 PEF::Front,ANTONPETR,f
 PEF::Front::Ajax,ANTONPETR,f
@@ -559204,7 +559212,8 @@ Presto,RKINYON,f
 Pretty,LEIGUANG,f
 Pretty::Table,LEIGUANG,f
 PriQueue,TOMC,f
-PriceMatrix,EHUELS,f
+PriceMatrix,ADOPTME,f
+PriceMatrix,EHUELS,c
 Prim,PHILCROW,f
 PrimClient,PHILCROW,f
 PrimObject,PHILCROW,f
@@ -611041,7 +611050,8 @@ Tatsumaki::Service::XMPP::Message,MIYAGAWA,f
 Tatsumaki::Template,MIYAGAWA,f
 Tatsumaki::Template::Markapl,GSLIN,f
 Tatsumaki::Template::Micro,MIYAGAWA,f
-Tax,EHUELS,f
+Tax,ADOPTME,f
+Tax,EHUELS,c
 TaxForm::Text,SMARTWORK,f
 Taxon::Parse,WOLLMERS,f
 Taxon::Parse::Author,WOLLMERS,f
@@ -681149,7 +681159,8 @@ loose,HANDOFF,c
 loose,MSCHWERN,f
 lot,STRYTOAST,c
 lsid::perl,EKAWAS,c
-lsmb_legacy,EHUELS,f
+lsmb_legacy,ADOPTME,f
+lsmb_legacy,EHUELS,c
 lsutils,LEOCHARRE,c
 lxd::instance,DRRHO,f
 mGen,CYBER,f
