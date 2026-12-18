@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277017
-Last-Updated: Fri, 18 Dec 2026 14:41:02 GMT
+Last-Updated: Fri, 18 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -59689,13 +59689,13 @@ Date::Cutoff::JP                   0.08  W/WO/WORTHMINE/Date-Cutoff-JP-0.08.tar.
 Date::Darian::Mars                0.004  Z/ZE/ZEFRAM/Date-Darian-Mars-0.004.tar.gz
 Date::Day                          1.04  E/ES/ESSENZ/Date-Day-1.04.tar.gz
 Date::DayOfNthWeek                  1.0  A/AM/AMURREN/DayOfNthWeek-1.0.tar.gz
-Date::DayOfWeek                    1.30  R/RB/RBOW/Date-DayOfWeek-1.30.tar.gz
-Date::DayOfWeek::Birthday          1.44  R/RB/RBOW/Date-DayOfWeek-1.30.tar.gz
-Date::DayOfWeek::Nails             1.54  R/RB/RBOW/Date-DayOfWeek-1.30.tar.gz
-Date::DayOfWeek::Sneeze            1.44  R/RB/RBOW/Date-DayOfWeek-1.30.tar.gz
+Date::DayOfWeek                    1.42  R/RB/RBOW/Date-DayOfWeek-1.42.tar.gz
+Date::DayOfWeek::Birthday          1.47  R/RB/RBOW/Date-DayOfWeek-1.42.tar.gz
+Date::DayOfWeek::Nails             1.57  R/RB/RBOW/Date-DayOfWeek-1.42.tar.gz
+Date::DayOfWeek::Sneeze            1.47  R/RB/RBOW/Date-DayOfWeek-1.42.tar.gz
 Date::Decade                       0.33  M/MI/MIDI/Date-Decade-0.33.tar.gz
 Date::Discordian                   2.14  R/RB/RBOW/Date-Discordian-2.14.tar.gz
-Date::Doomsday                     1.16  R/RB/RBOW/Date-DayOfWeek-1.30.tar.gz
+Date::Doomsday                     1.17  R/RB/RBOW/Date-DayOfWeek-1.42.tar.gz
 Date::Easter                       1.29  R/RB/RBOW/Date-Easter-1.29.tar.gz
 Date::Easy                         0.10  B/BA/BAREFOOT/Date-Easy-0.10.tar.gz
 Date::Easy::Date                   0.10  B/BA/BAREFOOT/Date-Easy-0.10.tar.gz
