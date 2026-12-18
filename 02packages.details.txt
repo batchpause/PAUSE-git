@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277027
-Last-Updated: Fri, 18 Dec 2026 17:17:02 GMT
+Line-Count:   277031
+Last-Updated: Fri, 18 Dec 2026 17:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -22619,51 +22619,52 @@ Azure::Storage::Blob::Client::Meta::Attribute::Custom::Trait::HeaderParameter un
 Azure::Storage::Blob::Client::Meta::Attribute::Custom::Trait::URIParameter undef  U/UR/UREE/Azure-Storage-Blob-Client-0.05.tar.gz
 Azure::Storage::Blob::Client::Service::Signer undef  U/UR/UREE/Azure-Storage-Blob-Client-0.05.tar.gz
 B                                  1.92  L/LE/LEONT/perl-5.44.0.tar.gz
-B::Asm5_005002                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_005003                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_005004                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_005005                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_005008                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_006000                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_006001                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_006001RC1                 undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_006002                    undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008000                     1.00  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008001                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008002                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008003                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008004                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008005                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008006                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008007                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008008                     1.01  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_008009                     1.02  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_010000                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_01001                      1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_011003                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_012000                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_012001                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_012003                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_013000                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_013001                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_013002                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_013003                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_013004                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_014000                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_014001                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Asm5_014002                     1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Assembler                       1.13  R/RU/RURBAN/B-C-1.57.tar.gz
+B::Asm5_005002                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_005003                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_005004                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_005005                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_005008                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_006000                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_006001                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_006001RC1                 undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_006002                    undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008000                     1.00  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008001                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008002                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008003                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008004                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008005                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008006                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008007                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008008                     1.01  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_008009                     1.02  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_010000                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_01001                      1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_011003                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_012000                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_012001                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_012003                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_013000                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_013001                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_013002                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_013003                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_013004                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_014000                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_014001                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Asm5_014002                     1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Assembler                       1.14  R/RU/RURBAN/B-C-1.58.tar.gz
 B::AV                             undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
-B::Bblock                          1.05  R/RU/RURBAN/B-C-1.57.tar.gz
+B::Bblock                          1.05  R/RU/RURBAN/B-C-1.58.tar.gz
 B::BINOP                          undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 B::BM                             undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 B::BUtils                             0  M/MB/MBARBON/Module-Info-0.35.tar.gz
-B::Bytecode                        1.17  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Bytecode56                     undef  R/RU/RURBAN/B-C-1.57.tar.gz
-B::C                               1.57  R/RU/RURBAN/B-C-1.57.tar.gz
-B::C::InitSection                  1.57  R/RU/RURBAN/B-C-1.57.tar.gz
-B::C::Section                      1.57  R/RU/RURBAN/B-C-1.57.tar.gz
+B::Bytecode                        1.18  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Bytecode56                     undef  R/RU/RURBAN/B-C-1.58.tar.gz
+B::C                               1.58  R/RU/RURBAN/B-C-1.58.tar.gz
+B::C::InitSection                  1.58  R/RU/RURBAN/B-C-1.58.tar.gz
+B::C::Section                      1.58  R/RU/RURBAN/B-C-1.58.tar.gz
 B::CallChecker                    0.001  Z/ZE/ZEFRAM/B-CallChecker-0.001.tar.gz
+B::CC                              1.17  R/RU/RURBAN/B-C-1.58.tar.gz
 B::Clobbers                        0.01  A/AT/ATOURBIN/rpm-build-perl-0.82.tar.gz
 B::CodeLines                        1.1  R/RO/ROCKY/B-CodeLines-1.1.tar.gz
 B::CompilerPhase::Hook             0.04  S/ST/STEVAN/B-CompilerPhase-Hook-0.04.tar.gz
@@ -22703,9 +22704,9 @@ B::DeparseTree::Printer          v3.2.0  R/RO/ROCKY/B-DeparseTree-v3.4.0.tar.gz
 B::DeparseTree::SyntaxTree       v3.2.0  R/RO/ROCKY/B-DeparseTree-v3.4.0.tar.gz
 B::DeparseTree::TreeNode         v3.2.0  R/RO/ROCKY/B-DeparseTree-v3.4.0.tar.gz
 B::DeparseTree::TreeNodeDemo      undef  R/RO/ROCKY/B-DeparseTree-v3.4.0.tar.gz
-B::Disassembler                    1.13  R/RU/RURBAN/B-C-1.57.tar.gz
-B::Disassembler::BytecodeStream    1.13  R/RU/RURBAN/B-C-1.57.tar.gz
-B::FAKEOP                          1.57  R/RU/RURBAN/B-C-1.57.tar.gz
+B::Disassembler                    1.13  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Disassembler::BytecodeStream    1.13  R/RU/RURBAN/B-C-1.58.tar.gz
+B::FAKEOP                          1.58  R/RU/RURBAN/B-C-1.58.tar.gz
 B::Fathom                          0.07  K/KS/KSTAR/B-Fathom-0.07.tar.gz
 B::Flags                           0.17  R/RU/RURBAN/B-Flags-0.17.tar.gz
 B::FM                             undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
@@ -22762,6 +22763,7 @@ B::PADNAMELIST                    undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.2
 B::PADOP                          undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 B::PerlReq                         0.82  A/AT/ATOURBIN/rpm-build-perl-0.82.tar.gz
 B::PMOP                           undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
+B::Pseudoreg                       1.17  R/RU/RURBAN/B-C-1.58.tar.gz
 B::PV                             undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 B::PVLV                           undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 B::PVMG                           undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
@@ -22770,13 +22772,15 @@ B::RecDeparse                      0.10  V/VP/VPIT/B-RecDeparse-0.10.tar.gz
 B::REGEXP                         undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 B::RHE                            undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 B::Section                         1.58  S/SH/SHAY/perl-5.22.4.tar.gz
+B::Shadow                          1.17  R/RU/RURBAN/B-C-1.58.tar.gz
 B::Showlex                         1.05  S/SH/SHAY/perl-5.42.3.tar.gz
 B::Size                            0.09  P/PG/PGOLLUCCI/B-Size-0.09.tar.gz
 B::Size2                           2.07  G/GF/GFUJI/B-Size2-2.07.tar.gz
 B::Size2::Terse                    2.07  G/GF/GFUJI/B-Size2-2.07.tar.gz
 B::SPECIAL                         1.12  F/FL/FLORA/B-Lint-1.13.tar.gz
-B::Stash                           1.03  R/RU/RURBAN/B-C-1.57.tar.gz
-B::STASHGV                         1.57  R/RU/RURBAN/B-C-1.57.tar.gz
+B::Stackobj                        1.13  R/RU/RURBAN/B-C-1.58.tar.gz
+B::Stash                           1.03  R/RU/RURBAN/B-C-1.58.tar.gz
+B::STASHGV                         1.58  R/RU/RURBAN/B-C-1.58.tar.gz
 B::Stats                           0.09  R/RU/RURBAN/B-Stats-0.09.tar.gz
 B::Stats::Minus                   undef  R/RU/RURBAN/B-Stats-0.09.tar.gz
 B::SV                             undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
@@ -32622,7 +32626,7 @@ ByteBeat::Compiler                undef  I/IN/INGY/ByteBeat-0.0.4.tar.gz
 ByteBeat::RPN                     undef  I/IN/INGY/ByteBeat-0.0.4.tar.gz
 ByteBeat::Shell                   undef  I/IN/INGY/ByteBeat-0.0.4.tar.gz
 ByteCache                         undef  S/SI/SIMON/ByteCache-0.01.tar.gz
-ByteLoader                         0.12  R/RU/RURBAN/B-C-1.57.tar.gz
+ByteLoader                         0.13  R/RU/RURBAN/B-C-1.58.tar.gz
 byterazor::HiD::BrokenLink          0.1  B/BY/BYTERAZOR/byterazor-HiD-BrokenLink-0.1.0.tar.gz
 byterazor::HiD::LLMS                0.1  B/BY/BYTERAZOR/byterazor-HiD-LLMS-0.1.0.tar.gz
 byterazor::HiD::Sitemap             0.1  B/BY/BYTERAZOR/byterazor-HiD-Sitemap-0.2.tar.gz
@@ -52689,7 +52693,7 @@ CWB::Web::Search::MatchList       undef  S/SC/SCHTEPF/CWB-Web-v3.5.0.tar.gz
 Cwd                                3.75  X/XS/XSAWYERX/PathTools-3.75.tar.gz
 Cwd::Ext                           1.06  L/LE/LEOCHARRE/Cwd-Ext-1.06.tar.gz
 Cwd::Guard                         0.05  K/KA/KAZEBURO/Cwd-Guard-0.05.tar.gz
-Cwd::utf8                         0.014  H/HA/HAYOBAAN/Cwd-utf8-0.014.tar.gz
+Cwd::utf8                         0.015  H/HA/HAYOBAAN/Cwd-utf8-0.015.tar.gz
 Cx                                undef  E/EX/EXODIST/Test2-Harness-UI-0.000150.tar.gz
 CXC::Astro::Regions                0.05  D/DJ/DJERIUS/CXC-Astro-Regions-0.05.tar.gz
 CXC::Astro::Regions::CFITSIO       0.05  D/DJ/DJERIUS/CXC-Astro-Regions-0.05.tar.gz
@@ -78247,7 +78251,7 @@ File::Attributes::Simple           0.04  J/JR/JROCKWAY/File-Attributes-0.04.tar.
 File::BackupCopy                   1.02  S/SG/SGRAY/File-BackupCopy-1.02.tar.gz
 File::BaseDir                      0.09  P/PL/PLICEASE/File-BaseDir-0.09.tar.gz
 File::Basename                     2.86  S/SH/SHAY/perl-5.42.3.tar.gz
-File::Basename::Extra             0.006  H/HA/HAYOBAAN/File-Basename-Extra-0.006.tar.gz
+File::Basename::Extra             0.007  H/HA/HAYOBAAN/File-Basename-Extra-0.007.tar.gz
 File::Basename::Object             0.01  C/CR/CRAKRJACK/File-Basename-Object-0.01.tar.gz
 File::BasicFlock                98.1202  M/MU/MUIR/modules/File-BasicFlock-98.1202.tar.gz
 File::BetweenTree                  1.02  D/DS/DSYRTM/File-BetweenTree-1.02.tar.gz
@@ -78506,7 +78510,7 @@ File::Find::Rule::VCS              1.09  E/ET/ETHER/File-Find-Rule-VCS-1.09.tar.
 File::Find::Rule::WellFormed      undef  D/DA/DARREN/File-Find-Rule-WellFormed-0.01.tar.gz
 File::Find::Rule::XPath            0.03  G/GR/GRANTM/File-Find-Rule-XPath-0.03.tar.gz
 File::Find::Upwards            1.102030  M/MA/MARCEL/File-Find-Upwards-1.102030.tar.gz
-File::Find::utf8                  0.016  H/HA/HAYOBAAN/File-Find-utf8-0.016.tar.gz
+File::Find::utf8                  0.017  H/HA/HAYOBAAN/File-Find-utf8-0.017.tar.gz
 File::Find::Wanted                 1.00  P/PE/PETDANCE/File-Find-Wanted-1.00.tar.gz
 File::FindByRegex                   1.2  E/EC/ECASTILLA/File-FindByRegex-1.2.tar.gz
 File::FindByRegex::Base             1.2  E/EC/ECASTILLA/File-FindByRegex-1.2.tar.gz
@@ -79040,7 +79044,7 @@ File::stat                         1.15  L/LE/LEONT/perl-5.44.0.tar.gz
 File::stat2                        0.03  P/PH/PHILOU/File-stat2-0.03.tar.gz
 File::Stat::Bits                   0.19  F/FE/FEDOROV/File-Stat-Bits-1.01.tar.gz
 File::Stat::Bits::dirty            0.19  F/FE/FEDOROV/File-Stat-Bits-1.01.tar.gz
-File::stat::Extra                 0.010  H/HA/HAYOBAAN/File-stat-Extra-0.010.tar.gz
+File::stat::Extra                 0.011  H/HA/HAYOBAAN/File-stat-Extra-0.011.tar.gz
 File::Stat::Ls                    undef  G/GE/GEOTIGER/File-Stat-Ls-0.11.tar.gz
 File::Stat::ModeString             0.28  F/FE/FEDOROV/File-Stat-ModeString-1.00.tar.gz
 File::Stat::Moose                  0.06  D/DE/DEXTER/File-Stat-Moose-0.06.tar.gz
@@ -253516,7 +253520,7 @@ usw                                0.12  W/WO/WORTHMINE/usw-0.12.tar.gz
 usww                               0.12  W/WO/WORTHMINE/usw-0.12.tar.gz
 UTF2                               1.22  I/IN/INA/UTF2/UTF2-1.22.tar.gz
 utf8                               1.29  L/LE/LEONT/perl-5.44.0.tar.gz
-utf8::all                         0.026  H/HA/HAYOBAAN/utf8-all-0.026.tar.gz
+utf8::all                         0.027  H/HA/HAYOBAAN/utf8-all-0.027.tar.gz
 UTF8::R2                           0.31  I/IN/INA/UTF8/R2/UTF8-R2-0.31.tar.gz
 UTF_8                             undef  B/BE/BEPPU/Squatting-0.83.tar.gz
 UTF_8::Controllers                undef  B/BE/BEPPU/Squatting-0.83.tar.gz
