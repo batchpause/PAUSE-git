@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277031
-Last-Updated: Fri, 18 Dec 2026 17:41:02 GMT
+Line-Count:   277032
+Last-Updated: Fri, 18 Dec 2026 18:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -28985,11 +28985,11 @@ Bio::WGS2NCBI::MrnaFeature        undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
 Bio::WGS2NCBI::Seq                undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
 Bio::WGS2NCBI::StrandedFeature    undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
 Bio::WGS2NCBI::TableReader        undef  R/RV/RVOSA/Bio-WGS2NCBI-v0.1.2.tar.gz
-Bioconda::Packages             2026.012004  P/PR/PROCH/Bioconda-Packages-2026.12.4.tar.gz
-Bioconda::Packages::DB             0.01  P/PR/PROCH/Bioconda-Packages-2026.12.4.tar.gz
-Bioconda::Packages::Package        0.01  P/PR/PROCH/Bioconda-Packages-2026.12.4.tar.gz
-Bioconda::Packages::RecipeParser   0.01  P/PR/PROCH/Bioconda-Packages-2026.12.4.tar.gz
-Bioconda::Packages::Updater        0.01  P/PR/PROCH/Bioconda-Packages-2026.12.4.tar.gz
+Bioconda::Packages             2026.012005  P/PR/PROCH/Bioconda-Packages-2026.12.5.tar.gz
+Bioconda::Packages::DB             0.01  P/PR/PROCH/Bioconda-Packages-2026.12.5.tar.gz
+Bioconda::Packages::Package        0.01  P/PR/PROCH/Bioconda-Packages-2026.12.5.tar.gz
+Bioconda::Packages::RecipeParser   0.01  P/PR/PROCH/Bioconda-Packages-2026.12.5.tar.gz
+Bioconda::Packages::Updater        0.01  P/PR/PROCH/Bioconda-Packages-2026.12.5.tar.gz
 BioGraph::Analyze                   1.0  B/BA/BALDR/BioGraph/BioGraph-1.0.1.tar.gz
 BioGraph::Clustering                1.0  B/BA/BALDR/BioGraph/BioGraph-1.0.1.tar.gz
 BioGraph::Compute                   1.0  B/BA/BALDR/BioGraph/BioGraph-1.0.1.tar.gz
@@ -61798,26 +61798,27 @@ DBD::File::st                      0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Statement               0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Table                   0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::TableSource::FileSystem 0.45  H/HM/HMBRAND/DBI-1.652.tgz
-DBD::Firebird                      1.73  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::Blob                1.73  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::Common             undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::Common::db         undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::Common::st         undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::db                  1.73  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::dr                  1.73  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::st                  1.73  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::FirebirdFFI                   0.02  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::FirebirdFFI::API              0.02  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::FirebirdFFI::db               0.02  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::FirebirdFFI::dr               0.02  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
-DBD::FirebirdFFI::st               0.02  M/MA/MARIUZ/DBD-Firebird-1.73.tar.gz
+DBD::Firebird                      1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::Blob                1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::Common             undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::Common::db         undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::Common::st         undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::db                  1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::dr                  1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::st                  1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::FirebirdFFI                   0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::FirebirdFFI::API              0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::FirebirdFFI::Blob             0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::FirebirdFFI::db               0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::FirebirdFFI::dr               0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::FirebirdFFI::st               0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
 DBD::Fulcrum                       0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::db                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::dr                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
