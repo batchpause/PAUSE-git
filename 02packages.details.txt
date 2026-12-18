@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277017
-Last-Updated: Fri, 18 Dec 2026 12:17:02 GMT
+Last-Updated: Fri, 18 Dec 2026 12:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -162643,8 +162643,8 @@ Net::SSH::W32Perl::SSH2           undef  S/SC/SCOTTS/Net-SSH-W32Perl-0.05.tar.gz
 Net::SSL                           2.86  N/NA/NANIS/Crypt-SSLeay-0.72.tar.gz
 Net::SSL::AutoCA                    0.0  V/VV/VVELOX/Net-SSL-AutoCA-0.0.0.tar.gz
 Net::SSL::ExpireDate               1.25  H/HI/HIROSE/Net-SSL-ExpireDate-1.25.tar.gz
-Net::SSLeay                        1.96  C/CH/CHRISN/Net-SSLeay-1.96.tar.gz
-Net::SSLeay::Handle                1.96  C/CH/CHRISN/Net-SSLeay-1.96.tar.gz
+Net::SSLeay                        1.98  C/CH/CHRISN/Net-SSLeay-1.98.tar.gz
+Net::SSLeay::Handle                1.98  C/CH/CHRISN/Net-SSLeay-1.98.tar.gz
 Net::SSLeay::OO                    0.02  S/SA/SAMV/Net-SSLeay-OO-0.02.tar.gz
 Net::SSLeay::OO::Constants         0.01  S/SA/SAMV/Net-SSLeay-OO-0.02.tar.gz
 Net::SSLeay::OO::Context          undef  S/SA/SAMV/Net-SSLeay-OO-0.02.tar.gz
