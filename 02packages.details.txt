@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277035
-Last-Updated: Fri, 18 Dec 2026 20:17:02 GMT
+Last-Updated: Fri, 18 Dec 2026 20:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -113305,7 +113305,7 @@ Hash::Util::FieldHash::Compat      0.11  E/ET/ETHER/Hash-Util-FieldHash-Compat-0
 Hash::Util::FieldHash::Compat::Heavy 0.11  E/ET/ETHER/Hash-Util-FieldHash-Compat-0.11.tar.gz
 Hash::Util::Join                   0.07  C/CH/CHANSEN/Hash-Util-Set-0.07.tar.gz
 Hash::Util::Join::PP               0.07  C/CH/CHANSEN/Hash-Util-Set-0.07.tar.gz
-Hash::Util::Merge                v0.3.1  R/RR/RRWO/Hash-Util-Merge-v0.3.1.tar.gz
+Hash::Util::Merge                v0.4.1  R/RR/RRWO/Hash-Util-Merge-v0.4.1.tar.gz
 Hash::Util::Pick                   0.16  P/PI/PINE/Hash-Util-Pick-0.16.tar.gz
 Hash::Util::Regexp                0.001  P/PE/PERLANCAR/Hash-Util-Regexp-0.001.tar.gz
 Hash::Util::Set                    0.07  C/CH/CHANSEN/Hash-Util-Set-0.07.tar.gz
