@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277324
-Last-Updated: Fri, 18 Dec 2026 23:41:02 GMT
+Last-Updated: Fri, 18 Dec 2026 23:54:25 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124452,31 +124452,31 @@ JPList::DB::Config                 0.04  S/SH/SHEEJU/JPList-0.05.tar.gz
 JPList::DB::Result                 0.05  S/SH/SHEEJU/JPList-0.05.tar.gz
 JPList::Request                    0.05  S/SH/SHEEJU/JPList-0.05.tar.gz
 Jq                                 0.01  I/IN/INGY/Jq-0.01.tar.gz
-JQ::Lite                           3.01  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::AST                     undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::AST::Filter             undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::AST::Pipeline           undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin                 undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin::Aggregate      undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin::Array          undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin::Encoding       undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin::Math           undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin::Object         undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin::String         undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Builtin::Type           undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Error                   undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Error::Evaluation       undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Error::Input            undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Error::Parse            undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Evaluator               undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Expression              undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Filters                 undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Parser                  undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Runtime                 undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Tokenizer               undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Util                    undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Util::Stream            undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
-JQ::Lite::Value                   undef  S/SH/SHINGO/JQ-Lite-3.01.tar.gz
+JQ::Lite                           3.02  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::AST                     undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::AST::Filter             undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::AST::Pipeline           undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin                 undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin::Aggregate      undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin::Array          undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin::Encoding       undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin::Math           undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin::Object         undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin::String         undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Builtin::Type           undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Error                   undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Error::Evaluation       undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Error::Input            undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Error::Parse            undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Evaluator               undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Expression              undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Filters                 undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Parser                  undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Runtime                 undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Tokenizer               undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Util                    undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Util::Stream            undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
+JQ::Lite::Value                   undef  S/SH/SHINGO/JQ-Lite-3.02.tar.gz
 JQ::XS                             2.04  R/RO/ROUZIER/JQ-XS-2.04.tar.gz
 jQluster::Server                   0.03  T/TO/TOSHIOITO/jQluster-Server-WebSocket-0.03.tar.gz
 jQluster::Server::WebSocket        0.03  T/TO/TOSHIOITO/jQluster-Server-WebSocket-0.03.tar.gz
