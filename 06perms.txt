@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684064
+Line-Count:  684066
 Written-By:  PAUSE version 1.005
-Date:        Fri, 18 Dec 2026 02:41:33 GMT
+Date:        Fri, 18 Dec 2026 04:55:45 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -657509,6 +657509,8 @@ WebService::Hydra::Exception::InvalidToken,DERIV,f
 WebService::Hydra::Exception::RevokeLoginSessionsFailed,DERIV,f
 WebService::Hydra::Exception::TokenExchangeFailed,DERIV,f
 WebService::IFConfig::Client,NICDOYE,f
+WebService::IGamingTools,IGTOOLS,f
+WebService::IGamingTools::Error,IGTOOLS,f
 WebService::ILS,SRDJAN,f
 WebService::ILS::JSON,SRDJAN,f
 WebService::ILS::OneClickDigital,SRDJAN,f
