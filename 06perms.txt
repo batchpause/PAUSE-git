@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684078
+Line-Count:  684085
 Written-By:  PAUSE version 1.005
-Date:        Fri, 18 Dec 2026 15:30:31 GMT
+Date:        Fri, 18 Dec 2026 17:17:18 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -132963,8 +132963,15 @@ Dist::Zilla::Plugin::Author::GETTY::GiteaMeta,GETTY,f
 Dist::Zilla::Plugin::Author::GETTY::InstallCheck,GETTY,f
 Dist::Zilla::Plugin::Author::GSG,GSG,f
 Dist::Zilla::Plugin::Author::GSG::HasVersionTests,GSG,f
+Dist::Zilla::Plugin::Author::HAYOBAAN::CheckCopyrightYear,HAYOBAAN,f
+Dist::Zilla::Plugin::Author::HAYOBAAN::CheckPerlTidy,HAYOBAAN,f
+Dist::Zilla::Plugin::Author::HAYOBAAN::HelpTests,HAYOBAAN,f
 Dist::Zilla::Plugin::Author::HAYOBAAN::LinkCheck,HAYOBAAN,f
+Dist::Zilla::Plugin::Author::HAYOBAAN::ManPages,HAYOBAAN,f
+Dist::Zilla::Plugin::Author::HAYOBAAN::NamingTests,HAYOBAAN,f
 Dist::Zilla::Plugin::Author::HAYOBAAN::NextVersion,HAYOBAAN,f
+Dist::Zilla::Plugin::Author::HAYOBAAN::PodStructureTests,HAYOBAAN,f
+Dist::Zilla::Plugin::Author::HAYOBAAN::ScriptUnusedVarsTests,HAYOBAAN,f
 Dist::Zilla::Plugin::Author::KENTNL::CONTRIBUTING,ADOPTME,f
 Dist::Zilla::Plugin::Author::KENTNL::DistINI,ADOPTME,f
 Dist::Zilla::Plugin::Author::KENTNL::MinimumPerl,ADOPTME,f
