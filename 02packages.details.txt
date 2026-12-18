@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277017
-Last-Updated: Fri, 18 Dec 2026 13:17:02 GMT
+Last-Updated: Fri, 18 Dec 2026 13:54:41 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -50927,7 +50927,7 @@ Crypt::JWS::OpenSSL::Role::ECEncoder 0.005  M/MD/MDOOTSON/Crypt-JWS-OpenSSL-0.00
 Crypt::JWS::OpenSSL::Role::Encoder 0.005  M/MD/MDOOTSON/Crypt-JWS-OpenSSL-0.005.tar.gz
 Crypt::JWS::OpenSSL::Util::JWK    0.005  M/MD/MDOOTSON/Crypt-JWS-OpenSSL-0.005.tar.gz
 Crypt::JWS::OpenSSL::Util::PEM    0.005  M/MD/MDOOTSON/Crypt-JWS-OpenSSL-0.005.tar.gz
-Crypt::JWT                        0.038  M/MI/MIK/Crypt-JWT-0.038.tar.gz
+Crypt::JWT                        0.039  M/MI/MIK/Crypt-JWT-0.039.tar.gz
 Crypt::JWT::Tiny                  0.002  L/LE/LEONT/Crypt-JWT-Tiny-0.002.tar.gz
 Crypt::KDF::_base                  0.02  A/AR/AREIBENS/Crypt-KDF-0.02.tar.gz
 Crypt::KDF::BaseKDFGenerator      0.001  A/AR/AREIBENS/Crypt-KDF-0.02.tar.gz
@@ -50982,7 +50982,7 @@ Crypt::Keys::Public::DSA::OpenSSH undef  B/BT/BTROTT/Crypt-Keys-0.06.tar.gz
 Crypt::Keys::Public::RSA::OpenSSH undef  B/BT/BTROTT/Crypt-Keys-0.06.tar.gz
 Crypt::Keys::Public::RSA::SSH1    undef  B/BT/BTROTT/Crypt-Keys-0.06.tar.gz
 Crypt::Keys::Util                 undef  B/BT/BTROTT/Crypt-Keys-0.06.tar.gz
-Crypt::KeyWrap                    0.038  M/MI/MIK/Crypt-JWT-0.038.tar.gz
+Crypt::KeyWrap                    0.039  M/MI/MIK/Crypt-JWT-0.039.tar.gz
 Crypt::Khazad                  1.000003  J/JC/JCDUQUE/Crypt-Khazad-1.0.3.tar.gz
 Crypt::Komihash                    0.08  B/BA/BAKERSCOT/Crypt-Komihash-0.08.tar.gz
 Crypt::LE                          0.39  L/LE/LEADER/Crypt-LE-0.39.tar.gz
