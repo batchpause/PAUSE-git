@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277032
-Last-Updated: Fri, 18 Dec 2026 18:17:02 GMT
+Line-Count:   277034
+Last-Updated: Fri, 18 Dec 2026 19:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -61798,27 +61798,27 @@ DBD::File::st                      0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Statement               0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Table                   0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::TableSource::FileSystem 0.45  H/HM/HMBRAND/DBI-1.652.tgz
-DBD::Firebird                      1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::Blob                1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::Common             undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::Common::db         undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::Common::st         undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::db                  1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::dr                  1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::st                  1.74  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::FirebirdFFI                   0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::FirebirdFFI::API              0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::FirebirdFFI::Blob             0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::FirebirdFFI::db               0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::FirebirdFFI::dr               0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
-DBD::FirebirdFFI::st               0.02  M/MA/MARIUZ/DBD-Firebird-1.74.tar.gz
+DBD::Firebird                      1.75  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::Blob                1.75  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::Common             undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::Common::db         undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::Common::st         undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::db                  1.75  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::dr                  1.75  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::st                  1.75  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::FirebirdFFI                   0.02  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::FirebirdFFI::API              0.02  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::FirebirdFFI::Blob             0.02  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::FirebirdFFI::db               0.02  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::FirebirdFFI::dr               0.02  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
+DBD::FirebirdFFI::st               0.02  M/MA/MARIUZ/DBD-Firebird-1.75.tar.gz
 DBD::Fulcrum                       0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::db                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::dr                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
@@ -86394,7 +86394,9 @@ Geo::Address::Parser::Rules::US    0.08  N/NH/NHORNE/Geo-Address-Parser-0.08.tar
 Geo::AnomalyDetector               0.03  N/NH/NHORNE/Geo-AnomalyDetector-0.03.tar.gz
 Geo::Approx                         0.8  N/NW/NWETTERS/Geo-Approx-0.8.tar.gz
 Geo::BUFR                          1.42  P/PS/PSANNES/Geo-BUFR-1.42.tar.gz
-Geo::Cache                         0.22  R/RB/RBOW/Geo-Cache-0.11.tar.gz
+Geo::Cache                         0.28  R/RB/RBOW/Geo-Cache-0.28.tar.gz
+Geo::Cache::File                   0.28  R/RB/RBOW/Geo-Cache-0.28.tar.gz
+Geo::Cache::Log                    0.28  R/RB/RBOW/Geo-Cache-0.28.tar.gz
 Geo::Caching                       0.11  C/CP/CPLEE/Geo-Caching-0.11.tar.gz
 Geo::Calc                          0.12  A/AS/ASP/Geo-Calc-0.12.tar.gz
 Geo::Calc::XS                      0.33  A/AS/ASP/Geo-Calc-XS-0.33.tar.gz
