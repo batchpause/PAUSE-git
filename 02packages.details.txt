@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277322
-Last-Updated: Fri, 18 Dec 2026 22:29:02 GMT
+Last-Updated: Fri, 18 Dec 2026 22:54:21 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -61799,28 +61799,28 @@ DBD::File::st                      0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Statement               0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::Table                   0.45  H/HM/HMBRAND/DBI-1.652.tgz
 DBD::File::TableSource::FileSystem 0.45  H/HM/HMBRAND/DBI-1.652.tgz
-DBD::Firebird                      1.76  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::Blob                1.76  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::Common             undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::Common::db         undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::Common::st         undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::db                  1.76  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::dr                  1.76  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::st                  1.76  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::FirebirdFFI                   0.02  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::FirebirdFFI::API              0.02  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::FirebirdFFI::Blob             0.02  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::FirebirdFFI::db               0.02  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::FirebirdFFI::dr               0.02  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::FirebirdFFI::Event            0.02  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
-DBD::FirebirdFFI::st               0.02  M/MA/MARIUZ/DBD-Firebird-1.76.tar.gz
+DBD::Firebird                      1.77  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::Blob                1.77  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::Common             undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::Common::db         undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::Common::st         undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::db                  1.77  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::dr                  1.77  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::GetInfo            undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::Service            undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::st                  1.77  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::TableInfo          undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::TableInfo::Basic   undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::TableInfo::Firebird21 undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::TableInfo::Firebird60 undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::Firebird::TypeInfo           undef  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::FirebirdFFI                   0.02  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::FirebirdFFI::API              0.02  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::FirebirdFFI::Blob             0.02  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::FirebirdFFI::db               0.02  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::FirebirdFFI::dr               0.02  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::FirebirdFFI::Event            0.02  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
+DBD::FirebirdFFI::st               0.02  M/MA/MARIUZ/DBD-Firebird-1.77.tar.gz
 DBD::Fulcrum                       0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::db                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
 DBD::Fulcrum::dr                   0.20  S/SH/SHARI/DBD-Fulcrum-0.20.tar.gz
@@ -135082,12 +135082,12 @@ Locale::RecodeData::VISCII        undef  G/GU/GUIDO/libintl-perl-1.38.tar.gz
 Locale::Scope                      0.04  K/KA/KARUPA/Locale-Scope-0.04.tar.gz
 Locale::Script                     3.92  S/SB/SBECK/Locale-Codes-3.92.tar.gz
 Locale::Set                        0.77  P/PE/PERLANCAR/Locale-Set-0.77.tar.gz
-Locale::Simple                    0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
-Locale::Simple::CLI               0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
-Locale::Simple::PO2JSON           0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
-Locale::Simple::Scraper           0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
-Locale::Simple::Scraper::Parser   0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
-Locale::Simple::Scraper::ParserShortcuts 0.201  G/GE/GETTY/Locale-Simple-0.201.tar.gz
+Locale::Simple                    0.202  G/GE/GETTY/Locale-Simple-0.202.tar.gz
+Locale::Simple::CLI               0.202  G/GE/GETTY/Locale-Simple-0.202.tar.gz
+Locale::Simple::PO2JSON           0.202  G/GE/GETTY/Locale-Simple-0.202.tar.gz
+Locale::Simple::Scraper           0.202  G/GE/GETTY/Locale-Simple-0.202.tar.gz
+Locale::Simple::Scraper::Parser   0.202  G/GE/GETTY/Locale-Simple-0.202.tar.gz
+Locale::Simple::Scraper::ParserShortcuts 0.202  G/GE/GETTY/Locale-Simple-0.202.tar.gz
 Locale::SubCountry                 2.07  K/KI/KIMRYAN/Locale-SubCountry-2.07.tar.gz
 Locale::SubCountry::Codes         undef  K/KI/KIMRYAN/Locale-SubCountry-2.07.tar.gz
 Locale::SubCountry::World          2.07  K/KI/KIMRYAN/Locale-SubCountry-2.07.tar.gz
