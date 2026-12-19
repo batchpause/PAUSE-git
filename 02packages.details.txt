@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277358
-Last-Updated: Sat, 19 Dec 2026 18:54:23 GMT
+Last-Updated: Sat, 19 Dec 2026 19:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -53862,7 +53862,7 @@ Dancer2::Plugin::Redis            0.009  S/SY/SYSPETE/Dancer2-Plugin-Redis-0.009
 Dancer2::Plugin::Redis::Serialization::Sereal 0.001  S/SY/SYSPETE/Dancer2-Plugin-Redis-0.009.tar.gz
 Dancer2::Plugin::Redis::SerializationRole 0.001  S/SY/SYSPETE/Dancer2-Plugin-Redis-0.009.tar.gz
 Dancer2::Plugin::Res               0.10  M/MA/MANWAR/Dancer2-Plugin-Res-0.10.tar.gz
-Dancer2::Plugin::REST              1.03  Y/YA/YANICK/Dancer2-Plugin-REST-1.03.tar.gz
+Dancer2::Plugin::REST              2.00  Y/YA/YANICK/Dancer2-Plugin-REST-2.00.tar.gz
 Dancer2::Plugin::RootURIFor        0.03  J/JB/JBARRETT/Dancer2-Plugin-RootURIFor-0.03.tar.gz
 Dancer2::Plugin::RoutePodCoverage 0.071  D/DR/DREBOLO/Dancer2-Plugin-RoutePodCoverage-0.08.tar.gz
 Dancer2::Plugin::Routing           0.01  M/MZ/MZIESCHA/Dancer2-Plugin-Routing-0.01.tar.gz
