@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277350
-Last-Updated: Sat, 19 Dec 2026 14:29:02 GMT
+Last-Updated: Sat, 19 Dec 2026 14:54:05 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -124595,17 +124595,17 @@ JSON5::Parser                     undef  K/KA/KARUPA/JSON5-0.01.tar.gz
 JSON::Any                          1.42  E/ET/ETHER/JSON-Any-1.42.tar.gz
 JSON::API                        v1.2.0  G/GF/GFRANKS/JSON-API-v1.2.0.tar.gz
 JSON::API::Error                   0.01  K/KW/KWAKWA/JSON-API-Error-0.01.tar.gz
-JSON::API::v1                     0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Attribute          0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Error              0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::JSONAPI            0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Links              0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::MetaObject         0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Relationship       0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Resource           0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Roles::Links       0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Roles::MetaObject  0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
-JSON::API::v1::Roles::TO_JSON     0.003  W/WA/WATERKIP/JSON-API-v1-0.003.tar.gz
+JSON::API::v1                     0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Attribute          0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Error              0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::JSONAPI            0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Links              0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::MetaObject         0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Relationship       0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Resource           0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Roles::Links       0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Roles::MetaObject  0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
+JSON::API::v1::Roles::TO_JSON     0.004  W/WA/WATERKIP/JSON-API-v1-0.004.tar.gz
 JSON::Assert                       0.08  S/SG/SGREEN/JSON-Assert-0.08.tar.gz
 JSON::Backend::PP                  4.12  I/IS/ISHIGAKI/JSON-4.12.tar.gz
 JSON::backportPP::Boolean       2.27203  M/MA/MAKAMAKA/JSON-2.61.tar.gz
