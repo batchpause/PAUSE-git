@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684420
+Line-Count:  684443
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 06:30:15 GMT
+Date:        Sat, 19 Dec 2026 06:42:29 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -21588,7 +21588,8 @@ App::Prove::Plugin::MultipleConfig,TAKAHITO,f
 App::Prove::Plugin::MySQLPool,MACOPY,c
 App::Prove::Plugin::MySQLPool,MASH,f
 App::Prove::Plugin::PassEnv,HURRICUP,f
-App::Prove::Plugin::Pretty,TOKUHIROM,f
+App::Prove::Plugin::Pretty,ADOPTME,f
+App::Prove::Plugin::Pretty,TOKUHIROM,c
 App::Prove::Plugin::RandomSeed,MASIUCHI,f
 App::Prove::Plugin::SetEnv,SVW,f
 App::Prove::Plugin::ShareDirDist,PLICEASE,f
@@ -21601,7 +21602,8 @@ App::Prove::Plugin::TestRail,TEODESIAN,f
 App::Prove::Plugin::TraceUse,TORBJORN,f
 App::Prove::Plugin::Waivers,SCHWIGON,f
 App::Prove::Plugin::andoc,VOJ,f
-App::Prove::Plugin::retty,TOKUHIROM,f
+App::Prove::Plugin::retty,ADOPTME,f
+App::Prove::Plugin::retty,TOKUHIROM,c
 App::Prove::RunScripts,YSASAKI,f
 App::Prove::State,ANDYA,c
 App::Prove::State,LEONT,f
@@ -321598,10 +321600,14 @@ Growl::GNTP,MATTN,f
 Growl::NotifySend,GFUJI,f
 Growl::Tiny,VVU,f
 GrowthForecast,KAZEBURO,f
-GrowthForecast::Aggregator::Callback,TOKUHIROM,f
-GrowthForecast::Aggregator::DB,TOKUHIROM,f
-GrowthForecast::Aggregator::DBMulti,TOKUHIROM,f
-GrowthForecast::Aggregator::Declare,TOKUHIROM,f
+GrowthForecast::Aggregator::Callback,ADOPTME,f
+GrowthForecast::Aggregator::Callback,TOKUHIROM,c
+GrowthForecast::Aggregator::DB,ADOPTME,f
+GrowthForecast::Aggregator::DB,TOKUHIROM,c
+GrowthForecast::Aggregator::DBMulti,ADOPTME,f
+GrowthForecast::Aggregator::DBMulti,TOKUHIROM,c
+GrowthForecast::Aggregator::Declare,ADOPTME,f
+GrowthForecast::Aggregator::Declare,TOKUHIROM,c
 GrowthForecast::Data,KAZEBURO,f
 GrowthForecast::Data::MySQL,KAZEBURO,f
 GrowthForecast::RRD,KAZEBURO,f
@@ -411453,7 +411459,8 @@ Net::CIDR::Lite::Span,STIGTSP,f
 Net::CIDR::Lookup,MBETHKE,f
 Net::CIDR::Lookup::IPv6,MBETHKE,f
 Net::CIDR::Lookup::Tie,MBETHKE,f
-Net::CIDR::MobileJP,TOKUHIROM,f
+Net::CIDR::MobileJP,ADOPTME,f
+Net::CIDR::MobileJP,TOKUHIROM,c
 Net::CIDR::MobileJP::Scraper,TOKUHIROM,f
 Net::CIDR::MobileJP::Scraper::Plugin,TOKUHIROM,f
 Net::CIDR::MobileJP::Scraper::Plugin::AirHPhone,TOKUHIROM,f
@@ -415786,9 +415793,12 @@ Net::Graylog::API,JALAVOY,f
 Net::Graylog::API,MOODFARM,c
 Net::Graylog::Client,JALAVOY,f
 Net::Graylog::Client,MOODFARM,c
-Net::Groonga::HTTP,TOKUHIROM,f
-Net::Groonga::HTTP::Response,TOKUHIROM,f
-Net::Groonga::Pager,TOKUHIROM,f
+Net::Groonga::HTTP,ADOPTME,f
+Net::Groonga::HTTP,TOKUHIROM,c
+Net::Groonga::HTTP::Response,ADOPTME,f
+Net::Groonga::HTTP::Response,TOKUHIROM,c
+Net::Groonga::Pager,ADOPTME,f
+Net::Groonga::Pager,TOKUHIROM,c
 Net::Growl,NMCFARL,f
 Net::Growl::NotificationPacket,NMCFARL,f
 Net::Growl::RegistrationPacket,NMCFARL,f
@@ -607210,10 +607220,14 @@ TAP::Formatter::MySQLPool,MACOPY,c
 TAP::Formatter::MySQLPool,MASH,f
 TAP::Formatter::MySQLPool::Session,MACOPY,c
 TAP::Formatter::MySQLPool::Session,MASH,f
-TAP::Formatter::Pretty::Multi,TOKUHIROM,f
-TAP::Formatter::Pretty::Multi::Session,TOKUHIROM,f
-TAP::Formatter::Pretty::Single,TOKUHIROM,f
-TAP::Formatter::Pretty::Single::Session,TOKUHIROM,f
+TAP::Formatter::Pretty::Multi,ADOPTME,f
+TAP::Formatter::Pretty::Multi,TOKUHIROM,c
+TAP::Formatter::Pretty::Multi::Session,ADOPTME,f
+TAP::Formatter::Pretty::Multi::Session,TOKUHIROM,c
+TAP::Formatter::Pretty::Single,ADOPTME,f
+TAP::Formatter::Pretty::Single,TOKUHIROM,c
+TAP::Formatter::Pretty::Single::Session,ADOPTME,f
+TAP::Formatter::Pretty::Single::Session,TOKUHIROM,c
 TAP::Formatter::Session,ANDYA,c
 TAP::Formatter::Session,LEONT,f
 TAP::Formatter::Session,MSCHWERN,c
@@ -621210,18 +621224,24 @@ Test::IOC,STEVAN,f
 Test::ISBN,BRIANDFOY,f
 Test::Identity,PEVANS,f
 Test::If,MONS,f
+Test::Ika,ADOPTME,f
 Test::Ika,MASAKI,c
-Test::Ika,TOKUHIROM,f
+Test::Ika,TOKUHIROM,c
+Test::Ika::Example,ADOPTME,f
 Test::Ika::Example,MASAKI,c
-Test::Ika::Example,TOKUHIROM,f
+Test::Ika::Example,TOKUHIROM,c
+Test::Ika::ExampleGroup,ADOPTME,f
 Test::Ika::ExampleGroup,MASAKI,c
-Test::Ika::ExampleGroup,TOKUHIROM,f
+Test::Ika::ExampleGroup,TOKUHIROM,c
+Test::Ika::Reporter::Spec,ADOPTME,f
 Test::Ika::Reporter::Spec,MASAKI,c
-Test::Ika::Reporter::Spec,TOKUHIROM,f
+Test::Ika::Reporter::Spec,TOKUHIROM,c
+Test::Ika::Reporter::TAP,ADOPTME,f
 Test::Ika::Reporter::TAP,MASAKI,c
-Test::Ika::Reporter::TAP,TOKUHIROM,f
+Test::Ika::Reporter::TAP,TOKUHIROM,c
+Test::Ika::Reporter::Test,ADOPTME,f
 Test::Ika::Reporter::Test,MASAKI,c
-Test::Ika::Reporter::Test,TOKUHIROM,f
+Test::Ika::Reporter::Test,TOKUHIROM,c
 Test::Image,FOTANGO,f
 Test::Image::GD,STEVAN,f
 Test::Image::Plugin::Imlib2,FOTANGO,f
@@ -622261,9 +622281,12 @@ Test::Presenter::Sar,BRYCE,f
 Test::Presenter::Sar,MARKWKM,c
 Test::Presenter::Vmstat,BRYCE,f
 Test::Presenter::Vmstat,MARKWKM,c
-Test::Pretty,TOKUHIROM,f
-Test::Pretty::Harness,TOKUHIROM,f
-Test::Pretty::Parser,TOKUHIROM,f
+Test::Pretty,ADOPTME,f
+Test::Pretty,TOKUHIROM,c
+Test::Pretty::Harness,ADOPTME,f
+Test::Pretty::Harness,TOKUHIROM,c
+Test::Pretty::Parser,ADOPTME,f
+Test::Pretty::Parser,TOKUHIROM,c
 Test::Private::PleaseIgnore,ANDK,f
 Test::Probability,MGOULD,f
 Test::Program,PETDANCE,f

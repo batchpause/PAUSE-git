@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277328
-Last-Updated: Sat, 19 Dec 2026 06:29:02 GMT
+Line-Count:   277350
+Last-Updated: Sat, 19 Dec 2026 06:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -206074,32 +206074,54 @@ petmarket::api::orderservice      undef  S/SI/SIMONF/AMF-Perl-0.15.tar.gz
 petmarket::api::stringresourcesservice undef  S/SI/SIMONF/AMF-Perl-0.15.tar.gz
 petmarket::api::userservice       undef  S/SI/SIMONF/AMF-Perl-0.15.tar.gz
 Petrophysics::Units                0.01  S/ST/STEINSBO/Petrophysics-Units-0.01.tar.gz
-PETSGI                            0.001  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Adapter::CGITiny          undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Adapter::X16CGI           undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::App::Demo                 undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::App::Files                undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Application               undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::BASIC::CursorMenu         undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::BASIC::Program            undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Binding::Meatloaf         undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Binding::PETdiskMax       undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Context                   undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Directory::Entry          undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Materializer::File        undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Page                      undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Reader                    undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Request                   undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Resource                  undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Response                  undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Session::File             undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Target::C64               undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Target::PET40             undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Target::X16               undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Target::X16::CursorMenu   undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Target::X16::Reader       undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Test::Meatloaf            undef  O/OO/OODLER/PETSGI-0.001.tar.gz
-PETSGI::Test::PETdiskMax          undef  O/OO/OODLER/PETSGI-0.001.tar.gz
+PETSGI                            0.002  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Adapter::CGITiny          undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Adapter::X16CGI           undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Adapter::X16Files         undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Adapter::X16FormCGI       undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::Conference           undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::Demo                 undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::Files                undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::Guestbook            undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::PETdiskFiles         undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::PETGuestbook         undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::PETPilot             undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::PETSanta             undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::Santa                undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::X16Catalog           undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::App::X16Package           undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Application               undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::BASIC::CursorMenu         undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::BASIC::Program            undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Binding::Meatloaf         undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Binding::PETdiskMax       undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::BrowserInfo               undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::BrowserView               undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Context                   undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Directory::Entry          undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Form                      undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Materializer::File        undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Page                      undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Reader                    undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Reader::Syntax            undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Request                   undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Resource                  undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Response                  undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Session::File             undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::C64               undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::PET40             undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::PET40::Christmas  undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16               undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16::CursorMenu   undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16::Form         undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16::Guestbook    undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16::Music        undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16::Reader       undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16::Santa        undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Target::X16::Theme        undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Test::Meatloaf            undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Test::PETdiskMax          undef  O/OO/OODLER/PETSGI-0.002.tar.gz
+PETSGI::Widget                    undef  O/OO/OODLER/PETSGI-0.002.tar.gz
 PException                          2.4  M/MO/MOUNS/PException-2.4.tar.gz
 Pfacter                            1.14  S/SS/SSCHNEID/pfacter-1.13-3.tar.gz
 Pfacter::architecture             undef  S/SS/SSCHNEID/pfacter-1.13-3.tar.gz
