@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277358
-Last-Updated: Sat, 19 Dec 2026 18:41:02 GMT
+Last-Updated: Sat, 19 Dec 2026 18:54:23 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -58834,7 +58834,7 @@ Data::TreeValidator::Transformations 0.04  C/CY/CYCLES/Data-TreeValidator-0.04.t
 Data::TreeValidator::Types         0.04  C/CY/CYCLES/Data-TreeValidator-0.04.tar.gz
 Data::TreeValidator::Util          0.04  C/CY/CYCLES/Data-TreeValidator-0.04.tar.gz
 Data::Trie                         0.01  H/HA/HAMMOND/data-trie-0.01.tar.gz
-Data::TripleBuffer::Shared         0.01  E/EG/EGOR/Data-TripleBuffer-Shared-0.01.tar.gz
+Data::TripleBuffer::Shared         0.02  E/EG/EGOR/Data-TripleBuffer-Shared-0.02.tar.gz
 Data::Tubes                       0.740  P/PO/POLETTIX/Data-Tubes-0.740.tar.gz
 Data::Tubes::Plugin::Parser       0.740  P/PO/POLETTIX/Data-Tubes-0.740.tar.gz
 Data::Tubes::Plugin::Plumbing     0.740  P/PO/POLETTIX/Data-Tubes-0.740.tar.gz
