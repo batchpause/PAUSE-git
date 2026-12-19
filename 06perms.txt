@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684508
+Line-Count:  684528
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 20:29:56 GMT
+Date:        Sat, 19 Dec 2026 20:56:07 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -66268,6 +66268,7 @@ CLI::Popt::X,FELIPE,f
 CLI::Popt::X::BadOption,FELIPE,f
 CLI::Popt::X::Base,FELIPE,f
 CLI::Simple,BIGFOOT,f
+CLI::Simple::Completion,BIGFOOT,f
 CLI::Simple::Constants,BIGFOOT,f
 CLI::Simple::DumpSpec,BIGFOOT,f
 CLI::Simple::Helpers,BIGFOOT,f
@@ -124589,6 +124590,9 @@ Date::Day,ESSENZ,f
 Date::DayOfNthWeek,AMURREN,f
 Date::DayOfWeek,RBOW,f
 Date::DayOfWeek::Birthday,RBOW,f
+Date::DayOfWeek::Cycle,RBOW,f
+Date::DayOfWeek::DataFile,RBOW,f
+Date::DayOfWeek::Lore,RBOW,f
 Date::DayOfWeek::Nails,RBOW,f
 Date::DayOfWeek::Sneeze,RBOW,f
 Date::Decade,MIDI,f
@@ -439693,6 +439697,9 @@ PDL::HMM,MOOCOW,f
 PDL::IO::Arrow,CJCOLLIER,c
 PDL::IO::Arrow,ETJ,f
 PDL::IO::Arrow,ZMUGHAL,c
+PDL::IO::Arrow::Stream,CJCOLLIER,c
+PDL::IO::Arrow::Stream,ETJ,f
+PDL::IO::Arrow::Stream,ZMUGHAL,c
 PDL::IO::BareStore,ROOTKWOK,f
 PDL::IO::Browser,CSOE,c
 PDL::IO::Browser,DJERIUS,c
@@ -439955,6 +439962,9 @@ PDL::Lvalue,PERLDL,c
 PDL::Lvalue,ZMUGHAL,c
 PDL::ML,CJCOLLIER,f
 PDL::ML::Engine::LibTorch,CJCOLLIER,f
+PDL::ML::Engine::LibTorch::AdamW,CJCOLLIER,f
+PDL::ML::Engine::LibTorch::LoRA,CJCOLLIER,f
+PDL::ML::Engine::LibTorch::Tensor,CJCOLLIER,f
 PDL::ML::Engine::LiteRT,CJCOLLIER,f
 PDL::ML::Engine::MLPack,CJCOLLIER,f
 PDL::ML::Engine::ONNX,CJCOLLIER,f
@@ -439963,6 +439973,8 @@ PDL::ML::Engine::TensorRT::EdgeLLM,CJCOLLIER,f
 PDL::ML::Engine::Trivial,CJCOLLIER,f
 PDL::ML::Engine::XGBoost,CJCOLLIER,f
 PDL::ML::Gateway,CJCOLLIER,f
+PDL::ML::Gateway::Cascade,CJCOLLIER,f
+PDL::ML::Gateway::Router::Heuristic,CJCOLLIER,f
 PDL::ML::Hub,CJCOLLIER,f
 PDL::ML::Metrics,CJCOLLIER,c
 PDL::ML::Metrics,ETJ,f
@@ -439970,11 +439982,19 @@ PDL::ML::Metrics,ZMUGHAL,c
 PDL::ML::Preprocess,CJCOLLIER,c
 PDL::ML::Preprocess,ETJ,f
 PDL::ML::Preprocess,ZMUGHAL,c
+PDL::ML::Profile,CJCOLLIER,f
 PDL::ML::Quantize,CJCOLLIER,f
+PDL::ML::Quantize::AWQ,CJCOLLIER,f
+PDL::ML::Quantize::Calibrator,CJCOLLIER,f
+PDL::ML::Quantize::NVFP4,CJCOLLIER,f
 PDL::ML::RAG,CJCOLLIER,f
 PDL::ML::RAG::Pipeline,CJCOLLIER,f
 PDL::ML::RAG::Store,CJCOLLIER,f
+PDL::ML::RAG::VectorStore,CJCOLLIER,f
 PDL::ML::Serve,CJCOLLIER,f
+PDL::ML::Serve::Adapter::Gemini,CJCOLLIER,f
+PDL::ML::Serve::Adapter::OpenAI,CJCOLLIER,f
+PDL::ML::Serve::MemoryGuard,CJCOLLIER,f
 PDL::ML::Token::SentencePiece,CJCOLLIER,f
 PDL::ML::Token::Tokenisers,CJCOLLIER,f
 PDL::ML::Vector::FAISS,CJCOLLIER,f
