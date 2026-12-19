@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277326
-Last-Updated: Sat, 19 Dec 2026 00:54:27 GMT
+Line-Count:   277324
+Last-Updated: Sat, 19 Dec 2026 01:54:27 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -47840,7 +47840,6 @@ Concurrent::Object::Data::DefferedRV undef  V/VI/VIPUL/Concurrent-Object-1.07.ta
 Concurrent::Object::Forked        undef  V/VI/VIPUL/Concurrent-Object-1.07.tar.gz
 Concurrent::Object::Proxy         undef  V/VI/VIPUL/Concurrent-Object-1.07.tar.gz
 Concurrent::Object::Proxy::Secondary undef  V/VI/VIPUL/Concurrent-Object-1.07.tar.gz
-Cond::Expr                         0.05  E/ET/ETHER/Cond-Expr-0.05.tar.gz
 ConditionSystem                    0.02  C/CY/CYCLES/ConditionSystem-0.02.tar.gz
 Conductrics::Agent                0.004  F/FE/FERZ/Conductrics-Agent-0.004.tar.gz
 Conductrics::Client               0.003  F/FE/FERZ/Commercial_Software_Interfaces/Conductrics-Client-0.003.tar.gz
@@ -132681,7 +132680,6 @@ List::Flat                        0.003  A/AA/AARONRP/List-Flat-0.003.tar.gz
 List::Flatten                      0.01  O/OB/OBRADOVIC/List-Flatten-0.01.tar.gz
 List::Flatten::Recursive       0.103460  R/RT/RTHOMPSON/List-Flatten-Recursive-0.103460.tar.gz
 List::Flatten::XS                  0.06  C/CO/CODEHEX/List-Flatten-XS-0.06.tar.gz
-List::Gather                       0.14  E/ET/ETHER/List-Gather-0.14.tar.gz
 List::Gen                         0.979  S/SO/SOMMREY/List-Gen-0.979.tar.gz
 List::Gen::Benchmark              undef  S/SO/SOMMREY/List-Gen-0.979.tar.gz
 List::Gen::Cookbook               undef  S/SO/SOMMREY/List-Gen-0.979.tar.gz
