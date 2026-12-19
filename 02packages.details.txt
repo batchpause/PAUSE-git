@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277356
-Last-Updated: Sat, 19 Dec 2026 17:41:01 GMT
+Last-Updated: Sat, 19 Dec 2026 17:54:23 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -154877,10 +154877,10 @@ Neovim::RPC::Plugin::FileToPackageName v1.0.1  Y/YA/YANICK/Neovim-RPC-1.0.1.tar.
 Neovim::RPC::Plugin::FlipOperator v1.0.1  Y/YA/YANICK/Neovim-RPC-1.0.1.tar.gz
 Neovim::RPC::Plugin::LoadPlugin  v1.0.1  Y/YA/YANICK/Neovim-RPC-1.0.1.tar.gz
 Neovim::RPC::Plugin::Taskwarrior v0.0.1  Y/YA/YANICK/Neovim-RPC-Plugin-Taskwarrior-0.0.1.tar.gz
-NepaliDateTime                     0.02  S/SU/SUMAN/NepaliDateTime-0.02.tar.gz
-NepaliDateTime::Data               0.01  S/SU/SUMAN/NepaliDateTime-0.02.tar.gz
-NepaliDateTime::Date               0.02  S/SU/SUMAN/NepaliDateTime-0.02.tar.gz
-NepaliDateTime::DateTime           0.02  S/SU/SUMAN/NepaliDateTime-0.02.tar.gz
+NepaliDateTime                     0.06  S/SU/SUMAN/NepaliDateTime-0.06.tar.gz
+NepaliDateTime::Data               0.06  S/SU/SUMAN/NepaliDateTime-0.06.tar.gz
+NepaliDateTime::Date               0.06  S/SU/SUMAN/NepaliDateTime-0.06.tar.gz
+NepaliDateTime::DateTime           0.06  S/SU/SUMAN/NepaliDateTime-0.06.tar.gz
 Nephia::Plugin::CSRFDefender       0.81  P/PA/PAPIX/Nephia-Plugin-CSRFDefender-0.81.tar.gz
 Nephia::Plugin::FormValidator::Lite 0.03  M/MA/MACOPY/Nephia-Plugin-FormValidator-Lite-0.03.tar.gz
 Nephia::Plugin::PlackSession       0.81  P/PA/PAPIX/Nephia-Plugin-PlackSession-0.81.tar.gz
