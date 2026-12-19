@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277328
-Last-Updated: Sat, 19 Dec 2026 05:17:02 GMT
+Last-Updated: Sat, 19 Dec 2026 06:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -147186,19 +147186,19 @@ Module::Build::Platform::Unix    0.4234  L/LE/LEONT/Module-Build-0.4234.tar.gz
 Module::Build::Platform::VMS     0.4234  L/LE/LEONT/Module-Build-0.4234.tar.gz
 Module::Build::Platform::VOS     0.4234  L/LE/LEONT/Module-Build-0.4234.tar.gz
 Module::Build::Platform::Windows 0.4234  L/LE/LEONT/Module-Build-0.4234.tar.gz
-Module::Build::Pluggable           0.10  T/TO/TOKUHIROM/Module-Build-Pluggable-0.10.tar.gz
+Module::Build::Pluggable           0.11  T/TO/TOKUHIROM/Module-Build-Pluggable-0.11.tar.gz
 Module::Build::Pluggable::AuthorTests 0.01  D/DJ/DJERIUS/Module-Build-Pluggable-AuthorTests-0.01.tar.gz
-Module::Build::Pluggable::Base    undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.10.tar.gz
+Module::Build::Pluggable::Base    undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.11.tar.gz
 Module::Build::Pluggable::CheckLib 1.03  T/TO/TOKUHIROM/Module-Build-Pluggable-XSUtil-1.03.tar.gz
 Module::Build::Pluggable::CPANfile 0.05  K/KA/KAZEBURO/Module-Build-Pluggable-CPANfile-0.05.tar.gz
 Module::Build::Pluggable::DistTestLibCoreOnly v0.0.6  T/TO/TOKUHIROM/Module-Build-Pluggable-DistTestLibCoreOnly-v0.0.6.tar.gz
 Module::Build::Pluggable::Fortran  0.27  M/MG/MGRIMES/Module-Build-Pluggable-Fortran-0.27.tar.gz
-Module::Build::Pluggable::GithubMeta undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.10.tar.gz
+Module::Build::Pluggable::GithubMeta undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.11.tar.gz
 Module::Build::Pluggable::PDL      0.23  M/MG/MGRIMES/Module-Build-Pluggable-PDL-0.23.tar.gz
 Module::Build::Pluggable::PPPort   0.04  T/TO/TOKUHIROM/Module-Build-Pluggable-PPPort-0.04.tar.gz
 Module::Build::Pluggable::ReadmeMarkdownFromPod 0.04  T/TO/TOKUHIROM/Module-Build-Pluggable-ReadmeMarkdownFromPod-0.04.tar.gz
-Module::Build::Pluggable::Repository 0.10  T/TO/TOKUHIROM/Module-Build-Pluggable-0.10.tar.gz
-Module::Build::Pluggable::Util    undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.10.tar.gz
+Module::Build::Pluggable::Repository 0.11  T/TO/TOKUHIROM/Module-Build-Pluggable-0.11.tar.gz
+Module::Build::Pluggable::Util    undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.11.tar.gz
 Module::Build::Pluggable::XSUtil   1.03  T/TO/TOKUHIROM/Module-Build-Pluggable-XSUtil-1.03.tar.gz
 Module::Build::PM_Filter          1.210  V/VM/VMORAL/Module-Build-PM_Filter-v1.21.tar.gz
 Module::Build::PodParser         0.4234  L/LE/LEONT/Module-Build-0.4234.tar.gz
@@ -243674,7 +243674,7 @@ Test::MockTime::HiRes              0.08  T/TA/TARAO/Test-MockTime-HiRes-0.08.tar
 Test::Modern                      0.013  T/TO/TOBYINK/Test-Modern-0.013.tar.gz
 Test::Module                      undef  R/RO/ROCKY/Devel-Trepan-0.73.tar.gz
 Test::Module::Basic               undef  D/DC/DCONWAY/Test-Subunits-0.000003.tar.gz
-Test::Module::Build::Pluggable    undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.10.tar.gz
+Test::Module::Build::Pluggable    undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.11.tar.gz
 Test::Module::CheckDep::Version    0.03  S/ST/STEVEB/Test-Module-CheckDep-Version-0.03.tar.gz
 Test::Module::Features            0.002  P/PE/PERLANCAR/Test-Module-Features-0.002.tar.gz
 Test::Module::HalfWrappers        undef  D/DC/DCONWAY/Test-Subunits-0.000003.tar.gz

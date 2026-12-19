@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684398
+Line-Count:  684420
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 02:55:52 GMT
+Date:        Sat, 19 Dec 2026 06:30:15 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -442547,29 +442547,51 @@ PESEL::Generator,STRZELEC,f
 PETSGI,OODLER,f
 PETSGI::Adapter::CGITiny,OODLER,f
 PETSGI::Adapter::X16CGI,OODLER,f
+PETSGI::Adapter::X16Files,OODLER,f
+PETSGI::Adapter::X16FormCGI,OODLER,f
+PETSGI::App::Conference,OODLER,f
 PETSGI::App::Demo,OODLER,f
 PETSGI::App::Files,OODLER,f
+PETSGI::App::Guestbook,OODLER,f
+PETSGI::App::PETGuestbook,OODLER,f
+PETSGI::App::PETPilot,OODLER,f
+PETSGI::App::PETSanta,OODLER,f
+PETSGI::App::PETdiskFiles,OODLER,f
+PETSGI::App::Santa,OODLER,f
+PETSGI::App::X16Catalog,OODLER,f
+PETSGI::App::X16Package,OODLER,f
 PETSGI::Application,OODLER,f
 PETSGI::BASIC::CursorMenu,OODLER,f
 PETSGI::BASIC::Program,OODLER,f
 PETSGI::Binding::Meatloaf,OODLER,f
 PETSGI::Binding::PETdiskMax,OODLER,f
+PETSGI::BrowserInfo,OODLER,f
+PETSGI::BrowserView,OODLER,f
 PETSGI::Context,OODLER,f
 PETSGI::Directory::Entry,OODLER,f
+PETSGI::Form,OODLER,f
 PETSGI::Materializer::File,OODLER,f
 PETSGI::Page,OODLER,f
 PETSGI::Reader,OODLER,f
+PETSGI::Reader::Syntax,OODLER,f
 PETSGI::Request,OODLER,f
 PETSGI::Resource,OODLER,f
 PETSGI::Response,OODLER,f
 PETSGI::Session::File,OODLER,f
 PETSGI::Target::C64,OODLER,f
 PETSGI::Target::PET40,OODLER,f
+PETSGI::Target::PET40::Christmas,OODLER,f
 PETSGI::Target::X16,OODLER,f
 PETSGI::Target::X16::CursorMenu,OODLER,f
+PETSGI::Target::X16::Form,OODLER,f
+PETSGI::Target::X16::Guestbook,OODLER,f
+PETSGI::Target::X16::Music,OODLER,f
 PETSGI::Target::X16::Reader,OODLER,f
+PETSGI::Target::X16::Santa,OODLER,f
+PETSGI::Target::X16::Theme,OODLER,f
 PETSGI::Test::Meatloaf,OODLER,f
 PETSGI::Test::PETdiskMax,OODLER,f
+PETSGI::Widget,OODLER,f
 PException,MOUNS,f
 PFIX,MUGUET,f
 PFIX::Dictionary,MUGUET,f
