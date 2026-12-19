@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684484
+Line-Count:  684508
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 20:17:19 GMT
+Date:        Sat, 19 Dec 2026 20:29:56 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -105213,6 +105213,30 @@ DBD::FirebirdFFI::dr,DAM,c
 DBD::FirebirdFFI::dr,MARIUZ,f
 DBD::FirebirdFFI::st,DAM,c
 DBD::FirebirdFFI::st,MARIUZ,f
+DBD::FirebirdPP,DAM,c
+DBD::FirebirdPP,MARIUZ,f
+DBD::FirebirdPP::Auth,DAM,c
+DBD::FirebirdPP::Auth,MARIUZ,f
+DBD::FirebirdPP::Crypt,DAM,c
+DBD::FirebirdPP::Crypt,MARIUZ,f
+DBD::FirebirdPP::Crypt::Arc4,DAM,c
+DBD::FirebirdPP::Crypt::Arc4,MARIUZ,f
+DBD::FirebirdPP::Crypt::ChaCha,DAM,c
+DBD::FirebirdPP::Crypt::ChaCha,MARIUZ,f
+DBD::FirebirdPP::Crypt::X,DAM,c
+DBD::FirebirdPP::Crypt::X,MARIUZ,f
+DBD::FirebirdPP::Error,DAM,c
+DBD::FirebirdPP::Error,MARIUZ,f
+DBD::FirebirdPP::Messages,DAM,c
+DBD::FirebirdPP::Messages,MARIUZ,f
+DBD::FirebirdPP::Wire,DAM,c
+DBD::FirebirdPP::Wire,MARIUZ,f
+DBD::FirebirdPP::db,DAM,c
+DBD::FirebirdPP::db,MARIUZ,f
+DBD::FirebirdPP::dr,DAM,c
+DBD::FirebirdPP::dr,MARIUZ,f
+DBD::FirebirdPP::st,DAM,c
+DBD::FirebirdPP::st,MARIUZ,f
 DBD::FreeTDS,SPANNRING,f
 DBD::FreeTDS::db,SPANNRING,f
 DBD::FreeTDS::dr,SPANNRING,f
