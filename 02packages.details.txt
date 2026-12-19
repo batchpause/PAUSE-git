@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277324
-Last-Updated: Sat, 19 Dec 2026 02:29:02 GMT
+Last-Updated: Sat, 19 Dec 2026 02:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -146101,11 +146101,11 @@ MIDI::Chord::Guitar              0.0706  G/GE/GENE/MIDI-Chord-Guitar-0.0706.tar.
 MIDI::ClockDaemon                0.0203  G/GE/GENE/MIDI-ClockDaemon-0.0203.tar.gz
 MIDI::Device                     0.0305  G/GE/GENE/MIDI-Device-0.0305.tar.gz
 MIDI::Device::DX7                0.0101  G/GE/GENE/MIDI-Device-DX7-0.0101.tar.gz
-MIDI::Drummer::Tiny              0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
-MIDI::Drummer::Tiny::Grooves     0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
-MIDI::Drummer::Tiny::SwingFills  0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
-MIDI::Drummer::Tiny::Syncopate   0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
-MIDI::Drummer::Tiny::Types       0.7102  G/GE/GENE/MIDI-Drummer-Tiny-0.7102.tar.gz
+MIDI::Drummer::Tiny              0.7103  G/GE/GENE/MIDI-Drummer-Tiny-0.7103.tar.gz
+MIDI::Drummer::Tiny::Grooves     0.7103  G/GE/GENE/MIDI-Drummer-Tiny-0.7103.tar.gz
+MIDI::Drummer::Tiny::SwingFills  0.7103  G/GE/GENE/MIDI-Drummer-Tiny-0.7103.tar.gz
+MIDI::Drummer::Tiny::Syncopate   0.7103  G/GE/GENE/MIDI-Drummer-Tiny-0.7103.tar.gz
+MIDI::Drummer::Tiny::Types       0.7103  G/GE/GENE/MIDI-Drummer-Tiny-0.7103.tar.gz
 MIDI::Event                        0.84  C/CO/CONKLIN/MIDI-Perl-0.84.tar.gz
 MIDI::Morph                        0.02  C/CR/CRENZ/MIDI-Morph-0.02.tar.gz
 MIDI::Music                        0.01  S/SE/SETHJ/MIDI-Music-0.01.tar.gz
@@ -153647,7 +153647,7 @@ Music::CreatingRhythms           0.0808  G/GE/GENE/Music-CreatingRhythms-0.0808.
 Music::Dataset::ChordProgressions 0.0500  G/GE/GENE/Music-Dataset-ChordProgressions-0.0500.tar.gz
 Music::DBI                        undef  J/JR/JRED/Gtk2-Ex-FormFactory-0.67.tar.gz
 Music::Dice                      0.0206  G/GE/GENE/Music-Dice-0.0206.tar.gz
-Music::Drummer                   0.7102  G/GE/GENE/Music-Drummer-0.7102.tar.gz
+Music::Drummer                   0.7103  G/GE/GENE/Music-Drummer-0.7103.tar.gz
 Music::Duration                  0.0901  G/GE/GENE/Music-Duration-0.0901.tar.gz
 Music::Duration::Partition       0.0823  G/GE/GENE/Music-Duration-Partition-0.0823.tar.gz
 Music::Factory                     0.01  J/JM/JMATES/Music-Factory-0.01.tar.gz
