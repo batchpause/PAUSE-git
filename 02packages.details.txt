@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277350
-Last-Updated: Sat, 19 Dec 2026 15:29:02 GMT
+Last-Updated: Sat, 19 Dec 2026 15:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -114553,8 +114553,8 @@ HTML::EP::Shop                   0.1001  J/JW/JWIED/HTML-EP-0.2011.tar.gz
 HTML::EP::Tokens                   0.01  J/JW/JWIED/HTML-EP-0.2011.tar.gz
 HTML::EP::Wizard                 0.1127  J/JW/JWIED/Wizard-0.1006.tar.gz
 HTML::ERuby                        0.02  I/IK/IKEBE/HTML-ERuby-0.02.tar.gz
-HTML::Escape                       1.11  T/TO/TOKUHIROM/HTML-Escape-1.11.tar.gz
-HTML::Escape::PurePerl            undef  T/TO/TOKUHIROM/HTML-Escape-1.11.tar.gz
+HTML::Escape                       1.12  T/TO/TOKUHIROM/HTML-Escape-1.12.tar.gz
+HTML::Escape::PurePerl            undef  T/TO/TOKUHIROM/HTML-Escape-1.12.tar.gz
 HTML::EscapeEvil                   0.05  H/HO/HOLLY/HTML-EscapeEvil-0.05.tar.gz
 HTML::EscapeEvil::AllowAll         0.05  H/HO/HOLLY/HTML-EscapeEvil-AllowAll-0.05.tar.gz
 HTML::Expander                      2.7  C/CA/CADE/HTML-Expander-2.7.tar.gz
@@ -157829,7 +157829,7 @@ Net::DNS::Native::Handle           0.22  O/OL/OLEG/Net-DNS-Native-0.22.tar.gz
 Net::DNS::Nslookup                 0.03  G/GR/GREENPAU/Net-DNS-Nslookup-0.03.tar.gz
 Net::DNS::Packet                   2003  N/NL/NLNETLABS/Net-DNS-1.57.tar.gz
 Net::DNS::Parameters               2059  N/NL/NLNETLABS/Net-DNS-1.57.tar.gz
-Net::DNS::Paranoid                 0.11  T/TO/TOKUHIROM/Net-DNS-Paranoid-0.11.tar.gz
+Net::DNS::Paranoid                 0.12  T/TO/TOKUHIROM/Net-DNS-Paranoid-0.12.tar.gz
 Net::DNS::QueryID                  0.02  M/MI/MIKER/Net-DNS-QueryID-0.02.tar.gz
 Net::DNS::Question                 2002  N/NL/NLNETLABS/Net-DNS-1.57.tar.gz
 Net::DNS::Resolver                 2017  N/NL/NLNETLABS/Net-DNS-1.57.tar.gz
@@ -233533,16 +233533,16 @@ SQL::Load::Method                 undef  L/LT/LTM/SQL-Load-0.06.tar.gz
 SQL::Load::Util                   undef  L/LT/LTM/SQL-Load-0.06.tar.gz
 SQL::Loader                        0.02  B/BE/BENH/SQL-Loader-0.02.tar.gz
 SQL::Loader::MySQL                 0.01  B/BE/BENH/SQL-Loader-0.02.tar.gz
-SQL::Maker                         1.22  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
-SQL::Maker::Condition             undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
-SQL::Maker::Plugin::InsertMulti   undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
-SQL::Maker::Plugin::InsertOnDuplicate undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
+SQL::Maker                         1.23  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
+SQL::Maker::Condition             undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
+SQL::Maker::Plugin::InsertMulti   undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
+SQL::Maker::Plugin::InsertOnDuplicate undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
 SQL::Maker::Plugin::JoinSelect     0.03  S/SO/SONGMU/SQL-Maker-Plugin-JoinSelect-0.03.tar.gz
-SQL::Maker::Select                undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
-SQL::Maker::Select::Oracle        undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
-SQL::Maker::SelectSet             undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
-SQL::Maker::SQLType               undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
-SQL::Maker::Util                  undef  T/TO/TOKUHIROM/SQL-Maker-1.22.tar.gz
+SQL::Maker::Select                undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
+SQL::Maker::Select::Oracle        undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
+SQL::Maker::SelectSet             undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
+SQL::Maker::SQLType               undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
+SQL::Maker::Util                  undef  T/TO/TOKUHIROM/SQL-Maker-1.23.tar.gz
 SQL::NamedPlaceholder              0.10  S/SA/SATOH/SQL-NamedPlaceholder-0.10.tar.gz
 SQL::Object                        0.01  N/NE/NEKOKAK/SQL-Object-0.01.tar.gz
 SQL::Object::Interp                0.04  N/NA/NARAZAKA/SQL-Object-Interp/SQL-Object-Interp-0.04.tar.gz
