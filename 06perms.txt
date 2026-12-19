@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684528
+Line-Count:  684548
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 20:56:07 GMT
+Date:        Sat, 19 Dec 2026 21:29:15 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -439961,6 +439961,18 @@ PDL::Lvalue,LUKKA,c
 PDL::Lvalue,PERLDL,c
 PDL::Lvalue,ZMUGHAL,c
 PDL::ML,CJCOLLIER,f
+PDL::ML::A2A,CJCOLLIER,f
+PDL::ML::A2A::AgentCard,CJCOLLIER,f
+PDL::ML::A2A::Client,CJCOLLIER,f
+PDL::ML::A2A::Server,CJCOLLIER,f
+PDL::ML::A2A::Transport::GRPC,CJCOLLIER,f
+PDL::ML::Agent,CJCOLLIER,f
+PDL::ML::Agent::Context,CJCOLLIER,f
+PDL::ML::Agent::Loop,CJCOLLIER,f
+PDL::ML::Agent::ToolRegistry,CJCOLLIER,f
+PDL::ML::Agent::Trace,CJCOLLIER,f
+PDL::ML::DataLoader,CJCOLLIER,f
+PDL::ML::Dataset,CJCOLLIER,f
 PDL::ML::Engine::LibTorch,CJCOLLIER,f
 PDL::ML::Engine::LibTorch::AdamW,CJCOLLIER,f
 PDL::ML::Engine::LibTorch::LoRA,CJCOLLIER,f
@@ -439979,6 +439991,8 @@ PDL::ML::Hub,CJCOLLIER,f
 PDL::ML::Metrics,CJCOLLIER,c
 PDL::ML::Metrics,ETJ,f
 PDL::ML::Metrics,ZMUGHAL,c
+PDL::ML::NDArray,CJCOLLIER,f
+PDL::ML::NDArray::Backend::CPU,CJCOLLIER,f
 PDL::ML::Preprocess,CJCOLLIER,c
 PDL::ML::Preprocess,ETJ,f
 PDL::ML::Preprocess,ZMUGHAL,c
@@ -439997,8 +440011,14 @@ PDL::ML::Serve::Adapter::OpenAI,CJCOLLIER,f
 PDL::ML::Serve::MemoryGuard,CJCOLLIER,f
 PDL::ML::Token::SentencePiece,CJCOLLIER,f
 PDL::ML::Token::Tokenisers,CJCOLLIER,f
+PDL::ML::Transformers,CJCOLLIER,f
+PDL::ML::Transformers::AutoConfig,CJCOLLIER,f
+PDL::ML::Transformers::AutoProcessor,CJCOLLIER,f
+PDL::ML::Transformers::AutoTokenizer,CJCOLLIER,f
 PDL::ML::Vector::FAISS,CJCOLLIER,f
 PDL::ML::Vector::FAISS::Index,CJCOLLIER,f
+PDL::ML::Vision,CJCOLLIER,f
+PDL::ML::Vision::Transforms,CJCOLLIER,f
 PDL::Math,CSOE,c
 PDL::Math,DJERIUS,c
 PDL::Math,ETJ,f
