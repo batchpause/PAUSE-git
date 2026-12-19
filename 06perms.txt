@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684455
+Line-Count:  684484
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 19:42:14 GMT
+Date:        Sat, 19 Dec 2026 20:17:19 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -22678,12 +22678,14 @@ App::SeismicUnixGui::big_streams::iSuvelan,GLLORE,f
 App::SeismicUnixGui::big_streams::iTopMute,GLLORE,f
 App::SeismicUnixGui::big_streams::iTopMutePicks2par,GLLORE,f
 App::SeismicUnixGui::big_streams::iVA,GLLORE,f
+App::SeismicUnixGui::big_streams::iVelocityAnalysis,GLLORE,f
 App::SeismicUnixGui::big_streams::iVpicks2par,GLLORE,f
 App::SeismicUnixGui::big_streams::iVrms2Vint,GLLORE,f
 App::SeismicUnixGui::big_streams::iWrite_All_iva_out,GLLORE,f
 App::SeismicUnixGui::big_streams::immodpg,GLLORE,f
 App::SeismicUnixGui::big_streams::immodpg_global_constants,GLLORE,f
 App::SeismicUnixGui::big_streams::pre_built_big_stream,GLLORE,f
+App::SeismicUnixGui::big_streams::specfem2d_global_constants,GLLORE,f
 App::SeismicUnixGui::configs::big_streams::BackupProject_config,GLLORE,f
 App::SeismicUnixGui::configs::big_streams::Project_config,GLLORE,f
 App::SeismicUnixGui::configs::big_streams::RestoreProject_config,GLLORE,f
@@ -22696,9 +22698,13 @@ App::SeismicUnixGui::configs::big_streams::iPick_config,GLLORE,f
 App::SeismicUnixGui::configs::big_streams::iSpectralAnalysis_config,GLLORE,f
 App::SeismicUnixGui::configs::big_streams::iTopMute_config,GLLORE,f
 App::SeismicUnixGui::configs::big_streams::iVA_config,GLLORE,f
+App::SeismicUnixGui::configs::big_streams::iVelocityAnalysis_config,GLLORE,f
 App::SeismicUnixGui::configs::big_streams::immodpg_config,GLLORE,f
 App::SeismicUnixGui::developer::code::sunix::prog_doc2pm,GLLORE,f
+App::SeismicUnixGui::developer::code::sunix::sfdoc,GLLORE,f
+App::SeismicUnixGui::developer::code::sunix::sfdoc2pm_nameNcategory,GLLORE,f
 App::SeismicUnixGui::developer::code::sunix::sudoc,GLLORE,f
+App::SeismicUnixGui::developer::code::sunix::sudoc2pm_nameNcategory,GLLORE,f
 App::SeismicUnixGui::developer::code::sunix::sudoc2pm_nameNnumber,GLLORE,f
 App::SeismicUnixGui::developer::code::sunix::sunix_package,GLLORE,f
 App::SeismicUnixGui::developer::code::sunix::sunix_package_Step,GLLORE,f
@@ -22717,6 +22723,7 @@ App::SeismicUnixGui::developer::code::sunix::sunix_spec,GLLORE,f
 App::SeismicUnixGui::developer::code::sunix::sustkvel_changes,GLLORE,f
 App::SeismicUnixGui::developer::code::sunix::update,GLLORE,f
 App::SeismicUnixGui::geopsy::dinver,GLLORE,f
+App::SeismicUnixGui::geopsy::gpdc2specfem2d,GLLORE,f
 App::SeismicUnixGui::geopsy::gpdcreport,GLLORE,f
 App::SeismicUnixGui::geopsy::gphistogram,GLLORE,f
 App::SeismicUnixGui::geopsy::gpprofile,GLLORE,f
@@ -22742,7 +22749,10 @@ App::SeismicUnixGui::messages::SuMessages,GLLORE,f
 App::SeismicUnixGui::messages::color_listbox_messages,GLLORE,f
 App::SeismicUnixGui::messages::flows_messages,GLLORE,f
 App::SeismicUnixGui::messages::help_button_messages,GLLORE,f
+App::SeismicUnixGui::messages::iBottomMute_messages,GLLORE,f
 App::SeismicUnixGui::messages::iPick_messages,GLLORE,f
+App::SeismicUnixGui::messages::iTopMute_messages,GLLORE,f
+App::SeismicUnixGui::messages::iVelocityAnalysis_messages,GLLORE,f
 App::SeismicUnixGui::messages::immodpg_messages,GLLORE,f
 App::SeismicUnixGui::messages::message_director,GLLORE,f
 App::SeismicUnixGui::messages::null_messages,GLLORE,f
@@ -22780,6 +22790,7 @@ App::SeismicUnixGui::misc::file_dialog,GLLORE,f
 App::SeismicUnixGui::misc::files_LSU,GLLORE,f
 App::SeismicUnixGui::misc::flow,GLLORE,f
 App::SeismicUnixGui::misc::flow_widgets,GLLORE,f
+App::SeismicUnixGui::misc::geometry,GLLORE,f
 App::SeismicUnixGui::misc::geometry_pack,GLLORE,f
 App::SeismicUnixGui::misc::green_flow,GLLORE,f
 App::SeismicUnixGui::misc::grey_flow,GLLORE,f
@@ -22790,6 +22801,7 @@ App::SeismicUnixGui::misc::label_boxes,GLLORE,f
 App::SeismicUnixGui::misc::manage_dirs_by,GLLORE,f
 App::SeismicUnixGui::misc::manage_files_by,GLLORE,f
 App::SeismicUnixGui::misc::manage_files_by2,GLLORE,f
+App::SeismicUnixGui::misc::manage_text_by,GLLORE,f
 App::SeismicUnixGui::misc::message,GLLORE,f
 App::SeismicUnixGui::misc::mkparfile,GLLORE,f
 App::SeismicUnixGui::misc::name,GLLORE,f
@@ -22821,6 +22833,7 @@ App::SeismicUnixGui::misc::param_sunix,GLLORE,f
 App::SeismicUnixGui::misc::param_widgets,GLLORE,f
 App::SeismicUnixGui::misc::param_widgets4pre_built_streams,GLLORE,f
 App::SeismicUnixGui::misc::param_widgets_blue,GLLORE,f
+App::SeismicUnixGui::misc::param_widgets_color,GLLORE,f
 App::SeismicUnixGui::misc::param_widgets_green,GLLORE,f
 App::SeismicUnixGui::misc::param_widgets_grey,GLLORE,f
 App::SeismicUnixGui::misc::param_widgets_neutral,GLLORE,f
@@ -22924,6 +22937,8 @@ App::SeismicUnixGui::specs::data::segdread_spec,GLLORE,f
 App::SeismicUnixGui::specs::data::segyread_spec,GLLORE,f
 App::SeismicUnixGui::specs::data::segyscan_spec,GLLORE,f
 App::SeismicUnixGui::specs::data::segywrite_spec,GLLORE,f
+App::SeismicUnixGui::specs::data::sfget_spec,GLLORE,f
+App::SeismicUnixGui::specs::data::sfsegyread_spec,GLLORE,f
 App::SeismicUnixGui::specs::data::suoldtonew_spec,GLLORE,f
 App::SeismicUnixGui::specs::data::supack1_spec,GLLORE,f
 App::SeismicUnixGui::specs::data::supack2_spec,GLLORE,f
@@ -22966,6 +22981,7 @@ App::SeismicUnixGui::specs::header::segyclean_spec,GLLORE,f
 App::SeismicUnixGui::specs::header::segyhdrmod_spec,GLLORE,f
 App::SeismicUnixGui::specs::header::segyhdrs_spec,GLLORE,f
 App::SeismicUnixGui::specs::header::setbhed_spec,GLLORE,f
+App::SeismicUnixGui::specs::header::sfget_spec,GLLORE,f
 App::SeismicUnixGui::specs::header::su3dchart_spec,GLLORE,f
 App::SeismicUnixGui::specs::header::suabshw_spec,GLLORE,f
 App::SeismicUnixGui::specs::header::suaddhead_spec,GLLORE,f
@@ -23095,6 +23111,7 @@ App::SeismicUnixGui::specs::plot::psmovie_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::pswigb_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::pswigp_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::scmap_spec,GLLORE,f
+App::SeismicUnixGui::specs::plot::sfimage_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::spsplot_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::supscontour_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::supscube_spec,GLLORE,f
@@ -23119,6 +23136,7 @@ App::SeismicUnixGui::specs::plot::xmovie_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::xpicker,GLLORE,f
 App::SeismicUnixGui::specs::plot::xpicker_spec,GLLORE,f
 App::SeismicUnixGui::specs::plot::xwigb_spec,GLLORE,f
+App::SeismicUnixGui::specs::shapeNcut::sfwindow_spec,GLLORE,f
 App::SeismicUnixGui::specs::shapeNcut::suattributes_spec,GLLORE,f
 App::SeismicUnixGui::specs::shapeNcut::suflip_spec,GLLORE,f
 App::SeismicUnixGui::specs::shapeNcut::sugain_spec,GLLORE,f
@@ -23152,9 +23170,11 @@ App::SeismicUnixGui::specs::statsMath::suinterp_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::sumax_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::sumean_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::sumix_spec,GLLORE,f
+App::SeismicUnixGui::specs::statsMath::sunormalize_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::suop2_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::suop_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::susort_spec,GLLORE,f
+App::SeismicUnixGui::specs::statsMath::suweight_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::suxcor_spec,GLLORE,f
 App::SeismicUnixGui::specs::statsMath::suxmax_spec,GLLORE,f
 App::SeismicUnixGui::specs::transform::dctcomp_spec,GLLORE,f
@@ -23170,6 +23190,7 @@ App::SeismicUnixGui::specs::transform::suicepstrum_spec,GLLORE,f
 App::SeismicUnixGui::specs::transform::suifft_spec,GLLORE,f
 App::SeismicUnixGui::specs::transform::suminphase_spec,GLLORE,f
 App::SeismicUnixGui::specs::transform::suphasevel_spec,GLLORE,f
+App::SeismicUnixGui::specs::transform::suradon_spec,GLLORE,f
 App::SeismicUnixGui::specs::transform::suspecfx_spec,GLLORE,f
 App::SeismicUnixGui::specs::transform::sutaup_spec,GLLORE,f
 App::SeismicUnixGui::specs::well::las2su_spec,GLLORE,f
@@ -23220,6 +23241,8 @@ App::SeismicUnixGui::sunix::data::segdread,GLLORE,f
 App::SeismicUnixGui::sunix::data::segyread,GLLORE,f
 App::SeismicUnixGui::sunix::data::segyscan,GLLORE,f
 App::SeismicUnixGui::sunix::data::segywrite,GLLORE,f
+App::SeismicUnixGui::sunix::data::sfget,GLLORE,f
+App::SeismicUnixGui::sunix::data::sfsegyread,GLLORE,f
 App::SeismicUnixGui::sunix::data::suoldtonew,GLLORE,f
 App::SeismicUnixGui::sunix::data::supack1,GLLORE,f
 App::SeismicUnixGui::sunix::data::supack2,GLLORE,f
@@ -23263,6 +23286,7 @@ App::SeismicUnixGui::sunix::header::segyclean,GLLORE,f
 App::SeismicUnixGui::sunix::header::segyhdrmod,GLLORE,f
 App::SeismicUnixGui::sunix::header::segyhdrs,GLLORE,f
 App::SeismicUnixGui::sunix::header::setbhed,GLLORE,f
+App::SeismicUnixGui::sunix::header::sfget,GLLORE,f
 App::SeismicUnixGui::sunix::header::su3dchart,GLLORE,f
 App::SeismicUnixGui::sunix::header::suabshw,GLLORE,f
 App::SeismicUnixGui::sunix::header::suaddhead,GLLORE,f
@@ -23393,6 +23417,7 @@ App::SeismicUnixGui::sunix::plot::psmovie,GLLORE,f
 App::SeismicUnixGui::sunix::plot::pswigb,GLLORE,f
 App::SeismicUnixGui::sunix::plot::pswigp,GLLORE,f
 App::SeismicUnixGui::sunix::plot::scmap,GLLORE,f
+App::SeismicUnixGui::sunix::plot::sfimage,GLLORE,f
 App::SeismicUnixGui::sunix::plot::spsplot,GLLORE,f
 App::SeismicUnixGui::sunix::plot::supscontour,GLLORE,f
 App::SeismicUnixGui::sunix::plot::supscube,GLLORE,f
@@ -23416,6 +23441,7 @@ App::SeismicUnixGui::sunix::plot::ximage,GLLORE,f
 App::SeismicUnixGui::sunix::plot::xmovie,GLLORE,f
 App::SeismicUnixGui::sunix::plot::xpicker,GLLORE,f
 App::SeismicUnixGui::sunix::plot::xwigb,GLLORE,f
+App::SeismicUnixGui::sunix::shapeNcut::sfwindow,GLLORE,f
 App::SeismicUnixGui::sunix::shapeNcut::suflip,GLLORE,f
 App::SeismicUnixGui::sunix::shapeNcut::sugain,GLLORE,f
 App::SeismicUnixGui::sunix::shapeNcut::sugprfb,GLLORE,f
@@ -23451,9 +23477,11 @@ App::SeismicUnixGui::sunix::statsMath::suinterp,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::sumax,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::sumean,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::sumix,GLLORE,f
+App::SeismicUnixGui::sunix::statsMath::sunormalize,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::suop,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::suop2,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::surms,GLLORE,f
+App::SeismicUnixGui::sunix::statsMath::suweight,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::suxcor,GLLORE,f
 App::SeismicUnixGui::sunix::statsMath::suxmax,GLLORE,f
 App::SeismicUnixGui::sunix::transform::dctcomp,GLLORE,f
@@ -23469,6 +23497,7 @@ App::SeismicUnixGui::sunix::transform::suicepstrum,GLLORE,f
 App::SeismicUnixGui::sunix::transform::suifft,GLLORE,f
 App::SeismicUnixGui::sunix::transform::suminphase,GLLORE,f
 App::SeismicUnixGui::sunix::transform::suphasevel,GLLORE,f
+App::SeismicUnixGui::sunix::transform::suradon,GLLORE,f
 App::SeismicUnixGui::sunix::transform::suspecfk,GLLORE,f
 App::SeismicUnixGui::sunix::transform::suspecfx,GLLORE,f
 App::SeismicUnixGui::sunix::transform::sutaup,GLLORE,f
