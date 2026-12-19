@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684452
+Line-Count:  684455
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 18:55:47 GMT
+Date:        Sat, 19 Dec 2026 19:42:14 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -554171,9 +554171,12 @@ Pheno::Ranker::Align,MRUEDA,f
 Pheno::Ranker::CLI,MRUEDA,f
 Pheno::Ranker::Compare,MRUEDA,f
 Pheno::Ranker::Compare::Alignment,MRUEDA,f
+Pheno::Ranker::Compare::Compact,MRUEDA,f
 Pheno::Ranker::Compare::Encoding,MRUEDA,f
+Pheno::Ranker::Compare::Inverted,MRUEDA,f
 Pheno::Ranker::Compare::Matrix,MRUEDA,f
 Pheno::Ranker::Compare::Ontology,MRUEDA,f
+Pheno::Ranker::Compare::Packed,MRUEDA,f
 Pheno::Ranker::Compare::Prepare,MRUEDA,f
 Pheno::Ranker::Compare::Prune,MRUEDA,f
 Pheno::Ranker::Compare::Rank,MRUEDA,f
