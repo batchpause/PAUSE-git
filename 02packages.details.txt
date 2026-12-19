@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277353
-Last-Updated: Sat, 19 Dec 2026 17:29:02 GMT
+Line-Count:   277356
+Last-Updated: Sat, 19 Dec 2026 17:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -54754,18 +54754,18 @@ Data::BT::PhoneBill                1.00  T/TM/TMTM/Data-BT-PhoneBill-1.00.tar.gz
 Data::BT::PhoneBill::_Call         1.00  T/TM/TMTM/Data-BT-PhoneBill-1.00.tar.gz
 Data::Bucketeer                   0.006  R/RJ/RJBS/Data-Bucketeer-0.006.tar.gz
 Data::Buffer                       0.06  T/TI/TIMLEGGE/Data-Buffer-0.06.tar.gz
-Data::Buffer::Shared               0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::F32          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::F64          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::I16          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::I32          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::I64          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::I8           0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::Str          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::U16          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::U32          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::U64          0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
-Data::Buffer::Shared::U8           0.10  E/EG/EGOR/Data-Buffer-Shared-0.10.tar.gz
+Data::Buffer::Shared               0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::F32          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::F64          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::I16          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::I32          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::I64          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::I8           0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::Str          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::U16          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::U32          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::U64          0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
+Data::Buffer::Shared::U8           0.11  E/EG/EGOR/Data-Buffer-Shared-0.11.tar.gz
 Data::Bvec                         1.01  B/BB/BBAXTER/Data-Bvec-1.01.tar.gz
 Data::BytesLocker              v1.0.8.0  A/AJ/AJGB/Crypt-NaCl-Sodium-1.0.8.0.tar.gz
 Data::CapabilityBased          0.001000  M/MS/MSTROUT/Data-CapabilityBased-0.001000.tar.gz
@@ -55091,7 +55091,7 @@ Data::Dataset::Classic::Adapter::PDL::Matrix 0.001  P/PA/PABLROD/Data-Dataset-Cl
 Data::Dataset::Classic::Anscombe  0.001  P/PA/PABLROD/Data-Dataset-Classic-0.001.tar.gz
 Data::Dataset::Classic::Iris      0.001  P/PA/PABLROD/Data-Dataset-Classic-0.001.tar.gz
 Data::Dataset::Classic::Titanic  0.0103  G/GE/GENE/Data-Dataset-Classic-Titanic-0.0103.tar.gz
-Data::DDSketch::Shared             0.05  E/EG/EGOR/Data-DDSketch-Shared-0.05.tar.gz
+Data::DDSketch::Shared             0.06  E/EG/EGOR/Data-DDSketch-Shared-0.06.tar.gz
 Data::Debug                        0.04  G/GE/GEISTBERG/Data-Debug-0.04.tar.gz
 Data::DEC                          0.03  K/KI/KITOMER/Data-DEC-0.03.tar.gz
 Data::DEC::Declaration            undef  K/KI/KITOMER/Data-DEC-0.03.tar.gz
@@ -55607,7 +55607,7 @@ Data::Hexify                       1.00  J/JV/JV/Data-Hexify-1.00.tar.gz
 Data::Hierarchy                    0.34  C/CL/CLKAO/Data-Hierarchy-0.34.tar.gz
 Data::Hierarchy::Relative          0.34  C/CL/CLKAO/Data-Hierarchy-0.34.tar.gz
 Data::Hierarchy::Traverser         0.01  T/TI/TIGERPERL/Data-Hierarchy-Traverser-0.01.tar.gz
-Data::HierTimingWheel::Shared      0.05  E/EG/EGOR/Data-HierTimingWheel-Shared-0.05.tar.gz
+Data::HierTimingWheel::Shared      0.06  E/EG/EGOR/Data-HierTimingWheel-Shared-0.06.tar.gz
 Data::Histogram::Shared            0.07  E/EG/EGOR/Data-Histogram-Shared-0.07.tar.gz
 Data::Hive                        1.015  R/RJ/RJBS/Data-Hive-1.015.tar.gz
 Data::Hive::PathPacker            1.015  R/RJ/RJBS/Data-Hive-1.015.tar.gz
@@ -56112,7 +56112,7 @@ Data::Inspect                      0.05  O/OW/OWL/Data-Inspect-0.05.tar.gz
 Data::Integer                     0.007  R/RR/RRWO/Data-Integer-0.007.tar.gz
 Data::Interactive::Inspect         0.07  T/TL/TLINDEN/Data-Interactive-Inspect-0.07.tar.gz
 Data::Intern::Shared               0.07  E/EG/EGOR/Data-Intern-Shared-0.07.tar.gz
-Data::IntervalTree::Shared         0.05  E/EG/EGOR/Data-IntervalTree-Shared-0.05.tar.gz
+Data::IntervalTree::Shared         0.06  E/EG/EGOR/Data-IntervalTree-Shared-0.06.tar.gz
 Data::IO                         0.0006  F/FE/FERREIRA/Template-Process-0.0006.tar.gz
 Data::IPV4::Range::Parse           1.05  A/AK/AKALINUX/Data-IPV4-Range-Parse-1.05.tar.gz
 Data::ISO8583                      2.44  C/CA/CADE/Data-ISO8583-2.44.tar.gz
@@ -56139,7 +56139,7 @@ Data::JSONSchema::Ajv::src::06     0.09  O/OL/OLEG/Data-JSONSchema-Ajv-0.09.tar.
 Data::JSONSchema::Ajv::Types       0.04  S/SA/SARGIE/Data-JSONSchema-Ajv-0.04.tar.gz
 Data::JSONSchema::Ajv::Validator   0.09  O/OL/OLEG/Data-JSONSchema-Ajv-0.09.tar.gz
 Data::Kanji::Kanjidic              0.17  B/BK/BKB/Data-Kanji-Kanjidic-0.17.tar.gz
-Data::KDTree::Shared               0.05  E/EG/EGOR/Data-KDTree-Shared-0.05.tar.gz
+Data::KDTree::Shared               0.06  E/EG/EGOR/Data-KDTree-Shared-0.06.tar.gz
 Data::KeyDiff                     0.021  R/RK/RKRIMEN/Data-KeyDiff-0.021.tar.gz
 Data::KeyDiff::Element            undef  R/RK/RKRIMEN/Data-KeyDiff-0.021.tar.gz
 Data::Keys                         0.04  J/JK/JKUTEJ/Data-Keys-0.04.tar.gz
@@ -56423,7 +56423,7 @@ Data::Multihash                    0.03  R/RI/RIGHTFOLD/Data-Multihash-0.03-fix.
 Data::MultiValuedHash             1.081  D/DU/DUNCAND/Data-MultiValuedHash-1.081.tar.gz
 Data::Munge                       0.111  M/MA/MAUKE/Data-Munge-0.111.tar.gz
 Data::Navigation::Item             0.02  S/SK/SKIM/Data-Navigation-Item-0.02.tar.gz
-Data::NDArray::Shared              0.07  E/EG/EGOR/Data-NDArray-Shared-0.07.tar.gz
+Data::NDArray::Shared              0.08  E/EG/EGOR/Data-NDArray-Shared-0.08.tar.gz
 Data::Nest                         0.06  M/MU/MUDDYDIXN/Data-Nest-0.06.tar.gz
 Data::Nested                       3.12  S/SB/SBECK/Data-Nested-3.12.tar.gz
 Data::Nested::Multiele             3.12  S/SB/SBECK/Data-Nested-3.12.tar.gz
@@ -57382,8 +57382,8 @@ Data::Pokemon::Go::Skill          undef  W/WO/WORTHMINE/Data-Pokemon-Go-0.14.tar
 Data::Polipo                       0.02  T/TO/TORU/Data-Polipo-0.02.tar.gz
 Data::Polymorph                    0.01  L/LI/LIEUTAR/Data-Polymorph-0.01.tar.gz
 Data::Pond                        0.006  D/DB/DBOOK/Data-Pond-0.006.tar.gz
-Data::Pool::Shared                 0.11  E/EG/EGOR/Data-Pool-Shared-0.11.tar.gz
-Data::Pool::Shared::Guard          0.11  E/EG/EGOR/Data-Pool-Shared-0.11.tar.gz
+Data::Pool::Shared                 0.12  E/EG/EGOR/Data-Pool-Shared-0.12.tar.gz
+Data::Pool::Shared::Guard          0.12  E/EG/EGOR/Data-Pool-Shared-0.12.tar.gz
 Data::Power::FaultDetectorBase     0.01  P/PY/PYH/Data-Power-FaultDetectorBase-0.01.tgz
 Data::Power::Inspection            0.07  P/PY/PYH/Data-Power-Inspection-0.07.tgz
 Data::PowerSet                     0.05  D/DL/DLAND/Data-PowerSet-0.05.tar.gz
@@ -57493,11 +57493,12 @@ Data::Query                       undef  M/MS/MSTROUT/Data-CapabilityBased-0.001
 Data::Queue                      1.0002  A/AK/AKALINUX/Data-Queue-1.0002.tar.gz
 Data::Queue::Batch                 0.04  I/IL/ILLO/Data-Queue-Batch-0.04.tar.gz
 Data::Queue::Persistent            0.13  R/RE/REVMISCHA/Data-Queue-Persistent-0.13.tar.gz
-Data::Queue::Shared                0.12  E/EG/EGOR/Data-Queue-Shared-0.12.tar.gz
-Data::Queue::Shared::Int           0.12  E/EG/EGOR/Data-Queue-Shared-0.12.tar.gz
-Data::Queue::Shared::Int16         0.12  E/EG/EGOR/Data-Queue-Shared-0.12.tar.gz
-Data::Queue::Shared::Int32         0.12  E/EG/EGOR/Data-Queue-Shared-0.12.tar.gz
-Data::Queue::Shared::Str           0.12  E/EG/EGOR/Data-Queue-Shared-0.12.tar.gz
+Data::Queue::Shared                0.13  E/EG/EGOR/Data-Queue-Shared-0.13.tar.gz
+Data::Queue::Shared::Int           0.13  E/EG/EGOR/Data-Queue-Shared-0.13.tar.gz
+Data::Queue::Shared::Int16         0.13  E/EG/EGOR/Data-Queue-Shared-0.13.tar.gz
+Data::Queue::Shared::Int32         0.13  E/EG/EGOR/Data-Queue-Shared-0.13.tar.gz
+Data::Queue::Shared::Rec           0.13  E/EG/EGOR/Data-Queue-Shared-0.13.tar.gz
+Data::Queue::Shared::Str           0.13  E/EG/EGOR/Data-Queue-Shared-0.13.tar.gz
 Data::QuickMemoPlus::Reader        0.12  B/BS/BSHIELDS/Data-QuickMemoPlus-Reader-0.12.tar.gz
 Data::Radius                   1.002009  P/PO/PORTAONE/Data-Radius-1.2.9.tar.gz
 Data::Radius::Constants           undef  P/PO/PORTAONE/Data-Radius-1.2.9.tar.gz
@@ -57781,7 +57782,7 @@ Data::Riak::Types                   2.0  F/FL/FLORA/Data-Riak-2.0.tar.gz
 Data::Riak::Util::MapCount          2.0  F/FL/FLORA/Data-Riak-2.0.tar.gz
 Data::Riak::Util::ReduceCount       2.0  F/FL/FLORA/Data-Riak-2.0.tar.gz
 Data::RingBuffer                   0.02  Z/ZH/ZHMYLOVE/Data-RingBuffer-0.02.tar.gz
-Data::RingBuffer::Shared           0.08  E/EG/EGOR/Data-RingBuffer-Shared-0.08.tar.gz
+Data::RingBuffer::Shared           0.09  E/EG/EGOR/Data-RingBuffer-Shared-0.09.tar.gz
 Data::RingBuffer::Time             0.02  Z/ZH/ZHMYLOVE/Data-RingBuffer-Time-0.02.tar.gz
 Data::Rlist                        1.44  A/AS/ASPINDLER/Data-Rlist-1.44.tar.gz
 Data::Rmap                         0.65  B/BO/BOWMANBS/Data-Rmap-0.65.tar.gz
@@ -58413,21 +58414,21 @@ Data::SExpression::Cons           undef  N/NE/NELHAGE/Data-SExpression-0.41.tar.
 Data::SExpression::Parser          1.05  N/NE/NELHAGE/Data-SExpression-0.41.tar.gz
 Data::SExpression::Symbol         undef  N/NE/NELHAGE/Data-SExpression-0.41.tar.gz
 Data::SExpression::Xen         0.000002  E/EW/EWINDISCH/Data-SExpression-Xen-0.0.2.tar.gz
-Data::Shared                       0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter              0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter::Indexed     0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter::Keyed       0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter::Map         0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter::Queue       0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter::Set         0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter::Sketch      0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Adapter::Sync        0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Compiled             0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Composite            0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Manifest             0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Node                 0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Registry             0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
-Data::Shared::Storage              0.02  E/EG/EGOR/Data-Shared-0.02.tar.gz
+Data::Shared                       0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter              0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter::Indexed     0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter::Keyed       0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter::Map         0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter::Queue       0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter::Set         0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter::Sketch      0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Adapter::Sync        0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Compiled             0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Composite            0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Manifest             0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Node                 0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Registry             0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
+Data::Shared::Storage              0.03  E/EG/EGOR/Data-Shared-0.03.tar.gz
 Data::Shark                        v2.1  B/BI/BILLWALZ/Data-Shark-v2.1.0.tar.gz
 Data::Shark::DBI                   v2.1  B/BI/BILLWALZ/Data-Shark-v2.1.0.tar.gz
 Data::Shark::DIO                   v2.2  B/BI/BILLWALZ/Data-Shark-v2.1.0.tar.gz
@@ -58488,7 +58489,7 @@ Data::SortedSet::Shared            0.08  E/EG/EGOR/Data-SortedSet-Shared-0.08.ta
 Data::SortedSet::Shared::Strings   0.08  E/EG/EGOR/Data-SortedSet-Shared-0.08.tar.gz
 Data::Sorting                       0.9  E/EV/EVO/Data-Sorting-0.9.tar.gz
 Data::SPath                      0.0004  S/SA/SABECK/Data-SPath-0.0004.tar.gz
-Data::SpatialHash::Shared          0.07  E/EG/EGOR/Data-SpatialHash-Shared-0.07.tar.gz
+Data::SpatialHash::Shared          0.08  E/EG/EGOR/Data-SpatialHash-Shared-0.08.tar.gz
 Data::SplitSerializer              0.91  B/BB/BBYRD/Data-SplitSerializer-0.91.tar.gz
 Data::SpreadPagination         0.001002  K/KN/KNEW/Data-SpreadPagination-0.1.2.tar.gz
 Data::SSHPubkey                    1.00  J/JM/JMATES/Data-SSHPubkey-1.00.tar.gz
@@ -58565,6 +58566,7 @@ Data::Stream::Bulk::Util           0.11  D/DO/DOY/Data-Stream-Bulk-0.11.tar.gz
 Data::StreamDeserializer           0.06  U/UN/UNERA/Data-StreamDeserializer-0.06.tar.gz
 Data::StreamSerializer             0.07  U/UN/UNERA/Data-StreamSerializer-0.07.tar.gz
 Data::Struct                      1.701  J/JV/JV/Data-Struct-1.701.tar.gz
+Data::Struct::Shared               0.01  E/EG/EGOR/Data-Struct-Shared-0.01.tar.gz
 Data::Structure::Deserialize::Auto 1.01  T/TY/TYRRMINAL/Data-Structure-Deserialize-Auto-1.01.tar.gz
 Data::Structure::Util              0.16  A/AN/ANDYA/Data-Structure-Util-0.16.tar.gz
 Data::STUID                        0.01  D/DM/DMAKI/Data-STUID-0.01.tar.gz
@@ -58574,15 +58576,15 @@ Data::STUID::Server                   0  D/DM/DMAKI/Data-STUID-0.01.tar.gz
 Data::Swap                         0.08  X/XM/XMATH/Data-Swap-0.08.tar.gz
 Data::Sync                         0.08  C/CC/CCOLBOURN/Data-Sync/Data-Sync-0.08.tar.gz
 Data::Sync::Advanced              undef  C/CC/CCOLBOURN/Data-Sync/Data-Sync-0.08.tar.gz
-Data::Sync::Shared                 0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::Barrier        0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::Condvar        0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::Condvar::Guard 0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::Once           0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::RWLock         0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::RWLock::Guard  0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::Semaphore      0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
-Data::Sync::Shared::Semaphore::Guard 0.11  E/EG/EGOR/Data-Sync-Shared-0.11.tar.gz
+Data::Sync::Shared                 0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::Barrier        0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::Condvar        0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::Condvar::Guard 0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::Once           0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::RWLock         0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::RWLock::Guard  0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::Semaphore      0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
+Data::Sync::Shared::Semaphore::Guard 0.12  E/EG/EGOR/Data-Sync-Shared-0.12.tar.gz
 Data::Tab                          0.02  M/MI/MICHAEL/Data-Tab-0.02.tar.gz
 Data::Tab::db                      0.02  M/MI/MICHAEL/Data-Tab-0.02.tar.gz
 Data::Table                        1.78  E/EZ/EZDB/Data-Table-1.78.tar.gz
@@ -58701,7 +58703,7 @@ Data::Timeline::Formatter::HTML 1.100860  M/MA/MARCEL/Data-Timeline-1.100860.tar
 Data::Timeline::Formatter::SimpleTable 1.100860  M/MA/MARCEL/Data-Timeline-1.100860.tar.gz
 Data::TimeSeries                   0.53  T/TO/TOMMIE/Data-TimeSeries-0.53.tgz
 Data::TimeSeries::ChronoKey       undef  T/TO/TOMMIE/Data-TimeSeries-0.53.tgz
-Data::TimingWheel::Shared          0.05  E/EG/EGOR/Data-TimingWheel-Shared-0.05.tar.gz
+Data::TimingWheel::Shared          0.06  E/EG/EGOR/Data-TimingWheel-Shared-0.06.tar.gz
 Data::Token                    0.000003  S/SC/SCOTT/Data-Token-v0.0.3.tar.gz
 Data::Toolkit                       1.1  A/AF/AFINDLAY/Data-Toolkit-1.1.tar.gz
 Data::Toolkit::Connector            1.0  A/AF/AFINDLAY/Data-Toolkit-1.1.tar.gz
@@ -58832,6 +58834,7 @@ Data::TreeValidator::Transformations 0.04  C/CY/CYCLES/Data-TreeValidator-0.04.t
 Data::TreeValidator::Types         0.04  C/CY/CYCLES/Data-TreeValidator-0.04.tar.gz
 Data::TreeValidator::Util          0.04  C/CY/CYCLES/Data-TreeValidator-0.04.tar.gz
 Data::Trie                         0.01  H/HA/HAMMOND/data-trie-0.01.tar.gz
+Data::TripleBuffer::Shared         0.01  E/EG/EGOR/Data-TripleBuffer-Shared-0.01.tar.gz
 Data::Tubes                       0.740  P/PO/POLETTIX/Data-Tubes-0.740.tar.gz
 Data::Tubes::Plugin::Parser       0.740  P/PO/POLETTIX/Data-Tubes-0.740.tar.gz
 Data::Tubes::Plugin::Plumbing     0.740  P/PO/POLETTIX/Data-Tubes-0.740.tar.gz

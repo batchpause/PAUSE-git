@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684446
+Line-Count:  684449
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 16:29:21 GMT
+Date:        Sat, 19 Dec 2026 17:41:24 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -121322,6 +121322,7 @@ Data::Queue::Shared,EGOR,f
 Data::Queue::Shared::Int,EGOR,f
 Data::Queue::Shared::Int16,EGOR,f
 Data::Queue::Shared::Int32,EGOR,f
+Data::Queue::Shared::Rec,EGOR,f
 Data::Queue::Shared::Str,EGOR,f
 Data::QuickMemoPlus::Reader,BSHIELDS,f
 Data::Radius,PORTAONE,f
@@ -122974,6 +122975,7 @@ Data::StreamDeserializer,UNERA,f
 Data::StreamSerializer,UNERA,f
 Data::Strify,SOFTDIA,f
 Data::Struct,JV,f
+Data::Struct::Shared,EGOR,f
 Data::Structure::Compare,SSQQ,f
 Data::Structure::Deserialize::Auto,TYRRMINAL,f
 Data::Structure::Util,ANDYA,c
@@ -123347,6 +123349,7 @@ Data::TreeValidator::Transformations,CYCLES,f
 Data::TreeValidator::Types,CYCLES,f
 Data::TreeValidator::Util,CYCLES,f
 Data::Trie,HAMMOND,f
+Data::TripleBuffer::Shared,EGOR,f
 Data::Tubes,POLETTIX,f
 Data::Tubes::Plugin::Parser,POLETTIX,f
 Data::Tubes::Plugin::Plumbing,POLETTIX,f
