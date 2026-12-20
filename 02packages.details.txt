@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277448
-Last-Updated: Sun, 20 Dec 2026 13:54:49 GMT
+Last-Updated: Sun, 20 Dec 2026 14:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -49815,7 +49815,7 @@ CPAN::Patches                      0.05  J/JK/JKUTEJ/CPAN-Patches-0.05.tar.gz
 CPAN::Patches::Plugin::Debian      0.03  J/JK/JKUTEJ/CPAN-Patches-Plugin-Debian-0.03.tar.gz
 CPAN::Patches::Plugin::Debian::SPc 0.03  J/JK/JKUTEJ/CPAN-Patches-Plugin-Debian-0.03.tar.gz
 CPAN::Patches::SPc                 0.04  J/JK/JKUTEJ/CPAN-Patches-0.05.tar.gz
-CPAN::Perl::Releases           5.20261119  B/BI/BINGOS/CPAN-Perl-Releases-5.20261119.tar.gz
+CPAN::Perl::Releases           5.20261220  B/BI/BINGOS/CPAN-Perl-Releases-5.20261220.tar.gz
 CPAN::Perl::Releases::MetaCPAN   v1.0.1  S/SK/SKAJI/CPAN-Perl-Releases-MetaCPAN-v1.0.1.tar.gz
 CPAN::Plugin                       0.97  A/AN/ANDK/CPAN-2.43.tar.gz
 CPAN::Plugin::Specfile             0.02  A/AN/ANDK/CPAN-2.43.tar.gz
