@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277450
-Last-Updated: Sun, 20 Dec 2026 15:54:52 GMT
+Last-Updated: Sun, 20 Dec 2026 16:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -74332,7 +74332,7 @@ Email::Mailer                      1.24  G/GR/GRYPHON/Email-Mailer-1.24.tar.gz
 Email::MessageID                  1.408  R/RJ/RJBS/Email-MessageID-1.408.tar.gz
 Email::MIME                       1.954  R/RJ/RJBS/Email-MIME-1.954.tar.gz
 Email::MIME::Attachment::Stripper 1.317  R/RJ/RJBS/Email-MIME-Attachment-Stripper-1.317.tar.gz
-Email::MIME::ContentType          1.028  R/RJ/RJBS/Email-MIME-ContentType-1.028.tar.gz
+Email::MIME::ContentType          1.029  R/RJ/RJBS/Email-MIME-ContentType-1.029.tar.gz
 Email::MIME::CreateHTML           1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.042.tar.gz
 Email::MIME::CreateHTML::Resolver 1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.042.tar.gz
 Email::MIME::CreateHTML::Resolver::Cached 1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.042.tar.gz
