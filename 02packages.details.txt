@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277444
-Last-Updated: Sun, 20 Dec 2026 00:17:02 GMT
+Last-Updated: Sun, 20 Dec 2026 00:54:33 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -21363,12 +21363,12 @@ Attean::Variable                  0.043  G/GW/GWILLIAMS/Attean-0.043.tar.gz
 AtteanX::API::JoinRotatingPlanner 0.043  G/GW/GWILLIAMS/Attean-0.043.tar.gz
 AtteanX::API::Lexer               0.043  G/GW/GWILLIAMS/Attean-0.043.tar.gz
 AtteanX::Compatibility::Trine     0.002  K/KJ/KJETILK/AtteanX-Compatibility-Trine-0.002.tar.gz
-AtteanX::Endpoint                 0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
-AtteanX::Endpoint::ClientError    0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
-AtteanX::Endpoint::Error          0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
-AtteanX::Endpoint::GraphStoreProtocol 0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
-AtteanX::Endpoint::Protocol       0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
-AtteanX::Endpoint::ServerError    0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
+AtteanX::Endpoint                 0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
+AtteanX::Endpoint::ClientError    0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
+AtteanX::Endpoint::Error          0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
+AtteanX::Endpoint::GraphStoreProtocol 0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
+AtteanX::Endpoint::Protocol       0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
+AtteanX::Endpoint::ServerError    0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
 AtteanX::Error                    0.003  G/GW/GWILLIAMS/AtteanX-Endpoint-0.003.tar.gz
 AtteanX::Functions::CompositeLists 0.043  G/GW/GWILLIAMS/Attean-0.043.tar.gz
 AtteanX::Functions::CompositeLists::ListLiteral 0.043  G/GW/GWILLIAMS/Attean-0.043.tar.gz
@@ -207295,7 +207295,7 @@ Plack                            1.0057  M/MI/MIYAGAWA/Plack-1.0057.tar.gz
 Plack::App::Apache::ActionWrapper 0.031000  R/RO/ROBINS/Plack-App-Apache-ActionWrapper-0.31.0.tar.gz
 Plack::App::APISchema::Document   undef  A/AK/AKIYM/APISchema-1.37.tar.gz
 Plack::App::APISchema::MockServer undef  A/AK/AKIYM/APISchema-1.37.tar.gz
-Plack::App::AtteanX::Endpoint     0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
+Plack::App::AtteanX::Endpoint     0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
 Plack::App::AtteanX::Query::Cache 0.002  K/KJ/KJETILK/AtteanX-Query-Cache-0.002.tar.gz
 Plack::App::BeanstalkConsole      0.010  E/ET/ETHER/Plack-App-BeanstalkConsole-0.010.tar.gz
 Plack::App::Cascade               undef  M/MI/MIYAGAWA/Plack-1.0057.tar.gz
@@ -211597,7 +211597,7 @@ PRANG::Util                        0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PRANG::XMLSchema::Types            0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PRANG::XMLSchema::Whatever         0.21  E/EG/EGILES/PRANG-0.21.tar.gz
 PrankCall                         0.004  L/LO/LOGIE/PrankCall-0.004.tar.gz
-Praxo::Core                     v0.15.0  H/HA/HANHUIWEN/Praxo-Core-0.15.0.tar.gz
+Praxo::Core                     v0.16.0  H/HA/HANHUIWEN/Praxo-Core-0.16.0.tar.gz
 Predicate                         undef  A/AY/AYMULYAR/SemMed-Interface-0.05.tar.gz
 pref                              undef  T/TO/TOMC/scripts/ADVLABS/rprint/pref.pm.gz
 PrefixCompiler                        0  M/MA/MARKLEEUW/SVN-TeamTools-Indexer-0.002.tar.gz
@@ -242490,7 +242490,7 @@ Test::Attean::TestSimpleQueryEvaluator 0.033  G/GW/GWILLIAMS/Attean-0.043.tar.gz
 Test::Attean::TimeCacheableQuadStore undef  G/GW/GWILLIAMS/Attean-0.043.tar.gz
 Test::Attean::TripleStore         undef  G/GW/GWILLIAMS/Attean-0.043.tar.gz
 Test::Attean::W3CManifestTestSuite undef  G/GW/GWILLIAMS/Attean-0.043.tar.gz
-Test::AtteanX::Endpoint           0.004  G/GW/GWILLIAMS/AtteanX-Endpoint-0.004.tar.gz
+Test::AtteanX::Endpoint           0.005  G/GW/GWILLIAMS/AtteanX-Endpoint-0.005.tar.gz
 Test::AtteanX::Store::DBI         undef  G/GW/GWILLIAMS/AtteanX-Store-DBI-0.004.tar.gz
 Test::Attribute::AutoLevel         0.06  N/NE/NEKOKAK/Test-Attribute-AutoLevel-0.06.tar.gz
 Test::Auto                         0.14  A/AW/AWNCORP/Test-Auto-0.14.tar.gz
