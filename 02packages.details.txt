@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277448
-Last-Updated: Sun, 20 Dec 2026 11:54:36 GMT
+Last-Updated: Sun, 20 Dec 2026 13:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -68783,7 +68783,7 @@ Dist::Conformance::Source         0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.t
 Dist::Conformance::Source::Directory 0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.tar.gz
 Dist::Conformance::Source::Git    0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.tar.gz
 Dist::Conformance::Update         0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.tar.gz
-Dist::CycloneDX                  v0.1.1  R/RR/RRWO/Dist-CycloneDX-v0.1.1.tar.gz
+Dist::CycloneDX                  v0.1.2  R/RR/RRWO/Dist-CycloneDX-v0.1.2.tar.gz
 Dist::Data                        0.007  G/GE/GETTY/Dist-Data-0.007.tar.gz
 Dist::Dzpl                       0.0020  R/RO/ROKR/Dist-Dzpl-0.0020.tar.gz
 Dist::Dzpl::App                   undef  R/RO/ROKR/Dist-Dzpl-0.0020.tar.gz
