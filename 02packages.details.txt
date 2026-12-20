@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277450
-Last-Updated: Sun, 20 Dec 2026 15:41:02 GMT
+Last-Updated: Sun, 20 Dec 2026 15:54:52 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -32971,14 +32971,14 @@ Cache::AgainstFile::Memory        1.015  B/BB/BBC/Cache-AgainstFile-1.016.tar.gz
 Cache::AgainstFile::Null          1.005  B/BB/BBC/Cache-AgainstFile-1.016.tar.gz
 Cache::AgainstFile::Storable      1.022  B/BB/BBC/Cache-AgainstFile-1.016.tar.gz
 Cache::Backend                    undef  D/DC/DCLINTON/Cache-Cache-0.99.tar.gz
-Cache::BaseCache                  undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::BaseCacheTester            undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::BaseCache                  undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::BaseCacheTester            undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::BDB                         0.04  J/JD/JDR/Cache-BDB-0.04.tar.gz
 Cache::Benchmark                  0.011  T/TO/TOBIWAN/Cache-Benchmark-0.011.tar.gz
 Cache::BerkeleyDB                  0.03  B/BA/BALDUR/Cache-BerkeleyDB-0.03.tar.gz
 Cache::BerkeleyDB_Backend          0.03  B/BA/BALDUR/Cache-BerkeleyDB-0.03.tar.gz
 Cache::Bounded                     1.09  B/BE/BENNIE/Cache-Bounded-1.09.tar.gz
-Cache::Cache                       1.08  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::Cache                       2.00  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::CacheBenchmark             undef  D/DC/DCLINTON/Cache-Cache-0.09.tar.gz
 Cache::CacheFactory                1.10  S/SG/SGRAHAM/Cache-CacheFactory-1.10.tar.gz
 Cache::CacheFactory::Expiry        1.10  S/SG/SGRAHAM/Cache-CacheFactory-1.10.tar.gz
@@ -32988,10 +32988,10 @@ Cache::CacheFactory::Expiry::Size  1.10  S/SG/SGRAHAM/Cache-CacheFactory-1.10.ta
 Cache::CacheFactory::Expiry::Time  1.10  S/SG/SGRAHAM/Cache-CacheFactory-1.10.tar.gz
 Cache::CacheFactory::Object        1.10  S/SG/SGRAHAM/Cache-CacheFactory-1.10.tar.gz
 Cache::CacheFactory::Storage       1.10  S/SG/SGRAHAM/Cache-CacheFactory-1.10.tar.gz
-Cache::CacheMetaData              undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::CacheSizer                 undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::CacheTester                undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::CacheUtils                 undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::CacheMetaData              undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::CacheSizer                 undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::CacheTester                undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::CacheUtils                 undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::Cascade                     0.07  E/ET/ETHER/Cache-Cascade-0.07.tar.gz
 Cache::CodeBlock                   0.05  L/LN/LNATION/Cache-CodeBlock-0.05.tar.gz
 Cache::Ehcache                     0.03  Y/YA/YAMAMOTO/Cache-Ehcache-0.03.tar.gz
@@ -33008,8 +33008,8 @@ Cache::File::Entry                 2.11  S/SH/SHLOMIF/Cache-2.11.tar.gz
 Cache::File::Handle               undef  S/SH/SHLOMIF/Cache-2.11.tar.gz
 Cache::File::Heap                  2.11  S/SH/SHLOMIF/Cache-2.11.tar.gz
 Cache::File::Simple                 0.1  B/BA/BAKERSCOT/Cache-File-Simple-0.1.tar.gz
-Cache::FileBackend                undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::FileCache                  undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::FileBackend                undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::FileCache                  undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::Funky                       0.06  T/TO/TOMYHERO/Cache-Funky-0.06.tar.gz
 Cache::Funky::Storage             undef  T/TO/TOMYHERO/Cache-Funky-0.06.tar.gz
 Cache::Funky::Storage::Memcached   0.07  T/TO/TOMYHERO/Cache-Funky-Storage-Memcached-0.07.tar.gz
@@ -33062,16 +33062,16 @@ Cache::Memory::Entry               2.11  S/SH/SHLOMIF/Cache-2.11.tar.gz
 Cache::Memory::HeapElem           undef  S/SH/SHLOMIF/Cache-2.11.tar.gz
 Cache::Memory::Simple              1.03  T/TO/TOKUHIROM/Cache-Memory-Simple-1.03.tar.gz
 Cache::Memory::Simple::Scalar     undef  T/TO/TOKUHIROM/Cache-Memory-Simple-1.03.tar.gz
-Cache::MemoryBackend              undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::MemoryCache                undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::MemoryBackend              undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::MemoryCache                undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::Method                      0.03  H/HO/HOTO/Cache-Method-0.03.tar.gz
 Cache::Method::Schema             undef  H/HO/HOTO/Cache-Method-0.03.tar.gz
 Cache::Mmap                        0.11  P/PM/PMH/Cache-Mmap-0.11.tar.gz
 Cache::Moustache                  0.006  T/TO/TOBYINK/Cache-Moustache-0.006.tar.gz
 Cache::Null                        2.11  S/SH/SHLOMIF/Cache-2.11.tar.gz
 Cache::Null::Entry                 2.11  S/SH/SHLOMIF/Cache-2.11.tar.gz
-Cache::NullCache                  undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::Object                     undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::NullCache                  undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::Object                     undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::Profile                     0.06  E/ET/ETHER/Cache-Profile-0.06.tar.gz
 Cache::Profile::Compare            0.06  E/ET/ETHER/Cache-Profile-0.06.tar.gz
 Cache::Profile::CorrelateMissTiming 0.06  E/ET/ETHER/Cache-Profile-0.06.tar.gz
@@ -33107,15 +33107,15 @@ Cache::Repository                  0.07  D/DM/DMCBRIDE/Cache-Repository-0.07.tar
 Cache::Repository::Filesys         0.04  D/DM/DMCBRIDE/Cache-Repository-0.07.tar.gz
 Cache::Scalar::WithExpiry          0.01  S/SO/SONGMU/Cache-Scalar-WithExpiry-0.01.tar.gz
 Cache::SharedCacheUtils           undef  D/DC/DCLINTON/Cache-Cache-0.09.tar.gz
-Cache::SharedMemoryBackend        undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::SharedMemoryCache          undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::SharedMemoryBackend        undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::SharedMemoryCache          undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::Simple::TimedExpiry         0.27  J/JE/JESSE/Cache-Simple-TimedExpiry-0.27.tar.gz
 Cache::SimpleDir                 v2.1.5  M/MP/MPOURASG/Cache-SimpleDir-2.1.5.tar.gz
-Cache::SizeAwareCache             undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::SizeAwareCacheTester       undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::SizeAwareFileCache         undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::SizeAwareMemoryCache       undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
-Cache::SizeAwareSharedMemoryCache undef  R/RJ/RJBS/Cache-Cache-1.08.tar.gz
+Cache::SizeAwareCache             undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::SizeAwareCacheTester       undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::SizeAwareFileCache         undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::SizeAwareMemoryCache       undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
+Cache::SizeAwareSharedMemoryCache undef  R/RJ/RJBS/Cache-Cache-2.00.tar.gz
 Cache::Sliding                   v2.0.1  P/PO/POWERMAN/Cache-Sliding-v2.0.1.tar.gz
 Cache::Static                    0.9905  B/BR/BRIANSKI/Cache-Static-0.9905.tgz
 Cache::Static::Configuration      undef  B/BR/BRIANSKI/Cache-Static-0.9905.tgz
@@ -165583,7 +165583,7 @@ Number::Tolerant::Union           1.710  R/RJ/RJBS/Number-Tolerant-1.710.tar.gz
 Number::UN                        0.003  T/TA/TANTALOR/Number-UN-0.003.tar.gz
 Number::Uncertainty                 1.4  A/AA/AALLAN/Number-Uncertainty-0.1.tar.gz
 Number::Util::Range               0.008  P/PE/PERLANCAR/Number-Util-Range-0.008.tar.gz
-Number::WithError                  1.01  S/SM/SMUELLER/Number-WithError-1.01.tar.gz
+Number::WithError                  1.02  S/SM/SMUELLER/Number-WithError-1.02.tar.gz
 Number::WithError::LaTeX           0.06  S/SM/SMUELLER/Number-WithError-LaTeX-0.06.tar.gz
 Number::YAUID                       1.5  L/LA/LASTMAC/Number-YAUID-1.5.tar.gz
 Number::ZipCode::JP            0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
