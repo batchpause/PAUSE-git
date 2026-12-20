@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277450
-Last-Updated: Sun, 20 Dec 2026 15:17:02 GMT
+Last-Updated: Sun, 20 Dec 2026 15:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -62245,22 +62245,22 @@ DBD::Sqlflex::db                   0.51  I/IN/INFOFLEX/DBD_SQLFLEX_8.2.tar.gz
 DBD::Sqlflex::dr                   0.51  I/IN/INFOFLEX/DBD_SQLFLEX_8.2.tar.gz
 DBD::Sqlflex::st                   0.51  I/IN/INFOFLEX/DBD_SQLFLEX_8.2.tar.gz
 DBD::SqlflexTest                  undef  I/IN/INFOFLEX/DBD_SQLFLEX_8.2.tar.gz
-DBD::SQLite                        1.78  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
+DBD::SQLite                        1.79  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
 DBD::SQLite2                       0.38  R/RU/RURBAN/DBD-SQLite2-0.38.tar.gz
 DBD::SQLite2::db                   0.38  R/RU/RURBAN/DBD-SQLite2-0.38.tar.gz
 DBD::SQLite2::dr                   0.38  R/RU/RURBAN/DBD-SQLite2-0.38.tar.gz
 DBD::SQLite::Amalgamation      3.006001002  A/AU/AUDREYT/DBD-SQLite-Amalgamation-3.6.1.2.tar.gz
 DBD::SQLite::BundledExtensions    0.003  S/SI/SIMCOP/DBD-SQLite-BundledExtensions-0.003.tar.gz
-DBD::SQLite::Constants            undef  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
+DBD::SQLite::Constants            undef  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
 DBD::SQLite::FTS3Transitional      1.00  D/DA/DAMI/DBD-SQLite-FTS3Transitional-1.00.tar.gz
-DBD::SQLite::GetInfo              undef  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
+DBD::SQLite::GetInfo              undef  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
 DBD::SQLite::st                   undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
-DBD::SQLite::VirtualTable          1.78  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
-DBD::SQLite::VirtualTable::Cursor  1.78  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
-DBD::SQLite::VirtualTable::FileContent undef  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
-DBD::SQLite::VirtualTable::FileContent::Cursor undef  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
-DBD::SQLite::VirtualTable::PerlData undef  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
-DBD::SQLite::VirtualTable::PerlData::Cursor undef  I/IS/ISHIGAKI/DBD-SQLite-1.78.tar.gz
+DBD::SQLite::VirtualTable          1.79  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
+DBD::SQLite::VirtualTable::Cursor  1.79  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
+DBD::SQLite::VirtualTable::FileContent undef  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
+DBD::SQLite::VirtualTable::FileContent::Cursor undef  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
+DBD::SQLite::VirtualTable::PerlData undef  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
+DBD::SQLite::VirtualTable::PerlData::Cursor undef  I/IS/ISHIGAKI/DBD-SQLite-1.79.tar.gz
 DBD::Sybase                        1.27  M/ME/MEWP/DBD-Sybase-1.27.tar.gz
 DBD::Sybase::db                    1.27  M/ME/MEWP/DBD-Sybase-1.27.tar.gz
 DBD::Sybase::dr                    1.27  M/ME/MEWP/DBD-Sybase-1.27.tar.gz
