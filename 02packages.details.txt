@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277446
-Last-Updated: Sun, 20 Dec 2026 06:17:02 GMT
+Line-Count:   277448
+Last-Updated: Sun, 20 Dec 2026 08:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -11590,12 +11590,12 @@ App::Greple::ical                  1.00  U/UT/UTASHIRO/App-Greple-ical-1.00.tar.
 App::Greple::jq                    0.06  U/UT/UTASHIRO/App-Greple-jq-0.06.tar.gz
 App::Greple::L                     1.01  U/UT/UTASHIRO/App-Greple-L-1.01.tar.gz
 App::Greple::line                 undef  U/UT/UTASHIRO/App-Greple-9.23.tar.gz
-App::Greple::md                    1.40  U/UT/UTASHIRO/App-mdee-1.40.tar.gz
-App::Greple::md::Blocks            1.40  U/UT/UTASHIRO/App-mdee-1.40.tar.gz
-App::Greple::md::Image            undef  U/UT/UTASHIRO/App-mdee-1.40.tar.gz
-App::Greple::md::Mermaid          undef  U/UT/UTASHIRO/App-mdee-1.40.tar.gz
-App::Greple::md::Step             undef  U/UT/UTASHIRO/App-mdee-1.40.tar.gz
-App::Greple::md::widen             1.40  U/UT/UTASHIRO/App-mdee-1.40.tar.gz
+App::Greple::md                    1.41  U/UT/UTASHIRO/App-mdee-1.41.tar.gz
+App::Greple::md::Blocks            1.41  U/UT/UTASHIRO/App-mdee-1.41.tar.gz
+App::Greple::md::Image            undef  U/UT/UTASHIRO/App-mdee-1.41.tar.gz
+App::Greple::md::Mermaid          undef  U/UT/UTASHIRO/App-mdee-1.41.tar.gz
+App::Greple::md::Step             undef  U/UT/UTASHIRO/App-mdee-1.41.tar.gz
+App::Greple::md::widen             1.41  U/UT/UTASHIRO/App-mdee-1.41.tar.gz
 App::Greple::msdoc                 1.07  U/UT/UTASHIRO/App-Greple-msdoc-1.07.tar.gz
 App::Greple::NumberUtil           undef  U/UT/UTASHIRO/App-Greple-8.3203.tar.gz
 App::Greple::Pattern              undef  U/UT/UTASHIRO/App-Greple-10.06.tar.gz
@@ -12745,7 +12745,7 @@ App::MCP::CLI::Command::servers  v0.0.1  M/MA/MANWAR/App-MCP-CLI-v0.0.1.tar.gz
 App::MCP::CLI::Command::version  v0.0.1  M/MA/MANWAR/App-MCP-CLI-v0.0.1.tar.gz
 App::MCP::CLI::Config            v0.0.1  M/MA/MANWAR/App-MCP-CLI-v0.0.1.tar.gz
 App::md2html                   0.001001  C/CR/CRABAPP/App-md2html-0.01.1.tar.gz
-App::mdee                          1.40  U/UT/UTASHIRO/App-mdee-1.40.tar.gz
+App::mdee                          1.41  U/UT/UTASHIRO/App-mdee-1.41.tar.gz
 App::MechaCPAN                     0.32  A/AT/ATRODO/App-MechaCPAN-0.32.tar.gz
 App::MechaCPAN::Deploy            undef  A/AT/ATRODO/App-MechaCPAN-0.32.tar.gz
 App::MechaCPAN::Install           undef  A/AT/ATRODO/App-MechaCPAN-0.32.tar.gz
@@ -247024,6 +247024,8 @@ Text::vFile::asData                0.08  R/RC/RCLAMP/Text-vFile-asData-0.08.tar.
 Text::vFile::Base                 undef  J/JL/JLAWRENC/Text-vFile-0.5.tar.gz
 Text::vFile::toXML                 0.05  K/KU/KULP/Text-vFile-toXML-0.05.tar.gz
 Text::VimColor                     0.29  R/RW/RWSTAUNER/Text-VimColor-0.29.tar.gz
+Text::Visible                      0.01  U/UT/UTASHIRO/Text-Visible-0.01.tar.gz
+Text::Visible::Settings           undef  U/UT/UTASHIRO/Text-Visible-0.01.tar.gz
 Text::VisualPrintf                 4.03  U/UT/UTASHIRO/Text-VisualPrintf-4.03.tar.gz
 Text::VisualPrintf::IO            undef  U/UT/UTASHIRO/Text-VisualPrintf-4.03.tar.gz
 Text::VisualPrintf::Transform     undef  U/UT/UTASHIRO/Text-VisualPrintf-3.11.tar.gz
