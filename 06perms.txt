@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684555
+Line-Count:  684558
 Written-By:  PAUSE version 1.005
-Date:        Sun, 20 Dec 2026 00:18:31 GMT
+Date:        Sun, 20 Dec 2026 01:18:23 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -110356,9 +110356,11 @@ DBIx::Inspector::Driver::mysql,TOKUHIROM,f
 DBIx::Inspector::ForeignKey,TOKUHIROM,f
 DBIx::Inspector::ForeignKey::Pg,TOKUHIROM,f
 DBIx::Inspector::Iterator,TOKUHIROM,f
+DBIx::Inspector::Iterator::Array,TOKUHIROM,f
 DBIx::Inspector::Iterator::Null,TOKUHIROM,f
 DBIx::Inspector::Table,TOKUHIROM,f
 DBIx::Inspector::Table::Pg,TOKUHIROM,f
+DBIx::Inspector::UniqueKey,TOKUHIROM,f
 DBIx::Interp,ARISTOTLE,c
 DBIx::Interp,MARKSTOS,f
 DBIx::Interp,YORHEL,c
@@ -450245,6 +450247,7 @@ Package::Data::Inheritable,GCERRAI,f
 Package::Debug,ADOPTME,f
 Package::Debug::Object,ADOPTME,f
 Package::DeprecationManager,DROLSKY,c
+Package::DeprecationManager,ETHER,c
 Package::DeprecationManager,HAARG,f
 Package::FromData,BOBTFISH,c
 Package::FromData,FLORA,c
