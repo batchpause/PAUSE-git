@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277450
-Last-Updated: Sun, 20 Dec 2026 16:54:52 GMT
+Last-Updated: Sun, 20 Dec 2026 19:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -152721,7 +152721,7 @@ MooX::Role::Clone                 undef  S/SI/SIMBABQUE/MooX-Clone-0.02.tar.gz
 MooX::Role::CloneSet             v0.1.2  R/RO/ROAM/MooX-Role-CloneSet-v0.1.2.tar.gz
 MooX::Role::CloneSet::BuildArgs  v0.1.2  R/RO/ROAM/MooX-Role-CloneSet-v0.1.2.tar.gz
 MooX::Role::CryptedPassword        0.02  A/AB/ABELTJE/MooX-Role-CryptedPassword-0.02.tar.gz
-MooX::Role::DBIConnection          0.07  C/CO/CORION/MooX-Role-DBIConnection-0.07.tar.gz
+MooX::Role::DBIConnection          0.08  C/CO/CORION/MooX-Role-DBIConnection-0.08.tar.gz
 MooX::Role::DependsOn          1.001001  A/AV/AVENJ/MooX-Role-DependsOn-1.001001.tar.gz
 MooX::Role::EventEmitter           0.04  C/CO/CORION/MooX-Role-EventEmitter-0.04.tar.gz
 MooX::Role::HasLogger            v1.0.0  S/SV/SVW/MooX-Role-HasLogger-v1.0.0.tar.gz
@@ -275251,7 +275251,7 @@ Yaadgom                            0.09  R/RE/RENTOCRON/Yaadgom-0.09.tar.gz
 YADA                              0.049  S/SY/SYP/AnyEvent-Net-Curl-Queued-0.049.tar.gz
 YADA::Worker                      0.049  S/SY/SYP/AnyEvent-Net-Curl-Queued-0.049.tar.gz
 Yada::Yada::Yada                   1.00  T/TM/TMTM/Yada-Yada-Yada-1.00.tar.gz
-yagg                             2.0100  D/DC/DCOPPIT/yagg-2.0100.tar.gz
+yagg                             2.0200  D/DC/DCOPPIT/yagg-2.0200.tar.gz
 yagg::Config                       0.01  D/DC/DCOPPIT/yagg-1.4004.tar.gz
 yagg::Grammar                     undef  D/DC/DCOPPIT/yagg-1.4004.tar.gz
 yagg::NonterminalParser           undef  D/DC/DCOPPIT/yagg-1.4004.tar.gz
