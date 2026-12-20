@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277450
-Last-Updated: Sun, 20 Dec 2026 19:54:41 GMT
+Last-Updated: Sun, 20 Dec 2026 20:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -59701,7 +59701,7 @@ Date::Calc::XS                      6.4  S/ST/STBEY/Date-Calc-XS-6.4.tar.gz
 Date::Calendar                      6.4  S/ST/STBEY/Date-Calc-6.4.tar.gz
 Date::Calendar::Profiles            6.4  S/ST/STBEY/Date-Calc-6.4.tar.gz
 Date::Calendar::Year                6.4  S/ST/STBEY/Date-Calc-6.4.tar.gz
-Date::Chinese                      1.12  R/RB/RBOW/Date-Chinese-1.12.tar.gz
+Date::Chinese                      1.16  R/RB/RBOW/Date-Chinese-1.16.tar.gz
 Date::Christmas                    1.02  H/HF/HFB/Date-Christmas-1.02.tar.gz
 Date::Cmp                          0.06  N/NH/NHORNE/Date-Cmp-0.06.tar.gz
 Date::CommonFormats                0.05  C/CK/CKFULTON/Date-CommonFormats-0.05.tar.gz
@@ -59941,7 +59941,7 @@ Date::Language::TigrinyaEthiopian  2.39  A/AT/ATOOMIC/TimeDate-2.39.tar.gz
 Date::Language::Turkish            2.39  A/AT/ATOOMIC/TimeDate-2.39.tar.gz
 Date::LastModified                 0.60  M/ML/MLFISHER/Date-LastModified-0.60.tar.gz
 Date::LastModified::Directory      0.60  M/ML/MLFISHER/Date-LastModified-0.60.tar.gz
-Date::Leapyear                     1.72  R/RB/RBOW/Date-Leapyear-1.72.tar.gz
+Date::Leapyear                     1.76  R/RB/RBOW/Date-Leapyear-1.76.tar.gz
 Date::Lectionary               1.20200203  M/MA/MARMANOLD/Date-Lectionary-v1.20200203.tar.gz
 Date::Lectionary::Daily        1.20200102  M/MA/MARMANOLD/Date-Lectionary-Daily-v1.20200102.tar.gz
 Date::Lectionary::Day          1.20200203  M/MA/MARMANOLD/Date-Lectionary-v1.20200203.tar.gz
