@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684560
+Line-Count:  684562
 Written-By:  PAUSE version 1.005
-Date:        Sun, 20 Dec 2026 08:41:41 GMT
+Date:        Sun, 20 Dec 2026 15:18:33 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -100262,6 +100262,7 @@ Config::Model::SearchElement,DDUMONT,f
 Config::Model::Searcher,DDUMONT,f
 Config::Model::SimpleUI,DDUMONT,f
 Config::Model::Sshd,DDUMONT,f
+Config::Model::StringUtils,DDUMONT,f
 Config::Model::Systemd,DDUMONT,f
 Config::Model::TermUI,DDUMONT,f
 Config::Model::Tester,DDUMONT,f
@@ -100284,6 +100285,7 @@ Config::Model::Tk::Wizard,DDUMONT,f
 Config::Model::TkUI,DDUMONT,f
 Config::Model::TreeSearcher,DDUMONT,f
 Config::Model::TypeConstraints,DDUMONT,f
+Config::Model::Utils,DDUMONT,f
 Config::Model::Utils::GenClassPod,DDUMONT,f
 Config::Model::Value,DDUMONT,f
 Config::Model::Value::LayeredInclude,DDUMONT,f
