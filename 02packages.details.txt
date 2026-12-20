@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277450
-Last-Updated: Sun, 20 Dec 2026 21:41:01 GMT
+Last-Updated: Sun, 20 Dec 2026 22:17:03 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -147338,12 +147338,12 @@ Module::Compile::Opt              undef  I/IN/INGY/Module-Compile-0.38.tar.gz
 Module::Compile::Simple            0.24  C/CL/CLKAO/Module-Compile-Simple-0.24.tar.gz
 Module::Compile::TT               undef  N/NU/NUFFIN/Module-Compile-TT-0.02.tar.gz
 Module::ConfigureRequires          0.03  S/SP/SPROUT/Module-ConfigureRequires-0.03.tar.gz
-Module::CoreList               5.20261220  B/BI/BINGOS/Module-CoreList-5.20261220.tar.gz
+Module::CoreList               5.20261221  B/BI/BINGOS/Module-CoreList-5.20261221.tar.gz
 Module::CoreList::DBSchema         0.08  B/BI/BINGOS/Module-CoreList-DBSchema-0.08.tar.gz
 Module::CoreList::List            0.001  P/PE/PERLANCAR/Module-CoreList-List-0.001.tar.gz
 Module::CoreList::More             0.08  P/PE/PERLANCAR/Module-CoreList-More-0.08.tar.gz
 Module::CoreList::TieHashDelta 5.20180120  B/BI/BINGOS/Module-CoreList-5.20180120.tar.gz
-Module::CoreList::Utils        5.20261220  B/BI/BINGOS/Module-CoreList-5.20261220.tar.gz
+Module::CoreList::Utils        5.20261221  B/BI/BINGOS/Module-CoreList-5.20261221.tar.gz
 Module::CPANfile                 1.1004  M/MI/MIYAGAWA/Module-CPANfile-1.1004.tar.gz
 Module::CPANfile::Environment     undef  M/MI/MIYAGAWA/Module-CPANfile-1.1004.tar.gz
 Module::CPANfile::FromDistINI     0.001  P/PE/PERLANCAR/Module-CPANfile-FromDistINI-0.001.tar.gz
