@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684549
+Line-Count:  684555
 Written-By:  PAUSE version 1.005
-Date:        Sat, 19 Dec 2026 23:30:22 GMT
+Date:        Sun, 20 Dec 2026 00:18:31 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -105180,6 +105180,12 @@ DBD::Firebird::Common::db,DAM,c
 DBD::Firebird::Common::db,MARIUZ,f
 DBD::Firebird::Common::st,DAM,c
 DBD::Firebird::Common::st,MARIUZ,f
+DBD::Firebird::Driver,DAM,c
+DBD::Firebird::Driver,MARIUZ,f
+DBD::Firebird::Driver::db,DAM,c
+DBD::Firebird::Driver::db,MARIUZ,f
+DBD::Firebird::Driver::st,DAM,c
+DBD::Firebird::Driver::st,MARIUZ,f
 DBD::Firebird::GetInfo,DAM,c
 DBD::Firebird::GetInfo,MARIUZ,f
 DBD::Firebird::Service,DAM,c
