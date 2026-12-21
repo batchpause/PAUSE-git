@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277510
-Last-Updated: Mon, 21 Dec 2026 10:29:02 GMT
+Last-Updated: Mon, 21 Dec 2026 10:54:57 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -245357,9 +245357,9 @@ Text::Annotated::Line              0.04  W/WI/WIMV/Text-Annotated-Line-0.04.tar.
 Text::Annotated::Reader            0.04  W/WI/WIMV/Text-Annotated-Line-0.04.tar.gz
 Text::Annotated::Writer            0.04  W/WI/WIMV/Text-Annotated-Line-0.04.tar.gz
 Text::ANSI::BaseUtil              0.234  P/PE/PERLANCAR/Text-ANSI-Util-0.234.tar.gz
-Text::ANSI::Fold                   2.44  U/UT/UTASHIRO/Text-ANSI-Fold-2.44.tar.gz
-Text::ANSI::Fold::Japanese::W3C   undef  U/UT/UTASHIRO/Text-ANSI-Fold-2.44.tar.gz
-Text::ANSI::Fold::Japanese::Wikipedia undef  U/UT/UTASHIRO/Text-ANSI-Fold-2.44.tar.gz
+Text::ANSI::Fold                   2.45  U/UT/UTASHIRO/Text-ANSI-Fold-2.45.tar.gz
+Text::ANSI::Fold::Japanese::W3C   undef  U/UT/UTASHIRO/Text-ANSI-Fold-2.45.tar.gz
+Text::ANSI::Fold::Japanese::Wikipedia undef  U/UT/UTASHIRO/Text-ANSI-Fold-2.45.tar.gz
 Text::ANSI::Fold::Util             1.06  U/UT/UTASHIRO/Text-ANSI-Fold-Util-1.06.tar.gz
 Text::ANSI::Highlight              0.06  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
 Text::ANSI::Highlight::Block::embedz undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
