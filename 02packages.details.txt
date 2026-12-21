@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277509
-Last-Updated: Mon, 21 Dec 2026 15:54:46 GMT
+Last-Updated: Mon, 21 Dec 2026 16:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -21717,7 +21717,7 @@ Audio::MPD::Types                 2.004  J/JQ/JQUELIN/Audio-MPD-2.004.tar.gz
 Audio::MPEG                        0.04  P/PT/PTIMOF/Audio-MPEG-0.04.tar.gz
 Audio::MPEG::Decode                0.04  P/PT/PTIMOF/Audio-MPEG-0.04.tar.gz
 Audio::Musepack                1.000001  D/DA/DANIEL/Audio-Musepack-1.0.1.tar.gz
-Audio::Nama                       2.001  G/GA/GANGLION/Audio-Nama-2.001.tar.gz
+Audio::Nama                       2.003  G/GA/GANGLION/Audio-Nama-2.003.tar.gz
 Audio::Nama::AnalyseLV2               1  G/GA/GANGLION/Audio-Nama-2.000.tar.gz
 Audio::Nama::Assign                   1  G/GA/GANGLION/Audio-Nama-2.000.tar.gz
 Audio::Nama::BoostTrack               1  G/GA/GANGLION/Audio-Nama-2.000.tar.gz
