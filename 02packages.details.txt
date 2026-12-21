@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277521
-Last-Updated: Mon, 21 Dec 2026 20:41:02 GMT
+Last-Updated: Mon, 21 Dec 2026 22:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -245501,7 +245501,7 @@ Text::CHM                          0.01  D/DD/DDS/Text-CHM-0.01.tar.gz
 Text::Chomped                      0.02  R/RK/RKRIMEN/Text-Chomped-0.02.tar.gz
 Text::Chompp                      0.001  M/MJ/MJEMMESON/Text-Chompp-0.001.tar.gz
 Text::Chord::Piano                0.062  B/BA/BAYASHI/Text-Chord-Piano-0.062.tar.gz
-Text::Chump                        1.02  S/SI/SIMONW/Text-Chump-1.02.tar.gz
+Text::Chump                        1.10  S/SI/SIMONW/Text-Chump-1.10.tar.gz
 Text::Cipher                       1.01  C/CH/CHIA/Text-Cipher-1.01.tar.gz
 Text::Cipher::KeywordAlphabet     1.005  J/JO/JOHNA/Text-Cipher-KeywordAlphabet-1.005.tar.gz
 Text::CleanFragment                0.08  C/CO/CORION/Text-CleanFragment-0.08.tar.gz
