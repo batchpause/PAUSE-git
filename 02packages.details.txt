@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277521
-Last-Updated: Mon, 21 Dec 2026 22:41:02 GMT
+Last-Updated: Mon, 21 Dec 2026 23:54:19 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -79289,7 +79289,7 @@ File::Util::Manual             4.132140  T/TO/TOMMY/File-Util-4.132140.tar.gz
 File::Util::Manual::Examples   4.132140  T/TO/TOMMY/File-Util-4.132140.tar.gz
 File::Util::Rename                0.003  P/PE/PERLANCAR/File-Util-Rename-0.003.tar.gz
 File::Util::Rename::NoClobber     0.003  P/PE/PERLANCAR/File-Util-Rename-0.003.tar.gz
-File::Util::SecureDir          0.001004  L/LE/LEMBARK/File-Util-SecureDir-v0.1.4.tar.gz
+File::Util::SecureDir          0.001005  L/LE/LEMBARK/File-Util-SecureDir-v0.1.5.tar.gz
 File::Util::Sort                  0.012  P/PE/PERLANCAR/File-Util-Sort-0.012.tar.gz
 File::Util::Symlink               0.006  P/PE/PERLANCAR/File-Util-Symlink-0.006.tar.gz
 File::Util::Tempdir               0.034  P/PE/PERLANCAR/File-Util-Tempdir-0.034.tar.gz
@@ -80225,12 +80225,12 @@ FindApp::Utils::Carp              undef  T/TO/TOMC/FindApp-v0.0.7.tar.gz
 FindApp::Utils::Debug                 1  T/TO/TOMC/FindApp-v0.0.7.tar.gz
 FindApp::Utils::Package::Object   undef  T/TO/TOMC/FindApp-v0.0.7.tar.gz
 FindBin                            1.54  T/TO/TODDR/FindBin-1.54.tar.gz
-FindBin::Bin                   2.003000  L/LE/LEMBARK/FindBin-libs-v5.5.6.tar.gz
-FindBin::Files                 0.001000  L/LE/LEMBARK/FindBin-libs-v5.5.6.tar.gz
-FindBin::libs                  5.001000  L/LE/LEMBARK/FindBin-libs-v5.5.6.tar.gz
-FindBin::Parents               1.000000  L/LE/LEMBARK/FindBin-libs-v5.5.6.tar.gz
+FindBin::Bin                   2.003000  L/LE/LEMBARK/FindBin-libs-v5.5.8.tar.gz
+FindBin::Files                 0.001000  L/LE/LEMBARK/FindBin-libs-v5.5.8.tar.gz
+FindBin::libs                  5.001000  L/LE/LEMBARK/FindBin-libs-v5.5.8.tar.gz
+FindBin::Parents               1.000000  L/LE/LEMBARK/FindBin-libs-v5.5.8.tar.gz
 FindBin::Real                      1.05  S/ST/STRO/FindBin-Real-1.05.tar.gz
-FindBin::Testy                    undef  L/LE/LEMBARK/FindBin-libs-v5.5.6.tar.gz
+FindBin::Testy                    undef  L/LE/LEMBARK/FindBin-libs-v5.5.8.tar.gz
 FindBinNew                         1.51  J/JW/JWB/Bio-Grid-Run-SGE-0.066.tar.gz
 FindEvent                          0.01  H/HV/HVC/Video-Manip-0.02.tar.gz
 FindEvent::Field                  undef  H/HV/HVC/Video-Manip-0.02.tar.gz
