@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277508
-Last-Updated: Mon, 21 Dec 2026 05:54:48 GMT
+Last-Updated: Mon, 21 Dec 2026 06:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -59916,7 +59916,7 @@ Date::Holidays::NZ                 1.06  H/HN/HNEWPORT/Date-Holidays-NZ-v1.06.ta
 Date::Holidays::PF                 0.03  D/DO/DOMINIX/Date-Holidays-PF-0.03.tar.gz
 Date::Holidays::PL             1.110050  A/AJ/AJGB/Date-Holidays-PL-1.110050.tar.gz
 Date::Holidays::PT                 0.03  A/AM/AMBS/Date-Holidays-PT-0.03.tar.gz
-Date::Holidays::RU               1.2025  N/NA/NALOBIN/Date-Holidays-RU-1.2025.0.tar.gz
+Date::Holidays::RU               1.2027  N/NA/NALOBIN/Date-Holidays-RU-1.2027.0.tar.gz
 Date::Holidays::SK                 0.02  J/JK/JKUTEJ/Date-Holidays-SK-0.02.tar.gz
 Date::Holidays::Super              0.06  J/JO/JONASBN/Date-Holidays-Super-0.06.tar.gz
 Date::Holidays::TW               v0.9.0  G/GU/GUGOD/Date-Holidays-TW-v0.9.0.tar.gz
