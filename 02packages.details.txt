@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277510
-Last-Updated: Mon, 21 Dec 2026 13:54:56 GMT
+Last-Updated: Mon, 21 Dec 2026 14:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -157415,11 +157415,11 @@ Net::Cisco::ObjectGroup::Protocol undef  O/OL/OLIVER/Net-Cisco-ObjectGroup-1.01.
 Net::Cisco::ObjectGroup::Service  undef  O/OL/OLIVER/Net-Cisco-ObjectGroup-1.01.tar.gz
 Net::Cisco::QualityAssurance       0.01  O/OV/OVNTATAR/Net-Cisco-QualityAssurance-0.01.tar.gz
 Net::Citadel                       0.25  J/JA/JAME/Net-Citadel-0.25.tar.gz
-Net::Clacks                          38  C/CA/CAVAC/Net-Clacks-38.tar.gz
-Net::Clacks::ClacksCache             38  C/CA/CAVAC/Net-Clacks-38.tar.gz
-Net::Clacks::Client                  38  C/CA/CAVAC/Net-Clacks-38.tar.gz
-Net::Clacks::PostgreSQL2Clacks       38  C/CA/CAVAC/Net-Clacks-38.tar.gz
-Net::Clacks::Server                  38  C/CA/CAVAC/Net-Clacks-38.tar.gz
+Net::Clacks                          39  C/CA/CAVAC/Net-Clacks-39.tar.gz
+Net::Clacks::ClacksCache             39  C/CA/CAVAC/Net-Clacks-39.tar.gz
+Net::Clacks::Client                  39  C/CA/CAVAC/Net-Clacks-39.tar.gz
+Net::Clacks::PostgreSQL2Clacks       39  C/CA/CAVAC/Net-Clacks-39.tar.gz
+Net::Clacks::Server                  39  C/CA/CAVAC/Net-Clacks-39.tar.gz
 Net::ClamAV::Client                 0.1  B/BY/BYTERAZOR/Net-ClamAV-Client-0.1.tar.gz
 Net::ClamAV::Exception::Command     0.1  B/BY/BYTERAZOR/Net-ClamAV-Client-0.1.tar.gz
 Net::ClamAV::Exception::Connect     0.1  B/BY/BYTERAZOR/Net-ClamAV-Client-0.1.tar.gz
@@ -165630,7 +165630,7 @@ Number::UN                        0.003  T/TA/TANTALOR/Number-UN-0.003.tar.gz
 Number::Uncertainty                 1.4  A/AA/AALLAN/Number-Uncertainty-0.1.tar.gz
 Number::Util::Range               0.008  P/PE/PERLANCAR/Number-Util-Range-0.008.tar.gz
 Number::WithError                  1.10  S/SM/SMUELLER/Number-WithError-1.10.tar.gz
-Number::WithError::LaTeX           0.06  S/SM/SMUELLER/Number-WithError-LaTeX-0.06.tar.gz
+Number::WithError::LaTeX           0.10  S/SM/SMUELLER/Number-WithError-LaTeX-0.10.tar.gz
 Number::YAUID                       1.5  L/LA/LASTMAC/Number-YAUID-1.5.tar.gz
 Number::ZipCode::JP            0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
 Number::ZipCode::JP::Table     0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
