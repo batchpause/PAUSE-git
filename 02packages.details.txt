@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277510
-Last-Updated: Mon, 21 Dec 2026 12:54:54 GMT
+Last-Updated: Mon, 21 Dec 2026 13:54:56 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -165629,7 +165629,7 @@ Number::Tolerant::Union           1.710  R/RJ/RJBS/Number-Tolerant-1.710.tar.gz
 Number::UN                        0.003  T/TA/TANTALOR/Number-UN-0.003.tar.gz
 Number::Uncertainty                 1.4  A/AA/AALLAN/Number-Uncertainty-0.1.tar.gz
 Number::Util::Range               0.008  P/PE/PERLANCAR/Number-Util-Range-0.008.tar.gz
-Number::WithError                  1.02  S/SM/SMUELLER/Number-WithError-1.02.tar.gz
+Number::WithError                  1.10  S/SM/SMUELLER/Number-WithError-1.10.tar.gz
 Number::WithError::LaTeX           0.06  S/SM/SMUELLER/Number-WithError-LaTeX-0.06.tar.gz
 Number::YAUID                       1.5  L/LA/LASTMAC/Number-YAUID-1.5.tar.gz
 Number::ZipCode::JP            0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
