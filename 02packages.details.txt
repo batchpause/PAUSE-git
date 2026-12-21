@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277462
-Last-Updated: Mon, 21 Dec 2026 00:17:02 GMT
+Last-Updated: Mon, 21 Dec 2026 00:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -144105,28 +144105,28 @@ MetaCPAN::API::Rating              0.52  H/HA/HAARG/MetaCPAN-API-0.52.tar.gz
 MetaCPAN::API::Release             0.52  H/HA/HAARG/MetaCPAN-API-0.52.tar.gz
 MetaCPAN::API::Source              0.52  H/HA/HAARG/MetaCPAN-API-0.52.tar.gz
 MetaCPAN::API::Tiny            1.150270  J/JL/JLUIS/MetaCPAN-API-Tiny-1.150270.tar.gz
-MetaCPAN::Client               2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Author       2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Cover        2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Cve          2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Distribution 2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::DownloadURL  2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Favorite     2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::File         2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Mirror       2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Module       2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Package      2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Permission   2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Pod          2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
+MetaCPAN::Client               2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Author       2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Cover        2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Cve          2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Distribution 2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::DownloadURL  2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Favorite     2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::File         2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Mirror       2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Module       2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Package      2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Permission   2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Pod          2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
 MetaCPAN::Client::Pod::PDF         0.05  L/LN/LNATION/MetaCPAN-Client-Pod-PDF-0.05.tar.gz
 MetaCPAN::Client::Rating       2.040000  M/MI/MICKEY/MetaCPAN-Client-2.040000.tar.gz
-MetaCPAN::Client::Release      2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Request      2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::ResultSet    2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Role::Entity 2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Role::HasUA  2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Scroll       2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
-MetaCPAN::Client::Types        2.044000  M/MI/MICKEY/MetaCPAN-Client-2.044000.tar.gz
+MetaCPAN::Client::Release      2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Request      2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::ResultSet    2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Role::Entity 2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Role::HasUA  2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Scroll       2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
+MetaCPAN::Client::Types        2.045000  M/MI/MICKEY/MetaCPAN-Client-2.045000.tar.gz
 MetaCPAN::Clients                  1.00  S/SZ/SZABGAB/MetaCPAN-Clients-1.00.tar.gz
 MetaCPAN::Helper                   0.04  N/NE/NEILB/MetaCPAN-Helper-0.04.tar.gz
 MetaCPAN::Moose                0.000003  O/OA/OALDERS/MetaCPAN-Moose-0.000003.tar.gz
