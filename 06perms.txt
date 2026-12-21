@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684563
+Line-Count:  684573
 Written-By:  PAUSE version 1.005
-Date:        Sun, 20 Dec 2026 23:18:27 GMT
+Date:        Mon, 21 Dec 2026 00:18:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -36612,6 +36612,7 @@ Audio::Nama::Effects,GANGLION,f
 Audio::Nama::Engine,GANGLION,f
 Audio::Nama::Entry,GANGLION,f
 Audio::Nama::Fade,GANGLION,f
+Audio::Nama::FadeEnvelope,GANGLION,f
 Audio::Nama::File,GANGLION,f
 Audio::Nama::Globals,GANGLION,f
 Audio::Nama::Graph,GANGLION,f
@@ -36648,6 +36649,7 @@ Audio::Nama::IO::to_soundcard_device,GANGLION,f
 Audio::Nama::IO::to_wav,GANGLION,f
 Audio::Nama::IO_Helper,GANGLION,f
 Audio::Nama::Insert,GANGLION,f
+Audio::Nama::JackNative,GANGLION,f
 Audio::Nama::Lat,GANGLION,f
 Audio::Nama::LibEngine,GANGLION,f
 Audio::Nama::Log,GANGLION,f
@@ -36668,6 +36670,8 @@ Audio::Nama::Plug,GANGLION,f
 Audio::Nama::PostFaderInsert,GANGLION,f
 Audio::Nama::PreFaderInsert,GANGLION,f
 Audio::Nama::Project,GANGLION,f
+Audio::Nama::RtMidiTrack,GANGLION,f
+Audio::Nama::RtMidiTrackNullOut,GANGLION,f
 Audio::Nama::Rule,GANGLION,f
 Audio::Nama::SendBusCooked,GANGLION,f
 Audio::Nama::SendBusRaw,GANGLION,f
@@ -36676,6 +36680,7 @@ Audio::Nama::SimpleTrack,GANGLION,f
 Audio::Nama::SlaveTrack,GANGLION,f
 Audio::Nama::Spacer,GANGLION,f
 Audio::Nama::StatusSnapshot,GANGLION,f
+Audio::Nama::StepSize,GANGLION,f
 Audio::Nama::SubBus,GANGLION,f
 Audio::Nama::Tempo,GANGLION,f
 Audio::Nama::Tempo::Bar,GANGLION,f
@@ -36683,7 +36688,11 @@ Audio::Nama::Tempo::Beat,GANGLION,f
 Audio::Nama::Tempo::Chunk,GANGLION,f
 Audio::Nama::Tempo::Tick,GANGLION,f
 Audio::Nama::TempoMark,GANGLION,f
+Audio::Nama::TerminalEntryItem,GANGLION,f
 Audio::Nama::Text,GANGLION,f
+Audio::Nama::TimelineAdjustment,GANGLION,f
+Audio::Nama::TimelineAdjustmentResult,GANGLION,f
+Audio::Nama::TkTickitBridge,GANGLION,f
 Audio::Nama::Track,GANGLION,f
 Audio::Nama::TrackComment,GANGLION,f
 Audio::Nama::TrackEffect,GANGLION,f
@@ -630067,6 +630076,7 @@ Tickit::Widget::RadioButton::Group,PEVANS,f
 Tickit::Widget::ScrollBox,PEVANS,f
 Tickit::Widget::ScrollBox::Extent,PEVANS,f
 Tickit::Widget::Scroller,PEVANS,f
+Tickit::Widget::Scroller::Item::Entry,GANGLION,f
 Tickit::Widget::Scroller::Item::RichText,PEVANS,f
 Tickit::Widget::Scroller::Item::Text,PEVANS,f
 Tickit::Widget::SegmentDisplay,PEVANS,f
