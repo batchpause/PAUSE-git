@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277510
-Last-Updated: Mon, 21 Dec 2026 14:17:01 GMT
+Last-Updated: Mon, 21 Dec 2026 14:54:46 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -140836,8 +140836,8 @@ Math::Geometry::Construction::Types 0.024  L/LG/LGEHLEN/Math-Geometry-Constructi
 Math::Geometry::Construction::Vector 0.024  L/LG/LGEHLEN/Math-Geometry-Construction-0.024.tar.gz
 Math::Geometry::Delaunay           0.21  S/SH/SHELDRAKE/Math-Geometry-Delaunay-0.21.tar.gz
 Math::Geometry::GPC                1.03  D/DV/DVDPOL/Math-Geometry-GPC-1.03.tar.gz
-Math::Geometry::HexGrid            0.01  S/SM/SMUELLER/Math-Geometry-HexGrid-0.01.tar.gz
-Math::Geometry::HexGrid::Hex       0.01  S/SM/SMUELLER/Math-Geometry-HexGrid-0.01.tar.gz
+Math::Geometry::HexGrid            0.02  S/SM/SMUELLER/Math-Geometry-HexGrid-0.02.tar.gz
+Math::Geometry::HexGrid::Hex       0.02  S/SM/SMUELLER/Math-Geometry-HexGrid-0.02.tar.gz
 Math::Geometry::IntersectionArea   0.01  S/SA/SALVA/Math-Geometry-IntersectionArea-0.01.tar.gz
 Math::Geometry::Multidimensional   0.02  J/JI/JIMI/Math-Geometry-Multidimensional-0.02.tar.gz
 Math::Geometry::Planar             1.18  D/DV/DVDPOL/Math-Geometry-Planar-1.18-withoutworldwriteables.tar.gz
