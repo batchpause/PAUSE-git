@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684637
+Line-Count:  684643
 Written-By:  PAUSE version 1.005
-Date:        Mon, 21 Dec 2026 15:30:25 GMT
+Date:        Mon, 21 Dec 2026 17:17:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -124379,9 +124379,15 @@ Database::BI::Ask,NHORNE,f
 Database::BI::CacheDir,NHORNE,f
 Database::BI::Calc,NHORNE,f
 Database::BI::Command::password,NHORNE,f
+Database::BI::Controller::Canvas,NHORNE,f
+Database::BI::Controller::Charts,NHORNE,f
 Database::BI::Controller::Dashboard,NHORNE,f
 Database::BI::Controller::Dashboard::StoreLock,NHORNE,f
+Database::BI::Controller::ExportAccess,NHORNE,f
+Database::BI::Controller::Geo,NHORNE,f
+Database::BI::Controller::Models,NHORNE,f
 Database::BI::Extract,NHORNE,f
+Database::BI::Filter,NHORNE,f
 Database::BI::I18N,NHORNE,f
 Database::BI::I18N::en_us,NHORNE,f
 Database::BI::Insights,NHORNE,f

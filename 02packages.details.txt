@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277509
-Last-Updated: Mon, 21 Dec 2026 16:17:02 GMT
+Line-Count:   277515
+Last-Updated: Mon, 21 Dec 2026 17:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -59461,30 +59461,36 @@ Database::Async::SQLite           0.001  T/TE/TEAM/Database-Async-SQLite-0.001.t
 Database::Async::StatementHandle  0.019  T/TE/TEAM/Database-Async-0.019.tar.gz
 Database::Async::Test             0.019  T/TE/TEAM/Database-Async-0.019.tar.gz
 Database::Async::Transaction      0.019  T/TE/TEAM/Database-Async-0.019.tar.gz
-Database::BI                   0.027000  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Addresses           0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Alert               0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Ask                 0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::CacheDir         0.027000  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Calc                0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Command::password   0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Controller::Dashboard 0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Controller::Dashboard::StoreLock 0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Extract             0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::I18N                0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::I18N::en_us         0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Insights            0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Model::Boundary     0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Model::DataSource   0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Model::Geocode      0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Password            0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Pdf                 0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Recipe              0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::SafeUA              0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Sessions            0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Summary             0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Tutorial            0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
-Database::BI::Util                0.027  N/NH/NHORNE/Database-BI-0.027.0.tar.gz
+Database::BI                   0.028000  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Addresses           0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Alert               0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Ask                 0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::CacheDir         0.028000  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Calc                0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Command::password   0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Controller::Canvas  0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Controller::Charts  0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Controller::Dashboard 0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Controller::Dashboard::StoreLock 0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Controller::ExportAccess 0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Controller::Geo     0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Controller::Models  0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Extract             0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Filter              0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::I18N                0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::I18N::en_us         0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Insights            0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Model::Boundary     0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Model::DataSource   0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Model::Geocode      0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Password            0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Pdf                 0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Recipe              0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::SafeUA              0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Sessions            0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Summary             0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Tutorial            0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
+Database::BI::Util                0.028  N/NH/NHORNE/Database-BI-0.028.0.tar.gz
 Database::Cassandra::Client           1  L/LA/LASTMAC/Database-Cassandra-Client-1.tar.gz
 Database::DumpTruck                 1.2  L/LK/LKUNDRAK/Database-DumpTruck-1.2.tar.gz
 Database::Format::Text             1.03  D/DE/DEVDOS/Database-Format-Text-1.03.tar.gz
