@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684644
+Line-Count:  684649
 Written-By:  PAUSE version 1.005
-Date:        Mon, 21 Dec 2026 17:56:13 GMT
+Date:        Mon, 21 Dec 2026 19:56:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -1284,6 +1284,7 @@ API::Docker::Type::ContainerStatsResponse,GETTY,f
 API::Docker::Type::ContainerStatus,GETTY,f
 API::Docker::Type::ContainerStorageStats,GETTY,f
 API::Docker::Type::ContainerSummary,GETTY,f
+API::Docker::Type::ContainerSummary::Health,GETTY,f
 API::Docker::Type::ContainerSummary::HostConfig,GETTY,f
 API::Docker::Type::ContainerSummary::NetworkSettings,GETTY,f
 API::Docker::Type::ContainerThrottlingData,GETTY,f
@@ -1348,6 +1349,7 @@ API::Docker::Type::Mount::TmpfsOptions,GETTY,f
 API::Docker::Type::Mount::VolumeOptions,GETTY,f
 API::Docker::Type::Mount::VolumeOptions::DriverConfig,GETTY,f
 API::Docker::Type::MountPoint,GETTY,f
+API::Docker::Type::NRIInfo,GETTY,f
 API::Docker::Type::Network,GETTY,f
 API::Docker::Type::NetworkAttachmentConfig,GETTY,f
 API::Docker::Type::NetworkContainer,GETTY,f
@@ -1392,6 +1394,8 @@ API::Docker::Type::Resources,GETTY,f
 API::Docker::Type::Resources::BlkioWeightDevice,GETTY,f
 API::Docker::Type::Resources::Ulimit,GETTY,f
 API::Docker::Type::RestartPolicy,GETTY,f
+API::Docker::Type::RootFSStorage,GETTY,f
+API::Docker::Type::RootFSStorageSnapshot,GETTY,f
 API::Docker::Type::Runtime,GETTY,f
 API::Docker::Type::Secret,GETTY,f
 API::Docker::Type::SecretSpec,GETTY,f
@@ -1409,6 +1413,7 @@ API::Docker::Type::ServiceSpec::Mode::ReplicatedJob,GETTY,f
 API::Docker::Type::ServiceSpec::RollbackConfig,GETTY,f
 API::Docker::Type::ServiceSpec::UpdateConfig,GETTY,f
 API::Docker::Type::ServiceUpdateResponse,GETTY,f
+API::Docker::Type::Storage,GETTY,f
 API::Docker::Type::SubnetStatus,GETTY,f
 API::Docker::Type::Swarm,GETTY,f
 API::Docker::Type::SwarmInfo,GETTY,f
