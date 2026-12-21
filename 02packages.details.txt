@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277523
-Last-Updated: Mon, 21 Dec 2026 15:29:02 GMT
+Line-Count:   277509
+Last-Updated: Mon, 21 Dec 2026 15:54:46 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -21717,7 +21717,7 @@ Audio::MPD::Types                 2.004  J/JQ/JQUELIN/Audio-MPD-2.004.tar.gz
 Audio::MPEG                        0.04  P/PT/PTIMOF/Audio-MPEG-0.04.tar.gz
 Audio::MPEG::Decode                0.04  P/PT/PTIMOF/Audio-MPEG-0.04.tar.gz
 Audio::Musepack                1.000001  D/DA/DANIEL/Audio-Musepack-1.0.1.tar.gz
-Audio::Nama                       2.000  G/GA/GANGLION/Audio-Nama-2.000.tar.gz
+Audio::Nama                       2.001  G/GA/GANGLION/Audio-Nama-2.001.tar.gz
 Audio::Nama::AnalyseLV2               1  G/GA/GANGLION/Audio-Nama-2.000.tar.gz
 Audio::Nama::Assign                   1  G/GA/GANGLION/Audio-Nama-2.000.tar.gz
 Audio::Nama::BoostTrack               1  G/GA/GANGLION/Audio-Nama-2.000.tar.gz
@@ -32042,20 +32042,6 @@ Business::Edifact::Message::LineItem 0.07  C/CO/COLINSC/Business-Edifact-Interch
 Business::ES::CodigoPostal         0.04  H/HD/HDELGADO/Business-ES-CodigoPostal-0.04.tar.gz
 Business::ES::CodigoPostal::Municipios 0.03  H/HD/HDELGADO/Business-ES-CodigoPostal-0.04.tar.gz
 Business::ES::NIF                  0.15  H/HD/HDELGADO/Business-ES-NIF-0.15.tar.gz
-Business::Eway                     0.03  F/FA/FAYLAND/Business-Eway-0.03.tar.gz
-Business::eWAY::RapidAPI           0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::CardCustomer 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::CardDetails 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::CreateAccessCodeRequest 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::Customer 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::GetAccessCodeResultRequest 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::Items    0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::Options  0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::Payment  0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::Role::ErrorCodeMap 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::Role::Parser 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::ShippingAddress 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
-Business::eWAY::RapidAPI::TransactionRequest 0.11  F/FA/FAYLAND/Business-eWAY-RapidAPI-0.11.tar.gz
 Business::FedEx                    0.10  P/PT/PTULLY/FedEx-0.10.tar.gz
 Business::FedEx::Constants         1.01  J/JP/JPOWERS/Business-FedEx-DirectConnect-1.01.tar.gz
 Business::FedEx::DirectConnect     1.01  J/JP/JPOWERS/Business-FedEx-DirectConnect-1.01.tar.gz
