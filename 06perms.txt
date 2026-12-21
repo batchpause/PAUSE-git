@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684624
+Line-Count:  684637
 Written-By:  PAUSE version 1.005
-Date:        Mon, 21 Dec 2026 12:17:20 GMT
+Date:        Mon, 21 Dec 2026 15:30:25 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -549916,6 +549916,7 @@ Perl6ish::Syntax::state,GUGOD,f
 Perl6ish::Syntax::temp,GUGOD,f
 Perl7::Handy,INA,f
 Perl::APIReference,SMUELLER,f
+Perl::APIReference::Data,SMUELLER,f
 Perl::APIReference::Generator,SMUELLER,f
 Perl::APIReference::V5_006_000,SMUELLER,f
 Perl::APIReference::V5_006_001,SMUELLER,f
@@ -549957,9 +549958,12 @@ Perl::APIReference::V5_016_003,SMUELLER,f
 Perl::APIReference::V5_018_000,SMUELLER,f
 Perl::APIReference::V5_018_001,SMUELLER,f
 Perl::APIReference::V5_018_002,SMUELLER,f
+Perl::APIReference::V5_018_003,SMUELLER,f
+Perl::APIReference::V5_018_004,SMUELLER,f
 Perl::APIReference::V5_020_000,SMUELLER,f
 Perl::APIReference::V5_020_001,SMUELLER,f
 Perl::APIReference::V5_020_002,SMUELLER,f
+Perl::APIReference::V5_020_003,SMUELLER,f
 Perl::APIReference::V5_022_000,SMUELLER,f
 Perl::APIReference::V5_022_001,SMUELLER,f
 Perl::APIReference::V5_022_002,SMUELLER,f
@@ -549998,9 +550002,18 @@ Perl::APIReference::V5_038_001,SMUELLER,f
 Perl::APIReference::V5_038_002,SMUELLER,f
 Perl::APIReference::V5_038_003,SMUELLER,f
 Perl::APIReference::V5_038_004,SMUELLER,f
+Perl::APIReference::V5_038_005,SMUELLER,f
 Perl::APIReference::V5_040_000,SMUELLER,f
 Perl::APIReference::V5_040_001,SMUELLER,f
 Perl::APIReference::V5_040_002,SMUELLER,f
+Perl::APIReference::V5_040_003,SMUELLER,f
+Perl::APIReference::V5_040_004,SMUELLER,f
+Perl::APIReference::V5_040_005,SMUELLER,f
+Perl::APIReference::V5_042_000,SMUELLER,f
+Perl::APIReference::V5_042_001,SMUELLER,f
+Perl::APIReference::V5_042_002,SMUELLER,f
+Perl::APIReference::V5_042_003,SMUELLER,f
+Perl::APIReference::V5_044_000,SMUELLER,f
 Perl::Achievements,YANICK,f
 Perl::Achievements::Achievement,YANICK,f
 Perl::Achievements::Achievement::Cryptomancer,YANICK,f
