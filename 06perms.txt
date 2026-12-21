@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684577
+Line-Count:  684621
 Written-By:  PAUSE version 1.005
-Date:        Mon, 21 Dec 2026 01:29:57 GMT
+Date:        Mon, 21 Dec 2026 02:17:55 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -29540,6 +29540,39 @@ App::perl::distrolint::Config,PEVANS,f
 App::perlall,RURBAN,f
 App::perlbrew,GUGOD,f
 App::perlbuild,TOKUHIROM,f
+App::perlc,TMHALL,f
+App::perlc::CLI,TMHALL,f
+App::perlc::Git,TMHALL,f
+App::perlc::LibEntry,TMHALL,f
+App::perlc::LibPath,TMHALL,f
+App::perlc::Meta::Attribute::Trait::ConfigOnly,TMHALL,f
+App::perlc::Meta::Attribute::Trait::Global,TMHALL,f
+App::perlc::Meta::Attribute::Trait::ImplementedByPlugin,TMHALL,f
+App::perlc::Meta::Attribute::Trait::Option,TMHALL,f
+App::perlc::Meta::Attribute::Trait::Savable,TMHALL,f
+App::perlc::Meta::Class::Trait::CLI,TMHALL,f
+App::perlc::Perlcrc,TMHALL,f
+App::perlc::Perlcrc::CustomOption,TMHALL,f
+App::perlc::Perlcrc::CustomOptions,TMHALL,f
+App::perlc::Plugin,TMHALL,f
+App::perlc::Plugin::EnvOverrideJson,TMHALL,f
+App::perlc::Plugin::FakeMissingCpan,TMHALL,f
+App::perlc::Plugin::Ignore,TMHALL,f
+App::perlc::Plugin::IsolatedNamespace,TMHALL,f
+App::perlc::Plugin::ProgressBar,TMHALL,f
+App::perlc::Plugin::SetupDo,TMHALL,f
+App::perlc::Plugin::SetupEval,TMHALL,f
+App::perlc::Plugin::SortMostUsed,TMHALL,f
+App::perlc::Plugin::SortShuffle,TMHALL,f
+App::perlc::Plugin::UseStrict,TMHALL,f
+App::perlc::Plugin::Verbose,TMHALL,f
+App::perlc::Plugin::WarnWithStackTrace,TMHALL,f
+App::perlc::PluginBuild,TMHALL,f
+App::perlc::PluginRuntime,TMHALL,f
+App::perlc::RelativeFile,TMHALL,f
+App::perlc::Runtime,TMHALL,f
+App::perlc::UsageError,TMHALL,f
+App::perlc::Util,TMHALL,f
 App::perldebs,GGOLDBACH,f
 App::perldolicious,SYALTUT,f
 App::perlfind,MARCEL,f
@@ -442689,6 +442722,7 @@ PETSGI::App::Conference,OODLER,f
 PETSGI::App::Demo,OODLER,f
 PETSGI::App::Files,OODLER,f
 PETSGI::App::Guestbook,OODLER,f
+PETSGI::App::IECLab,OODLER,f
 PETSGI::App::PETGuestbook,OODLER,f
 PETSGI::App::PETPilot,OODLER,f
 PETSGI::App::PETSanta,OODLER,f
@@ -442705,6 +442739,7 @@ PETSGI::BrowserInfo,OODLER,f
 PETSGI::BrowserView,OODLER,f
 PETSGI::Context,OODLER,f
 PETSGI::Directory::Entry,OODLER,f
+PETSGI::ExampleContent,OODLER,f
 PETSGI::Form,OODLER,f
 PETSGI::Materializer::File,OODLER,f
 PETSGI::Page,OODLER,f
@@ -442715,12 +442750,14 @@ PETSGI::Resource,OODLER,f
 PETSGI::Response,OODLER,f
 PETSGI::Session::File,OODLER,f
 PETSGI::Target::C64,OODLER,f
+PETSGI::Target::IEC,OODLER,f
 PETSGI::Target::PET40,OODLER,f
 PETSGI::Target::PET40::Christmas,OODLER,f
 PETSGI::Target::X16,OODLER,f
 PETSGI::Target::X16::CursorMenu,OODLER,f
 PETSGI::Target::X16::Form,OODLER,f
 PETSGI::Target::X16::Guestbook,OODLER,f
+PETSGI::Target::X16::MeatloafForm,OODLER,f
 PETSGI::Target::X16::Music,OODLER,f
 PETSGI::Target::X16::Reader,OODLER,f
 PETSGI::Target::X16::Santa,OODLER,f
@@ -582246,11 +582283,14 @@ SPVM::TypeUtil,KIMOTO,f
 SPVM::UV,KIMOTO,f
 SPVM::UV::Callback::Async,KIMOTO,f
 SPVM::UV::Callback::Close,KIMOTO,f
+SPVM::UV::Callback::Connect,KIMOTO,f
 SPVM::UV::Callback::Exit,KIMOTO,f
 SPVM::UV::Callback::FsEvent,KIMOTO,f
 SPVM::UV::Callback::Idle,KIMOTO,f
 SPVM::UV::Callback::Poll,KIMOTO,f
 SPVM::UV::Callback::Read,KIMOTO,f
+SPVM::UV::Callback::Recv,KIMOTO,f
+SPVM::UV::Callback::Send,KIMOTO,f
 SPVM::UV::Callback::Signal,KIMOTO,f
 SPVM::UV::Callback::Timer,KIMOTO,f
 SPVM::UV::Callback::Write,KIMOTO,f
@@ -582272,9 +582312,12 @@ SPVM::UV::Handle::Signal,KIMOTO,f
 SPVM::UV::Handle::Stream,KIMOTO,f
 SPVM::UV::Handle::TCP,KIMOTO,f
 SPVM::UV::Handle::Timer,KIMOTO,f
+SPVM::UV::Handle::UDP,KIMOTO,f
 SPVM::UV::Loop,KIMOTO,f
 SPVM::UV::ProcessOptions,KIMOTO,f
 SPVM::UV::Request,KIMOTO,f
+SPVM::UV::Request::Connect,KIMOTO,f
+SPVM::UV::Request::Send,KIMOTO,f
 SPVM::UV::Request::Write,KIMOTO,f
 SPVM::UV::Resource::UV,KIMOTO,f
 SPVM::UV::StdioContainer,KIMOTO,f
@@ -625528,6 +625571,7 @@ Test::mysqld::DatadirDumper,SONGMU,f
 Test::mysqld::DatadirDumper::CLI,SONGMU,f
 Test::mysqld::Pool,MACOPY,c
 Test::mysqld::Pool,MASH,f
+Test::perlc,TMHALL,f
 Test::podimage,KARASIK,f
 Test::t,RKRIMEN,c
 Test::t,ROKR,f
