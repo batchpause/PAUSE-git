@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277462
-Last-Updated: Mon, 21 Dec 2026 00:29:02 GMT
+Last-Updated: Mon, 21 Dec 2026 00:54:21 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -74459,10 +74459,10 @@ Email::Sender::Transport::Test    2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
 Email::Sender::Transport::Wrapper 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
 Email::Sender::Util               2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
 Email::SendGrid::V3            v0.900.1  G/GS/GSG/Email-SendGrid-V3-v0.900.1.tar.gz
-Email::Simple                     2.218  R/RJ/RJBS/Email-Simple-2.218.tar.gz
-Email::Simple::Creator            2.218  R/RJ/RJBS/Email-Simple-2.218.tar.gz
+Email::Simple                     2.219  R/RJ/RJBS/Email-Simple-2.219.tar.gz
+Email::Simple::Creator            2.219  R/RJ/RJBS/Email-Simple-2.219.tar.gz
 Email::Simple::FromHandle         0.055  R/RJ/RJBS/Email-Simple-FromHandle-0.055.tar.gz
-Email::Simple::Header             2.218  R/RJ/RJBS/Email-Simple-2.218.tar.gz
+Email::Simple::Header             2.219  R/RJ/RJBS/Email-Simple-2.219.tar.gz
 Email::Simple::Markdown          v0.7.3  Y/YA/YANICK/Email-Simple-Markdown-0.7.3.tar.gz
 Email::Simple::Markdown::Stuffer v0.7.3  Y/YA/YANICK/Email-Simple-Markdown-0.7.3.tar.gz
 Email::Simple::OneLineHeaders      1.92  J/JB/JBUHACOFF/Email-Simple-OneLineHeaders-1.92.tar.gz
