@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277510
-Last-Updated: Mon, 21 Dec 2026 09:54:53 GMT
+Last-Updated: Mon, 21 Dec 2026 10:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -24537,7 +24537,7 @@ Benchmark::CSV                 0.001002  K/KE/KENTNL/Benchmark-CSV-0.001002.tar.
 Benchmark::DKbench                 3.02  D/DK/DKECHAG/Benchmark-DKbench-3.02.tar.gz
 Benchmark::DKbench::MooseTree      3.02  D/DK/DKECHAG/Benchmark-DKbench-3.02.tar.gz
 Benchmark::DKbench::Setup         undef  D/DK/DKECHAG/Benchmark-DKbench-3.02.tar.gz
-Benchmark::Dumb                   0.600  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
+Benchmark::Dumb                   6.001  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
 Benchmark::Dumb::SimpleTime       1.063  P/PE/PERLANCAR/Bencher-Backend-1.063.tar.gz
 Benchmark::Featureset::LocaleCountry 1.03  R/RS/RSAVAGE/Benchmark-Featureset-LocaleCountry-1.03.tgz
 Benchmark::Featureset::LocaleCountry::Config 1.03  R/RS/RSAVAGE/Benchmark-Featureset-LocaleCountry-1.03.tgz
@@ -71765,18 +71765,18 @@ DuckCurses::level                 undef  K/KO/KOBOLDWIZ/Perl5/DuckCurses-0.1.4.t
 DuckCurses::level1                undef  K/KO/KOBOLDWIZ/Perl5/DuckCurses-0.1.4.tar.gz
 DuckCurses::level2                undef  K/KO/KOBOLDWIZ/Perl5/DuckCurses-0.1.4.tar.gz
 DuckCurses::levelsystem           undef  K/KO/KOBOLDWIZ/Perl5/DuckCurses-0.1.4.tar.gz
-Dumbbench                         0.600  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Baseline               undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::BoxPlot                undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::CPUFrequencyPinner     undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Instance               undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Instance::Cmd          undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Instance::PerlEval     undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Instance::PerlSub      undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Report                 undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Result                 undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Scaling                undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
-Dumbbench::Stats                  undef  B/BR/BRIANDFOY/Dumbbench-0.600.tar.gz
+Dumbbench                         6.001  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Baseline               undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::BoxPlot                undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::CPUFrequencyPinner     undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Instance               undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Instance::Cmd          undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Instance::PerlEval     undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Instance::PerlSub      undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Report                 undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Result                 undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Scaling                undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
+Dumbbench::Stats                  undef  B/BR/BRIANDFOY/Dumbbench-6.001.tar.gz
 DummyRecord                       undef  M/MI/MIRK/Net-Z3950-FOLIO-v4.4.1.tar.gz
 DummyResultSet                    undef  M/MI/MIRK/Net-Z3950-FOLIO-v4.4.1.tar.gz
 Dump::Krumo                    0.001008  B/BA/BAKERSCOT/Dump-Krumo-v0.1.8.tar.gz
