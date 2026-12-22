@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684662
+Line-Count:  684666
 Written-By:  PAUSE version 1.005
-Date:        Tue, 22 Dec 2026 07:30:31 GMT
+Date:        Tue, 22 Dec 2026 12:30:23 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -358350,6 +358350,8 @@ Lemonldap::NG::Common::EmailTransport,COUDOT,c
 Lemonldap::NG::Common::EmailTransport,GUIMARD,f
 Lemonldap::NG::Common::FormEncode,COUDOT,c
 Lemonldap::NG::Common::FormEncode,GUIMARD,f
+Lemonldap::NG::Common::IP,COUDOT,c
+Lemonldap::NG::Common::IP,GUIMARD,f
 Lemonldap::NG::Common::IPv6,COUDOT,c
 Lemonldap::NG::Common::IPv6,GUIMARD,f
 Lemonldap::NG::Common::JWT,COUDOT,c
@@ -358664,6 +358666,8 @@ Lemonldap::NG::Manager::Api::Misc,COUDOT,c
 Lemonldap::NG::Manager::Api::Misc,GUIMARD,f
 Lemonldap::NG::Manager::Api::Providers::CasApp,COUDOT,c
 Lemonldap::NG::Manager::Api::Providers::CasApp,GUIMARD,f
+Lemonldap::NG::Manager::Api::Providers::CasSrv,COUDOT,c
+Lemonldap::NG::Manager::Api::Providers::CasSrv,GUIMARD,f
 Lemonldap::NG::Manager::Api::Providers::OidcRp,COUDOT,c
 Lemonldap::NG::Manager::Api::Providers::OidcRp,GUIMARD,f
 Lemonldap::NG::Manager::Api::Providers::SamlSp,COUDOT,c
