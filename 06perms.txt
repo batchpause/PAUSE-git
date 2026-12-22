@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684669
+Line-Count:  684706
 Written-By:  PAUSE version 1.005
-Date:        Tue, 22 Dec 2026 21:18:31 GMT
+Date:        Tue, 22 Dec 2026 22:55:48 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -63286,6 +63286,43 @@ CAM::XML::XMLTree,CDOLAN,f
 CAM::XML::XMLTree,CLOTHO,c
 CANBUS,ADAVIEL,f
 CAPE::Utils,VVELOX,f
+CAPE::Utils::Cmd,VVELOX,f
+CAPE::Utils::Cmd::Base,VVELOX,f
+CAPE::Utils::Cmd::Command::completion,VVELOX,f
+CAPE::Utils::Cmd::Command::eve,VVELOX,f
+CAPE::Utils::Cmd::Command::exec,VVELOX,f
+CAPE::Utils::Cmd::Command::fail,VVELOX,f
+CAPE::Utils::Cmd::Command::mime_to_packages,VVELOX,f
+CAPE::Utils::Cmd::Command::munge,VVELOX,f
+CAPE::Utils::Cmd::Command::pending,VVELOX,f
+CAPE::Utils::Cmd::Command::poetry,VVELOX,f
+CAPE::Utils::Cmd::Command::post,VVELOX,f
+CAPE::Utils::Cmd::Command::resub,VVELOX,f
+CAPE::Utils::Cmd::Command::running,VVELOX,f
+CAPE::Utils::Cmd::Command::submit,VVELOX,f
+CAPE::Utils::Cmd::Command::tasks,VVELOX,f
+CAPE::Utils::Cmd::Command::uv,VVELOX,f
+CAPE::Utils::Cmd::Command::version,VVELOX,f
+CAPE::Utils::LogDrek,VVELOX,f
+CAPE::Utils::Nergal,VVELOX,f
+CAPE::Utils::Schema,VVELOX,f
+CAPE::Utils::Schema::Result::AlembicVersion,VVELOX,f
+CAPE::Utils::Schema::Result::AvailableTest,VVELOX,f
+CAPE::Utils::Schema::Result::Error,VVELOX,f
+CAPE::Utils::Schema::Result::GuacSession,VVELOX,f
+CAPE::Utils::Schema::Result::Guest,VVELOX,f
+CAPE::Utils::Schema::Result::Machine,VVELOX,f
+CAPE::Utils::Schema::Result::MachinesTag,VVELOX,f
+CAPE::Utils::Schema::Result::Sample,VVELOX,f
+CAPE::Utils::Schema::Result::SampleAssociation,VVELOX,f
+CAPE::Utils::Schema::Result::Tag,VVELOX,f
+CAPE::Utils::Schema::Result::Task,VVELOX,f
+CAPE::Utils::Schema::Result::TasksTag,VVELOX,f
+CAPE::Utils::Schema::Result::TestObjectiveInstance,VVELOX,f
+CAPE::Utils::Schema::Result::TestObjectivesTemplate,VVELOX,f
+CAPE::Utils::Schema::Result::TestRun,VVELOX,f
+CAPE::Utils::Schema::Result::TestSession,VVELOX,f
+CAPE::Utils::Schema::Result::TestTemplateAssociation,VVELOX,f
 CAPS::On,MIYAGAWA,f
 CAS,SEANQ,f
 CAS::Apache,SEANQ,f

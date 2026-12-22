@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277554
-Last-Updated: Tue, 22 Dec 2026 22:17:02 GMT
+Line-Count:   277591
+Last-Updated: Tue, 22 Dec 2026 22:54:32 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -33537,7 +33537,44 @@ CanvasCloud::API::Account::Users  0.007  T/TE/TEDKAT/CanvasCloud-0.007.tar.gz
 CanvasCloud::API::Courses         0.007  T/TE/TEDKAT/CanvasCloud-0.007.tar.gz
 CanvasCloud::API::Users           0.007  T/TE/TEDKAT/CanvasCloud-0.007.tar.gz
 CanvasCloud::API::Users::MissingSubmissions 0.007  T/TE/TEDKAT/CanvasCloud-0.007.tar.gz
-CAPE::Utils                         4.0  V/VV/VVELOX/CAPE-Utils-4.0.0.tar.gz
+CAPE::Utils                         5.0  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd               0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Base         0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::completion 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::eve 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::exec 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::fail 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::mime_to_packages 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::munge 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::pending 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::poetry 0.002000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::post 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::resub 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::running 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::submit 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::tasks 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::uv  0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Cmd::Command::version 0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::LogDrek           0.001000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Nergal            0.002000  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema               undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::AlembicVersion undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::AvailableTest undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::Error undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::GuacSession undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::Guest undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::Machine undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::MachinesTag undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::Sample undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::SampleAssociation undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::Tag  undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::Task undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::TasksTag undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::TestObjectiveInstance undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::TestObjectivesTemplate undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::TestRun undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::TestSession undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
+CAPE::Utils::Schema::Result::TestTemplateAssociation undef  V/VV/VVELOX/CAPE-Utils-5.0.0.tar.gz
 capitalization                     0.03  M/MI/MIYAGAWA/capitalization-0.03.tar.gz
 CAPS::On                          undef  M/MI/MIYAGAWA/abbreviation-0.02.tar.gz
 Captcha::AreYouAHuman          0.000030  J/JO/JONATAYAH/Captcha-AreYouAHuman-0.00003.tar.gz
@@ -69046,7 +69083,7 @@ Dist::Zilla::MintingProfile::Author::JACQUESG 0.02  J/JA/JACQUESG/Dist-Zilla-Plu
 Dist::Zilla::MintingProfile::Author::KENTNL 2.025021  K/KE/KENTNL/Dist-Zilla-PluginBundle-Author-KENTNL-2.025021.tar.gz
 Dist::Zilla::MintingProfile::Author::LESPEA 1.008000  L/LE/LESPEA/Dist-Zilla-PluginBundle-Author-LESPEA-1.008000.tar.gz
 Dist::Zilla::MintingProfile::Author::MINTLAB 0.02  W/WA/WATERKIP/Dist-Zilla-PluginBundle-Author-MINTLAB-0.02.tar.gz
-Dist::Zilla::MintingProfile::Author::Plicease 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
+Dist::Zilla::MintingProfile::Author::Plicease 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
 Dist::Zilla::MintingProfile::Author::RWSTAUNER 6.002  R/RW/RWSTAUNER/Dist-Zilla-PluginBundle-Author-RWSTAUNER-6.002.tar.gz
 Dist::Zilla::MintingProfile::Author::TABULO 1.000014  T/TA/TABULO/Dist-Zilla-PluginBundle-Author-TABULO-1.000014.tar.gz
 Dist::Zilla::MintingProfile::Author::WATERKIP 3.4  W/WA/WATERKIP/Dist-Zilla-PluginBundle-Author-WATERKIP-3.4.tar.gz
@@ -69134,18 +69171,18 @@ Dist::Zilla::Plugin::Author::KENTNL::MinimumPerl 2.025021  K/KE/KENTNL/Dist-Zill
 Dist::Zilla::Plugin::Author::KENTNL::Prereqs::Latest::Selective 1.001001  K/KE/KENTNL/Dist-Zilla-Plugin-Author-KENTNL-Prereqs-Latest-Selective-1.001001.tar.gz
 Dist::Zilla::Plugin::Author::KENTNL::RecommendFixes 0.005004  K/KE/KENTNL/Dist-Zilla-Plugin-Author-KENTNL-RecommendFixes-0.005004.tar.gz
 Dist::Zilla::Plugin::Author::KENTNL::TravisCI 0.001004  K/KE/KENTNL/Dist-Zilla-Plugin-Author-KENTNL-TravisCI-0.001004.tar.gz
-Dist::Zilla::Plugin::Author::Plicease 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::Cleaner 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::Core 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::Init2 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::MakeMaker 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::NoUnsafeInc 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::PkgVersionBlock 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::ReadmeAnyFromPod 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::SpecialPrereqs 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::Tests 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::Thanks 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
-Dist::Zilla::Plugin::Author::Plicease::Upload 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
+Dist::Zilla::Plugin::Author::Plicease 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::Cleaner 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::Core 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::Init2 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::MakeMaker 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::NoUnsafeInc 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::PkgVersionBlock 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::ReadmeAnyFromPod 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::SpecialPrereqs 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::Tests 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::Thanks 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
+Dist::Zilla::Plugin::Author::Plicease::Upload 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
 Dist::Zilla::Plugin::Author::VDB::Hg::Commit v0.11.3  V/VD/VDB/Dist-Zilla-PluginBundle-Author-VDB-v0.11.3.tar.gz
 Dist::Zilla::Plugin::Author::VDB::Hg::Push v0.11.3  V/VD/VDB/Dist-Zilla-PluginBundle-Author-VDB-v0.11.3.tar.gz
 Dist::Zilla::Plugin::Author::VDB::Hg::Status v0.11.3  V/VD/VDB/Dist-Zilla-PluginBundle-Author-VDB-v0.11.3.tar.gz
@@ -69924,7 +69961,7 @@ Dist::Zilla::PluginBundle::Author::PERLANCAR 0.610  P/PE/PERLANCAR/Dist-Zilla-Pl
 Dist::Zilla::PluginBundle::Author::PERLANCAR::NonCPAN 0.610  P/PE/PERLANCAR/Dist-Zilla-PluginBundle-Author-PERLANCAR-0.610.tar.gz
 Dist::Zilla::PluginBundle::Author::PERLANCAR::NonCPAN::Task 0.610  P/PE/PERLANCAR/Dist-Zilla-PluginBundle-Author-PERLANCAR-0.610.tar.gz
 Dist::Zilla::PluginBundle::Author::PERLANCAR::Task 0.610  P/PE/PERLANCAR/Dist-Zilla-PluginBundle-Author-PERLANCAR-0.610.tar.gz
-Dist::Zilla::PluginBundle::Author::Plicease 2.82  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.82.tar.gz
+Dist::Zilla::PluginBundle::Author::Plicease 2.83  P/PL/PLICEASE/Dist-Zilla-PluginBundle-Author-Plicease-2.83.tar.gz
 Dist::Zilla::PluginBundle::Author::RAYM 0.002  R/RA/RAYM/Dist-Zilla-PluginBundle-Author-RAYM-0.002.tar.gz
 Dist::Zilla::PluginBundle::Author::REFECO 0.007  R/RE/REFECO/Dist-Zilla-PluginBundle-Author-REFECO-0.007.tar.gz
 Dist::Zilla::PluginBundle::Author::RHOELZ 0.07  R/RH/RHOELZ/Dist-Zilla-PluginBundle-Author-RHOELZ-0.07.tar.gz
