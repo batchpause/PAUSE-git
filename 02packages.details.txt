@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277553
-Last-Updated: Tue, 22 Dec 2026 18:54:44 GMT
+Last-Updated: Tue, 22 Dec 2026 19:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -9198,7 +9198,7 @@ App::BitBucketCli::Links          0.009  I/IV/IVANWILLS/App-BitBucketCli-0.009.t
 App::BitBucketCli::Project        0.009  I/IV/IVANWILLS/App-BitBucketCli-0.009.tar.gz
 App::BitBucketCli::PullRequest    0.009  I/IV/IVANWILLS/App-BitBucketCli-0.009.tar.gz
 App::BitBucketCli::Repository     0.009  I/IV/IVANWILLS/App-BitBucketCli-0.009.tar.gz
-App::Bitcoin::PaperWallet          1.15  B/BR/BRTASTIC/App-Bitcoin-PaperWallet-1.15.tar.gz
+App::Bitcoin::PaperWallet          1.16  B/BR/BRTASTIC/App-Bitcoin-PaperWallet-1.16.tar.gz
 App::bk                            0.06  D/DU/DUNCS/App-bk-0.06.tar.gz
 App::BlockWebFlooders             0.010  P/PE/PERLANCAR/App-BlockWebFlooders-0.010.tar.gz
 App::BloomUtils                   0.007  P/PE/PERLANCAR/App-BloomUtils-0.007.tar.gz
@@ -50682,7 +50682,7 @@ Crypt::AllOrNothing                0.10  Z/ZA/ZANDET/Crypt-AllOrNothing-0.10.tar
 Crypt::AllOrNothing::Util          0.09  Z/ZA/ZANDET/Crypt-AllOrNothing-Util-0.09.tar.gz
 Crypt::Anubis                       1.0  J/JC/JCDUQUE/Crypt-Anubis-1.0.4.tar.gz
 Crypt::AppleTwoFish               0.051  B/BI/BILLH/Crypt-AppleTwoFish-0.051.tar.gz
-Crypt::Argon2                     0.032  L/LE/LEONT/Crypt-Argon2-0.032.tar.gz
+Crypt::Argon2                     0.033  L/LE/LEONT/Crypt-Argon2-0.033.tar.gz
 Crypt::ARIA                       0.004  G/GY/GYPARK/Crypt-ARIA-0.004.tar.gz
 Crypt::ASN1                       0.093  M/MI/MIK/CryptX-0.093.tar.gz
 Crypt::AuthEnc                    0.093  M/MI/MIK/CryptX-0.093.tar.gz
