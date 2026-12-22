@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277523
-Last-Updated: Tue, 22 Dec 2026 00:54:22 GMT
+Line-Count:   277528
+Last-Updated: Tue, 22 Dec 2026 01:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -236211,7 +236211,7 @@ Sub::Recursive                     0.05  L/LO/LODIN/Sub-Recursive-0.05.tar.gz
 Sub::Regex                         0.02  X/XE/XERN/Sub-Regex-0.02.tar.gz
 Sub::Remove                        0.01  S/ST/STEVEB/Sub-Remove-0.01.tar.gz
 Sub::Replace                     v0.2.0  F/FE/FERREIRA/Sub-Replace-0.2.0.tar.gz
-Sub::Retry                         0.07  T/TO/TOKUHIROM/Sub-Retry-0.07.tar.gz
+Sub::Retry                         0.08  T/TO/TOKUHIROM/Sub-Retry-0.08.tar.gz
 Sub::ScopeFinalizer                0.02  H/HI/HIO/Sub-ScopeFinalizer-0.02.tar.gz
 Sub::Sequence                      0.03  B/BA/BAYASHI/Sub-Sequence-0.03.tar.gz
 Sub::Signatures                    0.21  O/OV/OVID/Sub-Signatures-0.21.tar.gz
@@ -264589,6 +264589,11 @@ Webservice::OVH::Order::Email      0.48  S/SF/SFPAJEND/Webservice-OVH-0.48.tar.g
 Webservice::OVH::Order::Email::Domain 0.48  S/SF/SFPAJEND/Webservice-OVH-0.48.tar.gz
 Webservice::OVH::Order::Hosting    0.48  S/SF/SFPAJEND/Webservice-OVH-0.48.tar.gz
 Webservice::OVH::Order::Hosting::Web 0.48  S/SF/SFPAJEND/Webservice-OVH-0.48.tar.gz
+WebService::OVHCloud              0.001  H/HD/HDELGADO/WebService-OVHCloud-0.001.tar.gz
+WebService::OVHCloud::Error       0.001  H/HD/HDELGADO/WebService-OVHCloud-0.001.tar.gz
+WebService::OVHCloud::Resource::Domain 0.001  H/HD/HDELGADO/WebService-OVHCloud-0.001.tar.gz
+WebService::OVHCloud::Resource::DomainZone 0.001  H/HD/HDELGADO/WebService-OVHCloud-0.001.tar.gz
+WebService::OVHCloud::Transport   0.001  H/HD/HDELGADO/WebService-OVHCloud-0.001.tar.gz
 WebService::PagerDuty          1.201312191627  C/CU/CUB/WebService-PagerDuty-1.20131219.1627.tar.gz
 WebService::PagerDuty::Base    1.201312191627  C/CU/CUB/WebService-PagerDuty-1.20131219.1627.tar.gz
 WebService::PagerDuty::Event   1.201312191627  C/CU/CUB/WebService-PagerDuty-1.20131219.1627.tar.gz
