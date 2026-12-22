@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277521
-Last-Updated: Tue, 22 Dec 2026 00:17:02 GMT
+Line-Count:   277523
+Last-Updated: Tue, 22 Dec 2026 00:54:22 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -251876,16 +251876,18 @@ typesafety::inferredob             0.05  S/SW/SWALTERS/typesafety-0.05.tar.gz
 typesafety::methodob               0.05  S/SW/SWALTERS/typesafety-0.05.tar.gz
 typesafety::scalarob               0.05  S/SW/SWALTERS/typesafety-0.05.tar.gz
 typesafety::typeob                 0.05  S/SW/SWALTERS/typesafety-0.05.tar.gz
-Typesense::Client                 0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Aliases        0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Analytics      0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Collections    0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Documents      0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Error          0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Keys           0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Overrides      0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Synonyms       0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
-Typesense::Client::Version        0.001  H/HD/HDELGADO/Typesense-Client-0.001.tar.gz
+Typesense::Client                 0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Aliases        0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Analytics      0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Collections    0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::CurationSets   0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Documents      0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Error          0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Keys           0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Overrides      0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Synonyms       0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::SynonymSets    0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
+Typesense::Client::Version        0.002  H/HD/HDELGADO/Typesense-Client-0.002.tar.gz
 Typist                             0.02  T/TI/TIMA/Typist-0.02.tar.gz
 Typist::Builder                   undef  T/TI/TIMA/Typist-0.02.tar.gz
 Typist::L10N                      undef  T/TI/TIMA/Typist-0.02.tar.gz
