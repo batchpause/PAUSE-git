@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277552
-Last-Updated: Tue, 22 Dec 2026 17:54:43 GMT
+Line-Count:   277553
+Last-Updated: Tue, 22 Dec 2026 18:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -55500,7 +55500,7 @@ Data::Format::Pretty::Text        0.392  P/PE/PERLANCAR/Data-Format-Pretty-Conso
 Data::Format::Pretty::YAML         0.08  P/PE/PERLANCAR/Data-Format-Pretty-YAML-0.08.tar.gz
 Data::Formatter                   undef  Z/ZB/ZBLAIR/Data-Formatter-Text-0.03.tar.gz
 Data::Formatter::Text               1.0  Z/ZB/ZBLAIR/Data-Formatter-Text-1.0.tar.gz
-Data::Formula                      0.02  J/JK/JKUTEJ/Data-Formula-0.02.tar.gz
+Data::Formula                      0.03  J/JK/JKUTEJ/Data-Formula-0.03.tar.gz
 Data::FormValidator                4.88  D/DF/DFARRELL/Data-FormValidator-4.88.tar.gz
 Data::FormValidator::Constraints   4.88  D/DF/DFARRELL/Data-FormValidator-4.88.tar.gz
 Data::FormValidator::Constraints::Business::DK::CPR 0.17  J/JO/JONASBN/Business-DK-CPR-0.17.tar.gz
@@ -264470,6 +264470,7 @@ WebService::NZBMatrix             0.002  C/CP/CPORTMAN/WebService-NZBMatrix-0.00
 WebService::OANDA::ExchangeRates  0.003  D/DD/DDOYLE/WebService-OANDA-ExchangeRates-0.003.tar.gz
 WebService::OANDA::ExchangeRates::Response undef  D/DD/DDOYLE/WebService-OANDA-ExchangeRates-0.003.tar.gz
 WebService::OCTranspo             0.027  D/DO/DONEILL/WebService-OCTranspo-0.027.tar.gz
+WebService::OEIS                 0.0100  G/GE/GENE/WebService-OEIS-0.0100.tar.gz
 WebService::OkiLab::ExtractPlace   0.02  T/TS/TSUKAMOTO/WebService-OkiLab-ExtractPlace-0.02.tar.gz
 WebService::Ollama                 0.08  L/LN/LNATION/WebService-Ollama-0.08.tar.gz
 WebService::Ollama::Async          0.08  L/LN/LNATION/WebService-Ollama-0.08.tar.gz
