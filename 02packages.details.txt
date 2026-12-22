@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277592
-Last-Updated: Tue, 22 Dec 2026 23:17:02 GMT
+Last-Updated: Tue, 22 Dec 2026 23:54:35 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14060,23 +14060,23 @@ App::perl2js::Node::PropertyAccessor undef  H/HA/HATZ/App-perl2js-0.02.tar.gz
 App::perl2js::Node::Return        undef  H/HA/HATZ/App-perl2js-0.02.tar.gz
 App::perl2js::Node::ThreeTermOperator undef  H/HA/HATZ/App-perl2js-0.02.tar.gz
 App::perl2js::Node::WhileStmt     undef  H/HA/HATZ/App-perl2js-0.02.tar.gz
-App::perl::distrolint              0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::DeprecatedFeatures 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::Editorconfig 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::FilePaths 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::HardTabs 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::NoStrictRefs 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::PerlVersionVar 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::Pod  0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::PostfixDeref 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::StrictAndWarnings 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::SubSignatures 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::Test2 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::Unimport 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::UseUTF8 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::UseVERSION 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Check::VersionVar 0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
-App::perl::distrolint::Config      0.09  P/PE/PEVANS/App-perl-distrolint-0.09.tar.gz
+App::perl::distrolint              0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::DeprecatedFeatures 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::Editorconfig 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::FilePaths 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::HardTabs 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::NoStrictRefs 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::PerlVersionVar 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::Pod  0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::PostfixDeref 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::StrictAndWarnings 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::SubSignatures 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::Test2 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::Unimport 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::UseUTF8 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::UseVERSION 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Check::VersionVar 0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
+App::perl::distrolint::Config      0.10  P/PE/PEVANS/App-perl-distrolint-0.10.tar.gz
 App::Perl::Module::CopyrightYears  0.05  S/SK/SKIM/App-Perl-Module-CopyrightYears-0.05.tar.gz
 App::Perl::Module::Examples        0.04  S/SK/SKIM/App-Perl-Module-Examples-0.04.tar.gz
 App::Perl::Tags                   0.032  O/OS/OSFAMERON/Perl-Tags-0.32.tar.gz
