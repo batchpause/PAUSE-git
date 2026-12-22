@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277551
-Last-Updated: Tue, 22 Dec 2026 14:41:02 GMT
+Line-Count:   277552
+Last-Updated: Tue, 22 Dec 2026 15:54:39 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -2724,13 +2724,14 @@ Acme::Thoroughly::Modern::Perl 0.004001  B/BO/BOFTX/Acme-Thoroughly-Modern-Perl-
 Acme::Throw                       undef  S/SS/SSCAFFIDI/Acme-Throw-0.002.tar.gz
 Acme::Tie::Eleet               1.000002  J/JQ/JQUELIN/Acme-Tie-Eleet-1.0.2.tar.gz
 Acme::Tie::Formatted               0.06  M/MC/MCMAHON/Acme-Tie-Formatted-0.06.tar.gz
-Acme::Time::Asparagus              1.25  R/RB/RBOW/Acme-Time-Asparagus-1.25.tar.gz
-Acme::Time::Aubergine              1.23  R/RB/RBOW/Acme-Time-Asparagus-1.25.tar.gz
+Acme::Time::Asparagus              1.29  R/RB/RBOW/Acme-Time-Asparagus-1.29.tar.gz
+Acme::Time::Aubergine              1.28  R/RB/RBOW/Acme-Time-Asparagus-1.29.tar.gz
 Acme::Time::Baby               2010090301  A/AB/ABIGAIL/Acme-Time-Baby-2010090301.tar.gz
+Acme::Time::Clock                  1.27  R/RB/RBOW/Acme-Time-Asparagus-1.29.tar.gz
 Acme::Time::Constant           0.001006  K/KE/KENTNL/Acme-Time-Constant-0.001006.tar.gz
-Acme::Time::DimSum                 1.23  R/RB/RBOW/Acme-Time-Asparagus-1.25.tar.gz
-Acme::Time::Donut                  1.23  R/RB/RBOW/Acme-Time-Asparagus-1.25.tar.gz
-Acme::Time::FooClock               1.23  R/RB/RBOW/Acme-Time-Asparagus-1.25.tar.gz
+Acme::Time::DimSum                 1.28  R/RB/RBOW/Acme-Time-Asparagus-1.29.tar.gz
+Acme::Time::Donut                  1.28  R/RB/RBOW/Acme-Time-Asparagus-1.29.tar.gz
+Acme::Time::FooClock               1.27  R/RB/RBOW/Acme-Time-Asparagus-1.29.tar.gz
 Acme::Timecube                     0.01  L/LT/LTP/Acme-Timecube-0.01.tar.gz
 Acme::TLDR                        0.004  S/SY/SYP/Acme-TLDR-0.004.tar.gz
 Acme::TOMOYAMA::Utils             0.012  T/TO/TOMOYAMA/Acme-TOMOYAMA-Utils-0.012.tar.gz

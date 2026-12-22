@@ -5,7 +5,7 @@ Description: CSV file of upload permission to the CPAN per namespace
 Columns:     package,userid,best-permission
 Line-Count:  684667
 Written-By:  PAUSE version 1.005
-Date:        Tue, 22 Dec 2026 13:30:23 GMT
+Date:        Tue, 22 Dec 2026 15:56:00 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -6253,6 +6253,7 @@ Acme::Tie::Handle::Blah,JUERD,f
 Acme::Time::Asparagus,RBOW,f
 Acme::Time::Aubergine,RBOW,f
 Acme::Time::Baby,ABIGAIL,f
+Acme::Time::Clock,RBOW,f
 Acme::Time::Constant,ADOPTME,f
 Acme::Time::DimSum,RBOW,f
 Acme::Time::Donut,RBOW,f
@@ -417434,7 +417435,6 @@ Net::LCDproc::Widget::Title,IOANR,f
 Net::LCDproc::Widget::VBar,IOANR,f
 Net::LDAP,GBARR,c
 Net::LDAP,MARSCHAP,f
-Net::LDAP,PLDAP,c
 Net::LDAP,TIMLEGGE,c
 Net::LDAP::ASN,GBARR,c
 Net::LDAP::ASN,MARSCHAP,f
