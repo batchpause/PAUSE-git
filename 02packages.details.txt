@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277603
-Last-Updated: Wed, 23 Dec 2026 20:17:02 GMT
+Last-Updated: Wed, 23 Dec 2026 20:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -253907,7 +253907,7 @@ URI::tcp                         v2.0.0  J/JA/JASEI/URI-tcp-2.0.0.tar.gz
 URI::tdb                          0.003  T/TO/TOBYINK/URI-duri-0.003.tar.gz
 URI::tel                       0.801001  J/JD/JDEGUEST/URI-tel-v0.801.1.tar.gz
 URI::telnet                        5.40  O/OA/OALDERS/URI-5.40.tar.gz
-URI::Template                      0.24  B/BR/BRICAS/URI-Template-0.24.tar.gz
+URI::Template                      0.25  B/BR/BRICAS/URI-Template-0.25.tar.gz
 URI::Template::Restrict            0.06  M/MA/MASAKI/URI-Template-Restrict-0.06.tar.gz
 URI::Template::Restrict::Expansion undef  M/MA/MASAKI/URI-Template-Restrict-0.06.tar.gz
 URI::teradata                      0.24  D/DW/DWHEELER/URI-db-0.24.tar.gz
