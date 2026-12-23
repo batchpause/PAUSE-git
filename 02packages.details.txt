@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277594
-Last-Updated: Wed, 23 Dec 2026 14:29:01 GMT
+Line-Count:   277595
+Last-Updated: Wed, 23 Dec 2026 15:54:22 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -82672,6 +82672,7 @@ Future::Mutex                      0.54  P/PE/PEVANS/Future-0.54.tar.gz
 Future::PP                         0.54  P/PE/PEVANS/Future-0.54.tar.gz
 Future::Q                         0.120  T/TO/TOSHIOITO/Future-Q-0.120.tar.gz
 Future::Queue                      0.52  P/PE/PEVANS/Future-Queue-0.52.tar.gz
+Future::Ready                  0.001000  J/JJ/JJNAPIORK/Future-Ready-0.001000.tar.gz
 Future::Role::Promisify           1.003  D/DB/DBOOK/Future-Mojo-1.003.tar.gz
 Future::Selector                   0.05  P/PE/PEVANS/Future-Selector-0.05.tar.gz
 Future::Uring                     0.005  L/LE/LEONT/Future-Uring-0.005.tar.gz
