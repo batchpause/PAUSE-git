@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277602
-Last-Updated: Wed, 23 Dec 2026 18:54:35 GMT
+Line-Count:   277603
+Last-Updated: Wed, 23 Dec 2026 19:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -117389,6 +117389,7 @@ HTTP::Request::FromTemplate        0.05  C/CO/CORION/HTTP-Request-FromTemplate-0
 HTTP::Request::FromWget            0.57  C/CO/CORION/HTTP-Request-FromCurl-0.57.tar.gz
 HTTP::Request::Generator           0.11  C/CO/CORION/HTTP-Request-Generator-0.11.tar.gz
 HTTP::Request::JSON               undef  S/SK/SKINGTON/LWP-JSON-Tiny-0.014.tar.gz
+HTTP::Request::Multi                0.6  S/SI/SIMONW/HTTP-Request-Multi-0.6.tar.gz
 HTTP::Request::Params              1.02  K/KI/KIZ/HTTP-Request-Params-1.02.tar.gz
 HTTP::Request::StreamingUpload     0.01  Y/YA/YAPPO/HTTP-Request-StreamingUpload-0.01.tar.gz
 HTTP::Request::Webpush             0.15  E/ES/ESTRELOW/HTTP-Request-Webpush-0.15.tar.gz
