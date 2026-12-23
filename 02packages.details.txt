@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277603
-Last-Updated: Wed, 23 Dec 2026 19:17:02 GMT
+Last-Updated: Wed, 23 Dec 2026 19:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -235957,7 +235957,7 @@ String::Random                     0.32  S/SH/SHLOMIF/String-Random-0.32.tar.gz
 String::Random::NiceURL            0.02  C/CH/CHILTS/String-Random-NiceURL-0.02.tar.gz
 String::Random::Regexp::regxstring 1.04  B/BL/BLIAKO/String-Random-Regexp-regxstring-1.04.tar.gz
 String::Range::Expand            v1.0.1  M/MI/MITHUN/String-Range-Expand-v1.0.1.tar.gz
-String::Redactable                1.088  B/BR/BRIANDFOY/String-Redactable-1.088.tar.gz
+String::Redactable                1.089  B/BR/BRIANDFOY/String-Redactable-1.089.tar.gz
 String::REPartition                 1.6  A/AV/AVIF/String-REPartition-1.6.tar.gz
 String::Replace                    0.02  M/MA/MATHIAS/String-Replace/String-Replace-0.02.tar.gz
 String::Replace::Safe              0.02  M/MA/MATHIAS/String-Replace/String-Replace-0.02.tar.gz
@@ -248296,7 +248296,7 @@ Tie::StorableDir::BackedScalar    undef  B/BD/BDONLAN/Tie-StorableDir-0.075.tar.
 Tie::StorableDir::Slot            undef  B/BD/BDONLAN/Tie-StorableDir-0.075.tar.gz
 Tie::StoredOrderHash               0.22  T/TF/TFM/Tie-StoredOrderHash-0.22.tar.gz
 Tie::StrictHash                     1.0  K/KV/KVAIL/Tie-StrictHash-1.0.tar.gz
-Tie::String::Redactable           1.088  B/BR/BRIANDFOY/String-Redactable-1.088.tar.gz
+Tie::String::Redactable           1.089  B/BR/BRIANDFOY/String-Redactable-1.089.tar.gz
 Tie::StringArray                  1.105  B/BR/BRIANDFOY/Tie-StringArray-1.105.tar.gz
 Tie::Sub                          1.001  S/ST/STEFFENW/Tie-Sub-1.001.tar.gz
 Tie::Subset                        0.02  H/HA/HAUKEX/Tie-Subset-0.02.tar.gz
