@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277594
-Last-Updated: Wed, 23 Dec 2026 13:17:02 GMT
+Last-Updated: Wed, 23 Dec 2026 13:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203131,7 +203131,7 @@ PDL::OpenCV::Tracking             undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
 PDL::OpenCV::Videoio              undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
 PDL::Ops                          undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Opt::GLPK                     0.08  S/SO/SOMMREY/PDL-Opt-GLPK-0.08.tar.gz
-PDL::Opt::NonLinear                0.09  E/ET/ETJ/PDL-Opt-NonLinear-0.09.tar.gz
+PDL::Opt::NonLinear               0.091  E/ET/ETJ/PDL-Opt-NonLinear-0.091.tar.gz
 PDL::Opt::ParticleSwarm           undef  E/EW/EWHEELER/PDL-Opt-Simplex-Simple-2.007.tar.gz
 PDL::Opt::ParticleSwarm::Simple   undef  E/EW/EWHEELER/PDL-Opt-Simplex-Simple-2.007.tar.gz
 PDL::Opt::QP                       0.29  E/ET/ETJ/PDL-Opt-QP-0.29.tar.gz
