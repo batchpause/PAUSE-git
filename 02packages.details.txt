@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277595
-Last-Updated: Wed, 23 Dec 2026 16:54:29 GMT
+Last-Updated: Wed, 23 Dec 2026 17:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -143437,7 +143437,7 @@ Messaging::Message::Queue::DQN      1.7  L/LC/LCONS/Messaging-Message-1.7.tar.gz
 Messaging::Message::Queue::DQS      1.7  L/LC/LCONS/Messaging-Message-1.7.tar.gz
 Messaging::Message::Queue::NULL     1.7  L/LC/LCONS/Messaging-Message-1.7.tar.gz
 Messaging::Message::Queue::ZERO     1.7  L/LC/LCONS/Messaging-Message-1.7.tar.gz
-meta                              0.015  P/PE/PEVANS/meta-0.015.tar.gz
+meta                              0.016  P/PE/PEVANS/meta-0.016.tar.gz
 Meta::Archive::MyTar               0.14  V/VE/VELTZER/Meta-0.08.tar.gz
 Meta::Archive::Tar                 0.18  V/VE/VELTZER/Meta-0.08.tar.gz
 Meta::Baseline::Aegis              0.50  V/VE/VELTZER/Meta-0.08.tar.gz
