@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684718
+Line-Count:  684721
 Written-By:  PAUSE version 1.005
-Date:        Wed, 23 Dec 2026 19:18:16 GMT
+Date:        Wed, 23 Dec 2026 20:55:57 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -384936,8 +384936,11 @@ MetasploitExpress::Parser::Session,JABRA,f
 MetasploitExpress::Parser::Task,JABRA,f
 Metaweb,SKUD,f
 Metaweb::Result,SKUD,f
+Meteorology::CMI,AALLGOOD,f
 Meteorology::PET,AALLGOOD,f
 Meteorology::PET::Thornthwaite,AALLGOOD,f
+Meteorology::Palmer,AALLGOOD,f
+Meteorology::Palmer::SelfCalibrating,AALLGOOD,f
 Method,AVAR,c
 Method,FGLOCK,f
 Method::Alias,ADAMK,f
