@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684723
+Line-Count:  684730
 Written-By:  PAUSE version 1.005
-Date:        Thu, 24 Dec 2026 01:18:27 GMT
+Date:        Thu, 24 Dec 2026 02:41:25 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -440108,13 +440108,19 @@ PDL::ML::Engine::Trivial,CJCOLLIER,f
 PDL::ML::Engine::XGBoost,CJCOLLIER,f
 PDL::ML::Gateway,CJCOLLIER,f
 PDL::ML::Gateway::Cascade,CJCOLLIER,f
+PDL::ML::Gateway::Client,CJCOLLIER,f
 PDL::ML::Gateway::Router::Heuristic,CJCOLLIER,f
 PDL::ML::Hub,CJCOLLIER,f
+PDL::ML::MCP,CJCOLLIER,f
+PDL::ML::MCP::Client,CJCOLLIER,f
+PDL::ML::MCP::Server,CJCOLLIER,f
+PDL::ML::MCP::Transport::GRPC,CJCOLLIER,f
 PDL::ML::Metrics,CJCOLLIER,c
 PDL::ML::Metrics,ETJ,f
 PDL::ML::Metrics,ZMUGHAL,c
 PDL::ML::NDArray,CJCOLLIER,f
 PDL::ML::NDArray::Backend::CPU,CJCOLLIER,f
+PDL::ML::NDArray::Dev,CJCOLLIER,f
 PDL::ML::Preprocess,CJCOLLIER,c
 PDL::ML::Preprocess,ETJ,f
 PDL::ML::Preprocess,ZMUGHAL,c
@@ -440141,6 +440147,7 @@ PDL::ML::Vector::FAISS,CJCOLLIER,f
 PDL::ML::Vector::FAISS::Index,CJCOLLIER,f
 PDL::ML::Vision,CJCOLLIER,f
 PDL::ML::Vision::Transforms,CJCOLLIER,f
+PDL::ML::Vision::Transforms::ChannelAffine,CJCOLLIER,f
 PDL::Math,CSOE,c
 PDL::Math,DJERIUS,c
 PDL::Math,ETJ,f
