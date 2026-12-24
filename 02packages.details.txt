@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 08:41:02 GMT
+Last-Updated: Thu, 24 Dec 2026 08:54:36 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -147567,39 +147567,39 @@ Module::Functions                v2.1.3  T/TO/TOKUHIROM/Module-Functions-2.1.3.t
 Module::Generate                   1.04  L/LN/LNATION/Module-Generate-1.04.tar.gz
 Module::Generate::Hash             1.01  L/LN/LNATION/Module-Generate-Hash-1.01.tar.gz
 Module::Generate::YAML             1.01  L/LN/LNATION/Module-Generate-YAML-1.01.tar.gz
-Module::Generic                1.009003  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Array         2.003001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Boolean       1.002002  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Clone         0.001001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Clone::Tie    0.001001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::DateTime      0.006005  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::DateTime::Interval 0.006005  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Dynamic       1.003002  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Exception     1.004001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::File          0.018000  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::File::Cache   0.003001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::File::IO      0.002002  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::File::Magic   0.002000  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::File::Mmap    0.001005  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Finfo         0.005007  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Global        1.002002  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Hash          1.005003  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::HeaderValue   0.004004  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Infinity      2.005001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Iterator      1.002004  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Iterator::Element 1.002004  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::JSON          0.002002  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Nan           2.005001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Null          1.001005  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Number        2.005001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Number::Format 0.001001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::NumberSpecial 2.005001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Scalar        1.004004  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Scalar::IO    0.002001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::SharedMem     0.006001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::SharedMemXS   0.004001  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::Tie           1.002000  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
-Module::Generic::TieHash       1.002003  J/JD/JDEGUEST/Module-Generic-v1.9.3.tar.gz
+Module::Generic                1.010000  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Array         2.003001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Boolean       1.002002  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Clone         0.001001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Clone::Tie    0.001001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::DateTime      0.006005  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::DateTime::Interval 0.006005  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Dynamic       1.003002  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Exception     1.004001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::File          0.019000  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::File::Cache   0.003001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::File::IO      0.002002  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::File::Magic   0.002000  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::File::Mmap    0.001005  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Finfo         0.005007  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Global        1.002002  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Hash          1.005003  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::HeaderValue   0.004004  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Infinity      2.005001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Iterator      1.002004  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Iterator::Element 1.002004  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::JSON          0.002002  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Nan           2.005001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Null          1.001005  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Number        2.005001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Number::Format 0.001001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::NumberSpecial 2.005001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Scalar        1.004004  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Scalar::IO    0.002001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::SharedMem     0.006001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::SharedMemXS   0.004001  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::Tie           1.002000  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
+Module::Generic::TieHash       1.002003  J/JD/JDEGUEST/Module-Generic-v1.10.0.tar.gz
 Module::Hash                      0.002  T/TO/TOBYINK/Module-Hash-0.002.tar.gz
 Module::HideRename                0.003  P/PE/PERLANCAR/Module-HideRename-0.003.tar.gz
 Module::Husbandry                 0.002  R/RB/RBS/Module-Husbandry-0.002.tar.gz
