@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684814
+Line-Count:  684820
 Written-By:  PAUSE version 1.005
-Date:        Thu, 24 Dec 2026 15:30:28 GMT
+Date:        Thu, 24 Dec 2026 15:56:53 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -101341,10 +101341,15 @@ Convert::PEM::ErrorHandler,BTROTT,f
 Convert::PKCS7,RBA,f
 Convert::PerlRef2String,KAILI,f
 Convert::Pheno,MRUEDA,f
+Convert::Pheno::Audit::ClinicalCDM,MRUEDA,f
+Convert::Pheno::Audit::Conversion,MRUEDA,f
+Convert::Pheno::Audit::OMOP,MRUEDA,f
+Convert::Pheno::Audit::Phenopacket,MRUEDA,f
 Convert::Pheno::Audit::Terminology,MRUEDA,f
 Convert::Pheno::BFF,MRUEDA,f
 Convert::Pheno::BFF::Biosample,MRUEDA,f
 Convert::Pheno::BFF::DerivedEntities,MRUEDA,f
+Convert::Pheno::BFF::Schema,MRUEDA,f
 Convert::Pheno::BFF::ToOMOP,MRUEDA,f
 Convert::Pheno::BFF::ToPXF,MRUEDA,f
 Convert::Pheno::Bff2Omop,MRUEDA,f
@@ -101437,6 +101442,7 @@ Convert::Pheno::Tabular::Record,MRUEDA,f
 Convert::Pheno::Tabular::ToBFF,MRUEDA,f
 Convert::Pheno::Utils::Default,MRUEDA,f
 Convert::Pheno::Utils::Mapping,MRUEDA,f
+Convert::Pheno::Utils::Scalar,MRUEDA,f
 Convert::Pheno::Utils::Schema,MRUEDA,f
 Convert::Pluggable,ELOHMROW,f
 Convert::RACE,MIYAGAWA,f
