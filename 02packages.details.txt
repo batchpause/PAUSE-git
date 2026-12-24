@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277716
-Last-Updated: Thu, 24 Dec 2026 23:17:02 GMT
+Line-Count:   277732
+Last-Updated: Thu, 24 Dec 2026 23:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -143245,12 +143245,12 @@ Memphis                            0.01  P/PO/POTYL/Memphis-0.01.tar.gz
 MendeleySQLite                    undef  S/SD/SDEN/MendeleySQLite-0.002.tar.gz
 Menlo                            1.9019  M/MI/MIYAGAWA/Menlo-1.9019.tar.gz
 Menlo::Builder::Static            undef  M/MI/MIYAGAWA/Menlo-1.9019.tar.gz
-Menlo::CLI::Compat               1.9022  M/MI/MIYAGAWA/Menlo-Legacy-1.9022.tar.gz
+Menlo::CLI::Compat               1.9023  M/MI/MIYAGAWA/Menlo-Legacy-1.9023.tar.gz
 Menlo::Dependency                 undef  M/MI/MIYAGAWA/Menlo-1.9019.tar.gz
 Menlo::Index::MetaCPAN            undef  M/MI/MIYAGAWA/Menlo-1.9019.tar.gz
 Menlo::Index::MetaDB             1.9019  M/MI/MIYAGAWA/Menlo-1.9019.tar.gz
 Menlo::Index::Mirror              undef  M/MI/MIYAGAWA/Menlo-1.9019.tar.gz
-Menlo::Legacy                    1.9022  M/MI/MIYAGAWA/Menlo-Legacy-1.9022.tar.gz
+Menlo::Legacy                    1.9023  M/MI/MIYAGAWA/Menlo-Legacy-1.9023.tar.gz
 Menlo::Util                       undef  M/MI/MIYAGAWA/Menlo-1.9019.tar.gz
 meon::Web                          0.04  S/SP/SPINNE/meon-Web-0.04.tar.gz
 meon::Web::Controller::API        undef  S/SP/SPINNE/meon-Web-0.04.tar.gz
@@ -203581,6 +203581,22 @@ PepXML::SearchScore               undef  L/LE/LEPREVOST/PepXML-Parser-0.05.tar.g
 PepXML::SearchSummary             undef  L/LE/LEPREVOST/PepXML-Parser-0.05.tar.gz
 PepXML::SpectrumQuery             undef  L/LE/LEPREVOST/PepXML-Parser-0.05.tar.gz
 Percent::Underscore                0.01  D/DA/DANKOGAI/Tie-Expression-0.01.tar.gz
+PerCUDA                          v0.0.1  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Analyzer                 undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Array                    undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::CodeGen::CUDA            undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::CodeGen::Perl            undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Compiler                 undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Context                  undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Data                     undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Engine                   undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Engine::GPU              undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Engine::Perl             undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Kernel                   undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Math                     undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Parser                   undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Reduce                   undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
+PerCUDA::Runtime                  undef  P/PA/PAPIX/PerCUDA-v0.0.1.tar.gz
 Perf::ARM                          0.04  B/BB/BBACKER/Perf-ARM-0.04.tar.gz
 Perf::Stopwatch                    0.10  K/KI/KITDEKAT/Perf-Stopwatch-0.10.2.tar.gz
 Performance::Probability           0.06  B/BI/BINARY/Performance-Probability-0.06.tar.gz

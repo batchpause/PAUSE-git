@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684834
+Line-Count:  684850
 Written-By:  PAUSE version 1.005
-Date:        Thu, 24 Dec 2026 22:18:27 GMT
+Date:        Thu, 24 Dec 2026 23:42:23 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -549391,6 +549391,22 @@ Peptide::NonSequence,SHTATLAND,f
 Peptide::Pubmed,SHTATLAND,f
 Peptide::Sequence,SHTATLAND,f
 Pequel::Pod2Pdf,GAFFIE,f
+PerCUDA,PAPIX,f
+PerCUDA::Analyzer,PAPIX,f
+PerCUDA::Array,PAPIX,f
+PerCUDA::CodeGen::CUDA,PAPIX,f
+PerCUDA::CodeGen::Perl,PAPIX,f
+PerCUDA::Compiler,PAPIX,f
+PerCUDA::Context,PAPIX,f
+PerCUDA::Data,PAPIX,f
+PerCUDA::Engine,PAPIX,f
+PerCUDA::Engine::GPU,PAPIX,f
+PerCUDA::Engine::Perl,PAPIX,f
+PerCUDA::Kernel,PAPIX,f
+PerCUDA::Math,PAPIX,f
+PerCUDA::Parser,PAPIX,f
+PerCUDA::Reduce,PAPIX,f
+PerCUDA::Runtime,PAPIX,f
 Percent::Underscore,DANKOGAI,f
 Perf::ARM,BBACKER,f
 Perf::Stopwatch,KITDEKAT,f
