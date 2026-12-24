@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 10:17:02 GMT
+Last-Updated: Thu, 24 Dec 2026 10:54:47 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -62159,10 +62159,10 @@ DBD::Ovrimos::st                   0.11  D/DS/DSOUFLIS/DBD-Ovrimos-0.12.tgz
 DBD::PassThrough                   0.02  T/TO/TOKUHIROM/DBD-PassThrough-0.02.tar.gz
 DBD::PassThrough::db              undef  T/TO/TOKUHIROM/DBD-PassThrough-0.02.tar.gz
 DBD::PassThrough::dr              undef  T/TO/TOKUHIROM/DBD-PassThrough-0.02.tar.gz
-DBD::Patroni                       0.03  G/GU/GUIMARD/DBD-Patroni-0.03.tar.gz
-DBD::Patroni::db                   0.02  G/GU/GUIMARD/DBD-Patroni-0.02.tar.gz
-DBD::Patroni::dr                   0.02  G/GU/GUIMARD/DBD-Patroni-0.02.tar.gz
-DBD::Patroni::st                   0.02  G/GU/GUIMARD/DBD-Patroni-0.02.tar.gz
+DBD::Patroni                       0.05  G/GU/GUIMARD/DBD-Patroni-0.05.tar.gz
+DBD::Patroni::db                   0.05  G/GU/GUIMARD/DBD-Patroni-0.05.tar.gz
+DBD::Patroni::dr                   0.05  G/GU/GUIMARD/DBD-Patroni-0.05.tar.gz
+DBD::Patroni::st                   0.05  G/GU/GUIMARD/DBD-Patroni-0.05.tar.gz
 DBD::Pg                          3.21.2  T/TU/TURNSTEP/DBD-Pg-3.21.2.tar.gz
 DBD::PgAsync                   0.008001  R/RW/RWKST/DBD-PgAsync-0.8.1.tar.gz
 DBD::PgAsync::db               0.008001  R/RW/RWKST/DBD-PgAsync-0.8.1.tar.gz
