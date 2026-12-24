@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 13:41:02 GMT
+Last-Updated: Thu, 24 Dec 2026 14:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4526,7 +4526,7 @@ Alien::CPython3                    0.01  Z/ZM/ZMUGHAL/Alien-CPython3-0.01.tar.gz
 Alien::CSFML                     v0.0.7  S/SA/SANKO/Alien-CSFML-v0.0.7.tar.gz
 Alien::cue                         0.01  P/PL/PLICEASE/Alien-cue-0.01.tar.gz
 Alien::curl                        0.11  P/PL/PLICEASE/Alien-curl-0.11.tar.gz
-Alien::curlimpersonate             0.04  E/EG/EGOR/Alien-curlimpersonate-0.04.tar.gz
+Alien::curlimpersonate             0.05  E/EG/EGOR/Alien-curlimpersonate-0.05.tar.gz
 Alien::CXC::param                  0.04  D/DJ/DJERIUS/Alien-CXC-param-0.04.tar.gz
 Alien::CXC::param::Install::Files  0.04  D/DJ/DJERIUS/Alien-CXC-param-0.04.tar.gz
 Alien::DBD::SQLite::BundledExtensions 0.001  S/SI/SIMCOP/Alien-DBD-SQLite-BundledExtensions-0.001.tar.gz
@@ -52529,18 +52529,18 @@ Cucumber::TagExpressions::Node  v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11
 Cucumber::TagExpressions::NotNode v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11.2.0.tar.gz
 Cucumber::TagExpressions::OrNode v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11.2.0.tar.gz
 Cucumber::Test::Release::Automation undef  C/CU/CUKEBOT/Cucumber-Test-Release-Automation-v0.0.199.tar.gz
-CUDA::DriverAPI                  v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Buffer          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Constants       v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Device          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Error           v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Event           v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Graph           v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::HostBuffer      v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Kernel          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Memory          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Program         v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
-CUDA::DriverAPI::Stream          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI                  v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Buffer          v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Constants       v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Device          v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Error           v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Event           v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Graph           v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::HostBuffer      v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Kernel          v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Memory          v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Program         v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
+CUDA::DriverAPI::Stream          v0.1.0  P/PA/PAPIX/CUDA-DriverAPI-v0.1.0.tar.gz
 CUI                               undef  A/AY/AYMULYAR/SemMed-Interface-0.05.tar.gz
 Curia                               1.0  M/MI/MIKIO/qdbm-perl-1.8.14.tar.gz
 Curl::Impersonate                  0.03  E/EG/EGOR/Curl-Impersonate-0.03.tar.gz
