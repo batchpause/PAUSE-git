@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 08:54:36 GMT
+Last-Updated: Thu, 24 Dec 2026 09:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -11621,8 +11621,8 @@ App::Greple::subst::Dict          undef  U/UT/UTASHIRO/App-Greple-subst-2.3702.t
 App::Greple::subst::Dict::Ent     undef  U/UT/UTASHIRO/App-Greple-subst-2.3702.tar.gz
 App::Greple::subst::dyncmap       undef  U/UT/UTASHIRO/App-Greple-subst-2.3702.tar.gz
 App::Greple::subst::SmartString   undef  U/UT/UTASHIRO/App-Greple-subst-2.19.tar.gz
-App::Greple::tee                   1.05  U/UT/UTASHIRO/App-Greple-tee-1.05.tar.gz
-App::Greple::tee::Autoload        undef  U/UT/UTASHIRO/App-Greple-tee-1.05.tar.gz
+App::Greple::tee                   2.01  U/UT/UTASHIRO/App-Greple-tee-2.01.tar.gz
+App::Greple::tee::Autoload        undef  U/UT/UTASHIRO/App-Greple-tee-2.01.tar.gz
 App::Greple::Text                 undef  U/UT/UTASHIRO/App-Greple-10.06.tar.gz
 App::Greple::type                1.0301  U/UT/UTASHIRO/App-Greple-type-1.0301.tar.gz
 App::Greple::under                 1.00  U/UT/UTASHIRO/App-Greple-under-1.00.tar.gz
