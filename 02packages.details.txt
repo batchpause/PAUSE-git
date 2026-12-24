@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277605
-Last-Updated: Thu, 24 Dec 2026 01:41:01 GMT
+Last-Updated: Thu, 24 Dec 2026 02:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4380,7 +4380,7 @@ Alien::ActiveMQ                 0.00005  L/LO/LOKI/Alien-ActiveMQ-0.00005.tar.gz
 Alien::Adaptagrams                0.001  Z/ZM/ZMUGHAL/Alien-Adaptagrams-0.001.tar.gz
 Alien::Alien                       0.02  P/PL/PLICEASE/Alien-Alien-0.02.tar.gz
 Alien::AntTweakBar                 0.03  D/DM/DMOL/Alien-AntTweakBar-0.03.tar.gz
-Alien::Arrow                      0.013  C/CJ/CJCOLLIER/Alien-Arrow-0.013.tar.gz
+Alien::Arrow                      0.015  C/CJ/CJCOLLIER/Alien-Arrow-0.015.tar.gz
 Alien::astyle                  0.010000  W/WB/WBRASWELL/Alien-astyle-0.010000.tar.gz
 Alien::autoconf                    0.20  P/PL/PLICEASE/Alien-autoconf-0.20.tar.gz
 Alien::automake                    0.18  P/PL/PLICEASE/Alien-automake-0.18.tar.gz
@@ -4541,7 +4541,7 @@ Alien::ed::GNU                     0.02  S/SK/SKIM/Alien-ed-GNU-0.02.tar.gz
 Alien::Editline                    0.10  P/PL/PLICEASE/Alien-Editline-0.10.tar.gz
 Alien::Electron                   0.201  F/FR/FRACTAL/Alien-Electron-0.201.tar.gz
 Alien::Expat                       0.04  P/PL/PLICEASE/Alien-Expat-0.04.tar.gz
-Alien::FAISS                      0.014  C/CJ/CJCOLLIER/Alien-FAISS-0.014.tar.gz
+Alien::FAISS                      0.016  C/CJ/CJCOLLIER/Alien-FAISS-0.016.tar.gz
 Alien::FFCall                      0.03  D/DC/DCMERTENS/Alien-FFCall-0.03.tar.gz
 Alien::FFI                         0.27  P/PL/PLICEASE/Alien-FFI-0.27.tar.gz
 Alien::ffmpeg                     0.105  W/WO/WOUTER/Alien-ffmpeg-0.105.tar.gz
@@ -4789,7 +4789,7 @@ Alien::SDL3                     v3.4.22  S/SA/SANKO/Alien-SDL3-v3.4.22.tar.gz
 Alien::SDL3::Native                0.03  H/HA/HAX/Alien-SDL3-Native-0.03.tar.gz
 Alien::Selenium                    0.09  D/DO/DOMQ/Alien-Selenium-0.09.tar.gz
 Alien::SeleniumRC                   3.7  H/HI/HISSO/Alien-SeleniumRC-3.7.tar.gz
-Alien::SentencePiece              0.014  C/CJ/CJCOLLIER/Alien-SentencePiece-0.014.tar.gz
+Alien::SentencePiece              0.015  C/CJ/CJCOLLIER/Alien-SentencePiece-0.015.tar.gz
 Alien::SeqAlignment::bowtie2       0.03  C/CH/CHRISARG/Alien-SeqAlignment-bowtie2-0.03.tar.gz
 Alien::SeqAlignment::cutadapt      0.05  C/CH/CHRISARG/Alien-SeqAlignment-cutadapt-0.05.tar.gz
 Alien::SeqAlignment::edlib         0.10  C/CH/CHRISARG/Alien-SeqAlignment-edlib-0.10.tar.gz
@@ -4864,7 +4864,7 @@ Alien::WiX::Version30          5419.100  C/CS/CSJEWELL/Alien-WiX-Version30-1.305
 Alien::Wslay                        0.3  E/EG/EGOR/Alien-Wslay-0.3.tar.gz
 Alien::wxWidgets                   0.69  M/MD/MDOOTSON/Alien-wxWidgets-0.69.tar.gz
 Alien::wxWidgets::Utility          0.59  M/MD/MDOOTSON/Alien-wxWidgets-0.69.tar.gz
-Alien::XGBoost                     0.05  P/PA/PABLROD/Alien-XGBoost-0.05.tar.gz
+Alien::XGBoost                    0.051  C/CJ/CJCOLLIER/Alien-XGBoost-0.051.tar.gz
 Alien::XInputSimulator            0.001  A/AT/ATHREEF/Alien-XInputSimulator-0.001.tar.gz
 Alien::Xmake                     v1.0.5  S/SA/SANKO/Alien-Xmake-v1.0.5.tar.gz
 Alien::Xmake::Project            v1.0.0  S/SA/SANKO/Alien-Xmake-Project-v1.0.0.tar.gz
@@ -203022,7 +203022,7 @@ PDL::IO::ONNX                     0.015  C/CJ/CJCOLLIER/PDL-IO-ONNX-0.015.tar.gz
 PDL::IO::Pic                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::Pnm                      undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::Protobuf                 0.015  C/CJ/CJCOLLIER/PDL-IO-Protobuf-0.015.tar.gz
-PDL::IO::Safetensors              0.016  C/CJ/CJCOLLIER/PDL-IO-Safetensors-0.016.tar.gz
+PDL::IO::Safetensors              0.018  C/CJ/CJCOLLIER/PDL-IO-Safetensors-0.018.tar.gz
 PDL::IO::Sereal                   0.003  K/KM/KMX/PDL-IO-Sereal-0.003.tar.gz
 PDL::IO::STL                      0.001  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::Storable                 2.096  E/ET/ETJ/PDL-2.106.tar.gz
