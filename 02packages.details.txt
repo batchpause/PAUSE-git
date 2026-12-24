@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277702
-Last-Updated: Thu, 24 Dec 2026 16:17:02 GMT
+Last-Updated: Thu, 24 Dec 2026 17:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -51544,7 +51544,7 @@ Crypt::PK                         0.093  M/MI/MIK/CryptX-0.093.tar.gz
 Crypt::PK::DH                     0.093  M/MI/MIK/CryptX-0.093.tar.gz
 Crypt::PK::DSA                    0.093  M/MI/MIK/CryptX-0.093.tar.gz
 Crypt::PK::ECC                    0.093  M/MI/MIK/CryptX-0.093.tar.gz
-Crypt::PK::ECC::Schnorr            0.01  G/GU/GUL/Crypt-PK-ECC-Schnorr-0.01.tar.gz
+Crypt::PK::ECC::Schnorr            0.02  G/GU/GUL/Crypt-PK-ECC-Schnorr-0.02.tar.gz
 Crypt::PK::Ed25519                0.093  M/MI/MIK/CryptX-0.093.tar.gz
 Crypt::PK::Ed448                  0.093  M/MI/MIK/CryptX-0.093.tar.gz
 Crypt::PK::RSA                    0.093  M/MI/MIK/CryptX-0.093.tar.gz
