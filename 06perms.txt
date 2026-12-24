@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684830
+Line-Count:  684834
 Written-By:  PAUSE version 1.005
-Date:        Thu, 24 Dec 2026 21:18:32 GMT
+Date:        Thu, 24 Dec 2026 22:18:27 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -440150,6 +440150,7 @@ PDL::ML::Profile,CJCOLLIER,f
 PDL::ML::Quantize,CJCOLLIER,f
 PDL::ML::Quantize::AWQ,CJCOLLIER,f
 PDL::ML::Quantize::Calibrator,CJCOLLIER,f
+PDL::ML::Quantize::Checkpoint,CJCOLLIER,f
 PDL::ML::Quantize::NVFP4,CJCOLLIER,f
 PDL::ML::RAG,CJCOLLIER,f
 PDL::ML::RAG::Pipeline,CJCOLLIER,f
@@ -440158,7 +440159,10 @@ PDL::ML::RAG::VectorStore,CJCOLLIER,f
 PDL::ML::Serve,CJCOLLIER,f
 PDL::ML::Serve::Adapter::Gemini,CJCOLLIER,f
 PDL::ML::Serve::Adapter::OpenAI,CJCOLLIER,f
+PDL::ML::Serve::LogitProcessor,CJCOLLIER,f
+PDL::ML::Serve::LogitProcessor::TokenBanlist,CJCOLLIER,f
 PDL::ML::Serve::MemoryGuard,CJCOLLIER,f
+PDL::ML::Serve::Schema,CJCOLLIER,f
 PDL::ML::Token::SentencePiece,CJCOLLIER,f
 PDL::ML::Token::Tokenisers,CJCOLLIER,f
 PDL::ML::Transformers,CJCOLLIER,f

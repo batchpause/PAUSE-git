@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277712
-Last-Updated: Thu, 24 Dec 2026 21:55:26 GMT
+Line-Count:   277716
+Last-Updated: Thu, 24 Dec 2026 22:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4536,7 +4536,7 @@ Alien::Deno                        0.01  Z/ZM/ZMUGHAL/Alien-Deno-0.01.tar.gz
 Alien::Ditaa                      0.002  B/BO/BOBTFISH/Alien-Ditaa-0.002.tar.gz
 Alien::DjVuLibre                   0.07  S/SK/SKIM/Alien-DjVuLibre-0.07.tar.gz
 Alien::Doxyparse                   0.17  J/JO/JOENIO/Alien-Doxyparse-0.17.tar.gz
-Alien::DuckDB                     0.043  C/CJ/CJCOLLIER/Alien-DuckDB-0.043.tar.gz
+Alien::DuckDB                     0.044  C/CJ/CJCOLLIER/Alien-DuckDB-0.044.tar.gz
 Alien::ed::GNU                     0.02  S/SK/SKIM/Alien-ed-GNU-0.02.tar.gz
 Alien::Editline                    0.10  P/PL/PLICEASE/Alien-Editline-0.10.tar.gz
 Alien::Electron                   0.201  F/FR/FRACTAL/Alien-Electron-0.201.tar.gz
@@ -4679,7 +4679,7 @@ Alien::Libxml2                     0.20  P/PL/PLICEASE/Alien-Libxml2-0.20.tar.gz
 Alien::LibYAML                     2.05  P/PL/PLICEASE/Alien-LibYAML-2.05.tar.gz
 Alien::libzookeeper                0.04  H/HU/HUGMEIR/Alien-libzookeeper-0.04.tar.gz
 Alien::Lightbox                v2.3.3.4  G/GT/GTERMARS/Alien-Lightbox-v2.3.3.4.tar.gz
-Alien::LiteRT                     0.014  C/CJ/CJCOLLIER/Alien-LiteRT-0.014.tar.gz
+Alien::LiteRT                     0.015  C/CJ/CJCOLLIER/Alien-LiteRT-0.015.tar.gz
 Alien::LLVM                        0.01  Z/ZM/ZMUGHAL/Alien-LLVM-0.01.tar.gz
 Alien::LMDB                       0.104  F/FR/FRACTAL/Alien-LMDB-0.104.tar.gz
 Alien::Lua                     v5.2.2.2  S/SM/SMUELLER/Alien-Lua-v5.2.2.2.tar.gz
@@ -4692,7 +4692,7 @@ Alien::MariaDB                     0.01  E/EG/EGOR/Alien-MariaDB-0.01.tar.gz
 Alien::MeCab                    0.97005  D/DM/DMAKI/Alien-MeCab-0.97005.tar.gz
 Alien::Meson                       0.06  Z/ZM/ZMUGHAL/Alien-Meson-0.06.tar.gz
 Alien::Microsoft::Outlook          0.06  D/DU/DUNCAN/Alien-Microsoft-Outlook-0.06d.zip
-Alien::MLPack                     0.014  C/CJ/CJCOLLIER/Alien-MLPack-0.014.tar.gz
+Alien::MLPack                     0.015  C/CJ/CJCOLLIER/Alien-MLPack-0.015.tar.gz
 Alien::Moot                       0.003  M/MO/MOOCOW/Alien-Moot-0.003.tar.gz
 Alien::mpg123                     0.003  G/GE/GETTY/Alien-mpg123-0.003.tar.gz
 Alien::MSYS                        0.17  P/PL/PLICEASE/Alien-MSYS-0.17.tar.gz
@@ -202816,7 +202816,7 @@ PDL::Demos::General               undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Gnuplot               undef  E/ET/ETJ/PDL-Graphics-Gnuplot-2.033.tar.gz
 PDL::Demos::GSL_CDF               undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
 PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
-PDL::Demos::ML                    0.005  C/CJ/CJCOLLIER/PDL-ML-0.005.tar.gz
+PDL::Demos::ML                    0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
 PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.016.tar.gz
 PDL::Demos::OpenCV                undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
 PDL::Demos::PGPLOT                undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
@@ -203080,7 +203080,7 @@ PDL::Matrix                         0.5  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::MatrixOps                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Meschach                      0.03  E/EG/EGROSS/Meschach-0.03.tar.gz
 PDL::Minuit                       0.002  E/ET/ETJ/PDL-Minuit-0.002.tar.gz
-PDL::ML                           0.005  C/CJ/CJCOLLIER/PDL-ML-0.005.tar.gz
+PDL::ML                           0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
 PDL::ML::A2A                      0.002  C/CJ/CJCOLLIER/PDL-ML-A2A-0.002.tar.gz
 PDL::ML::A2A::AgentCard           0.002  C/CJ/CJCOLLIER/PDL-ML-A2A-0.002.tar.gz
 PDL::ML::A2A::Client              0.002  C/CJ/CJCOLLIER/PDL-ML-A2A-0.002.tar.gz
@@ -203102,12 +203102,12 @@ PDL::ML::Engine::MLPack           0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-MLPack-0.0
 PDL::ML::Engine::ONNX             0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-ONNX-0.018.tar.gz
 PDL::ML::Engine::TensorRT         0.015  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-0.015.tar.gz
 PDL::ML::Engine::TensorRT::EdgeLLM 0.016  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-EdgeLLM-0.016.tar.gz
-PDL::ML::Engine::Trivial          0.005  C/CJ/CJCOLLIER/PDL-ML-0.005.tar.gz
+PDL::ML::Engine::Trivial          0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
 PDL::ML::Engine::XGBoost          0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-XGBoost-0.017.tar.gz
-PDL::ML::Gateway                  0.015  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.015.tar.gz
-PDL::ML::Gateway::Cascade         0.015  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.015.tar.gz
-PDL::ML::Gateway::Client          0.015  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.015.tar.gz
-PDL::ML::Gateway::Router::Heuristic 0.015  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.015.tar.gz
+PDL::ML::Gateway                  0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
+PDL::ML::Gateway::Cascade         0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
+PDL::ML::Gateway::Client          0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
+PDL::ML::Gateway::Router::Heuristic 0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
 PDL::ML::Hub                      0.015  C/CJ/CJCOLLIER/PDL-ML-Hub-0.015.tar.gz
 PDL::ML::MCP                      0.002  C/CJ/CJCOLLIER/PDL-ML-MCP-0.002.tar.gz
 PDL::ML::MCP::Client              0.002  C/CJ/CJCOLLIER/PDL-ML-MCP-0.002.tar.gz
@@ -203119,19 +203119,23 @@ PDL::ML::NDArray::Backend::CPU    0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar
 PDL::ML::NDArray::Backend::LibTorch 0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
 PDL::ML::NDArray::Dev             0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar.gz
 PDL::ML::Preprocess               0.016  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.016.tar.gz
-PDL::ML::Profile                  0.005  C/CJ/CJCOLLIER/PDL-ML-0.005.tar.gz
-PDL::ML::Quantize                 0.015  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.015.tar.gz
-PDL::ML::Quantize::AWQ            0.015  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.015.tar.gz
-PDL::ML::Quantize::Calibrator     0.015  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.015.tar.gz
-PDL::ML::Quantize::NVFP4          0.015  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.015.tar.gz
+PDL::ML::Profile                  0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
+PDL::ML::Quantize                 0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
+PDL::ML::Quantize::AWQ            0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
+PDL::ML::Quantize::Calibrator     0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
+PDL::ML::Quantize::Checkpoint     0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
+PDL::ML::Quantize::NVFP4          0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
 PDL::ML::RAG                      0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
 PDL::ML::RAG::Pipeline            0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
 PDL::ML::RAG::Store               0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
 PDL::ML::RAG::VectorStore         0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
-PDL::ML::Serve                    0.016  C/CJ/CJCOLLIER/PDL-ML-Serve-0.016.tar.gz
-PDL::ML::Serve::Adapter::Gemini   0.016  C/CJ/CJCOLLIER/PDL-ML-Serve-0.016.tar.gz
-PDL::ML::Serve::Adapter::OpenAI   0.016  C/CJ/CJCOLLIER/PDL-ML-Serve-0.016.tar.gz
-PDL::ML::Serve::MemoryGuard       0.016  C/CJ/CJCOLLIER/PDL-ML-Serve-0.016.tar.gz
+PDL::ML::Serve                    0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
+PDL::ML::Serve::Adapter::Gemini   0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
+PDL::ML::Serve::Adapter::OpenAI   0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
+PDL::ML::Serve::LogitProcessor    0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
+PDL::ML::Serve::LogitProcessor::TokenBanlist 0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
+PDL::ML::Serve::MemoryGuard       0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
+PDL::ML::Serve::Schema            0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
 PDL::ML::Token::SentencePiece     0.016  C/CJ/CJCOLLIER/PDL-ML-Token-SentencePiece-0.016.tar.gz
 PDL::ML::Token::Tokenisers        0.015  C/CJ/CJCOLLIER/PDL-ML-Token-Tokenisers-0.015.tar.gz
 PDL::ML::Transformers             0.002  C/CJ/CJCOLLIER/PDL-ML-Transformers-0.002.tar.gz
@@ -244250,7 +244254,7 @@ Test::Pcuke::StepDefinition       undef  C/CR/CRUSOE/Test-Pcuke-0.000006.tar.gz
 Test::Pcuke::World                undef  C/CR/CRUSOE/Test-Pcuke-0.000006.tar.gz
 Test::PDF                          0.01  S/ST/STEVAN/Test-PDF-0.01.tar.gz
 Test::PDL                          0.22  E/ET/ETJ/PDL-2.106.tar.gz
-Test::PDL::ML                     0.005  C/CJ/CJCOLLIER/PDL-ML-0.005.tar.gz
+Test::PDL::ML                     0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
 Test::Perinci::CmdLine            1.484  P/PE/PERLANCAR/Test-Perinci-CmdLine-1.484.tar.gz
 Test::Perinci::Sub::Wrapper       0.853  P/PE/PERLANCAR/Perinci-Sub-Wrapper-0.853.tar.gz
 Test::Perinci::Tx::Manager        0.580  P/PE/PERLANCAR/Perinci-Tx-Manager-0.580.tar.gz
