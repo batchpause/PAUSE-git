@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684738
+Line-Count:  684814
 Written-By:  PAUSE version 1.005
-Date:        Thu, 24 Dec 2026 14:42:25 GMT
+Date:        Thu, 24 Dec 2026 15:30:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -619149,6 +619149,82 @@ Test2::Tools::Expressive,PETDANCE,f
 Test2::Tools::FFI,PLICEASE,f
 Test2::Tools::FFI::Platypus,PLICEASE,f
 Test2::Tools::FFI::Single,PLICEASE,f
+Test2::Tools::FastCheck,KFLY,f
+Test2::Tools::FastCheck::API,KFLY,f
+Test2::Tools::FastCheck::Arbitrary,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Adapter,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::AlwaysShrinkable,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Array,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::BigInt,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Chain,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::ChainUntil,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Clone,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Commands,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Constant,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Date,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::EntityGraph,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Filter,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Float,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Frequency,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Function,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Generator,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Id,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Int64,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Integer,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Iterator,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Lazy,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::LimitedShrink,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Lorem,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Map,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::MixedCase,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::NoBias,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::NoShrink,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Object,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Recursive,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Scheduler,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::String,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::StringMatching,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Subarray,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Tuple,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Web,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::WithShrinkFromOther,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Wrapper,KFLY,f
+Test2::Tools::FastCheck::Arbitrary::Wrappers,KFLY,f
+Test2::Tools::FastCheck::Awaitable,KFLY,f
+Test2::Tools::FastCheck::Awaitable::Deferred,KFLY,f
+Test2::Tools::FastCheck::Awaitable::Future,KFLY,f
+Test2::Tools::FastCheck::Callable,KFLY,f
+Test2::Tools::FastCheck::Callable::Gen,KFLY,f
+Test2::Tools::FastCheck::Callable::Iterator,KFLY,f
+Test2::Tools::FastCheck::CommandWrapper,KFLY,f
+Test2::Tools::FastCheck::Commands,KFLY,f
+Test2::Tools::FastCheck::Context,KFLY,f
+Test2::Tools::FastCheck::CustomEqualSet,KFLY,f
+Test2::Tools::FastCheck::Failure,KFLY,f
+Test2::Tools::FastCheck::Global,KFLY,f
+Test2::Tools::FastCheck::GraphemeRanges,KFLY,f
+Test2::Tools::FastCheck::KeySet,KFLY,f
+Test2::Tools::FastCheck::NoopSlicedGenerator,KFLY,f
+Test2::Tools::FastCheck::Plugin,KFLY,f
+Test2::Tools::FastCheck::Precondition,KFLY,f
+Test2::Tools::FastCheck::Property,KFLY,f
+Test2::Tools::FastCheck::Random,KFLY,f
+Test2::Tools::FastCheck::Random::XorShift128Plus,KFLY,f
+Test2::Tools::FastCheck::ReplayPath,KFLY,f
+Test2::Tools::FastCheck::Reporter,KFLY,f
+Test2::Tools::FastCheck::Runner,KFLY,f
+Test2::Tools::FastCheck::Runner::Execution,KFLY,f
+Test2::Tools::FastCheck::Sampler,KFLY,f
+Test2::Tools::FastCheck::Scheduler,KFLY,f
+Test2::Tools::FastCheck::Scheduler::PredefinedOrder,KFLY,f
+Test2::Tools::FastCheck::Scheduler::RandomOrder,KFLY,f
+Test2::Tools::FastCheck::Scheduler::Sequence,KFLY,f
+Test2::Tools::FastCheck::Size,KFLY,f
+Test2::Tools::FastCheck::SliceBasedGenerator,KFLY,f
+Test2::Tools::FastCheck::Stream,KFLY,f
+Test2::Tools::FastCheck::Stringify,KFLY,f
+Test2::Tools::FastCheck::Util,KFLY,f
+Test2::Tools::FastCheck::Value,KFLY,f
 Test2::Tools::GenTemp,DROLSKY,c
 Test2::Tools::GenTemp,EXODIST,f
 Test2::Tools::GenTemp,HAARG,c
