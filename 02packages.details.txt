@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 13:17:02 GMT
+Last-Updated: Thu, 24 Dec 2026 13:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -46522,8 +46522,8 @@ Class::XML::Parser                0.901  M/MM/MMORGAN/Class-XML-Parser-0.901.tgz
 Class::XML::Parser::Internal      0.901  M/MM/MMORGAN/Class-XML-Parser-0.901.tgz
 Class::XML::Parser::Stack         0.901  M/MM/MMORGAN/Class-XML-Parser-0.901.tgz
 Class::XPath                        1.4  S/SA/SAMTREGAR/Class-XPath-1.4.tar.gz
-Class::XSAccessor                  1.23  S/SM/SMUELLER/Class-XSAccessor-1.23.tar.gz
-Class::XSAccessor::Array           1.23  S/SM/SMUELLER/Class-XSAccessor-1.23.tar.gz
+Class::XSAccessor                  1.24  S/SM/SMUELLER/Class-XSAccessor-1.24.tar.gz
+Class::XSAccessor::Array           1.24  S/SM/SMUELLER/Class-XSAccessor-1.24.tar.gz
 Class::XSAccessor::Compat          0.01  S/SM/SMUELLER/Class-XSAccessor-Compat-0.01.tar.gz
 Class::XSConstructor           0.023006  T/TO/TOBYINK/Class-XSConstructor-0.023006.tar.gz
 Class::XSDelegation            0.023006  T/TO/TOBYINK/Class-XSConstructor-0.023006.tar.gz
@@ -165694,7 +165694,7 @@ Number::Tolerant::Union           1.710  R/RJ/RJBS/Number-Tolerant-1.710.tar.gz
 Number::UN                        0.003  T/TA/TANTALOR/Number-UN-0.003.tar.gz
 Number::Uncertainty                 1.4  A/AA/AALLAN/Number-Uncertainty-0.1.tar.gz
 Number::Util::Range               0.008  P/PE/PERLANCAR/Number-Util-Range-0.008.tar.gz
-Number::WithError                  1.10  S/SM/SMUELLER/Number-WithError-1.10.tar.gz
+Number::WithError                  1.11  S/SM/SMUELLER/Number-WithError-1.11.tar.gz
 Number::WithError::LaTeX           0.10  S/SM/SMUELLER/Number-WithError-LaTeX-0.10.tar.gz
 Number::YAUID                       1.5  L/LA/LASTMAC/Number-YAUID-1.5.tar.gz
 Number::ZipCode::JP            0.20261130  T/TA/TANIGUCHI/Number-ZipCode-JP-0.20261130.tar.gz
