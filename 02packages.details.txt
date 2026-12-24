@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 06:41:02 GMT
+Last-Updated: Thu, 24 Dec 2026 06:54:24 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -52529,18 +52529,18 @@ Cucumber::TagExpressions::Node  v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11
 Cucumber::TagExpressions::NotNode v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11.2.0.tar.gz
 Cucumber::TagExpressions::OrNode v11.2.0  C/CU/CUKEBOT/Cucumber-TagExpressions-11.2.0.tar.gz
 Cucumber::Test::Release::Automation undef  C/CU/CUKEBOT/Cucumber-Test-Release-Automation-v0.0.199.tar.gz
-CUDA::DriverAPI                  v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Buffer          v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Constants       v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Device          v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Error           v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Event           v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Graph           v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::HostBuffer      v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Kernel          v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Memory          v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Program         v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
-CUDA::DriverAPI::Stream          v0.0.1  P/PA/PAPIX/CUDA-DriverAPI-v0.0.1.tar.gz
+CUDA::DriverAPI                  v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Buffer          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Constants       v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Device          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Error           v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Event           v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Graph           v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::HostBuffer      v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Kernel          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Memory          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Program         v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
+CUDA::DriverAPI::Stream          v0.0.2  P/PA/PAPIX/CUDA-DriverAPI-v0.0.2.tar.gz
 CUI                               undef  A/AY/AYMULYAR/SemMed-Interface-0.05.tar.gz
 Curia                               1.0  M/MI/MIKIO/qdbm-perl-1.8.14.tar.gz
 Curl::Impersonate                  0.03  E/EG/EGOR/Curl-Impersonate-0.03.tar.gz
@@ -119619,19 +119619,19 @@ Internals                           1.1  S/ST/STBEY/Internals-1.1.tar.gz
 Internals::CountObjects            0.05  J/JJ/JJORE/Internals-CountObjects-0.05.tar.gz
 Internals::DumpArenas              0.12  J/JJ/JJORE/Internals-DumpArenas-0.12.tar.gz
 Internals::GraphArenas             0.01  J/JJ/JJORE/Internals-GraphArenas-0.01.tar.gz
-InternetData                   2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::AsnResult        2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::Bogon            2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::Bogons              undef  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::Cache            2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::Database         2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::DomainResult     2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::Error            2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::Oauth            2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::OauthAccessDeniedError 2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::OauthError       2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::OauthExpiredTokenError 2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
-InternetData::Result           2.004002  M/MS/MSLM/InternetData-2.4.2.tar.gz
+InternetData                   2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::AsnResult        2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::Bogon            2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::Bogons              undef  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::Cache            2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::Database         2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::DomainResult     2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::Error            2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::Oauth            2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::OauthAccessDeniedError 2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::OauthError       2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::OauthExpiredTokenError 2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
+InternetData::Result           2.004003  M/MS/MSLM/InternetData-2.4.3.tar.gz
 Interpolation                      0.74  J/JE/JENDA/Interpolation-0.74.tar.gz
 Interpolation::A2A                 0.71  J/JE/JENDA/Interpolation-0.71.tar.gz
 Interpolation::A2S                 0.71  J/JE/JENDA/Interpolation-0.71.tar.gz
