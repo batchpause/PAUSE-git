@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277716
-Last-Updated: Thu, 24 Dec 2026 22:17:02 GMT
+Last-Updated: Thu, 24 Dec 2026 22:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4380,7 +4380,7 @@ Alien::ActiveMQ                 0.00005  L/LO/LOKI/Alien-ActiveMQ-0.00005.tar.gz
 Alien::Adaptagrams                0.001  Z/ZM/ZMUGHAL/Alien-Adaptagrams-0.001.tar.gz
 Alien::Alien                       0.02  P/PL/PLICEASE/Alien-Alien-0.02.tar.gz
 Alien::AntTweakBar                 0.03  D/DM/DMOL/Alien-AntTweakBar-0.03.tar.gz
-Alien::Arrow                      0.015  C/CJ/CJCOLLIER/Alien-Arrow-0.015.tar.gz
+Alien::Arrow                      0.016  C/CJ/CJCOLLIER/Alien-Arrow-0.016.tar.gz
 Alien::astyle                  0.010000  W/WB/WBRASWELL/Alien-astyle-0.010000.tar.gz
 Alien::autoconf                    0.20  P/PL/PLICEASE/Alien-autoconf-0.20.tar.gz
 Alien::automake                    0.18  P/PL/PLICEASE/Alien-automake-0.18.tar.gz
@@ -203017,7 +203017,7 @@ PDL::IO::Dcm::Plugins::MRISiemens undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.0
 PDL::IO::Dcm::Plugins::MRSSiemens undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.011.tar.gz
 PDL::IO::Dcm::Plugins::Primitive  undef  F/FA/FANTASMA/PDL-IO-Dcm/PDL-IO-Dcm-1.011.tar.gz
 PDL::IO::Dicom                    2.099  E/ET/ETJ/PDL-IO-Dicom-2.099.tar.gz
-PDL::IO::DuckDB                   0.017  C/CJ/CJCOLLIER/PDL-IO-DuckDB-0.017.tar.gz
+PDL::IO::DuckDB                   0.018  C/CJ/CJCOLLIER/PDL-IO-DuckDB-0.018.tar.gz
 PDL::IO::Dumper                1.003002  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::ENVI                     2.099  E/ET/ETJ/PDL-IO-ENVI-2.099.tar.gz
 PDL::IO::FastRaw               0.000003  E/ET/ETJ/PDL-2.106.tar.gz
