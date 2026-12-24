@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 08:17:02 GMT
+Last-Updated: Thu, 24 Dec 2026 08:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -21169,8 +21169,8 @@ AtomBus                          1.0405  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
 AtomBus::Schema                   undef  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
 AtomBus::Schema::Result::AtomBusEntry undef  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
 AtomBus::Schema::Result::AtomBusFeed undef  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
-Atomic::Pipe                      0.034  E/EX/EXODIST/Atomic-Pipe-0.034.tar.gz
-Atomic::Pipe::XS                  0.001  E/EX/EXODIST/Atomic-Pipe-XS-0.001.tar.gz
+Atomic::Pipe                      0.035  E/EX/EXODIST/Atomic-Pipe-0.035.tar.gz
+Atomic::Pipe::XS                  0.002  E/EX/EXODIST/Atomic-Pipe-XS-0.002.tar.gz
 AtomicParsley::Command         1.153400  A/AR/ARJONES/AtomicParsley-Command-1.153400.tar.gz
 AtomicParsley::Command::Tags   1.153400  A/AR/ARJONES/AtomicParsley-Command-1.153400.tar.gz
 Atompub                        0.003007  T/TA/TAKERU/Atompub-0.3.7.tar.gz
