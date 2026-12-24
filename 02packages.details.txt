@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 13:29:01 GMT
+Last-Updated: Thu, 24 Dec 2026 13:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -75915,23 +75915,23 @@ EV::Prepare                       undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.2
 EV::Redis                          0.16  E/EG/EGOR/EV-Redis-0.16.tar.gz
 EV::Signal                        undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 EV::Stat                          undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
-EV::Telegram::TDLib                0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Bots          0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Business      0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Chats         0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Connection    0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Files         0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Folders       0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Forum         0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Messages      0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Payments      0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Schema        0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Secret        0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Stars         0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Stickers      0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Stories       0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::Users         0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
-EV::Telegram::TDLib::WebApps       0.05  E/EG/EGOR/EV-Telegram-TDLib-0.05.tar.gz
+EV::Telegram::TDLib                0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Bots          0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Business      0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Chats         0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Connection    0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Files         0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Folders       0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Forum         0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Messages      0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Payments      0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Schema        0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Secret        0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Stars         0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Stickers      0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Stories       0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::Users         0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
+EV::Telegram::TDLib::WebApps       0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
 EV::Timer                         undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 EV::Watcher                       undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 EV::Watcher::Bind               0.00001  D/DM/DMAKI/EV-Watcher-Bind-0.00001.tar.gz
