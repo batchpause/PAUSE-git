@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277618
-Last-Updated: Thu, 24 Dec 2026 11:55:11 GMT
+Last-Updated: Thu, 24 Dec 2026 12:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4826,7 +4826,7 @@ Alien::TALib                       0.19  V/VI/VIKAS/Alien-TALib-0.19.tar.gz
 Alien::Tar::Size               0.002002  G/GA/GAHAYES/Alien-Tar-Size-v0.2.2.tar.gz
 Alien::Tarql                       0.01  Z/ZM/ZMUGHAL/Alien-Tarql-0.01.tar.gz
 Alien::Tclsh                        1.0  M/ML/MLEHMANN/Alien-Tclsh-1.0.tar.gz
-Alien::TDLib                       0.01  E/EG/EGOR/Alien-TDLib-0.01.tar.gz
+Alien::TDLib                       0.02  E/EG/EGOR/Alien-TDLib-0.02.tar.gz
 Alien::TensorRT                   0.013  C/CJ/CJCOLLIER/Alien-TensorRT-0.013.tar.gz
 Alien::TensorRT::EdgeLLM          0.015  C/CJ/CJCOLLIER/Alien-TensorRT-EdgeLLM-0.015.tar.gz
 Alien::Texinfo                 0.005000  W/WB/WBRASWELL/Alien-Texinfo-0.005000.tar.gz
