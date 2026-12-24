@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277703
-Last-Updated: Thu, 24 Dec 2026 20:17:02 GMT
+Last-Updated: Thu, 24 Dec 2026 20:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -68876,7 +68876,7 @@ Dist::Conformance::Source         0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.t
 Dist::Conformance::Source::Directory 0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.tar.gz
 Dist::Conformance::Source::Git    0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.tar.gz
 Dist::Conformance::Update         0.011  T/TE/TEODESIAN/Dist-Conformance-0.011.tar.gz
-Dist::CycloneDX                  v0.4.2  R/RR/RRWO/Dist-CycloneDX-v0.4.2.tar.gz
+Dist::CycloneDX                  v0.4.3  R/RR/RRWO/Dist-CycloneDX-v0.4.3.tar.gz
 Dist::Data                        0.007  G/GE/GETTY/Dist-Data-0.007.tar.gz
 Dist::Dzpl                       0.0020  R/RO/ROKR/Dist-Dzpl-0.0020.tar.gz
 Dist::Dzpl::App                   undef  R/RO/ROKR/Dist-Dzpl-0.0020.tar.gz
@@ -218809,7 +218809,7 @@ Robotics::Tecan::Genesis::Liha    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.
 Robotics::Tecan::Genesis::Roma    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Genesis::Session undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Server            0.22  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
-Robots::Validate                 v0.6.2  R/RR/RRWO/Robots-Validate-v0.6.2.tar.gz
+Robots::Validate                 v0.6.3  R/RR/RRWO/Robots-Validate-v0.6.3.tar.gz
 Rocket::Touchdown                  0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
 Rocket::Touchdown::CLI             0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
 Rocket::Touchdown::CLI::Craft      0.03  L/LN/LNATION/Rocket-Touchdown-0.03.tar.gz
