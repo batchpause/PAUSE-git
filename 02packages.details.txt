@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277703
-Last-Updated: Thu, 24 Dec 2026 17:55:26 GMT
+Last-Updated: Thu, 24 Dec 2026 18:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4673,7 +4673,7 @@ Alien::libuv                      1.014  C/CA/CAPOEIRAB/Alien-libuv-1.014.tar.gz
 Alien::libvas                     0.216  A/AT/ATHREEF/Alien-libvas-0.216.tar.gz
 Alien::libversion                  1.00  G/GD/GDT/Alien-libversion-1.00.tar.gz
 Alien::libvterm                    0.03  P/PE/PEVANS/Alien-libvterm-0.03.tar.gz
-Alien::libwebsockets               0.04  E/EG/EGOR/Alien-libwebsockets-0.04.tar.gz
+Alien::libwebsockets               0.05  E/EG/EGOR/Alien-libwebsockets-0.05.tar.gz
 Alien::LibXML                     0.004  T/TO/TOBYINK/Alien-LibXML-0.004.tar.gz
 Alien::Libxml2                     0.20  P/PL/PLICEASE/Alien-Libxml2-0.20.tar.gz
 Alien::LibYAML                     2.05  P/PL/PLICEASE/Alien-LibYAML-2.05.tar.gz
@@ -49676,17 +49676,17 @@ CPAN::IndexPod                     0.25  L/LB/LBROCARD/CPAN-IndexPod-0.25.tar.gz
 CPAN::Info::FromRepoName          0.001  P/PE/PERLANCAR/CPAN-Info-FromRepoName-0.001.tar.gz
 CPAN::Info::FromURL               0.092  P/PE/PERLANCAR/CPAN-Info-FromURL-0.092.tar.gz
 CPAN::InfoObj                       5.5  A/AN/ANDK/CPAN-2.43.tar.gz
-CPAN::InGit                       0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::Advisories           0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::ArchiveLimit         0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::ArchiveTree          0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::DistTree             0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::DownloadLimit        0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::MirrorTree           0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::MutableTree          0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::MutableTree::_LimitedReader 0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::Server               0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
-CPAN::InGit::TerminalEscape       0.011  N/NE/NERDVANA/CPAN-InGit-0.011.tar.gz
+CPAN::InGit                       0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::Advisories           0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::ArchiveLimit         0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::ArchiveTree          0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::DistTree             0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::DownloadLimit        0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::MirrorTree           0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::MutableTree          0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::MutableTree::_LimitedReader 0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::Server               0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
+CPAN::InGit::TerminalEscape       0.012  N/NE/NERDVANA/CPAN-InGit-0.012.tar.gz
 CPAN::Inject                       1.14  P/PS/PSHANGOV/CPAN-Inject-1.14.tar.gz
 CPAN::Kwalify                      5.50  A/AN/ANDK/CPAN-2.43.tar.gz
 CPAN::Local                       0.010  P/PS/PSHANGOV/CPAN-Local-0.010.tar.gz
