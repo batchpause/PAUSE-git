@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277702
-Last-Updated: Thu, 24 Dec 2026 15:55:29 GMT
+Last-Updated: Thu, 24 Dec 2026 16:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -75941,19 +75941,19 @@ EV::Telegram::TDLib::WebApps       0.06  E/EG/EGOR/EV-Telegram-TDLib-0.06.tar.gz
 EV::Timer                         undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 EV::Watcher                       undef  N/NO/NOVOZHILV/App-SimpleBackuper-0.2.22.tar.gz
 EV::Watcher::Bind               0.00001  D/DM/DMAKI/EV-Watcher-Bind-0.00001.tar.gz
-EV::WebKit                         0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Auth                   0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Client                 0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Client::Element        0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Control                0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Dialog                 0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Download               0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Element                0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::FileChooser            0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Fingerprint            0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Policy                 0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::Protocol               0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
-EV::WebKit::UserContent            0.05  E/EG/EGOR/EV-WebKit-0.05.tar.gz
+EV::WebKit                         0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Auth                   0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Client                 0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Client::Element        0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Control                0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Dialog                 0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Download               0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Element                0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::FileChooser            0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Fingerprint            0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Policy                 0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::Protocol               0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
+EV::WebKit::UserContent            0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
 EV::Websockets                     0.10  E/EG/EGOR/EV-Websockets-0.10.tar.gz
 EV::Websockets::Connection         0.05  E/EG/EGOR/EV-Websockets-0.05.tar.gz
 EV::Websockets::Context            0.05  E/EG/EGOR/EV-Websockets-0.05.tar.gz
@@ -213234,10 +213234,10 @@ Provision::Unix::Web               1.08  M/MS/MSIMERSON/Provision-Unix-1.08.tar.
 Provision::Unix::Web::Apache       1.08  M/MS/MSIMERSON/Provision-Unix-1.08.tar.gz
 Provision::Unix::Web::Lighttpd     1.08  M/MS/MSIMERSON/Provision-Unix-1.08.tar.gz
 Proxy::HTML                       undef  T/TO/TOMC/scripts/CS-Talk/source/web/Proxy/HTML.pm.gz
-Proxy::Impersonate                 0.03  E/EG/EGOR/Proxy-Impersonate-0.03.tar.gz
-Proxy::Impersonate::Cert          undef  E/EG/EGOR/Proxy-Impersonate-0.03.tar.gz
-Proxy::Impersonate::Connection    undef  E/EG/EGOR/Proxy-Impersonate-0.03.tar.gz
-Proxy::Impersonate::HTTP          undef  E/EG/EGOR/Proxy-Impersonate-0.03.tar.gz
+Proxy::Impersonate                 0.04  E/EG/EGOR/Proxy-Impersonate-0.04.tar.gz
+Proxy::Impersonate::Cert          undef  E/EG/EGOR/Proxy-Impersonate-0.04.tar.gz
+Proxy::Impersonate::Connection    undef  E/EG/EGOR/Proxy-Impersonate-0.04.tar.gz
+Proxy::Impersonate::HTTP          undef  E/EG/EGOR/Proxy-Impersonate-0.04.tar.gz
 PRSG                              undef  G/GA/GARY/Math-PRSG-1.0.tar.gz
 Pry                            0.003001  T/TO/TOBYINK/Pry-0.003001.tar.gz
 psconn                             4629  P/PR/PRO/Net-DirectConnect-0.10.tar.gz
