@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277778
-Last-Updated: Fri, 25 Dec 2026 17:17:02 GMT
+Last-Updated: Fri, 25 Dec 2026 17:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -4673,7 +4673,7 @@ Alien::libuv                      1.014  C/CA/CAPOEIRAB/Alien-libuv-1.014.tar.gz
 Alien::libvas                     0.216  A/AT/ATHREEF/Alien-libvas-0.216.tar.gz
 Alien::libversion                  1.00  G/GD/GDT/Alien-libversion-1.00.tar.gz
 Alien::libvterm                    0.03  P/PE/PEVANS/Alien-libvterm-0.03.tar.gz
-Alien::libwebsockets               0.05  E/EG/EGOR/Alien-libwebsockets-0.05.tar.gz
+Alien::libwebsockets               0.06  E/EG/EGOR/Alien-libwebsockets-0.06.tar.gz
 Alien::LibXML                     0.004  T/TO/TOBYINK/Alien-LibXML-0.004.tar.gz
 Alien::Libxml2                     0.20  P/PL/PLICEASE/Alien-Libxml2-0.20.tar.gz
 Alien::LibYAML                     2.05  P/PL/PLICEASE/Alien-LibYAML-2.05.tar.gz
