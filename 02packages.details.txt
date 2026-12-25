@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277778
-Last-Updated: Fri, 25 Dec 2026 21:17:02 GMT
+Last-Updated: Fri, 25 Dec 2026 22:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -214123,7 +214123,7 @@ Qhull::Options                     0.08  D/DJ/DJERIUS/Qhull-0.08.tar.gz
 Qhull::PP                          0.08  D/DJ/DJERIUS/Qhull-0.08.tar.gz
 Qhull::Util                        0.08  D/DJ/DJERIUS/Qhull-0.08.tar.gz
 Qhull::Util::Options               0.08  D/DJ/DJERIUS/Qhull-0.08.tar.gz
-Qiime2::Artifact                v0.14.0  P/PR/PROCH/Qiime2-Artifact-0.14.0.tar.gz
+Qiime2::Artifact                v0.15.0  P/PR/PROCH/Qiime2-Artifact-0.15.0.tar.gz
 QImageBlitz                        0.96  C/CB/CBUREL/Qt4-0.99.0.tar.bz2
 QImageBlitz::_internal             0.96  C/CB/CBUREL/Qt4-0.99.0.tar.bz2
 QINIU                              0.01  F/FU/FUKAI/Qiniu-0.01.tar.gz
