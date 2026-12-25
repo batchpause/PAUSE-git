@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277732
-Last-Updated: Fri, 25 Dec 2026 01:41:02 GMT
+Last-Updated: Fri, 25 Dec 2026 02:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -233336,7 +233336,7 @@ SPVM::Native::Method              undef  K/KI/KIMOTO/SPVM-0.990210.tar.gz
 SPVM::Native::MethodCall          undef  K/KI/KIMOTO/SPVM-0.990210.tar.gz
 SPVM::Native::Runtime             undef  K/KI/KIMOTO/SPVM-0.990210.tar.gz
 SPVM::Native::Stack               undef  K/KI/KIMOTO/SPVM-0.990210.tar.gz
-SPVM::Net::DNS::Native            0.004  K/KI/KIMOTO/SPVM-Net-DNS-Native-0.004.tar.gz
+SPVM::Net::DNS::Native            0.005  K/KI/KIMOTO/SPVM-Net-DNS-Native-0.005.tar.gz
 SPVM::Net::SSLeay                 0.047  K/KI/KIMOTO/SPVM-Net-SSLeay-0.047.tar.gz
 SPVM::Net::SSLeay::ASN1_ENUMERATED undef  K/KI/KIMOTO/SPVM-Net-SSLeay-0.047.tar.gz
 SPVM::Net::SSLeay::ASN1_GENERALIZEDTIME undef  K/KI/KIMOTO/SPVM-Net-SSLeay-0.047.tar.gz
