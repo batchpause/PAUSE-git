@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277732
-Last-Updated: Thu, 24 Dec 2026 23:41:02 GMT
+Last-Updated: Fri, 25 Dec 2026 01:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -76807,7 +76807,7 @@ ExtUtils::MakeMaker::Attributes   0.001  D/DB/DBOOK/ExtUtils-MakeMaker-Attribute
 ExtUtils::MakeMaker::BigHelper     0.92  E/ED/EDGEWISE/ExtUtils-MakeMaker-BigHelper-0.92.tar.gz
 ExtUtils::MakeMaker::charstar      7.78  B/BI/BINGOS/ExtUtils-MakeMaker-7.78.tar.gz
 ExtUtils::MakeMaker::Config        7.78  B/BI/BINGOS/ExtUtils-MakeMaker-7.78.tar.gz
-ExtUtils::MakeMaker::CPANfile      0.11  I/IS/ISHIGAKI/ExtUtils-MakeMaker-CPANfile-0.11.tar.gz
+ExtUtils::MakeMaker::CPANfile      0.12  I/IS/ISHIGAKI/ExtUtils-MakeMaker-CPANfile-0.12.tar.gz
 ExtUtils::MakeMaker::Dist::Zilla::Develop 0.03  D/DO/DOY/ExtUtils-MakeMaker-Dist-Zilla-Develop-0.03.tar.gz
 ExtUtils::MakeMaker::Extensions   0.001  R/RE/REHSACK/ExtUtils-MakeMaker-Extensions-0.001.tar.gz
 ExtUtils::MakeMaker::JSONMETA     7.001  R/RJ/RJBS/JSON-CPAN-Meta-7.001.tar.gz
