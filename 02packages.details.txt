@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277778
-Last-Updated: Fri, 25 Dec 2026 17:54:53 GMT
+Last-Updated: Fri, 25 Dec 2026 21:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -77803,10 +77803,10 @@ Faster::Maths                      0.02  P/PE/PEVANS/Faster-Maths-0.02.tar.gz
 FastGlob                            1.6  A/AT/ATOOMIC/FastGlob-1.6.tar.gz
 FASTX::Abi                       v1.0.1  P/PR/PROCH/FASTX-Abi-1.0.1.tar.gz
 FASTX::PE                        v1.5.1  P/PR/PROCH/FASTX-Reader-1.5.1.tar.gz
-FASTX::Reader                   v1.12.0  P/PR/PROCH/FASTX-Reader-1.12.0.tar.gz
-FASTX::ReaderPaired             v1.12.0  P/PR/PROCH/FASTX-Reader-1.12.0.tar.gz
-FASTX::ScriptHelper             v1.12.0  P/PR/PROCH/FASTX-Reader-1.12.0.tar.gz
-FASTX::Seq                      v1.12.0  P/PR/PROCH/FASTX-Reader-1.12.0.tar.gz
+FASTX::Reader                   v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
+FASTX::ReaderPaired             v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
+FASTX::ScriptHelper             v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
+FASTX::Seq                      v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
 FASTX::sw                        v1.0.1  P/PR/PROCH/FASTX-Abi-1.0.1.tar.gz
 FASTX::XS                      0.000004  P/PR/PROCH/FASTX-XS-0.0.4.tar.gz
 Fatal                              2.37  T/TO/TODDR/autodie-2.37.tar.gz
