@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277740
-Last-Updated: Fri, 25 Dec 2026 10:41:02 GMT
+Line-Count:   277739
+Last-Updated: Fri, 25 Dec 2026 10:55:34 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -254654,7 +254654,6 @@ VANAMBURG::SuitSingleton          undef  V/VA/VANAMBURG/VANAMBURG-Magic-0.04.tar
 VANAMBURG::SuitSingletonCHaSeD    undef  V/VA/VANAMBURG/VANAMBURG-Magic-0.04.tar.gz
 VANAMBURG::SuitSingletonSHoCkeD   undef  V/VA/VANAMBURG/VANAMBURG-Magic-0.04.tar.gz
 VAPID                              2.00  L/LN/LNATION/VAPID-2.00.tar.gz
-var                               undef  S/SM/SMUELLER/Perl-APIReference-0.20.tar.gz
 Var::Extract                       0.02  M/MN/MNUNBERG/Var-Extract-0.02.tar.gz
 Var::Mystic                    0.000003  D/DC/DCONWAY/Var-Mystic-0.000003.tar.gz
 Var::Pairs                     0.004002  D/DC/DCONWAY/Var-Pairs-0.004002.tar.gz
