@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277741
-Last-Updated: Fri, 25 Dec 2026 14:41:02 GMT
+Last-Updated: Fri, 25 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -75957,9 +75957,9 @@ EV::WebKit::Fingerprint            0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
 EV::WebKit::Policy                 0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
 EV::WebKit::Protocol               0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
 EV::WebKit::UserContent            0.06  E/EG/EGOR/EV-WebKit-0.06.tar.gz
-EV::Websockets                     0.11  E/EG/EGOR/EV-Websockets-0.11.tar.gz
-EV::Websockets::Connection         0.05  E/EG/EGOR/EV-Websockets-0.05.tar.gz
-EV::Websockets::Context            0.05  E/EG/EGOR/EV-Websockets-0.05.tar.gz
+EV::Websockets                     0.12  E/EG/EGOR/EV-Websockets-0.12.tar.gz
+EV::Websockets::Connection         0.12  E/EG/EGOR/EV-Websockets-0.12.tar.gz
+EV::Websockets::Context            0.12  E/EG/EGOR/EV-Websockets-0.12.tar.gz
 EV::YACurl                         0.01  E/EG/EGOR/EV-YACurl-0.01.tar.gz
 EV::YACurl::Response               0.01  E/EG/EGOR/EV-YACurl-0.01.tar.gz
 Eval::Closure                      0.14  D/DO/DOY/Eval-Closure-0.14.tar.gz
