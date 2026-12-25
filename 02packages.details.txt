@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277732
-Last-Updated: Fri, 25 Dec 2026 01:17:02 GMT
+Last-Updated: Fri, 25 Dec 2026 01:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -232897,7 +232897,7 @@ SPVM::Compress::Raw::Zlib::Deflate undef  K/KI/KIMOTO/SPVM-Compress-Raw-Zlib-0.0
 SPVM::Compress::Raw::Zlib::Inflate undef  K/KI/KIMOTO/SPVM-Compress-Raw-Zlib-0.010.tar.gz
 SPVM::Compress::Raw::Zlib::Z_stream undef  K/KI/KIMOTO/SPVM-Compress-Raw-Zlib-0.010.tar.gz
 SPVM::Countable                   undef  K/KI/KIMOTO/SPVM-0.990210.tar.gz
-SPVM::Cwd                         undef  K/KI/KIMOTO/SPVM-File-Spec-0.092.tar.gz
+SPVM::Cwd                         undef  K/KI/KIMOTO/SPVM-File-Spec-0.093.tar.gz
 SPVM::DBI                         0.008  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
 SPVM::DBI::BindData::Blob         undef  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
 SPVM::DBI::Constant               undef  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
@@ -233070,10 +233070,10 @@ SPVM::File::Find::Handler         undef  K/KI/KIMOTO/SPVM-File-Find-0.025.tar.gz
 SPVM::File::Find::Info            undef  K/KI/KIMOTO/SPVM-File-Find-0.033.tar.gz
 SPVM::File::Glob                  0.025  K/KI/KIMOTO/SPVM-File-Glob-0.025.tar.gz
 SPVM::File::Path                  0.015  K/KI/KIMOTO/SPVM-File-Path-0.015.tar.gz
-SPVM::File::Spec                  0.092  K/KI/KIMOTO/SPVM-File-Spec-0.092.tar.gz
-SPVM::File::Spec::Instance        undef  K/KI/KIMOTO/SPVM-File-Spec-0.092.tar.gz
-SPVM::File::Spec::Instance::Unix  undef  K/KI/KIMOTO/SPVM-File-Spec-0.092.tar.gz
-SPVM::File::Spec::Instance::Win32 undef  K/KI/KIMOTO/SPVM-File-Spec-0.092.tar.gz
+SPVM::File::Spec                  0.093  K/KI/KIMOTO/SPVM-File-Spec-0.093.tar.gz
+SPVM::File::Spec::Instance        undef  K/KI/KIMOTO/SPVM-File-Spec-0.093.tar.gz
+SPVM::File::Spec::Instance::Unix  undef  K/KI/KIMOTO/SPVM-File-Spec-0.093.tar.gz
+SPVM::File::Spec::Instance::Win32 undef  K/KI/KIMOTO/SPVM-File-Spec-0.093.tar.gz
 SPVM::File::Spec::Interface       undef  K/KI/KIMOTO/SPVM-File-Spec-0.02.tar.gz
 SPVM::File::Spec::Unix            undef  K/KI/KIMOTO/SPVM-File-Spec-0.02.tar.gz
 SPVM::File::Spec::Win32           undef  K/KI/KIMOTO/SPVM-File-Spec-0.02.tar.gz
