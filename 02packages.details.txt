@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277734
-Last-Updated: Fri, 25 Dec 2026 06:55:32 GMT
+Last-Updated: Fri, 25 Dec 2026 07:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -17306,15 +17306,15 @@ App::WebPerimeterScan::Scope      0.001  N/NH/NHORNE/App-WebPerimeterScan-0.001.
 App::WebPerimeterScan::Source     0.001  N/NH/NHORNE/App-WebPerimeterScan-0.001.0.tar.gz
 App::WebPerimeterScan::TLS        0.001  N/NH/NHORNE/App-WebPerimeterScan-0.001.0.tar.gz
 App::WebSearchUtils               0.001  P/PE/PERLANCAR/App-WebSearchUtils-0.001.tar.gz
-App::week                          1.08  U/UT/UTASHIRO/App-week-1.08.tar.gz
-App::week::CalYear                undef  U/UT/UTASHIRO/App-week-1.08.tar.gz
-App::week::colors                 undef  U/UT/UTASHIRO/App-week-1.08.tar.gz
-App::week::default                undef  U/UT/UTASHIRO/App-week-1.08.tar.gz
-App::week::mlb                    undef  U/UT/UTASHIRO/App-week-1.08.tar.gz
-App::week::npb                    undef  U/UT/UTASHIRO/App-week-1.08.tar.gz
-App::week::olympic                undef  U/UT/UTASHIRO/App-week-1.08.tar.gz
+App::week                          1.09  U/UT/UTASHIRO/App-week-1.09.tar.gz
+App::week::CalYear                undef  U/UT/UTASHIRO/App-week-1.09.tar.gz
+App::week::colors                 undef  U/UT/UTASHIRO/App-week-1.09.tar.gz
+App::week::default                undef  U/UT/UTASHIRO/App-week-1.09.tar.gz
+App::week::mlb                    undef  U/UT/UTASHIRO/App-week-1.09.tar.gz
+App::week::npb                    undef  U/UT/UTASHIRO/App-week-1.09.tar.gz
+App::week::olympic                undef  U/UT/UTASHIRO/App-week-1.09.tar.gz
 App::week::teams                  undef  U/UT/UTASHIRO/App-week-0.13.tar.gz
-App::week::xmas                   undef  U/UT/UTASHIRO/App-week-1.08.tar.gz
+App::week::xmas                   undef  U/UT/UTASHIRO/App-week-1.09.tar.gz
 App::wget::retry                  0.003  P/PE/PERLANCAR/App-wget-retry-0.003.tar.gz
 App::Whatsit                   0.000001  C/CE/CEBJYRE/App-Whatsit-0.0.1.tar.gz
 App::whatthecommit                 0.02  M/MU/MUDLER/App-whatthecommit-0.02.tar.gz
