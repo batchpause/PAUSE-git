@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277777
-Last-Updated: Fri, 25 Dec 2026 15:41:01 GMT
+Last-Updated: Fri, 25 Dec 2026 15:54:51 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14508,7 +14508,7 @@ App::podweaver                     1.00  S/SG/SGRAHAM/App-podweaver-1.00.tar.gz
 App::powerdiff                   v1.0.1  P/PO/POWERMAN/App-powerdiff-v1.0.1.tar.gz
 App::PowerManagementUtils         0.005  P/PE/PERLANCAR/App-PowerManagementUtils-0.005.tar.gz
 App::PP::Autolink                  2.15  S/SL/SLAFFAN/App-PP-Autolink-2.15.tar.gz
-App::PPE                           0.04  K/KF/KFLY/App-PPE-0.04.tar.gz
+App::PPE                        v0.41.0  K/KF/KFLY/App-PPE-v0.41.0.tar.gz
 App::pperlbrew                 0.2612040  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
 App::PPerlbrew::HTTP              undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
 App::PPerlbrew::Patchperl         undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
@@ -36407,7 +36407,7 @@ CDBI_link                         undef  V/VE/VESELOSKY/CGI-Builder-Auth-0.06.ta
 CDBI_user                         undef  V/VE/VESELOSKY/CGI-Builder-Auth-0.06.tar.gz
 CDBIFB::Alias                     undef  D/DA/DAVEBAIRD/Class-DBI-FormBuilder-0.483.tar.gz
 CDBIFB::Toy                       undef  D/DA/DAVEBAIRD/Class-DBI-FormBuilder-0.483.tar.gz
-CDD                                0.04  K/KF/KFLY/Contextual-Diag-0.04.tar.gz
+CDD                             v0.41.0  K/KF/KFLY/Contextual-Diag-v0.41.0.tar.gz
 CDDB                              1.220  R/RC/RCAPUTO/CDDB-1.222.tar.gz
 CDDB::Fake                         2.00  J/JV/JV/CDDB-Fake-2.00.tar.gz
 CDDB::Fake::Track                  2.00  J/JV/JV/CDDB-Fake-2.00.tar.gz
@@ -48737,8 +48737,8 @@ Context::Singleton::Singleton    v1.0.9  B/BA/BARNEY/barney/Context-Singleton-1.
 Context::Vars                      0.05  L/LN/LNATION/Context-Vars-0.05.tar.gz
 Context::Vars::Context             0.05  L/LN/LNATION/Context-Vars-0.05.tar.gz
 Contextual::Call                   0.01  H/HI/HIO/Contextual-Call-0.01.tar.gz
-Contextual::Diag                   0.04  K/KF/KFLY/Contextual-Diag-0.04.tar.gz
-Contextual::Diag::Value            0.04  K/KF/KFLY/Contextual-Diag-0.04.tar.gz
+Contextual::Diag                v0.41.0  K/KF/KFLY/Contextual-Diag-v0.41.0.tar.gz
+Contextual::Diag::Value         v0.41.0  K/KF/KFLY/Contextual-Diag-v0.41.0.tar.gz
 Contextual::Return             0.004014  D/DC/DCONWAY/Contextual-Return-0.004014.tar.gz
 Contextual::Return::Lvalue     0.004014  D/DC/DCONWAY/Contextual-Return-0.004014.tar.gz
 Contextual::Return::Value      0.004014  D/DC/DCONWAY/Contextual-Return-0.004014.tar.gz
@@ -82226,7 +82226,7 @@ Function::Parameters           2.002006  M/MA/MAUKE/Function-Parameters-2.002006
 Function::Parameters::Info     2.002006  M/MA/MAUKE/Function-Parameters-2.002006.tar.gz
 Function::Parameters::Param    2.002006  M/MA/MAUKE/Function-Parameters-2.002006.tar.gz
 Function::Register                  1.2  C/CW/CWEST/Function-Register-1.2.tar.gz
-Function::Return                   0.15  K/KF/KFLY/Function-Return-0.15.tar.gz
+Function::Return               v0.151.0  K/KF/KFLY/Function-Return-v0.151.0.tar.gz
 Function::Return::Info            undef  K/KF/KFLY/Function-Return-0.07.tar.gz
 Function::Return::Meta             0.09  K/KF/KFLY/Function-Return-0.09.tar.gz
 Function::Runner                  0.003  H/HO/HOEKIT/Function-Runner-0.003.tar.gz
@@ -117450,7 +117450,7 @@ HTTP::Router::Match               undef  M/MA/MASAKI/HTTP-Router-0.05.tar.gz
 HTTP::Router::Resources           undef  M/MA/MASAKI/HTTP-Router-0.01.tar.gz
 HTTP::Router::Route               undef  M/MA/MASAKI/HTTP-Router-0.05.tar.gz
 HTTP::Router::RouteSet            undef  M/MA/MASAKI/HTTP-Router-0.01.tar.gz
-HTTP::SecureHeaders                0.02  K/KF/KFLY/HTTP-SecureHeaders-0.02.tar.gz
+HTTP::SecureHeaders             v0.21.0  K/KF/KFLY/HTTP-SecureHeaders-v0.21.0.tar.gz
 HTTP::Server::Brick              v0.1.7  A/AU/AUFFLICK/HTTP-Server-Brick-0.1.7.tar.gz
 HTTP::Server::Connection           0.11  M/MA/MARKOV/HTTP-Server-Multiplex-0.11.tar.gz
 HTTP::Server::Daemon               0.04  C/CH/CHENGANG/HTTP-Server-Encrypt-0.12.tar.gz
@@ -125128,7 +125128,7 @@ JSON::Typist                      0.008  R/RJ/RJBS/JSON-Typist-0.008.tar.gz
 JSON::Typist::DataPrinter         0.008  R/RJ/RJBS/JSON-Typist-0.008.tar.gz
 JSON::Typist::Number              0.008  R/RJ/RJBS/JSON-Typist-0.008.tar.gz
 JSON::Typist::String              0.008  R/RJ/RJBS/JSON-Typist-0.008.tar.gz
-JSON::UnblessObject                0.02  K/KF/KFLY/JSON-UnblessObject-0.02.tar.gz
+JSON::UnblessObject             v0.21.0  K/KF/KFLY/JSON-UnblessObject-v0.21.0.tar.gz
 JSON::Util                         0.06  J/JK/JKUTEJ/JSON-Util-0.06.tar.gz
 JSON::Validator                    5.19  J/JH/JHTHORSEN/JSON-Validator-5.19.tar.gz
 JSON::Validator::Error            undef  J/JH/JHTHORSEN/JSON-Validator-5.19.tar.gz
@@ -127503,7 +127503,7 @@ Kubernetes::REST::Storage         1.114  G/GE/GETTY/Kubernetes-REST-1.114.tar.gz
 Kubernetes::REST::V0Group         1.114  G/GE/GETTY/Kubernetes-REST-1.114.tar.gz
 Kubernetes::REST::Version         1.105  G/GE/GETTY/Kubernetes-REST-Deprecated-1.105.tar.gz
 Kubernetes::REST::WatchEvent      1.114  G/GE/GETTY/Kubernetes-REST-1.114.tar.gz
-kura                               0.10  K/KF/KFLY/kura-0.10.tar.gz
+kura                           v0.101.0  K/KF/KFLY/kura-v0.101.0.tar.gz
 Kwalify                            1.24  S/SR/SREZIC/Kwalify-1.24.tar.gz
 Kwalify::Validator                 1.24  S/SR/SREZIC/Kwalify-1.24.tar.gz
 Kwargs                            undef  F/FR/FRODWITH/Kwargs-0.01.tar.gz
@@ -149327,7 +149327,7 @@ Mojolicious::Plugin::Iconify       1.20  G/GD/GDT/Mojolicious-Plugin-Iconify-1.2
 Mojolicious::Plugin::Iconify::API  1.20  G/GD/GDT/Mojolicious-Plugin-Iconify-1.20.tar.gz
 Mojolicious::Plugin::Ident         0.31  P/PL/PLICEASE/Mojolicious-Plugin-Ident-0.31.tar.gz
 Mojolicious::Plugin::Ident::Response 0.31  P/PL/PLICEASE/Mojolicious-Plugin-Ident-0.31.tar.gz
-Mojolicious::Plugin::Inertia       0.01  K/KF/KFLY/Mojolicious-Plugin-Inertia-0.01.tar.gz
+Mojolicious::Plugin::Inertia    v0.11.0  K/KF/KFLY/Mojolicious-Plugin-Inertia-v0.11.0.tar.gz
 Mojolicious::Plugin::INIConfig     0.06  K/KI/KIMOTO/Mojolicious-Plugin-INIConfig-0.06.tar.gz
 Mojolicious::Plugin::INIConfig::Extended 0.09  H/HE/HESCO/Mojolicious-Plugin-INIConfig-Extended-0.09.tar.gz
 Mojolicious::Plugin::InlineJSON 1.000000  V/VE/VEESH/Mojolicious-Plugin-InlineJSON-1.000000.tar.gz
@@ -154872,7 +154872,7 @@ Nagios::WebTransact::Timed         0.06  H/HO/HOPCROFTS/Nagios-WebTransact-Timed
 name                           0.000001  G/GR/GRAF/name-v0.0.1.tar.gz
 namespace                          0.05  A/AM/AMICHAUER/namespace-0.05.tar.gz
 namespace::alias                   0.02  F/FL/FLORA/namespace-alias-0.02.tar.gz
-namespace::allclean                0.04  K/KF/KFLY/namespace-allclean-0.04.tar.gz
+namespace::allclean             v0.41.0  K/KF/KFLY/namespace-allclean-v0.41.0.tar.gz
 namespace::autoclean               0.31  E/ET/ETHER/namespace-autoclean-0.31.tar.gz
 namespace::clean                   0.27  R/RI/RIBASUSHI/namespace-clean-0.27.tar.gz
 namespace::clean::xs               0.09  R/RA/RANDIR/namespace-clean-xs-0.09.tar.gz
@@ -208145,7 +208145,7 @@ Plack::Middleware::Scrutiny        0.02  A/AW/AWWAIID/Plack-Middleware-Scrutiny-
 Plack::Middleware::Scrutiny::Child undef  A/AW/AWWAIID/Plack-Middleware-Scrutiny-0.02.tar.gz
 Plack::Middleware::Scrutiny::IOWrap undef  A/AW/AWWAIID/Plack-Middleware-Scrutiny-0.02.tar.gz
 Plack::Middleware::Scrutiny::Util undef  A/AW/AWWAIID/Plack-Middleware-Scrutiny-0.02.tar.gz
-Plack::Middleware::SecureHeaders   0.01  K/KF/KFLY/Plack-Middleware-SecureHeaders-0.01.tar.gz
+Plack::Middleware::SecureHeaders v0.11.0  K/KF/KFLY/Plack-Middleware-SecureHeaders-v0.11.0.tar.gz
 Plack::Middleware::Security::Common v0.13.2  R/RR/RRWO/Plack-Middleware-Security-Simple-v0.13.2.tar.gz
 Plack::Middleware::Security::Simple v0.13.2  R/RR/RRWO/Plack-Middleware-Security-Simple-v0.13.2.tar.gz
 Plack::Middleware::SentrySDK      undef  P/PM/PMB/Sentry-SDK-2.3.0.tar.gz
@@ -217850,7 +217850,7 @@ Result                              0.3  A/AS/ASCOPE/Net-Google-0.62.tar.gz
 Result::Err                       0.006  T/TO/TOBYINK/results-0.006.tar.gz
 Result::Ok                        0.006  T/TO/TOBYINK/results-0.006.tar.gz
 Result::OkList                    0.006  T/TO/TOBYINK/results-0.006.tar.gz
-Result::Simple                     0.07  K/KF/KFLY/Result-Simple-0.07.tar.gz
+Result::Simple                  v0.71.0  K/KF/KFLY/Result-Simple-v0.71.0.tar.gz
 Result::Trait                     0.006  T/TO/TOBYINK/results-0.006.tar.gz
 resultArr                             0  M/MA/MARKLEEUW/SVN-TeamTools-Indexer-0.002.tar.gz
 results                           0.006  T/TO/TOBYINK/results-0.006.tar.gz
@@ -236318,19 +236318,19 @@ Sub::Lib                           0.03  P/PR/PRAVUS/Sub-Lib-0.03.tar.gz
 Sub::Lvalue                        0.01  M/MO/MONS/Sub-Lvalue-0.01.tar.gz
 Sub::Lvalue::tiecallback           0.01  M/MO/MONS/Sub-Lvalue-0.01.tar.gz
 Sub::Mage                         0.032  B/BR/BRADH/Sub-Mage-0.032.tar.gz
-Sub::Meta                          0.15  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Creator                 0.15  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::CreatorFunction        undef  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Finder::Default        undef  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Finder::FunctionParameters undef  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Finder::SubWrapInType  undef  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Library                 0.15  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Param                   0.15  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Parameters              0.15  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Returns                 0.15  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Test                   undef  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::Type                   undef  K/KF/KFLY/Sub-Meta-0.15.tar.gz
-Sub::Meta::TypeSub                undef  K/KF/KFLY/Sub-Meta-0.15.tar.gz
+Sub::Meta                      v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Creator             v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::CreatorFunction        undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Finder::Default        undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Finder::FunctionParameters undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Finder::SubWrapInType  undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Library             v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Param               v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Parameters          v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Returns             v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Test                   undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::Type                   undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta::TypeSub                undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
 Sub::Metadata                     0.002  Z/ZE/ZEFRAM/Sub-Metadata-0.002.tar.gz
 Sub::Methodical                   0.002  H/HD/HDP/Sub-Methodical-0.002.tar.gz
 Sub::MicroSig                     0.033  R/RJ/RJBS/Sub-MicroSig-0.033.tar.gz
@@ -238169,7 +238169,7 @@ Syntax::Kamelon::Format::Base      0.15  H/HA/HANJE/Syntax-Kamelon-0.26.tar.gz
 Syntax::Kamelon::Format::HTML4     0.15  H/HA/HANJE/Syntax-Kamelon-0.26.tar.gz
 Syntax::Kamelon::Indexer          undef  H/HA/HANJE/Syntax-Kamelon-0.26.tar.gz
 Syntax::Kamelon::XMLData           0.23  H/HA/HANJE/Syntax-Kamelon-0.26.tar.gz
-Syntax::Keyword::Assert            0.20  K/KF/KFLY/Syntax-Keyword-Assert-0.20.tar.gz
+Syntax::Keyword::Assert        v0.201.0  K/KF/KFLY/Syntax-Keyword-Assert-v0.201.0.tar.gz
 Syntax::Keyword::Combine::Keys     0.12  L/LN/LNATION/Syntax-Keyword-Combine-Keys-0.12.tar.gz
 Syntax::Keyword::Defer             0.11  P/PE/PEVANS/Syntax-Keyword-Defer-0.11.tar.gz
 Syntax::Keyword::Dynamically       0.15  P/PE/PEVANS/Syntax-Keyword-Dynamically-0.15.tar.gz
@@ -252014,11 +252014,11 @@ Type::Tiny::Class              2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Type::Tiny::ConstrainedObject  2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Type::Tiny::Duck               2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Type::Tiny::Enum               2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
-Type::Tiny::Eq                     0.03  K/KF/KFLY/Types-Equal-0.03.tar.gz
-Type::Tiny::Equ                    0.03  K/KF/KFLY/Types-Equal-0.03.tar.gz
+Type::Tiny::Eq                  v0.31.0  K/KF/KFLY/Types-Equal-v0.31.0.tar.gz
+Type::Tiny::Equ                 v0.31.0  K/KF/KFLY/Types-Equal-v0.31.0.tar.gz
 Type::Tiny::Intersection       2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
-Type::Tiny::NumEq                  0.03  K/KF/KFLY/Types-Equal-0.03.tar.gz
-Type::Tiny::NumEqu                 0.03  K/KF/KFLY/Types-Equal-0.03.tar.gz
+Type::Tiny::NumEq               v0.31.0  K/KF/KFLY/Types-Equal-v0.31.0.tar.gz
+Type::Tiny::NumEqu              v0.31.0  K/KF/KFLY/Types-Equal-v0.31.0.tar.gz
 Type::Tiny::Role               2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Type::Tiny::Signatures             0.08  A/AW/AWNCORP/Type-Tiny-Signatures-0.08.tar.gz
 Type::Tiny::Union              2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
@@ -252059,7 +252059,7 @@ Types::Dist                        0.10  R/RE/RENEEB/Types-RENEEB-0.10.tar.gz
 Types::DualVar                    0.001  T/TO/TOBYINK/Types-DualVar-0.001.tar.gz
 Types::ElasticSearch                9.1  B/BL/BLHOTSKY/App-ElasticSearch-Utilities-9.1.tar.gz
 Types::Encodings                  0.003  T/TO/TOBYINK/Types-Encodings-0.003.tar.gz
-Types::Equal                       0.03  K/KF/KFLY/Types-Equal-0.03.tar.gz
+Types::Equal                    v0.31.0  K/KF/KFLY/Types-Equal-v0.31.0.tar.gz
 Types::Git                         0.04  B/BL/BLUEFEET/Types-Git-0.04.tar.gz
 Types::HTML5                      0.001  T/TO/TOBYINK/Types-HTML5-0.001.tar.gz
 Types::Interface                  0.002  T/TO/TOBYINK/Types-Interface-0.002.tar.gz
@@ -252101,7 +252101,7 @@ Types::Standard::StrMatch      2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Types::Standard::Tied          2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Types::Standard::Tuple         2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Types::Stenciller                0.1400  C/CS/CSSON/Stenciller-0.1400.tar.gz
-Types::Sub                         0.15  K/KF/KFLY/Sub-Meta-0.15.tar.gz
+Types::Sub                     v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
 Types::SynonymType                  0.1  S/SI/SIZUR/Types-0.1.tar.gz
 Types::Type                         0.1  S/SI/SIZUR/Types-0.1.tar.gz
 Types::TypeClass                    0.1  S/SI/SIZUR/Types-0.1.tar.gz
@@ -254706,8 +254706,8 @@ Variable::Alias                    0.01  B/BR/BRENTDAX/Variable-Alias-0.01.tar.g
 Variable::Alias::Array             0.01  B/BR/BRENTDAX/Variable-Alias-0.01.tar.gz
 Variable::Alias::Hash              0.01  B/BR/BRENTDAX/Variable-Alias-0.01.tar.gz
 Variable::Alias::Scalar            0.01  B/BR/BRENTDAX/Variable-Alias-0.01.tar.gz
-Variable::Declaration              0.06  K/KF/KFLY/Variable-Declaration-0.06.tar.gz
-Variable::Declaration::Info       undef  K/KF/KFLY/Variable-Declaration-0.06.tar.gz
+Variable::Declaration           v0.61.0  K/KF/KFLY/Variable-Declaration-v0.61.0.tar.gz
+Variable::Declaration::Info       undef  K/KF/KFLY/Variable-Declaration-v0.61.0.tar.gz
 Variable::Disposition             0.005  T/TE/TEAM/Variable-Disposition-0.005.tar.gz
 Variable::Eject                    0.04  M/MO/MONS/Variable-Eject-0.04.tar.gz
 Variable::Expand::AnyLevel         0.05  T/TS/TSUCCHI/Variable-Expand-AnyLevel-0.05.tar.gz
