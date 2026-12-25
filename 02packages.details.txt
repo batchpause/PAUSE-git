@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277739
-Last-Updated: Fri, 25 Dec 2026 12:17:02 GMT
+Last-Updated: Fri, 25 Dec 2026 12:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -172116,10 +172116,10 @@ Path::Router::Types                0.15  N/NE/NEILB/Path-Router-0.15.tar.gz
 Path::ScanINC                  1.000003  K/KE/KENTNL/Path-ScanINC-1.000003.tar.gz
 Path::Secure                      0.001  T/TE/TEODESIAN/Path-Secure-0.001.tar.gz
 Path::This                        0.005  D/DB/DBOOK/Path-This-0.005.tar.gz
-Path::Tiny                        0.150  D/DA/DAGOLDEN/Path-Tiny-0.150.tar.gz
+Path::Tiny                        0.152  D/DA/DAGOLDEN/Path-Tiny-0.152.tar.gz
 Path::Tiny::Archive::Tar          0.003  D/DI/DIONYS/Path-Tiny-Archive-Tar-0.003.tar.gz
 Path::Tiny::Archive::Zip          0.004  D/DI/DIONYS/Path-Tiny-Archive-Zip-0.004.tar.gz
-Path::Tiny::Error                 0.150  D/DA/DAGOLDEN/Path-Tiny-0.150.tar.gz
+Path::Tiny::Error                 0.152  D/DA/DAGOLDEN/Path-Tiny-0.152.tar.gz
 Path::Tiny::Glob                 v0.2.0  Y/YA/YANICK/Path-Tiny-Glob-0.2.0.tar.gz
 Path::Tiny::Glob::Visitor        v0.2.0  Y/YA/YANICK/Path-Tiny-Glob-0.2.0.tar.gz
 Path::Tiny::Rule                   0.02  D/DR/DROLSKY/Path-Tiny-Rule-0.02.tar.gz
