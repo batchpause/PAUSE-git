@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277739
-Last-Updated: Fri, 25 Dec 2026 12:29:02 GMT
+Last-Updated: Fri, 25 Dec 2026 13:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -46523,8 +46523,8 @@ Class::XML::Parser                0.901  M/MM/MMORGAN/Class-XML-Parser-0.901.tgz
 Class::XML::Parser::Internal      0.901  M/MM/MMORGAN/Class-XML-Parser-0.901.tgz
 Class::XML::Parser::Stack         0.901  M/MM/MMORGAN/Class-XML-Parser-0.901.tgz
 Class::XPath                        1.4  S/SA/SAMTREGAR/Class-XPath-1.4.tar.gz
-Class::XSAccessor                  1.24  S/SM/SMUELLER/Class-XSAccessor-1.24.tar.gz
-Class::XSAccessor::Array           1.24  S/SM/SMUELLER/Class-XSAccessor-1.24.tar.gz
+Class::XSAccessor                  1.25  S/SM/SMUELLER/Class-XSAccessor-1.25.tar.gz
+Class::XSAccessor::Array           1.25  S/SM/SMUELLER/Class-XSAccessor-1.25.tar.gz
 Class::XSAccessor::Compat          0.01  S/SM/SMUELLER/Class-XSAccessor-Compat-0.01.tar.gz
 Class::XSConstructor           0.023006  T/TO/TOBYINK/Class-XSConstructor-0.023006.tar.gz
 Class::XSDelegation            0.023006  T/TO/TOBYINK/Class-XSConstructor-0.023006.tar.gz
