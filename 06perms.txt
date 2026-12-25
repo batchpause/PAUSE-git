@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684860
+Line-Count:  684896
 Written-By:  PAUSE version 1.005
-Date:        Fri, 25 Dec 2026 14:42:28 GMT
+Date:        Fri, 25 Dec 2026 15:30:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -455771,6 +455771,42 @@ Paranoid::Network::IPv6,CORLISS,f
 Paranoid::Network::Socket,CORLISS,f
 Paranoid::Network::UDP,CORLISS,f
 Paranoid::Process,CORLISS,f
+Parataxis,SANKO,f
+Parataxis::Actor,SANKO,f
+Parataxis::Blocking,SANKO,f
+Parataxis::CancellationToken,SANKO,f
+Parataxis::Channel,SANKO,f
+Parataxis::Compat,SANKO,f
+Parataxis::Driver,SANKO,f
+Parataxis::Driver::IOAsync,SANKO,f
+Parataxis::Driver::Mojo,SANKO,f
+Parataxis::Error,SANKO,f
+Parataxis::Error::Cancelled,SANKO,f
+Parataxis::Error::Nursery,SANKO,f
+Parataxis::Error::STM_Retry,SANKO,f
+Parataxis::Error::Supervisor,SANKO,f
+Parataxis::Error::Timeout,SANKO,f
+Parataxis::Future,SANKO,f
+Parataxis::Generator,SANKO,f
+Parataxis::Local,SANKO,f
+Parataxis::Monitor,SANKO,f
+Parataxis::Nursery,SANKO,f
+Parataxis::RateLimiter,SANKO,f
+Parataxis::Semaphore,SANKO,f
+Parataxis::Semaphore::Guard,SANKO,f
+Parataxis::Signal,SANKO,f
+Parataxis::Stream,SANKO,f
+Parataxis::Supervisor,SANKO,f
+Parataxis::Sync,SANKO,f
+Parataxis::Sync::Barrier,SANKO,f
+Parataxis::Sync::Mutex,SANKO,f
+Parataxis::Sync::Mutex::Guard,SANKO,f
+Parataxis::Sync::Once,SANKO,f
+Parataxis::Sync::RwLock,SANKO,f
+Parataxis::Sync::RwLock::Guard,SANKO,f
+Parataxis::Sync::WaitGroup,SANKO,f
+Parataxis::TVar,SANKO,f
+Parataxis::Ticker,SANKO,f
 Parcel::Track,KEEDI,f
 Parcel::Track::KR::CJKorea,KEEDI,f
 Parcel::Track::KR::Dongbu,KEEDI,f
