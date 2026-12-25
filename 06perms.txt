@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684852
+Line-Count:  684857
 Written-By:  PAUSE version 1.005
-Date:        Fri, 25 Dec 2026 06:30:12 GMT
+Date:        Fri, 25 Dec 2026 08:30:09 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -327166,6 +327166,9 @@ HTML::ListScraper::Vat,VBAR,f
 HTML::ListToTree,DARNOLD,f
 HTML::ListToTree::DTree,DARNOLD,f
 HTML::Lister,DODGER,f
+HTML::Lite,JDEGUEST,f
+HTML::Lite::Element,JDEGUEST,f
+HTML::Lite::Template,JDEGUEST,f
 HTML::LoL,BOBG,f
 HTML::LoL::Special,BOBG,f
 HTML::Location,ADAMK,f
@@ -327542,6 +327545,7 @@ HTML::Object::DOM::Element::Embed,JDEGUEST,f
 HTML::Object::DOM::Element::FencedFrame,JDEGUEST,f
 HTML::Object::DOM::Element::FieldSet,JDEGUEST,f
 HTML::Object::DOM::Element::Form,JDEGUEST,f
+HTML::Object::DOM::Element::GeoLocation,JDEGUEST,f
 HTML::Object::DOM::Element::HR,JDEGUEST,f
 HTML::Object::DOM::Element::HTML,JDEGUEST,f
 HTML::Object::DOM::Element::Head,JDEGUEST,f
@@ -327575,6 +327579,7 @@ HTML::Object::DOM::Element::Quote,JDEGUEST,f
 HTML::Object::DOM::Element::Script,JDEGUEST,f
 HTML::Object::DOM::Element::Search,JDEGUEST,f
 HTML::Object::DOM::Element::Select,JDEGUEST,f
+HTML::Object::DOM::Element::SelectedContent,JDEGUEST,f
 HTML::Object::DOM::Element::Shared,JDEGUEST,f
 HTML::Object::DOM::Element::Slot,JDEGUEST,f
 HTML::Object::DOM::Element::Source,JDEGUEST,f
