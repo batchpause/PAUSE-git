@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684858
+Line-Count:  684860
 Written-By:  PAUSE version 1.005
-Date:        Fri, 25 Dec 2026 09:56:54 GMT
+Date:        Fri, 25 Dec 2026 14:42:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -597504,6 +597504,7 @@ Sidef::Module::Caller,TRIZEN,f
 Sidef::Module::Func,TRIZEN,f
 Sidef::Module::OO,TRIZEN,f
 Sidef::Module::Require,TRIZEN,f
+Sidef::Object::Class,TRIZEN,f
 Sidef::Object::Convert,TRIZEN,f
 Sidef::Object::Enumerator,TRIZEN,f
 Sidef::Object::Lazy,TRIZEN,f
@@ -597512,6 +597513,7 @@ Sidef::Object::Object,TRIZEN,f
 Sidef::Object::Unary,TRIZEN,f
 Sidef::Optimizer,TRIZEN,f
 Sidef::Parser,TRIZEN,f
+Sidef::Parser::Error,TRIZEN,f
 Sidef::Perl::Builtin,TRIZEN,f
 Sidef::Perl::Perl,TRIZEN,f
 Sidef::Sys::Sig,TRIZEN,f
