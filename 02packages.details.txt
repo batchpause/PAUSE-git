@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277966
-Last-Updated: Sat, 26 Dec 2026 20:29:02 GMT
+Last-Updated: Sat, 26 Dec 2026 20:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -238276,7 +238276,7 @@ Syntax::Operator::Equ              0.11  P/PE/PEVANS/Syntax-Operator-Equ-0.11.ta
 Syntax::Operator::ExistsOr         0.03  P/PE/PEVANS/Syntax-Operator-ExistsOr-0.03.tar.gz
 Syntax::Operator::Identical        0.05  P/PE/PEVANS/Syntax-Operator-Identical-0.05.tar.gz
 Syntax::Operator::In               0.11  P/PE/PEVANS/Syntax-Operator-In-0.11.tar.gz
-Syntax::Operator::Into             0.02  P/PE/PEVANS/Syntax-Operator-Into-0.02.tar.gz
+Syntax::Operator::Into             0.03  P/PE/PEVANS/Syntax-Operator-Into-0.03.tar.gz
 Syntax::Operator::Is               0.02  P/PE/PEVANS/Syntax-Operator-Is-0.02.tar.gz
 Syntax::Operator::Matches      0.000003  T/TO/TOBYINK/Syntax-Operator-Matches-0.000003.tar.gz
 Syntax::Operator::Zip              0.10  P/PE/PEVANS/Syntax-Operator-Zip-0.10.tar.gz
