@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277965
-Last-Updated: Sat, 26 Dec 2026 15:54:24 GMT
+Last-Updated: Sat, 26 Dec 2026 17:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -13589,7 +13589,7 @@ App::NumberUtilRangeUtils         0.003  P/PE/PERLANCAR/App-NumberUtilRangeUtils
 App::numero2bgc                   0.021  T/TU/TULAMILI/App-numero2bgc-0.021.tar.gz
 App::numseq                       0.002  P/PE/PERLANCAR/App-numseq-0.002.tar.gz
 App::numspeed                     0.001  P/PE/PERLANCAR/App-numspeed-0.001.tar.gz
-App::nup                           2.04  U/UT/UTASHIRO/App-nup-2.04.tar.gz
+App::nup                           2.05  U/UT/UTASHIRO/App-nup-2.05.tar.gz
 App::NutrientUtils                0.001  P/PE/PERLANCAR/App-NutrientUtils-0.001.tar.gz
 App::NYTProfUtils                 0.001  P/PE/PERLANCAR/App-NYTProfUtils-0.001.tar.gz
 App::oaf                          undef  S/SH/SHAW/App-oaf-0.04.tar.gz
@@ -13786,7 +13786,7 @@ App::optex::textconv::tika         1.08  U/UT/UTASHIRO/App-optex-textconv-1.08.t
 App::optex::textconv::xls          1.08  U/UT/UTASHIRO/App-optex-textconv-1.08.tar.gz
 App::optex::textconv::Zip         undef  U/UT/UTASHIRO/App-optex-textconv-0.09.tar.gz
 App::optex::Tmpfile               undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
-App::optex::up                     2.04  U/UT/UTASHIRO/App-nup-2.04.tar.gz
+App::optex::up                     2.05  U/UT/UTASHIRO/App-nup-2.05.tar.gz
 App::optex::util                  undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
 App::optex::util::argv            undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
 App::optex::util::filter          undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
@@ -74417,7 +74417,7 @@ Email::LocalDelivery::OverwriteMbox 2.002  R/RJ/RJBS/Email-Delete-2.002.tar.gz
 Email::LocalDelivery::Store        0.01  B/BD/BDWELLE/Email-LocalDelivery-Store-0.01.tar.gz
 Email::Mailer                      1.24  G/GR/GRYPHON/Email-Mailer-1.24.tar.gz
 Email::MessageID                  1.408  R/RJ/RJBS/Email-MessageID-1.408.tar.gz
-Email::MIME                       1.954  R/RJ/RJBS/Email-MIME-1.954.tar.gz
+Email::MIME                       1.955  R/RJ/RJBS/Email-MIME-1.955.tar.gz
 Email::MIME::Attachment::Stripper 1.317  R/RJ/RJBS/Email-MIME-Attachment-Stripper-1.317.tar.gz
 Email::MIME::ContentType          1.029  R/RJ/RJBS/Email-MIME-ContentType-1.029.tar.gz
 Email::MIME::CreateHTML           1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.042.tar.gz
@@ -74425,12 +74425,12 @@ Email::MIME::CreateHTML::Resolver 1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.04
 Email::MIME::CreateHTML::Resolver::Cached 1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.042.tar.gz
 Email::MIME::CreateHTML::Resolver::Filesystem 1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.042.tar.gz
 Email::MIME::CreateHTML::Resolver::LWP 1.042  V/VA/VANSTYN/Email-MIME-CreateHTML-1.042.tar.gz
-Email::MIME::Creator              1.954  R/RJ/RJBS/Email-MIME-1.954.tar.gz
+Email::MIME::Creator              1.955  R/RJ/RJBS/Email-MIME-1.955.tar.gz
 Email::MIME::Creator::ISO_2022_JP  0.02  I/IS/ISHIGAKI/Email-MIME-Creator-ISO_2022_JP-0.02.tar.gz
-Email::MIME::Encode               1.954  R/RJ/RJBS/Email-MIME-1.954.tar.gz
+Email::MIME::Encode               1.955  R/RJ/RJBS/Email-MIME-1.955.tar.gz
 Email::MIME::Encodings            1.317  R/RJ/RJBS/Email-MIME-Encodings-1.317.tar.gz
-Email::MIME::Header               1.954  R/RJ/RJBS/Email-MIME-1.954.tar.gz
-Email::MIME::Header::AddressList  1.954  R/RJ/RJBS/Email-MIME-1.954.tar.gz
+Email::MIME::Header               1.955  R/RJ/RJBS/Email-MIME-1.955.tar.gz
+Email::MIME::Header::AddressList  1.955  R/RJ/RJBS/Email-MIME-1.955.tar.gz
 Email::MIME::Kit               3.000008  R/RJ/RJBS/Email-MIME-Kit-3.000008.tar.gz
 Email::MIME::Kit::Assembler::Markdown 0.100009  R/RJ/RJBS/Email-MIME-Kit-Assembler-Markdown-0.100009.tar.gz
 Email::MIME::Kit::Assembler::Standard 3.000008  R/RJ/RJBS/Email-MIME-Kit-3.000008.tar.gz
@@ -74461,7 +74461,7 @@ Email::MIME::MobileJP              0.08  T/TO/TOKUHIROM/Email-MIME-MobileJP-0.08
 Email::MIME::MobileJP::Creator    undef  T/TO/TOKUHIROM/Email-MIME-MobileJP-0.08.tar.gz
 Email::MIME::MobileJP::Parser     undef  T/TO/TOKUHIROM/Email-MIME-MobileJP-0.08.tar.gz
 Email::MIME::MobileJP::Template   undef  T/TO/TOKUHIROM/Email-MIME-MobileJP-0.08.tar.gz
-Email::MIME::Modifier             1.954  R/RJ/RJBS/Email-MIME-1.954.tar.gz
+Email::MIME::Modifier             1.955  R/RJ/RJBS/Email-MIME-1.955.tar.gz
 Email::MIME::RFC2047               0.97  N/NW/NWELLNHOF/Email-MIME-RFC2047-0.97.tar.gz
 Email::MIME::RFC2047::Address      0.97  N/NW/NWELLNHOF/Email-MIME-RFC2047-0.97.tar.gz
 Email::MIME::RFC2047::AddressList  0.97  N/NW/NWELLNHOF/Email-MIME-RFC2047-0.97.tar.gz
