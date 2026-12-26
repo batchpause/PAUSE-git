@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685086
+Line-Count:  685095
 Written-By:  PAUSE version 1.005
-Date:        Sat, 26 Dec 2026 15:18:34 GMT
+Date:        Sat, 26 Dec 2026 15:42:29 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -576813,6 +576813,15 @@ Rocket::Touchdown::Vehicle,LNATION,f
 Rocket::Touchdown::View,LNATION,f
 RocknRoll,JACQUELIN,f
 RocksDB,JIRO,f
+RocksDB::XS,KRAIH,f
+RocksDB::XS::BackupEngine,KRAIH,f
+RocksDB::XS::ColumnFamily,KRAIH,f
+RocksDB::XS::Error,KRAIH,f
+RocksDB::XS::Iterator,KRAIH,f
+RocksDB::XS::Snapshot,KRAIH,f
+RocksDB::XS::SstFileWriter,KRAIH,f
+RocksDB::XS::Transaction,KRAIH,f
+RocksDB::XS::WriteBatch,KRAIH,f
 Rodney::XML::QuickStruct,RBROOM,f
 Rofi::Script,STEWBEEF,f
 Rofi::Script::Simple,STEWBEEF,f
