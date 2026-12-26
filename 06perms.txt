@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684912
+Line-Count:  684972
 Written-By:  PAUSE version 1.005
-Date:        Sat, 26 Dec 2026 08:41:51 GMT
+Date:        Sat, 26 Dec 2026 09:29:11 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -368632,6 +368632,66 @@ Log::Funlog,KORSANI,f
 Log::Funlog::Lang,KORSANI,f
 Log::GELF::Util,ADAMC,f
 Log::GELF::Util,TYNOVSKY,c
+Log::Gate,VVELOX,f
+Log::Gate::Correlation,VVELOX,f
+Log::Gate::IP,VVELOX,f
+Log::Gate::Marks,VVELOX,f
+Log::Gate::Predicate,VVELOX,f
+Log::Gate::Primitives,VVELOX,f
+Log::Gate::Rule,VVELOX,f
+Log::Gate::Shape,VVELOX,f
+Log::Gate::Tokens,VVELOX,f
+Log::Gate::Tracks,VVELOX,f
+Log::Gate::account,VVELOX,f
+Log::Gate::active_time,VVELOX,f
+Log::Gate::address,VVELOX,f
+Log::Gate::after,VVELOX,f
+Log::Gate::asn,VVELOX,f
+Log::Gate::beacon,VVELOX,f
+Log::Gate::capture,VVELOX,f
+Log::Gate::capture_regexp,VVELOX,f
+Log::Gate::concurrent,VVELOX,f
+Log::Gate::condition,VVELOX,f
+Log::Gate::country,VVELOX,f
+Log::Gate::daemons,VVELOX,f
+Log::Gate::digest,VVELOX,f
+Log::Gate::dnsbl,VVELOX,f
+Log::Gate::epoch,VVELOX,f
+Log::Gate::extract,VVELOX,f
+Log::Gate::forwarded,VVELOX,f
+Log::Gate::fresh,VVELOX,f
+Log::Gate::gate,VVELOX,f
+Log::Gate::ignore,VVELOX,f
+Log::Gate::ignore_regexp,VVELOX,f
+Log::Gate::key,VVELOX,f
+Log::Gate::keywords,VVELOX,f
+Log::Gate::level,VVELOX,f
+Log::Gate::limit,VVELOX,f
+Log::Gate::mark,VVELOX,f
+Log::Gate::marked,VVELOX,f
+Log::Gate::match,VVELOX,f
+Log::Gate::message_json,VVELOX,f
+Log::Gate::message_regexp,VVELOX,f
+Log::Gate::method,VVELOX,f
+Log::Gate::module,VVELOX,f
+Log::Gate::mungers,VVELOX,f
+Log::Gate::network,VVELOX,f
+Log::Gate::normalize,VVELOX,f
+Log::Gate::not_marked,VVELOX,f
+Log::Gate::not_tracked,VVELOX,f
+Log::Gate::novel,VVELOX,f
+Log::Gate::reverse_dns,VVELOX,f
+Log::Gate::sample,VVELOX,f
+Log::Gate::sequence,VVELOX,f
+Log::Gate::stages,VVELOX,f
+Log::Gate::startup,VVELOX,f
+Log::Gate::status,VVELOX,f
+Log::Gate::sum,VVELOX,f
+Log::Gate::track,VVELOX,f
+Log::Gate::tracked,VVELOX,f
+Log::Gate::travel,VVELOX,f
+Log::Gate::unmark,VVELOX,f
+Log::Gate::weigh,VVELOX,f
 Log::Handler,BLOONIX,f
 Log::Handler::Config,BLOONIX,f
 Log::Handler::Levels,BLOONIX,f

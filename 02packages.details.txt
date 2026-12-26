@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277782
-Last-Updated: Sat, 26 Dec 2026 08:41:01 GMT
+Line-Count:   277842
+Last-Updated: Sat, 26 Dec 2026 09:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -136137,6 +136137,66 @@ Log::Fu::Color                    undef  M/MN/MNUNBERG/Log-Fu-0.31.tar.gz
 Log::Fu::Common                   undef  M/MN/MNUNBERG/Log-Fu-0.31.tar.gz
 Log::Funlog                        0.90  K/KO/KORSANI/Log-Funlog-0.90.tar.gz
 Log::Funlog::Lang                   0.4  K/KO/KORSANI/Log-Funlog-Lang-0.4.tar.gz
+Log::Gate                      0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::account             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::active_time         0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::address             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::after               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::asn                 0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::beacon              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::capture             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::capture_regexp      0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::concurrent          0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::condition           0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Correlation         0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::country             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::daemons             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::digest              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::dnsbl               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::epoch               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::extract             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::forwarded           0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::fresh               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::gate                0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::ignore              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::ignore_regexp       0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::IP                  0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::key                 0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::keywords            0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::level               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::limit               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::mark                0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::marked              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Marks               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::match               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::message_json        0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::message_regexp      0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::method              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::module              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::mungers             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::network             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::normalize           0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::not_marked          0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::not_tracked         0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::novel               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Predicate           0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Primitives          0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::reverse_dns         0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Rule                0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::sample              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::sequence            0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Shape               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::stages              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::startup             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::status              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::sum                 0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Tokens              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::track               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::tracked             0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::Tracks              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::travel              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::unmark              0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
+Log::Gate::weigh               0.000001  V/VV/VVELOX/Log-Gate-0.0.1.tar.gz
 Log::GELF::Util                    1.03  A/AD/ADAMC/Log-GELF-Util-1.03.tar.gz
 Log::ger                          0.042  P/PE/PERLANCAR/Log-ger-0.042.tar.gz
 Log::ger::App                     0.025  P/PE/PERLANCAR/Log-ger-App-0.025.tar.gz
