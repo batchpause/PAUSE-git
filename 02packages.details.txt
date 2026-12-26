@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277771
-Last-Updated: Sat, 26 Dec 2026 06:29:02 GMT
+Last-Updated: Sat, 26 Dec 2026 06:54:23 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -227200,22 +227200,22 @@ ShardedKV::Storage::Redis::Hash    0.20  A/AV/AVAR/ShardedKV-0.20.tar.gz
 ShardedKV::Storage::Redis::String  0.20  A/AV/AVAR/ShardedKV-0.20.tar.gz
 ShardedKV::Storage::ReplicatedRest undef  D/DG/DGRYSKI/ShardedKV-Storage-Rest-0.8.tar.gz
 ShardedKV::Storage::Rest            0.8  D/DG/DGRYSKI/ShardedKV-Storage-Rest-0.8.tar.gz
-Shared::Arena                      0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Bloom               0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Cache               0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::CountMin            0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Cuckoo              0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Frozen              0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Frozen::View        0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Histogram           0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::HyperLogLog         0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Lease               0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Map                 0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Rate                0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Ring                0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Ring::Cursor        0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Ring::Group         0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
-Shared::Arena::Scoreboard          0.16  L/LN/LNATION/Shared-Arena-0.16.tar.gz
+Shared::Arena                      0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Bloom               0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Cache               0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::CountMin            0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Cuckoo              0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Frozen              0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Frozen::View        0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Histogram           0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::HyperLogLog         0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Lease               0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Map                 0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Rate                0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Ring                0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Ring::Cursor        0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Ring::Group         0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
+Shared::Arena::Scoreboard          0.17  L/LN/LNATION/Shared-Arena-0.17.tar.gz
 Shared::Examples::Net::Amazon::S3 0.992  B/BA/BARNEY/Net-Amazon-S3-0.992.tar.gz
 Shared::Examples::Net::Amazon::S3::ACL 0.89  L/LL/LLAP/Net-Amazon-S3-0.89.tar.gz
 Shared::Examples::Net::Amazon::S3::API 0.992  B/BA/BARNEY/Net-Amazon-S3-0.992.tar.gz
@@ -255484,8 +255484,8 @@ Video::Info::MPEG::Video          undef  A/AL/ALLENDAY/Video-Info-0.993.tar.gz
 Video::Info::Quicktime             0.02  A/AL/ALLENDAY/Video-Info-0.993.tar.gz
 Video::Info::Quicktime_PL          0.07  S/SH/SHOGE/video-info/Video-Info-Quicktime_PL-0.07.tar.gz
 Video::Info::RIFF                  1.07  A/AL/ALLENDAY/Video-Info-0.993.tar.gz
-Video::Kaleidoscope                0.04  L/LN/LNATION/Video-Kaleidoscope-0.04.tar.gz
-Video::Kaleidoscope::CLI           0.04  L/LN/LNATION/Video-Kaleidoscope-0.04.tar.gz
+Video::Kaleidoscope                0.05  L/LN/LNATION/Video-Kaleidoscope-0.05.tar.gz
+Video::Kaleidoscope::CLI           0.05  L/LN/LNATION/Video-Kaleidoscope-0.05.tar.gz
 Video::Manip                       0.01  H/HV/HVC/Video-Manip-0.03.tar.gz
 Video::NRK::Cache                  3.03  A/AJ/AJNN/Video-NRK-Cache-3.03.tar.gz
 Video::NRK::Cache::ProgramId       3.03  A/AJ/AJNN/Video-NRK-Cache-3.03.tar.gz
