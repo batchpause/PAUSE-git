@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277771
-Last-Updated: Sat, 26 Dec 2026 08:29:02 GMT
+Line-Count:   277782
+Last-Updated: Sat, 26 Dec 2026 08:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -136454,6 +136454,17 @@ Log::Parallel::TSV                undef  M/MU/MUIR/modules/Log-Parallel-0.303.ta
 Log::Parallel::Writers            undef  M/MU/MUIR/modules/Log-Parallel-0.303.tar.gz
 Log::Parallel::Writers::BaseClass undef  M/MU/MUIR/modules/Log-Parallel-0.303.tar.gz
 Log::Parallel::Writers::LazyOpen  undef  M/MU/MUIR/modules/Log-Parallel-0.303.tar.gz
+Log::Parser                    0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::ApacheError       0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::BSDSyslog         0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::HTTPAccess        0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::IETFSyslog        0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::Journal           0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::JSON              0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::JSONSyslog        0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::NginxError        0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::Raw               0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
+Log::Parser::Syslog            0.000001  V/VV/VVELOX/Log-Parser-0.0.1.tar.gz
 Log::Pony                        v1.0.1  T/TO/TOKUHIROM/Log-Pony-v1.0.1.tar.gz
 Log::Procmail                      0.14  B/BO/BOOK/Log-Procmail-0.14.tar.gz
 Log::Procmail::Abstract            0.14  B/BO/BOOK/Log-Procmail-0.14.tar.gz
