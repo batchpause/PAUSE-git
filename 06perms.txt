@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685046
+Line-Count:  685086
 Written-By:  PAUSE version 1.005
-Date:        Sat, 26 Dec 2026 14:55:41 GMT
+Date:        Sat, 26 Dec 2026 15:18:34 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -132722,6 +132722,7 @@ Dist::Build::XS::Export,LEONT,f
 Dist::Build::XS::Import,LEONT,f
 Dist::Build::XS::PkgConfig,LEONT,f
 Dist::Build::XS::WriteConstants,LEONT,f
+Dist::Build::Xeno,SANKO,f
 Dist::CheckConflicts,ADOPTME,f
 Dist::CheckConflicts,DOY,c
 Dist::Conformance,TEODESIAN,f
@@ -671826,6 +671827,11 @@ Xen::Domain,JKUTEJ,f
 Xen::Domain,SPINNE,c
 Xeno,SANKO,f
 Xeno::ABI,SANKO,f
+Xeno::Alien,SANKO,f
+Xeno::Build,SANKO,f
+Xeno::Build::Context,SANKO,f
+Xeno::CLI,SANKO,f
+Xeno::Capabilities,SANKO,f
 Xeno::Fetch,SANKO,f
 Xeno::File,SANKO,f
 Xeno::Language,SANKO,f
@@ -671847,10 +671853,38 @@ Xeno::Language::perl,SANKO,f
 Xeno::Language::rust,SANKO,f
 Xeno::Language::swift,SANKO,f
 Xeno::Language::zig,SANKO,f
+Xeno::Lockfile,SANKO,f
+Xeno::Meta,SANKO,f
+Xeno::Patch,SANKO,f
 Xeno::Probe,SANKO,f
+Xeno::Provider,SANKO,f
+Xeno::Provider::Alien,SANKO,f
+Xeno::Provider::Apk,SANKO,f
+Xeno::Provider::Apt,SANKO,f
+Xeno::Provider::Brew,SANKO,f
+Xeno::Provider::Cargo,SANKO,f
+Xeno::Provider::Conan,SANKO,f
+Xeno::Provider::Conda,SANKO,f
+Xeno::Provider::Dnf,SANKO,f
+Xeno::Provider::Github,SANKO,f
+Xeno::Provider::Go,SANKO,f
+Xeno::Provider::Nix,SANKO,f
+Xeno::Provider::Npm,SANKO,f
+Xeno::Provider::Nuget,SANKO,f
+Xeno::Provider::Pacman,SANKO,f
+Xeno::Provider::Pkg,SANKO,f
+Xeno::Provider::Scoop,SANKO,f
+Xeno::Provider::System,SANKO,f
+Xeno::Provider::Uv,SANKO,f
+Xeno::Provider::Vcpkg,SANKO,f
+Xeno::Provider::Winget,SANKO,f
+Xeno::Provider::Xrepo,SANKO,f
+Xeno::Provider::Yum,SANKO,f
+Xeno::Provider::Zypper,SANKO,f
 Xeno::Receipt,SANKO,f
 Xeno::Recipe,SANKO,f
 Xeno::Recipe::Context,SANKO,f
+Xeno::Repo,SANKO,f
 Xeno::Resolver,SANKO,f
 Xeno::Source,SANKO,f
 Xeno::Source::apt,SANKO,f
@@ -671881,18 +671915,23 @@ Xeno::Source::zypper,SANKO,f
 Xeno::Spec,SANKO,f
 Xeno::Store,SANKO,f
 Xeno::Tool,SANKO,f
+Xeno::Tool::Autotools,SANKO,f
+Xeno::Tool::Cargo,SANKO,f
+Xeno::Tool::Cmake,SANKO,f
+Xeno::Tool::Git,SANKO,f
+Xeno::Tool::Make,SANKO,f
+Xeno::Tool::Meson,SANKO,f
+Xeno::Tool::Msbuild,SANKO,f
+Xeno::Tool::Ninja,SANKO,f
+Xeno::Tool::Python,SANKO,f
+Xeno::Tool::Xmake,SANKO,f
+Xeno::Tool::Zig,SANKO,f
 Xeno::Tool::autoconf,SANKO,f
 Xeno::Tool::bazel,SANKO,f
-Xeno::Tool::cmake,SANKO,f
 Xeno::Tool::gn,SANKO,f
 Xeno::Tool::jom,SANKO,f
-Xeno::Tool::make,SANKO,f
-Xeno::Tool::meson,SANKO,f
-Xeno::Tool::msbuild,SANKO,f
-Xeno::Tool::ninja,SANKO,f
 Xeno::Tool::nmake,SANKO,f
 Xeno::Tool::scons,SANKO,f
-Xeno::Tool::xmake,SANKO,f
 Xeno::UX,SANKO,f
 Xeno::Util,SANKO,f
 Xeno::Version,SANKO,f
@@ -685007,6 +685046,7 @@ xchar,BWKECK,c
 xcontour,GLLORE,f
 xdSRA,JWACH,f
 xdbfdump,TOSTI,c
+xenofile,SANKO,f
 xg,UTASHIRO,f
 xisofs,SHERWOOD,c
 xmltv,EDAVIS,c

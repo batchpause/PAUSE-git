@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277916
-Last-Updated: Sat, 26 Dec 2026 14:54:21 GMT
+Line-Count:   277956
+Last-Updated: Sat, 26 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -68838,6 +68838,7 @@ Dist::Build::DynamicPrereqs       0.022  L/LE/LEONT/Dist-Build-DynamicPrereqs-0.
 Dist::Build::Serializer           0.028  L/LE/LEONT/Dist-Build-0.028.tar.gz
 Dist::Build::ShareDir             0.028  L/LE/LEONT/Dist-Build-0.028.tar.gz
 Dist::Build::Util                 0.028  L/LE/LEONT/Dist-Build-0.028.tar.gz
+Dist::Build::Xeno                v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Dist::Build::XS                   0.028  L/LE/LEONT/Dist-Build-0.028.tar.gz
 Dist::Build::XS::Alien            0.028  L/LE/LEONT/Dist-Build-0.028.tar.gz
 Dist::Build::XS::Conf             0.028  L/LE/LEONT/Dist-Build-0.028.tar.gz
@@ -272838,9 +272839,14 @@ xDT::RecordType                    1.07  C/CH/CHRISTOPH/xDT-Parser-1.07.tar.gz
 Xen::API                           0.08  B/BE/BENBOOTH/Xen-API-0.08.tar.gz
 Xen::Control                       0.04  J/JK/JKUTEJ/Xen-Control-0.04.tar.gz
 Xen::Domain                        0.01  J/JK/JKUTEJ/Xen-Control-0.04.tar.gz
-Xeno                             v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::ABI                        v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Fetch                      v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno                             v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::ABI                        v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Alien                      v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Build                      v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Build::Context             v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Capabilities               v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::CLI                        v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Fetch                      v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xeno::File                        undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Language                    undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Language::ascendc           undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
@@ -272861,11 +272867,39 @@ Xeno::Language::perl              undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Language::rust              undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Language::swift             undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Language::zig               undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Probe                      v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Receipt                    v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Recipe                     v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Recipe::Context            v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Resolver                   v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno::Lockfile                   v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Meta                       v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Patch                      v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Probe                      v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider                   v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Alien            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Apk              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Apt              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Brew             v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Cargo            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Conan            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Conda            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Dnf              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Github           v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Go               v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Nix              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Npm              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Nuget            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Pacman           v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Pkg              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Scoop            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::System           v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Uv               v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Vcpkg            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Winget           v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Xrepo            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Yum              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Provider::Zypper           v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Receipt                    v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Recipe                     v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Recipe::Context            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Repo                       v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Resolver                   v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xeno::Source                      undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Source::apt                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Source::brew                undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
@@ -272892,25 +272926,31 @@ Xeno::Source::winget              undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Source::xmake               undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Source::yum                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Source::zypper              undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Spec                       v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Store                      v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno::Spec                       v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Store                      v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xeno::Tool                        undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Tool::autoconf              undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno::Tool::Autotools            v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xeno::Tool::bazel                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Tool::cmake                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno::Tool::Cargo                v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Tool::Cmake                v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Tool::Git                  v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xeno::Tool::gn                    undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
 Xeno::Tool::jom                   undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Tool::make                  undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Tool::meson                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Tool::msbuild               undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Tool::ninja                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno::Tool::Make                 v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Tool::Meson                v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Tool::Msbuild              v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Tool::Ninja                v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xeno::Tool::nmake                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno::Tool::Python               v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xeno::Tool::scons                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Tool::xmake                 undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Util                       v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::UX                          undef  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Version                    v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
-Xeno::Version::Constraint        v0.0.1  S/SA/SANKO/Xeno-v0.0.1.tar.gz
+Xeno::Tool::Xmake                v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Tool::Zig                  v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Util                       v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::UX                         v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Version                    v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+Xeno::Version::Constraint        v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
+xenofile                         v0.0.2  S/SA/SANKO/Xeno-v0.0.2.tar.gz
 Xerarch                            0.05  L/LN/LNATION/Xerarch-0.05.tar.gz
 XeroxMetacode                      0.01  J/JJ/JJORE/Metacode-Reader-0.01.tar.gz
 Xfce4                             0.001  B/BJ/BJT/Xfce4-0.001.tar.gz
