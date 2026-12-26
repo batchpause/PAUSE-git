@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277965
-Last-Updated: Sat, 26 Dec 2026 15:41:02 GMT
+Last-Updated: Sat, 26 Dec 2026 15:54:24 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -68823,7 +68823,7 @@ Dispatch::Profile::Forwarder      0.001  S/SP/SPURIN/Dispatch-Profile-Forwarder-
 Dispatcher::Small                  0.02  Y/YT/YTURTLE/Dispatcher-Small-0.02.tar.gz
 Display::Resolution               0.005  P/PE/PERLANCAR/Display-Resolution-0.005.tar.gz
 Disque                             0.04  L/LO/LOVELLE/Disque-0.04.tar.gz
-Dist::AutomationPolicy           v0.2.3  R/RR/RRWO/Dist-AutomationPolicy-v0.2.3.tar.gz
+Dist::AutomationPolicy           v0.2.4  R/RR/RRWO/Dist-AutomationPolicy-v0.2.4.tar.gz
 Dist::Banshee                     0.002  L/LE/LEONT/Dist-Banshee-0.002.tar.gz
 Dist::Banshee::Core               0.002  L/LE/LEONT/Dist-Banshee-0.002.tar.gz
 Dist::Banshee::Git                0.002  L/LE/LEONT/Dist-Banshee-0.002.tar.gz
