@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277778
-Last-Updated: Sat, 26 Dec 2026 01:54:32 GMT
+Line-Count:   277779
+Last-Updated: Sat, 26 Dec 2026 02:54:32 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -78689,6 +78689,7 @@ File::FindStrings                 1.000  J/JM/JMASLAK/Perl-Critic-Policy-BadStri
 File::FindStrings::Boilerplate    1.000  J/JM/JMASLAK/Perl-Critic-Policy-BadStrings-1.000.tar.gz
 File::FindUniq                    0.004  P/PE/PERLANCAR/File-FindUniq-0.004.tar.gz
 File::Fingerprint::Huge             1.4  C/CF/CFABER/File-Fingerprint-Huge-1.4.tar.gz
+File::Fingerprint::Span            1.01  C/CF/CFABER/File-Fingerprint-Span-1.01.tar.gz
 File::Flat                         1.07  E/ET/ETHER/File-Flat-1.07.tar.gz
 File::Flat::Object                 1.07  E/ET/ETHER/File-Flat-1.07.tar.gz
 File::Flock                     2014.01  M/MU/MUIR/modules/File-Flock-2014.01.tar.gz
