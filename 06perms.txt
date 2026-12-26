@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  684973
+Line-Count:  685046
 Written-By:  PAUSE version 1.005
-Date:        Sat, 26 Dec 2026 14:18:28 GMT
+Date:        Sat, 26 Dec 2026 14:55:41 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -671824,6 +671824,79 @@ Xen::Control,JKUTEJ,f
 Xen::Control,SPINNE,c
 Xen::Domain,JKUTEJ,f
 Xen::Domain,SPINNE,c
+Xeno,SANKO,f
+Xeno::ABI,SANKO,f
+Xeno::Fetch,SANKO,f
+Xeno::File,SANKO,f
+Xeno::Language,SANKO,f
+Xeno::Language::ascendc,SANKO,f
+Xeno::Language::asm,SANKO,f
+Xeno::Language::c,SANKO,f
+Xeno::Language::cpp,SANKO,f
+Xeno::Language::csharp,SANKO,f
+Xeno::Language::cuda,SANKO,f
+Xeno::Language::dlang,SANKO,f
+Xeno::Language::fortran,SANKO,f
+Xeno::Language::golang,SANKO,f
+Xeno::Language::kotlin,SANKO,f
+Xeno::Language::msrc,SANKO,f
+Xeno::Language::nim,SANKO,f
+Xeno::Language::objcpp,SANKO,f
+Xeno::Language::pascal,SANKO,f
+Xeno::Language::perl,SANKO,f
+Xeno::Language::rust,SANKO,f
+Xeno::Language::swift,SANKO,f
+Xeno::Language::zig,SANKO,f
+Xeno::Probe,SANKO,f
+Xeno::Receipt,SANKO,f
+Xeno::Recipe,SANKO,f
+Xeno::Recipe::Context,SANKO,f
+Xeno::Resolver,SANKO,f
+Xeno::Source,SANKO,f
+Xeno::Source::apt,SANKO,f
+Xeno::Source::brew,SANKO,f
+Xeno::Source::cargo,SANKO,f
+Xeno::Source::chogo,SANKO,f
+Xeno::Source::clib,SANKO,f
+Xeno::Source::cmake,SANKO,f
+Xeno::Source::conan,SANKO,f
+Xeno::Source::conda,SANKO,f
+Xeno::Source::cpan,SANKO,f
+Xeno::Source::dub,SANKO,f
+Xeno::Source::github,SANKO,f
+Xeno::Source::kotlin,SANKO,f
+Xeno::Source::nimble,SANKO,f
+Xeno::Source::nix,SANKO,f
+Xeno::Source::nuget,SANKO,f
+Xeno::Source::pacman,SANKO,f
+Xeno::Source::pkg,SANKO,f
+Xeno::Source::pkgconfig,SANKO,f
+Xeno::Source::portage,SANKO,f
+Xeno::Source::scoop,SANKO,f
+Xeno::Source::vcpkg,SANKO,f
+Xeno::Source::winget,SANKO,f
+Xeno::Source::xmake,SANKO,f
+Xeno::Source::yum,SANKO,f
+Xeno::Source::zypper,SANKO,f
+Xeno::Spec,SANKO,f
+Xeno::Store,SANKO,f
+Xeno::Tool,SANKO,f
+Xeno::Tool::autoconf,SANKO,f
+Xeno::Tool::bazel,SANKO,f
+Xeno::Tool::cmake,SANKO,f
+Xeno::Tool::gn,SANKO,f
+Xeno::Tool::jom,SANKO,f
+Xeno::Tool::make,SANKO,f
+Xeno::Tool::meson,SANKO,f
+Xeno::Tool::msbuild,SANKO,f
+Xeno::Tool::ninja,SANKO,f
+Xeno::Tool::nmake,SANKO,f
+Xeno::Tool::scons,SANKO,f
+Xeno::Tool::xmake,SANKO,f
+Xeno::UX,SANKO,f
+Xeno::Util,SANKO,f
+Xeno::Version,SANKO,f
+Xeno::Version::Constraint,SANKO,f
 Xerarch,LNATION,f
 XeroxMetacode,JJORE,f
 Xfce4,BJT,f
