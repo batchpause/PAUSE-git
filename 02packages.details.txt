@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277778
-Last-Updated: Sat, 26 Dec 2026 01:41:02 GMT
+Last-Updated: Sat, 26 Dec 2026 01:54:32 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -75526,26 +75526,26 @@ EPublisher::Target::Plugin::EPub    0.6  R/RE/RENEEB/EPublisher-Target-Plugin-EP
 EPublisher::Target::Plugin::Mobi    0.6  B/BO/BORISD/EPublisher-Target-Plugin-Mobi-0.6.tar.gz
 EPublisher::Target::Plugin::Text   1.27  R/RE/RENEEB/EPublisher-1.27.tar.gz
 EPublisher::Utils::PPI             1.27  R/RE/RENEEB/EPublisher-1.27.tar.gz
-Ereshkigal                     0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App                0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command       0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::add  0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::ban  0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::banned 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::checkpoint 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::cidr_ban 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::cidr_unban 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::clear_retries 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::re_init 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::remove 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::start 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::status 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::stop 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::App::Command::unban 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::Client             0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::IP                 0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::Kur                0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
-Ereshkigal::LogDrek            0.000001  V/VV/VVELOX/Ereshkigal-0.0.1.tar.gz
+Ereshkigal                     0.000002  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App                0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command       0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::add  0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::ban  0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::banned 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::checkpoint 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::cidr_ban 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::cidr_unban 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::clear_retries 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::re_init 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::remove 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::start 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::status 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::stop 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::App::Command::unban 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::Client             0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::IP                 0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::Kur                0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
+Ereshkigal::LogDrek            0.000001  V/VV/VVELOX/Ereshkigal-0.0.2.tar.gz
 ERG::line_formatter                1.13  P/PH/PHOENIXL/extensible_report_generator_1.13.zip
 ERG::page_manager                  1.13  P/PH/PHOENIXL/extensible_report_generator_1.13.zip
 ERG::report_generator_base         1.13  P/PH/PHOENIXL/extensible_report_generator_1.13.zip
