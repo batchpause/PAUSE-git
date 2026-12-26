@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685095
+Line-Count:  685096
 Written-By:  PAUSE version 1.005
-Date:        Sat, 26 Dec 2026 15:42:29 GMT
+Date:        Sat, 26 Dec 2026 20:29:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -570307,6 +570307,7 @@ Raygun4perl::Message::Error,HEYTRAV,f
 Raygun4perl::Message::Error::StackTrace,HEYTRAV,f
 Raygun4perl::Message::Request,HEYTRAV,f
 Raygun4perl::Messenger,HEYTRAV,f
+Raylib,SANKO,f
 Raylib::App,PERIGRIN,f
 Raylib::Color,PERIGRIN,f
 Raylib::FFI,PERIGRIN,f
