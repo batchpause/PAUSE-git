@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277780
-Last-Updated: Sat, 26 Dec 2026 03:54:34 GMT
+Last-Updated: Sat, 26 Dec 2026 04:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -136418,28 +136418,28 @@ Log::Minimal::Instance             0.06  A/AR/ARISAWA/Log-Minimal-Instance-0.06.
 Log::Minimal::Object               0.02  M/MO/MOZNION/Log-Minimal-Object-0.02.tar.gz
 Log::MixedColor                   undef  M/MQ/MQTECH/Log-MixedColor-1.000.tar.gz
 Log::MultiChannel                  1.10  P/PL/PLAPOINTE/Log-MultiChannel-1.10.tar.gz
-Log::Munger                    0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App               0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command         undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::degrok undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::dump_rule_file undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::enrich undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::explain undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::grok2rules undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::list   undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::list_fields undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::munge  undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::rule_file_template_order undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::test_all undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::test_rule_file undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::App::Command::which_rule_file undef  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::Degrok            0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::LogProcessor      0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::RuleFileParser    0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::RulesTemplateOrder 0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::RulesTest         0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::RulesUsable       0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
-Log::Munger::WhichRuleFile     0.000001  V/VV/VVELOX/Log-Munger-0.0.1.tar.gz
+Log::Munger                    0.001000  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App               0.001000  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command         undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::degrok undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::dump_rule_file undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::enrich undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::explain undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::grok2rules undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::list   undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::list_fields undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::munge  undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::rule_file_template_order undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::test_all undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::test_rule_file undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::App::Command::which_rule_file undef  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::Degrok            0.000001  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::LogProcessor      0.000001  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::RuleFileParser    0.000001  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::RulesTemplateOrder 0.000001  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::RulesTest         0.000001  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::RulesUsable       0.000001  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
+Log::Munger::WhichRuleFile     0.000001  V/VV/VVELOX/Log-Munger-0.1.0.tar.gz
 Log::NullLogLite                   0.82  R/RA/RANI/Log-LogLite-0.82.tar.gz
 Log::OK                        0.002001  D/DR/DRCLAW/Log-OK-v0.2.1.tar.gz
 Log::Parallel                     0.303  M/MU/MUIR/modules/Log-Parallel-0.303.tar.gz
