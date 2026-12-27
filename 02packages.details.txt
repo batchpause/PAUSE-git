@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277935
-Last-Updated: Sun, 27 Dec 2026 04:17:02 GMT
+Last-Updated: Sun, 27 Dec 2026 04:54:46 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -204639,8 +204639,8 @@ Perl::Critic::Compatibility       1.001  E/EL/ELLIOTJS/Perl-Critic-Compatibility
 Perl::Critic::Config              1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Dancer2            0.4100  G/GE/GEEKRUTH/Perl-Critic-Dancer2-0.4100.tar.gz
 Perl::Critic::Deprecated          1.119  T/TH/THALJEF/Perl-Critic-Deprecated-1.119.tar.gz
-Perl::Critic::Distribution        0.006  T/TE/TEODESIAN/Perl-Critic-Distribution-0.006.tar.gz
-Perl::Critic::Distribution::PPI   0.006  T/TE/TEODESIAN/Perl-Critic-Distribution-0.006.tar.gz
+Perl::Critic::Distribution        0.007  T/TE/TEODESIAN/Perl-Critic-Distribution-0.007.tar.gz
+Perl::Critic::Distribution::PPI   0.007  T/TE/TEODESIAN/Perl-Critic-Distribution-0.007.tar.gz
 Perl::Critic::Document            1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Dynamic              0.05  T/TH/THALJEF/Perl-Critic-Dynamic-0.05.tar.gz
 Perl::Critic::DynamicPolicy        0.05  T/TH/THALJEF/Perl-Critic-Dynamic-0.05.tar.gz
