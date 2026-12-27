@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685112
+Line-Count:  685115
 Written-By:  PAUSE version 1.005
-Date:        Sun, 27 Dec 2026 16:29:25 GMT
+Date:        Sun, 27 Dec 2026 21:55:40 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -28701,6 +28701,7 @@ App::finquote,PERLANCAR,f
 App::finquotehist,PERLANCAR,f
 App::fperlcritic,TEODESIAN,f
 App::fperlcritic::Index,TEODESIAN,f
+App::fperlcritic::Runner,TEODESIAN,f
 App::fperlcritic::Worker,TEODESIAN,f
 App::freq,TULAMILI,f
 App::freqtable,PERLANCAR,f
@@ -374540,6 +374541,8 @@ Mail::DMARC::Report::Store,MBRADSHAW,c
 Mail::DMARC::Report::Store,MSIMERSON,f
 Mail::DMARC::Report::Store::SQL,MBRADSHAW,c
 Mail::DMARC::Report::Store::SQL,MSIMERSON,f
+Mail::DMARC::Report::Store::SQL::Grammars::Base,MBRADSHAW,c
+Mail::DMARC::Report::Store::SQL::Grammars::Base,MSIMERSON,f
 Mail::DMARC::Report::Store::SQL::Grammars::MySQL,MBRADSHAW,c
 Mail::DMARC::Report::Store::SQL::Grammars::MySQL,MSIMERSON,f
 Mail::DMARC::Report::Store::SQL::Grammars::PostgreSQL,MBRADSHAW,c
