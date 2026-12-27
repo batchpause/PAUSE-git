@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277943
-Last-Updated: Sun, 27 Dec 2026 21:54:20 GMT
+Line-Count:   277944
+Last-Updated: Sun, 27 Dec 2026 22:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -77809,10 +77809,10 @@ Faster::Maths                      0.02  P/PE/PEVANS/Faster-Maths-0.02.tar.gz
 FastGlob                            1.6  A/AT/ATOOMIC/FastGlob-1.6.tar.gz
 FASTX::Abi                       v1.0.1  P/PR/PROCH/FASTX-Abi-1.0.1.tar.gz
 FASTX::PE                        v1.5.1  P/PR/PROCH/FASTX-Reader-1.5.1.tar.gz
-FASTX::Reader                   v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
-FASTX::ReaderPaired             v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
-FASTX::ScriptHelper             v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
-FASTX::Seq                      v1.13.0  P/PR/PROCH/FASTX-Reader-1.13.0.tar.gz
+FASTX::Reader                   v1.15.0  P/PR/PROCH/FASTX-Reader-1.15.0.tar.gz
+FASTX::ReaderPaired             v1.15.0  P/PR/PROCH/FASTX-Reader-1.15.0.tar.gz
+FASTX::ScriptHelper             v1.15.0  P/PR/PROCH/FASTX-Reader-1.15.0.tar.gz
+FASTX::Seq                      v1.15.0  P/PR/PROCH/FASTX-Reader-1.15.0.tar.gz
 FASTX::sw                        v1.0.1  P/PR/PROCH/FASTX-Abi-1.0.1.tar.gz
 FASTX::XS                      0.000004  P/PR/PROCH/FASTX-XS-0.0.4.tar.gz
 Fatal                              2.37  T/TO/TODDR/autodie-2.37.tar.gz
@@ -138163,38 +138163,39 @@ Mail::DKIM::Signer             1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.t
 Mail::DKIM::SignerPolicy       1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
 Mail::DKIM::TextWrap           1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
 Mail::DKIM::Verifier           1.20261116  M/MB/MBRADSHAW/Mail-DKIM-1.20261116.tar.gz
-Mail::DMARC                    2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Base              2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::HTTP              2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
+Mail::DMARC                    2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Base              2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::HTTP              2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
 Mail::DMARC::Iterator             0.014  S/SU/SULLR/Mail-DMARC-Iterator-0.014.tar.gz
 Mail::DMARC::opendmarc             0.11  S/SH/SHARI/Mail-DMARC-opendmarc-0.11.tar.gz
 Mail::DMARC::opendmarc::Constants::C::Symbols 0.11  S/SH/SHARI/Mail-DMARC-opendmarc-0.11.tar.gz
-Mail::DMARC::Policy            2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::PurePerl          2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report            2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Metadata 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Record 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Auth_Results 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Auth_Results::DKIM 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Auth_Results::SPF 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Identifiers 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Row 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Aggregate::Record::Row::Policy_Evaluated 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Receive   2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Send      2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
+Mail::DMARC::Policy            2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::PurePerl          2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report            2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Metadata 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Record 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Auth_Results 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Auth_Results::DKIM 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Auth_Results::SPF 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Identifiers 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Row 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Aggregate::Record::Row::Policy_Evaluated 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Receive   2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Send      2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
 Mail::DMARC::Report::Send::HTTP 2.20261213  M/MS/MSIMERSON/Mail-DMARC-2.20261213.tar.gz
-Mail::DMARC::Report::Send::SMTP 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Sender       undef  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Store     2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Store::SQL 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Store::SQL::Grammars::MySQL 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Store::SQL::Grammars::PostgreSQL 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::Store::SQL::Grammars::SQLite 2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Report::URI       2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Result            2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Result::Reason    2.20261225  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
-Mail::DMARC::Test::Transport      undef  M/MS/MSIMERSON/Mail-DMARC-2.20261225.tar.gz
+Mail::DMARC::Report::Send::SMTP 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Sender       undef  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Store     2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Store::SQL 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Store::SQL::Grammars::Base 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Store::SQL::Grammars::MySQL 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Store::SQL::Grammars::PostgreSQL 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::Store::SQL::Grammars::SQLite 2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Report::URI       2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Result            2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Result::Reason    2.20261227  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
+Mail::DMARC::Test::Transport      undef  M/MS/MSIMERSON/Mail-DMARC-2.20261227.tar.gz
 Mail::DomainKeys                    1.0  A/AN/ANTHONYU/Mail-DomainKeys-1.0.tar.gz
 Mail::DomainKeys::Header           0.88  A/AN/ANTHONYU/Mail-DomainKeys-1.0.tar.gz
 Mail::DomainKeys::Key              0.88  A/AN/ANTHONYU/Mail-DomainKeys-1.0.tar.gz
@@ -209407,7 +209408,7 @@ Pod::LaTeX::Book               0.000001  L/LU/LUTETIUS/pod2book-0.0.1.tar.gz
 Pod::Licensizer                    0.03  M/MS/MSCHILLI/Pod-Licensizer-0.03.tar.gz
 Pod::link                          1.02  M/MA/MAREKR/Pod-Compiler-0.21.tar.gz
 Pod::List                          1.67  M/MA/MAREKR/Pod-Parser-1.67.tar.gz
-Pod::Literate                  0.000007  B/BB/BBLACKM/Pod-Literate-0.0.7.tar.gz
+Pod::Literate                  0.000008  B/BB/BBLACKM/Pod-Literate-0.0.8.tar.gz
 Pod::LOL                           0.15  T/TI/TIMKA/Pod-LOL-0.15.tar.gz
 Pod::Loom                          0.08  C/CJ/CJM/Pod-Loom-0.08.tar.gz
 Pod::Loom::_EventCounter           0.05  C/CJ/CJM/Pod-Loom-0.05.tar.gz
