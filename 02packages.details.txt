@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277944
-Last-Updated: Sun, 27 Dec 2026 22:41:01 GMT
+Line-Count:   277940
+Last-Updated: Sun, 27 Dec 2026 22:54:23 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -211504,7 +211504,6 @@ PPI::Dumper                       1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
 PPI::Element                      1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
 PPI::Exception                    1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
 PPI::Exception::ParserRejection   1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
-PPI::Exception::ParserTimeout     1.220  M/MI/MITHALDU/PPI-1.220.tar.gz
 PPI::Find                         1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
 PPI::HTML                          1.08  A/AD/ADAMK/PPI-HTML-1.08.tar.gz
 PPI::HTML::CodeFolder              1.01  D/DA/DARNOLD/PPI-HTML-CodeFolder-1.01.tar.gz
@@ -211548,9 +211547,6 @@ PPI::Tester                        0.15  A/AD/ADAMK/PPI-Tester-0.15.tar.gz
 PPI::Tester::App                   0.15  A/AD/ADAMK/PPI-Tester-0.15.tar.gz
 PPI::Tester::Window                0.15  A/AD/ADAMK/PPI-Tester-0.15.tar.gz
 PPI::Token                        1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
-PPI::Token::_QuoteEngine          1.236  M/MI/MITHALDU/PPI-1.236.tar.gz
-PPI::Token::_QuoteEngine::Full    1.236  M/MI/MITHALDU/PPI-1.236.tar.gz
-PPI::Token::_QuoteEngine::Simple  1.236  M/MI/MITHALDU/PPI-1.236.tar.gz
 PPI::Token::ArrayIndex            1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
 PPI::Token::Attribute             1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
 PPI::Token::BOM                   1.298  M/MI/MITHALDU/PPI-1.298.tar.gz
