@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685096
+Line-Count:  685097
 Written-By:  PAUSE version 1.005
-Date:        Sat, 26 Dec 2026 20:29:28 GMT
+Date:        Sun, 27 Dec 2026 01:18:17 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -448400,6 +448400,7 @@ POE::Wheel::Curses,HACHI,c
 POE::Wheel::Curses,MARTIJN,c
 POE::Wheel::Curses,RCAPUTO,f
 POE::Wheel::Curses,XANTUS,c
+POE::Wheel::ExtendedFollowTail,VVELOX,f
 POE::Wheel::FollowTail,ABERGMAN,c
 POE::Wheel::FollowTail,APOCAL,c
 POE::Wheel::FollowTail,BINGOS,c
