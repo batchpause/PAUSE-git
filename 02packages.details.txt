@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277968
-Last-Updated: Sun, 27 Dec 2026 01:29:02 GMT
+Line-Count:   277933
+Last-Updated: Sun, 27 Dec 2026 01:54:40 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -11093,6 +11093,9 @@ App::ForkProve                 0.004010  M/MI/MIYAGAWA/forkprove-v0.4.10.tar.gz
 App::ForkProve::PipeIterator      undef  M/MI/MIYAGAWA/forkprove-v0.4.10.tar.gz
 App::ForkProve::SourceHandler     undef  M/MI/MIYAGAWA/forkprove-v0.4.10.tar.gz
 App::FormatCPANChanges::PERLANCAR 0.002  P/PE/PERLANCAR/App-FormatCPANChanges-PERLANCAR-0.002.tar.gz
+App::fperlcritic                  0.001  T/TE/TEODESIAN/App-fperlcritic-0.001.tar.gz
+App::fperlcritic::Index           0.001  T/TE/TEODESIAN/App-fperlcritic-0.001.tar.gz
+App::fperlcritic::Worker          0.001  T/TE/TEODESIAN/App-fperlcritic-0.001.tar.gz
 App::FQStat                         6.3  S/SM/SMUELLER/App-FQStat-6.3.tar.gz
 App::FQStat::Actions              undef  S/SM/SMUELLER/App-FQStat-6.3.tar.gz
 App::FQStat::Colors               undef  S/SM/SMUELLER/App-FQStat-6.3.tar.gz
@@ -202978,7 +202981,6 @@ PDL::Fit::Polynomial              undef  E/ET/ETJ/PDL-Fit-2.101.tar.gz
 PDL::Func                         undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::FuncND                        0.13  D/DJ/DJERIUS/PDL-FuncND-0.13.tar.gz
 PDL::GA                            0.08  M/MO/MOOCOW/PDL-GA-0.08.tar.gz
-PDL::GraphEvolver                 undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::Asymptote          0.0.3  D/DC/DCMERTENS/Graphics-Asymptote-0.0.3.tar.gz
 PDL::Graphics::ColorDistance   0.000001  E/EW/EWATERS/PDL-Graphics-ColorDistance-0.0.1.tar.gz
 PDL::Graphics::ColorSpace         0.206  E/ET/ETJ/PDL-Graphics-ColorSpace-0.206.tar.gz
@@ -203044,64 +203046,27 @@ PDL::Graphics::Simple::Prima      undef  E/ET/ETJ/PDL-Graphics-Simple-1.017.tar.
 PDL::Graphics::State              undef  E/ET/ETJ/PGPLOT-2.37.tar.gz
 PDL::Graphics::TriD               2.103  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::ArcBall      undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::ArcBowl      undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::ArcCone      undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::BoundingBox  2.102  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::ButtonControl undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::ContourPolygonize undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::Contours     undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::CylindricalEquidistantAxes undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Description  undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::EuclidAxes   undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::EventHandler undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::GL           undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::GL::GLFW     undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::GL::GLUT     undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::GL::GLX      undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::GObject      undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::GObject_Lattice undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::Graph        undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::Image        undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::Labels       undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Lattice      undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Lines        undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::LineStrip    undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::Logo         undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::Material     2.102  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::MathGraph    undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::Object       undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::OneTransformation 2.102  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Orbiter      undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Points       undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::PolarStereoAxes undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::Polygonize   undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::QuaterController undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::Quaternion   undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::Rout         undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::Scale        2.102  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::SCLattice    undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::ScrollButtonScaler undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::SimpleController undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::SimpleScaler undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::SLattice     undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::SLattice_S   undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Spheres      undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::STrigrid     undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::STrigrid_S   undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::StupidPolygonize undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Transformation 2.102  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::Translation  2.102  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::ViewPort     undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::TriD::VRML         undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::TriD::VRML::Parameter undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::VRML::URL    undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::TriD::VRMLObject   undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::TriD::Window       undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::VRML               undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
 PDL::Graphics::VRML::Protos       undef  E/ET/ETJ/PDL-Graphics-TriD-2.103.tar.gz
-PDL::Graphics::VRMLNode           undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::VRMLPdlNode        undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
-PDL::Graphics::VRMLProto          undef  E/ET/ETJ/PDL-Graphics-TriD-2.102.tar.gz
 PDL::Graphics::X::Fits             0.01  H/HB/HBABCOCK/PDL-Graphics-X-Fits-0.01.tar.gz
 PDL::GSL                          2.104  E/ET/ETJ/PDL-GSL-2.104.tar.gz
 PDL::GSL::Bspline                 undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
