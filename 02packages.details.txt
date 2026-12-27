@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277940
-Last-Updated: Sun, 27 Dec 2026 22:54:23 GMT
+Last-Updated: Sun, 27 Dec 2026 23:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -74515,38 +74515,38 @@ Email::Send::Test                 2.202  R/RJ/RJBS/Email-Send-2.202.tar.gz
 Email::Send::Test::DataDumper      0.01  D/DA/DANJOU/Email-Send-Test-DataDumper-0.01.tar.gz
 Email::Send::TheSchwartz           0.01  B/BT/BTROTT/Email-Send-TheSchwartz-0.01.tar.gz
 Email::Send::YYClouds              0.19  Y/YH/YHPENG/Email-Send-YYClouds-0.19.tgz
-Email::Sender                     2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Failure            2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Failure::Multi     2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Failure::Permanent 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Failure::Temporary 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Manual             2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Manual::QuickStart 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Role::CommonSending 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Role::HasMessage   2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Simple             2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Success            2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Success::Partial   2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Transport          2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Transport::DevNull 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Transport::Failable 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Transport::Maildir 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
+Email::Sender                     2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Failure            2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Failure::Multi     2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Failure::Permanent 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Failure::Temporary 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Manual             2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Manual::QuickStart 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Role::CommonSending 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Role::HasMessage   2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Simple             2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Success            2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Success::Partial   2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Transport          2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Transport::DevNull 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Transport::Failable 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Transport::Maildir 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
 Email::Sender::Transport::Mailgun  0.06  S/SD/SDT/Email-Sender-Transport-Mailgun-0.06.tar.gz
-Email::Sender::Transport::Mbox    2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Transport::Print   2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
+Email::Sender::Transport::Mbox    2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Transport::Print   2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
 Email::Sender::Transport::QMQP    0.001  M/MD/MDORMAN/Email-Sender-Transport-QMQP-0.001.tar.gz
 Email::Sender::Transport::Redirect 0.006  H/HO/HORNBURG/Email-Sender-Transport-Redirect-0.006.tar.gz
 Email::Sender::Transport::Redirect::Recipients undef  H/HO/HORNBURG/Email-Sender-Transport-Redirect-0.006.tar.gz
-Email::Sender::Transport::Sendmail 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
+Email::Sender::Transport::Sendmail 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
 Email::Sender::Transport::SES      0.06  R/RC/RCONOVER/Amazon-SES-0.06.tar.gz
-Email::Sender::Transport::SMTP    2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Transport::SMTP::Persistent 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
+Email::Sender::Transport::SMTP    2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Transport::SMTP::Persistent 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
 Email::Sender::Transport::SMTP::TLS 0.16  F/FA/FAYLAND/Email-Sender-Transport-SMTP-TLS-0.16.tar.gz
 Email::Sender::Transport::SMTPS    0.05  F/FA/FAYLAND/Email-Sender-Transport-SMTPS-0.05.tar.gz
 Email::Sender::Transport::SQLite  1.501  R/RJ/RJBS/Email-Sender-Transport-SQLite-1.501.tar.gz
-Email::Sender::Transport::Test    2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Transport::Wrapper 2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
-Email::Sender::Util               2.603  R/RJ/RJBS/Email-Sender-2.603.tar.gz
+Email::Sender::Transport::Test    2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Transport::Wrapper 2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
+Email::Sender::Util               2.604  R/RJ/RJBS/Email-Sender-2.604.tar.gz
 Email::SendGrid::V3            v0.900.1  G/GS/GSG/Email-SendGrid-V3-v0.900.1.tar.gz
 Email::Simple                     2.220  R/RJ/RJBS/Email-Simple-2.220.tar.gz
 Email::Simple::Creator            2.220  R/RJ/RJBS/Email-Simple-2.220.tar.gz
