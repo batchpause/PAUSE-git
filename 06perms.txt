@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685097
+Line-Count:  685098
 Written-By:  PAUSE version 1.005
-Date:        Sun, 27 Dec 2026 01:18:17 GMT
+Date:        Sun, 27 Dec 2026 01:30:04 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -368583,6 +368583,7 @@ Log::Dispatchouli,RJBS,f
 Log::Dispatchouli::Global,RJBS,f
 Log::Dispatchouli::LogFmtTester,RJBS,f
 Log::Dispatchouli::Proxy,RJBS,f
+Log::Drek,VVELOX,f
 Log::Dump,ISHIGAKI,f
 Log::Dump::Class,ISHIGAKI,f
 Log::Dump::Functions,ISHIGAKI,f
