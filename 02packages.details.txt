@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277935
-Last-Updated: Sun, 27 Dec 2026 04:54:46 GMT
+Last-Updated: Sun, 27 Dec 2026 05:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14102,44 +14102,44 @@ App::Perlbrew::Path::Root         undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
 App::Perlbrew::Sys                undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
 App::Perlbrew::Util               undef  G/GU/GUGOD/App-perlbrew-1.03.tar.gz
 App::PerlbrewUtils                 0.04  P/PE/PERLANCAR/App-PerlbrewUtils-0.04.tar.gz
-App::perlc                        0.060  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::CLI                   undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Git                   undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::LibEntry              undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::LibPath               undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
+App::perlc                        0.061  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::CLI                   undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Git                   undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::LibEntry              undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::LibPath               undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
 App::perlc::Meta::Attribute::Trait::ConfigOnly undef  T/TM/TMHALL/App-perlc-0.057.tar.gz
 App::perlc::Meta::Attribute::Trait::Global undef  T/TM/TMHALL/App-perlc-0.057.tar.gz
 App::perlc::Meta::Attribute::Trait::ImplementedByPlugin undef  T/TM/TMHALL/App-perlc-0.057.tar.gz
 App::perlc::Meta::Attribute::Trait::Option undef  T/TM/TMHALL/App-perlc-0.057.tar.gz
 App::perlc::Meta::Attribute::Trait::Savable undef  T/TM/TMHALL/App-perlc-0.057.tar.gz
 App::perlc::Meta::Class::Trait::CLI undef  T/TM/TMHALL/App-perlc-0.057.tar.gz
-App::perlc::OO                    undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::OO::Class             undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::OO::Field             undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::OO::Object            undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Path                  undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Perlcrc               undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Perlcrc::CustomOption undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Perlcrc::CustomOptions undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin                undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::EnvOverrideJson undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::FakeMissingCpan undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::Ignore        undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::IsolatedNamespace undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::ProgressBar   undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::SetupDo       undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::SetupEval     undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::SortMostUsed  undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::SortShuffle   undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::UseStrict     undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::Verbose       undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Plugin::WarnWithStackTrace undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::PluginBuild           undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::PluginRuntime         undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::RelativeFile          undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Runtime               undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::UsageError            undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
-App::perlc::Util                  undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
+App::perlc::OO                    undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::OO::Class             undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::OO::Field             undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::OO::Object            undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Path                  undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Perlcrc               undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Perlcrc::CustomOption undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Perlcrc::CustomOptions undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin                undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::EnvOverrideJson undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::FakeMissingCpan undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::Ignore        undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::IsolatedNamespace undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::ProgressBar   undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::SetupDo       undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::SetupEval     undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::SortMostUsed  undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::SortShuffle   undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::UseStrict     undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::Verbose       undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Plugin::WarnWithStackTrace undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::PluginBuild           undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::PluginRuntime         undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::RelativeFile          undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Runtime               undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::UsageError            undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
+App::perlc::Util                  undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
 App::PerlCalc                    v1.2.0  D/DA/DAVID/App-PerlCalc-v1.2.0.tar.gz
 App::PerlCriticUtils              0.008  P/PE/PERLANCAR/App-PerlCriticUtils-0.008.tar.gz
 App::perldebs                     0.002  G/GG/GGOLDBACH/App-perldebs-0.002.tar.gz
@@ -55239,7 +55239,7 @@ Data::Diff                         0.01  G/GC/GCAMPBELL/Data-Diff-0.01.tar.gz
 Data::Difference               0.113002  R/RJ/RJBS/Data-Difference-0.113002.tar.gz
 Data::Differences                 undef  C/CO/CORNELIS/Data-Utilities-0.04.tar.gz
 Data::Difflet                      0.11  T/TO/TOKUHIROM/Data-Difflet-0.11.tar.gz
-Data::Dig                         0.028  T/TM/TMHALL/Data-Dig-0.028.tar.gz
+Data::Dig                         0.029  T/TM/TMHALL/Data-Dig-0.029.tar.gz
 Data::Digest                       1.04  A/AD/ADAMK/Data-Digest-1.04.tar.gz
 Data::DigestPath                   0.04  B/BA/BAYASHI/Data-DigestPath-0.04.tar.gz
 Data::Dimensions                   0.05  A/AJ/AJGOUGH/Data-Dimensions-0.05.tar.gz
@@ -244375,7 +244375,7 @@ Test::Perl::Lint                   0.25  M/MO/MOZNION/Perl-Lint-0.25.tar.gz
 Test::Perl::Metrics::Lite           0.2  K/KI/KITANO/Test-Perl-Metrics-Lite-0.2.tar.gz
 Test::Perl::Metrics::Simple         0.1  K/KO/KOGA/Test-Perl-Metrics-Simple-0.1.tar.gz
 Test::Perl::Tags                   0.32  O/OS/OSFAMERON/Perl-Tags-0.32.tar.gz
-Test::perlc                       undef  T/TM/TMHALL/App-perlc-0.060.tar.gz
+Test::perlc                       undef  T/TM/TMHALL/App-perlc-0.061.tar.gz
 Test::PerlTidy                 20260110  S/SH/SHLOMIF/Test-PerlTidy-20260110.tar.gz
 Test::PerlTidy::Concurrent        undef  W/WT/WTERTIUS/Test-PerlTidy-Concurrent-0.1.1.tar.gz
 Test::PerlTidy::XTFiles           0.001  S/SK/SKIRMESS/Test-PerlTidy-XTFiles-0.001.tar.gz
