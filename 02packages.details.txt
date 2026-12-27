@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277935
-Last-Updated: Sun, 27 Dec 2026 14:17:01 GMT
+Last-Updated: Sun, 27 Dec 2026 15:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -74311,7 +74311,7 @@ Email::Archive::Storage::DBIC::Schema::Result::Messages undef  A/AP/APEIRON/Emai
 Email::Archive::Storage::DBIC::Schema::Result::Metadata undef  A/AP/APEIRON/Email-Archive-0.03.tar.gz
 Email::Archive::Storage::MongoDB  undef  A/AP/APEIRON/Email-Archive-0.03.tar.gz
 Email::ARF                        0.012  R/RJ/RJBS/Email-ARF-0.012.tar.gz
-Email::ARF::Hotmail                0.12  M/MS/MSTEVENS/Email-ARF-Hotmail-0.12.tar.gz
+Email::ARF::Hotmail                0.13  M/MS/MSTEVENS/Email-ARF-Hotmail-0.13.tar.gz
 Email::ARF::Report                0.012  R/RJ/RJBS/Email-ARF-0.012.tar.gz
 Email::Assets                      0.10  T/TE/TEEJAY/Email-Assets-0.10.tar.gz
 Email::Assets::File               undef  T/TE/TEEJAY/Email-Assets-0.10.tar.gz
