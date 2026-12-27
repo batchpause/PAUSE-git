@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277935
-Last-Updated: Sun, 27 Dec 2026 11:54:36 GMT
+Last-Updated: Sun, 27 Dec 2026 12:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -50391,7 +50391,7 @@ CPANPLUS::YACSmoke::IniFiles       1.08  B/BI/BINGOS/CPANPLUS-YACSmoke-1.08.tar.
 CPANPLUS::YACSmoke::locallib       1.08  B/BI/BINGOS/CPANPLUS-YACSmoke-1.08.tar.gz
 CPANPLUS::YACSmoke::ReAssemble     1.08  B/BI/BINGOS/CPANPLUS-YACSmoke-1.08.tar.gz
 CPANPLUS::YACSmoke::SortVers       1.08  B/BI/BINGOS/CPANPLUS-YACSmoke-1.08.tar.gz
-CPANSA::DB                     20261214.001  B/BR/BRIANDFOY/CPANSA-DB-20261214.001.tar.gz
+CPANSA::DB                     20261227.001  B/BR/BRIANDFOY/CPANSA-DB-20261227.001.tar.gz
 CPANSEC::Admin                    0.001  G/GA/GARU/CPANSec-Admin-0.001.tar.gz
 CPANSEC::Admin::Command           undef  G/GA/GARU/CPANSec-Admin-0.001.tar.gz
 CPANSEC::Admin::Command::Amend    undef  G/GA/GARU/CPANSec-Admin-0.001.tar.gz
