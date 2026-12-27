@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685105
+Line-Count:  685112
 Written-By:  PAUSE version 1.005
-Date:        Sun, 27 Dec 2026 04:17:49 GMT
+Date:        Sun, 27 Dec 2026 16:29:25 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -20032,6 +20032,7 @@ App::Navegante::CGI,SMASH,f
 App::Netdisco,OLIVER,f
 App::Netdisco::AnyEvent::Nbtstat,OLIVER,f
 App::Netdisco::Backend::Job,OLIVER,f
+App::Netdisco::Backend::MemoryLimit,OLIVER,f
 App::Netdisco::Backend::Queues,OLIVER,f
 App::Netdisco::Backend::Role::Manager,OLIVER,f
 App::Netdisco::Backend::Role::Poller,OLIVER,f
@@ -20221,15 +20222,18 @@ App::Netdisco::Transport::CLI,OLIVER,f
 App::Netdisco::Transport::Python,OLIVER,f
 App::Netdisco::Transport::SNMP,OLIVER,f
 App::Netdisco::Transport::SSH,OLIVER,f
+App::Netdisco::Transport::SSH::Session,OLIVER,f
 App::Netdisco::Util::Backend,OLIVER,f
 App::Netdisco::Util::Configuration,OLIVER,f
 App::Netdisco::Util::Connect,OLIVER,f
 App::Netdisco::Util::CustomFields,OLIVER,f
 App::Netdisco::Util::DNS,OLIVER,f
 App::Netdisco::Util::Daemon,OLIVER,f
+App::Netdisco::Util::DatabaseTLS,OLIVER,f
 App::Netdisco::Util::Device,OLIVER,f
 App::Netdisco::Util::DeviceAuth,OLIVER,f
 App::Netdisco::Util::DeviceProperties,OLIVER,f
+App::Netdisco::Util::DiscoverQueue,OLIVER,f
 App::Netdisco::Util::ExpandParams,OLIVER,f
 App::Netdisco::Util::FastResolver,OLIVER,f
 App::Netdisco::Util::Graph,OLIVER,f
@@ -20253,6 +20257,7 @@ App::Netdisco::Util::SNMPText,OLIVER,f
 App::Netdisco::Util::SanityCheck,OLIVER,f
 App::Netdisco::Util::SiteLocal,OLIVER,f
 App::Netdisco::Util::Snapshot,OLIVER,f
+App::Netdisco::Util::StartupWarnings,OLIVER,f
 App::Netdisco::Util::Statistics,OLIVER,f
 App::Netdisco::Util::Token,OLIVER,f
 App::Netdisco::Util::VRF,OLIVER,f
@@ -20338,6 +20343,7 @@ App::Netdisco::Web::Plugin::Search::Port,OLIVER,f
 App::Netdisco::Web::Plugin::Search::VLAN,OLIVER,f
 App::Netdisco::Web::PortControl,OLIVER,f
 App::Netdisco::Web::Report,OLIVER,f
+App::Netdisco::Web::RequestLimit,OLIVER,f
 App::Netdisco::Web::Search,OLIVER,f
 App::Netdisco::Web::Static,OLIVER,f
 App::Netdisco::Web::Statistics,OLIVER,f
@@ -20405,6 +20411,7 @@ App::Netdisco::Worker::Plugin::Nbtstat::Core,OLIVER,f
 App::Netdisco::Worker::Plugin::Nbtwalk,OLIVER,f
 App::Netdisco::Worker::Plugin::NodeMonitor,OLIVER,f
 App::Netdisco::Worker::Plugin::Noop,OLIVER,f
+App::Netdisco::Worker::Plugin::Password,OLIVER,f
 App::Netdisco::Worker::Plugin::PingSweep,OLIVER,f
 App::Netdisco::Worker::Plugin::PortControl,OLIVER,f
 App::Netdisco::Worker::Plugin::PortName,OLIVER,f
