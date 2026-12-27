@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277935
-Last-Updated: Sun, 27 Dec 2026 13:29:01 GMT
+Last-Updated: Sun, 27 Dec 2026 14:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -22871,7 +22871,7 @@ B::Showlex                         1.05  S/SH/SHAY/perl-5.42.3.tar.gz
 B::Size                            0.09  P/PG/PGOLLUCCI/B-Size-0.09.tar.gz
 B::Size2                           2.07  G/GF/GFUJI/B-Size2-2.07.tar.gz
 B::Size2::Terse                    2.07  G/GF/GFUJI/B-Size2-2.07.tar.gz
-B::SourceMap                     v0.0.1  K/KF/KFLY/B-SourceMap-v0.0.1.tar.gz
+B::SourceMap                     v0.0.2  K/KF/KFLY/B-SourceMap-v0.0.2.tar.gz
 B::SPECIAL                         1.12  F/FL/FLORA/B-Lint-1.13.tar.gz
 B::Stackobj                        1.13  R/RU/RURBAN/B-C-1.58.tar.gz
 B::Stash                           1.03  R/RU/RURBAN/B-C-1.58.tar.gz
