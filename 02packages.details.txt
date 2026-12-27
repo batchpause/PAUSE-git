@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277935
-Last-Updated: Sun, 27 Dec 2026 15:29:02 GMT
+Last-Updated: Sun, 27 Dec 2026 15:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -138301,29 +138301,29 @@ Mail::Karmasphere::Parser::Simple::URLList undef  S/SH/SHEVEK/Mail-Karmasphere-C
 Mail::Karmasphere::Publisher      undef  S/SH/SHEVEK/Mail-Karmasphere-Client-2.18.tar.gz
 Mail::Karmasphere::Query          undef  S/SH/SHEVEK/Mail-Karmasphere-Client-2.18.tar.gz
 Mail::Karmasphere::Response       undef  S/SH/SHEVEK/Mail-Karmasphere-Client-2.18.tar.gz
-Mail::ListDetector                 1.04  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::AutoShare 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Base undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::CommuniGate 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::CommuniGatePro 0.02  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Ecartis undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Ezmlm undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Fml  0.04  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::GoogleGroups 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::LetterRip 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Listar undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Listbox 0.02  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Listserv 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::ListSTAR 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Lyris 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Mailman undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Majordomo undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Onelist undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::RFC2369 undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::RFC2919 undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Smartlist undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::Detector::Yahoogroups undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
-Mail::ListDetector::List          undef  M/MS/MSTEVENS/Mail-ListDetector-1.04.tar.gz
+Mail::ListDetector                 1.05  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::AutoShare 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Base undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::CommuniGate 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::CommuniGatePro 0.02  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Ecartis undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Ezmlm undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Fml  0.04  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::GoogleGroups 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::LetterRip 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Listar undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Listbox 0.02  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Listserv 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::ListSTAR 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Lyris 0.01  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Mailman undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Majordomo undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Onelist undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::RFC2369 undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::RFC2919 undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Smartlist undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::Detector::Yahoogroups undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
+Mail::ListDetector::List          undef  M/MS/MSTEVENS/Mail-ListDetector-1.05.tar.gz
 Mail::Lite                       0.1005  D/DA/DAVINCHI/Mail-Lite-0.1005.tar.gz
 Mail::LMLM                       0.6807  S/SH/SHLOMIF/Mail-LMLM-0.6807.tar.gz
 Mail::LMLM::Object               0.6807  S/SH/SHLOMIF/Mail-LMLM-0.6807.tar.gz
