@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685122
+Line-Count:  685124
 Written-By:  PAUSE version 1.005
-Date:        Mon, 28 Dec 2026 01:30:21 GMT
+Date:        Mon, 28 Dec 2026 02:17:58 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -550328,6 +550328,7 @@ Perl::Critic::Annotation,ELLIOTJS,c
 Perl::Critic::Annotation,PETDANCE,c
 Perl::Critic::Annotation,THALJEF,c
 Perl::Critic::Annotation,WYANT,c
+Perl::Critic::Autovivification,TEODESIAN,f
 Perl::Critic::Bangs,PETDANCE,f
 Perl::Critic::CognitiveComplexity,CHRISBR,c
 Perl::Critic::CognitiveComplexity,OTROSIEN,f
@@ -551829,6 +551830,7 @@ Perl::Critic::Policy::Variables::ProhibitReusedNames,ELLIOTJS,c
 Perl::Critic::Policy::Variables::ProhibitReusedNames,PETDANCE,c
 Perl::Critic::Policy::Variables::ProhibitReusedNames,THALJEF,c
 Perl::Critic::Policy::Variables::ProhibitReusedNames,WYANT,c
+Perl::Critic::Policy::Variables::ProhibitSliceDeleteUnderNoAutovivification,TEODESIAN,f
 Perl::Critic::Policy::Variables::ProhibitTopicIterator,BBLACKM,f
 Perl::Critic::Policy::Variables::ProhibitUnusedVariables,CDOLAN,c
 Perl::Critic::Policy::Variables::ProhibitUnusedVariables,CRITICRE,f

@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277947
-Last-Updated: Mon, 28 Dec 2026 01:41:02 GMT
+Line-Count:   277949
+Last-Updated: Mon, 28 Dec 2026 02:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -204639,6 +204639,7 @@ Perl::Configure::Questions        undef  M/MS/MSCHILLI/Perl-Configure-0.09.tar.g
 Perl::Core                       0.0100  A/AA/AANARI/Perl-Core-0.0100.tar.gz
 Perl::Critic                      1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Annotation          1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
+Perl::Critic::Autovivification    0.002  T/TE/TEODESIAN/Perl-Critic-Policy-Variables-RequireNoAutovivification-0.002.tar.gz
 Perl::Critic::Bangs                1.14  P/PE/PETDANCE/Perl-Critic-Bangs-1.14.tar.gz
 Perl::Critic::CognitiveComplexity   0.5  O/OT/OTROSIEN/Perl-Critic-CognitiveComplexity-0.5.tar.gz
 Perl::Critic::Command             1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
@@ -205111,6 +205112,7 @@ Perl::Critic::Policy::Variables::ProhibitPackageVars 1.156  P/PE/PETDANCE/Perl-C
 Perl::Critic::Policy::Variables::ProhibitPerl4PackageNames 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::ProhibitPunctuationVars 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::ProhibitReusedNames 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
+Perl::Critic::Policy::Variables::ProhibitSliceDeleteUnderNoAutovivification 0.002  T/TE/TEODESIAN/Perl-Critic-Policy-Variables-RequireNoAutovivification-0.002.tar.gz
 Perl::Critic::Policy::Variables::ProhibitTopicIterator 0.001005  B/BB/BBLACKM/Perl-Critic-Grape-0.1.5.tar.gz
 Perl::Critic::Policy::Variables::ProhibitUnusedVariables 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::ProhibitUnusedVarsStricter 0.116  W/WY/WYANT/Perl-Critic-Policy-Variables-ProhibitUnusedVarsStricter-0.116.tar.gz
@@ -205122,7 +205124,7 @@ Perl::Critic::Policy::Variables::RequireInitializationForLocalVars 1.156  P/PE/P
 Perl::Critic::Policy::Variables::RequireLexicalLoopIterators 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::RequireLocalizedPunctuationVars 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Policy::Variables::RequireNegativeIndices 1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
-Perl::Critic::Policy::Variables::RequireNoAutovivification 0.001  T/TE/TEODESIAN/Perl-Critic-Policy-Variables-RequireNoAutovivification-0.001.tar.gz
+Perl::Critic::Policy::Variables::RequireNoAutovivification 0.002  T/TE/TEODESIAN/Perl-Critic-Policy-Variables-RequireNoAutovivification-0.002.tar.gz
 Perl::Critic::PolicyBundle::LoopsAndLabels 0.07  D/DJ/DJZORT/Perl-Critic-PolicyBundle-LoopsAndLabels-0.07.tar.gz
 Perl::Critic::PolicyBundle::PERLANCAR 0.002  P/PE/PERLANCAR/Perl-Critic-PolicyBundle-PERLANCAR-0.002.tar.gz
 Perl::Critic::PolicyBundle::PERLANCAR::BuiltinFunctions::GrepWithSimpleValue 0.002  P/PE/PERLANCAR/Perl-Critic-PolicyBundle-PERLANCAR-0.002.tar.gz
@@ -236369,19 +236371,19 @@ Sub::Lib                           0.03  P/PR/PRAVUS/Sub-Lib-0.03.tar.gz
 Sub::Lvalue                        0.01  M/MO/MONS/Sub-Lvalue-0.01.tar.gz
 Sub::Lvalue::tiecallback           0.01  M/MO/MONS/Sub-Lvalue-0.01.tar.gz
 Sub::Mage                         0.032  B/BR/BRADH/Sub-Mage-0.032.tar.gz
-Sub::Meta                      v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Creator             v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::CreatorFunction        undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Finder::Default        undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Finder::FunctionParameters undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Finder::SubWrapInType  undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Library             v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Param               v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Parameters          v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Returns             v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Test                   undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::Type                   undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
-Sub::Meta::TypeSub                undef  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Sub::Meta                      v0.151.1  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Creator             v0.151.1  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::CreatorFunction        undef  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Finder::Default        undef  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Finder::FunctionParameters undef  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Finder::SubWrapInType  undef  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Library             v0.151.1  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Param               v0.151.1  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Parameters          v0.151.1  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Returns             v0.151.1  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Test                   undef  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::Type                   undef  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
+Sub::Meta::TypeSub                undef  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
 Sub::Metadata                     0.002  Z/ZE/ZEFRAM/Sub-Metadata-0.002.tar.gz
 Sub::Methodical                   0.002  H/HD/HDP/Sub-Methodical-0.002.tar.gz
 Sub::MicroSig                     0.033  R/RJ/RJBS/Sub-MicroSig-0.033.tar.gz
@@ -252159,7 +252161,7 @@ Types::Standard::StrMatch      2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Types::Standard::Tied          2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Types::Standard::Tuple         2.010001  T/TO/TOBYINK/Type-Tiny-2.010001.tar.gz
 Types::Stenciller                0.1400  C/CS/CSSON/Stenciller-0.1400.tar.gz
-Types::Sub                     v0.151.0  K/KF/KFLY/Sub-Meta-v0.151.0.tar.gz
+Types::Sub                     v0.151.1  K/KF/KFLY/Sub-Meta-v0.151.1.tar.gz
 Types::SynonymType                  0.1  S/SI/SIZUR/Types-0.1.tar.gz
 Types::Type                         0.1  S/SI/SIZUR/Types-0.1.tar.gz
 Types::TypeClass                    0.1  S/SI/SIZUR/Types-0.1.tar.gz
