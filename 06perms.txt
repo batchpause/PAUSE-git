@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685160
+Line-Count:  685194
 Written-By:  PAUSE version 1.005
-Date:        Mon, 28 Dec 2026 05:17:48 GMT
+Date:        Mon, 28 Dec 2026 13:56:20 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -105351,6 +105351,14 @@ DBD::Firebird::dr,DAM,c
 DBD::Firebird::dr,MARIUZ,f
 DBD::Firebird::st,DAM,c
 DBD::Firebird::st,MARIUZ,f
+DBD::FirebirdCpp,DAM,c
+DBD::FirebirdCpp,MARIUZ,f
+DBD::FirebirdCpp::db,DAM,c
+DBD::FirebirdCpp::db,MARIUZ,f
+DBD::FirebirdCpp::dr,DAM,c
+DBD::FirebirdCpp::dr,MARIUZ,f
+DBD::FirebirdCpp::st,DAM,c
+DBD::FirebirdCpp::st,MARIUZ,f
 DBD::FirebirdFFI,DAM,c
 DBD::FirebirdFFI,MARIUZ,f
 DBD::FirebirdFFI::API,DAM,c
@@ -105381,16 +105389,42 @@ DBD::FirebirdPP::Crypt::X,DAM,c
 DBD::FirebirdPP::Crypt::X,MARIUZ,f
 DBD::FirebirdPP::Error,DAM,c
 DBD::FirebirdPP::Error,MARIUZ,f
+DBD::FirebirdPP::Event,DAM,c
+DBD::FirebirdPP::Event,MARIUZ,f
 DBD::FirebirdPP::Messages,DAM,c
 DBD::FirebirdPP::Messages,MARIUZ,f
 DBD::FirebirdPP::Wire,DAM,c
 DBD::FirebirdPP::Wire,MARIUZ,f
+DBD::FirebirdPP::Wire::Events,DAM,c
+DBD::FirebirdPP::Wire::Events,MARIUZ,f
 DBD::FirebirdPP::db,DAM,c
 DBD::FirebirdPP::db,MARIUZ,f
 DBD::FirebirdPP::dr,DAM,c
 DBD::FirebirdPP::dr,MARIUZ,f
 DBD::FirebirdPP::st,DAM,c
 DBD::FirebirdPP::st,MARIUZ,f
+DBD::FirebirdRust,DAM,c
+DBD::FirebirdRust,MARIUZ,f
+DBD::FirebirdRust::API,DAM,c
+DBD::FirebirdRust::API,MARIUZ,f
+DBD::FirebirdRust::API::Att,DAM,c
+DBD::FirebirdRust::API::Att,MARIUZ,f
+DBD::FirebirdRust::API::St,DAM,c
+DBD::FirebirdRust::API::St,MARIUZ,f
+DBD::FirebirdRust::API::Svc,DAM,c
+DBD::FirebirdRust::API::Svc,MARIUZ,f
+DBD::FirebirdRust::API::Tr,DAM,c
+DBD::FirebirdRust::API::Tr,MARIUZ,f
+DBD::FirebirdRust::Blob,DAM,c
+DBD::FirebirdRust::Blob,MARIUZ,f
+DBD::FirebirdRust::Event,DAM,c
+DBD::FirebirdRust::Event,MARIUZ,f
+DBD::FirebirdRust::db,DAM,c
+DBD::FirebirdRust::db,MARIUZ,f
+DBD::FirebirdRust::dr,DAM,c
+DBD::FirebirdRust::dr,MARIUZ,f
+DBD::FirebirdRust::st,DAM,c
+DBD::FirebirdRust::st,MARIUZ,f
 DBD::FreeTDS,SPANNRING,f
 DBD::FreeTDS::db,SPANNRING,f
 DBD::FreeTDS::dr,SPANNRING,f
