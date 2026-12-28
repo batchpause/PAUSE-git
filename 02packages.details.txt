@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277947
-Last-Updated: Mon, 28 Dec 2026 01:29:02 GMT
+Last-Updated: Mon, 28 Dec 2026 01:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -21183,7 +21183,7 @@ AtomBus                          1.0405  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
 AtomBus::Schema                   undef  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
 AtomBus::Schema::Result::AtomBusEntry undef  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
 AtomBus::Schema::Result::AtomBusFeed undef  I/IR/IRONCAMEL/AtomBus-1.0405.tar.gz
-Atomic::Pipe                      0.036  E/EX/EXODIST/Atomic-Pipe-0.036.tar.gz
+Atomic::Pipe                      0.037  E/EX/EXODIST/Atomic-Pipe-0.037.tar.gz
 Atomic::Pipe::XS                  0.004  E/EX/EXODIST/Atomic-Pipe-XS-0.004.tar.gz
 AtomicParsley::Command         1.153400  A/AR/ARJONES/AtomicParsley-Command-1.153400.tar.gz
 AtomicParsley::Command::Tags   1.153400  A/AR/ARJONES/AtomicParsley-Command-1.153400.tar.gz
@@ -139205,7 +139205,7 @@ Maildir::Lite                      0.02  D/DE/DEIAN/Maildir-Lite-0.02.tar.gz
 Maildir::Quota                      0.3  L/LW/LWA/Maildir-Quota-0.3.tar.gz
 Mailru::Cloud                      0.10  V/VR/VRAG/Mailru-Cloud-0.10.tar.gz
 Mailru::Cloud::Auth                0.10  V/VR/VRAG/Mailru-Cloud-0.10.tar.gz
-MailTool                          undef  R/RJ/RJBS/MIME-Lite-3.039.tar.gz
+MailTool                          undef  R/RJ/RJBS/MIME-Lite-3.040.tar.gz
 MailTools                          2.22  M/MA/MARKOV/MailTools-2.22.tar.gz
 MailX::Qmail::Queue::Message       1.41  F/FA/FANY/Mail-Qmail-Filter-2.01.tar.gz
 MAIN                                0.1  P/PI/PING/PBJ-JNI-0.1.tar.gz
@@ -146576,14 +146576,14 @@ MIME::Field::ConTraEnc            5.524  D/DS/DSKOLL/MIME-tools-5.524.tar.gz
 MIME::Field::ContType             5.524  D/DS/DSKOLL/MIME-tools-5.524.tar.gz
 MIME::Field::ParamVal             5.524  D/DS/DSKOLL/MIME-tools-5.524.tar.gz
 MIME::Head                        5.524  D/DS/DSKOLL/MIME-tools-5.524.tar.gz
-MIME::Lite                        3.039  R/RJ/RJBS/MIME-Lite-3.039.tar.gz
+MIME::Lite                        3.040  R/RJ/RJBS/MIME-Lite-3.040.tar.gz
 MIME::Lite::Generator              0.02  O/OL/OLEG/MIME-Lite-Generator-0.02.tar.gz
 MIME::Lite::HT::HTML               0.06  A/AS/ASB/MIME-Lite-HT-HTML-0.06.tar.gz
 MIME::Lite::HTML                   1.24  A/AL/ALIAN/MIME-Lite-HTML-1.24.tar.gz
-MIME::Lite::IO_Handle             3.039  R/RJ/RJBS/MIME-Lite-3.039.tar.gz
-MIME::Lite::IO_Scalar             3.039  R/RJ/RJBS/MIME-Lite-3.039.tar.gz
-MIME::Lite::IO_ScalarArray        3.039  R/RJ/RJBS/MIME-Lite-3.039.tar.gz
-MIME::Lite::SMTP                  3.039  R/RJ/RJBS/MIME-Lite-3.039.tar.gz
+MIME::Lite::IO_Handle             3.040  R/RJ/RJBS/MIME-Lite-3.040.tar.gz
+MIME::Lite::IO_Scalar             3.040  R/RJ/RJBS/MIME-Lite-3.040.tar.gz
+MIME::Lite::IO_ScalarArray        3.040  R/RJ/RJBS/MIME-Lite-3.040.tar.gz
+MIME::Lite::SMTP                  3.040  R/RJ/RJBS/MIME-Lite-3.040.tar.gz
 MIME::Lite::TT                     0.02  H/HO/HORIUCHI/MIME-Lite-TT-0.02.tar.gz
 MIME::Lite::TT::HTML               0.04  C/CH/CHUNZI/MIME-Lite-TT-HTML-0.04.tar.gz
 MIME::Lite::TT::HTML::Japanese     0.06  T/TY/TYPESTER/MIME-Lite-TT-HTML-Japanese-0.06.tar.gz
