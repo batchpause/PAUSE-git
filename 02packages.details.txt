@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277985
-Last-Updated: Mon, 28 Dec 2026 05:29:02 GMT
+Last-Updated: Mon, 28 Dec 2026 06:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -242492,13 +242492,13 @@ Test2::Manual::Tooling::TestBuilder 1.302226  E/EX/EXODIST/Test-Simple-1.302226.
 Test2::Manual::Tooling::Testing 1.302226  E/EX/EXODIST/Test-Simple-1.302226.tar.gz
 Test2::Mock                    1.302226  E/EX/EXODIST/Test-Simple-1.302226.tar.gz
 Test2::MojoX                       0.07  E/EL/ELCAMLOST/Test2-MojoX-0.07.tar.gz
-Test2::Mutation                  v0.0.2  K/KF/KFLY/Test2-Mutation-v0.0.2.tar.gz
-Test2::Mutation::Diff             undef  K/KF/KFLY/Test2-Mutation-v0.0.2.tar.gz
-Test2::Mutation::Marks            undef  K/KF/KFLY/Test2-Mutation-v0.0.2.tar.gz
-Test2::Mutation::Mutators         undef  K/KF/KFLY/Test2-Mutation-v0.0.2.tar.gz
-Test2::Mutation::Pool             undef  K/KF/KFLY/Test2-Mutation-v0.0.2.tar.gz
-Test2::Mutation::Report           undef  K/KF/KFLY/Test2-Mutation-v0.0.2.tar.gz
-Test2::Mutation::Worker           undef  K/KF/KFLY/Test2-Mutation-v0.0.2.tar.gz
+Test2::Mutation                  v0.0.3  K/KF/KFLY/Test2-Mutation-v0.0.3.tar.gz
+Test2::Mutation::Diff             undef  K/KF/KFLY/Test2-Mutation-v0.0.3.tar.gz
+Test2::Mutation::Marks            undef  K/KF/KFLY/Test2-Mutation-v0.0.3.tar.gz
+Test2::Mutation::Mutators         undef  K/KF/KFLY/Test2-Mutation-v0.0.3.tar.gz
+Test2::Mutation::Pool             undef  K/KF/KFLY/Test2-Mutation-v0.0.3.tar.gz
+Test2::Mutation::Report           undef  K/KF/KFLY/Test2-Mutation-v0.0.3.tar.gz
+Test2::Mutation::Worker           undef  K/KF/KFLY/Test2-Mutation-v0.0.3.tar.gz
 Test2::Plugin                  1.302226  E/EX/EXODIST/Test-Simple-1.302226.tar.gz
 Test2::Plugin::BailOnFail      1.302226  E/EX/EXODIST/Test-Simple-1.302226.tar.gz
 Test2::Plugin::Cover           0.000030  E/EX/EXODIST/Test2-Plugin-Cover-0.000030.tar.gz
