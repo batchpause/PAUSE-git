@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278025
-Last-Updated: Mon, 28 Dec 2026 21:17:02 GMT
+Last-Updated: Mon, 28 Dec 2026 21:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -21896,7 +21896,7 @@ Audio::RaveMPServer                0.01  D/DO/DOUGM/Audio-RaveMP-0.04.tar.gz
 Audio::RaveMPSlotRemote           undef  D/DO/DOUGM/Audio-RaveMP-0.04.tar.gz
 Audio::Resonator                  undef  N/NI/NI-S/Audio-1.029.tar.gz
 Audio::RPLD                       0.006  S/ST/STEPHANJ/Audio-RPLD-0.006.tar.gz
-Audio::Scan                        1.14  E/EL/ELBRUS/Audio-Scan-1.14.tar.gz
+Audio::Scan                        1.15  E/EL/ELBRUS/Audio-Scan-1.15.tar.gz
 Audio::Scrobbler                   0.01  R/RO/ROAM/Audio-Scrobbler-0.01.tar.gz
 Audio::Scrobbler2                  1.00  B/BA/BAGET/Audio-Scrobbler2-1.00.tar.gz
 Audio::SID                         4.01  L/LA/LALA/Audio-SID-4.01.tar.gz
@@ -59524,8 +59524,8 @@ Data::ZPath::Node              0.001000  T/TO/TOBYINK/Data-ZPath-0.001000.tar.gz
 Data::ZPath::NodeList          0.001000  T/TO/TOBYINK/Data-ZPath-0.001000.tar.gz
 data_file                          2.22  C/CJ/CJONES/Microarray-0.45c.zip
 DataAccess                        undef  A/AY/AYMULYAR/SemMed-Interface-0.05.tar.gz
-Database::Abstraction              0.59  N/NH/NHORNE/Database-Abstraction-0.59.tar.gz
-Database::Abstraction::Query       0.59  N/NH/NHORNE/Database-Abstraction-0.59.tar.gz
+Database::Abstraction              0.60  N/NH/NHORNE/Database-Abstraction-0.60.tar.gz
+Database::Abstraction::Query       0.60  N/NH/NHORNE/Database-Abstraction-0.60.tar.gz
 Database::Async                   0.019  T/TE/TEAM/Database-Async-0.019.tar.gz
 Database::Async::Backoff          0.019  T/TE/TEAM/Database-Async-0.019.tar.gz
 Database::Async::Backoff::Exponential 0.019  T/TE/TEAM/Database-Async-0.019.tar.gz
