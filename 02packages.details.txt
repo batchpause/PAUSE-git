@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278002
-Last-Updated: Mon, 28 Dec 2026 13:55:02 GMT
+Line-Count:   278004
+Last-Updated: Mon, 28 Dec 2026 14:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -80260,22 +80260,24 @@ Finance::Symbology::Convention::CQS 0.2  E/EL/ELBOW/Finance-Symbology-0.4.tar.gz
 Finance::Symbology::Convention::Fidessa 0.3  E/EL/ELBOW/Finance-Symbology-0.4.tar.gz
 Finance::Symbology::Convention::NASDAQ::Integrated 0.2  E/EL/ELBOW/Finance-Symbology-0.4.tar.gz
 Finance::TA                      v0.4.3  K/KM/KMX/Finance-TA-v0.4.3.tar.gz
-Finance::Tax::Aruba               0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::BBO          0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::BBO::2020    0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::BBO::2021    0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::BBO::2022    0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::BBO::2023    0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::BBO::2024    0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::BBO::2025    0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Income       0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Income::2020 0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Income::2021 0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Income::2023 0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Income::2025 0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Income::2026 0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Role::BBO::TaxYear 0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
-Finance::Tax::Aruba::Role::Income::TaxYear 0.016  W/WA/WATERKIP/Finance-Tax-Aruba-0.016.tar.gz
+Finance::Tax::Aruba               0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::BBO          0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::BBO::2020    0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::BBO::2021    0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::BBO::2022    0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::BBO::2023    0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::BBO::2024    0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::BBO::2025    0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Income       0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Income::2020 0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Income::2021 0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Income::2023 0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Income::2025 0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Income::2026 0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Role::BBO::TaxYear 0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::Role::Income::TaxYear 0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::StayTax      0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
+Finance::Tax::Aruba::TouristLevy  0.017  W/WA/WATERKIP/Finance-Tax-Aruba-0.017.tar.gz
 Finance::TickerSymbols             3.11  J/JE/JEZRA/Finance-TickerSymbols-3.11.zip
 Finance::Tiller2QIF                1.23  B/BR/BRAINBUZ/Finance-Tiller2QIF-1.23.tar.gz
 Finance::Tiller2QIF::DB            1.23  B/BR/BRAINBUZ/Finance-Tiller2QIF-1.23.tar.gz
