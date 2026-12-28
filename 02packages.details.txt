@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277985
-Last-Updated: Mon, 28 Dec 2026 06:29:02 GMT
+Last-Updated: Mon, 28 Dec 2026 06:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -82248,13 +82248,13 @@ Func::Util                         1.02  L/LN/LNATION/Func-Util-1.02.tar.gz
 Function::Composition          0.000002  S/SH/SHELLING/Function-Composition-0.0.2.tar.gz
 Function::Fallback::CoreOrPP      0.090  P/PE/PERLANCAR/Function-Fallback-CoreOrPP-0.090.tar.gz
 Function::ID                       0.02  R/RO/ROODE/Function_ID-0.02.tar.gz
-Function::Interface                0.06  K/KF/KFLY/Function-Interface-0.06.tar.gz
-Function::Interface::Impl          0.06  K/KF/KFLY/Function-Interface-0.06.tar.gz
-Function::Interface::Info          0.06  K/KF/KFLY/Function-Interface-0.06.tar.gz
-Function::Interface::Info::Function 0.06  K/KF/KFLY/Function-Interface-0.06.tar.gz
-Function::Interface::Info::Function::Param 0.06  K/KF/KFLY/Function-Interface-0.06.tar.gz
-Function::Interface::Info::Function::ReturnParam 0.06  K/KF/KFLY/Function-Interface-0.06.tar.gz
-Function::Interface::Types         0.06  K/KF/KFLY/Function-Interface-0.06.tar.gz
+Function::Interface             v0.61.0  K/KF/KFLY/Function-Interface-v0.61.0.tar.gz
+Function::Interface::Impl       v0.61.0  K/KF/KFLY/Function-Interface-v0.61.0.tar.gz
+Function::Interface::Info       v0.61.0  K/KF/KFLY/Function-Interface-v0.61.0.tar.gz
+Function::Interface::Info::Function v0.61.0  K/KF/KFLY/Function-Interface-v0.61.0.tar.gz
+Function::Interface::Info::Function::Param v0.61.0  K/KF/KFLY/Function-Interface-v0.61.0.tar.gz
+Function::Interface::Info::Function::ReturnParam v0.61.0  K/KF/KFLY/Function-Interface-v0.61.0.tar.gz
+Function::Interface::Types      v0.61.0  K/KF/KFLY/Function-Interface-v0.61.0.tar.gz
 Function::Override                 0.03  M/MS/MSCHWERN/Function-Override-0.03.tar.gz
 Function::Parameters           2.002006  M/MA/MAUKE/Function-Parameters-2.002006.tar.gz
 Function::Parameters::Info     2.002006  M/MA/MAUKE/Function-Parameters-2.002006.tar.gz
