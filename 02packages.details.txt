@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278005
-Last-Updated: Mon, 28 Dec 2026 14:54:54 GMT
+Last-Updated: Mon, 28 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -233755,7 +233755,7 @@ SQL::Abstract::Limit              0.143  A/AS/ASB/SQL-Abstract-Limit-0.143.tar.g
 SQL::Abstract::More                1.44  D/DA/DAMI/SQL-Abstract-More-1.44.tar.gz
 SQL::Abstract::mysql              undef  J/JH/JHTHORSEN/Mojo-mysql-1.28.tar.gz
 SQL::Abstract::Parts           2.000004  G/GE/GETTY/SQL-Abstract-2.000004.tar.gz
-SQL::Abstract::Pg                  1.01  S/SR/SRI/SQL-Abstract-Pg-1.01.tar.gz
+SQL::Abstract::Pg                  1.02  S/SR/SRI/SQL-Abstract-Pg-1.02.tar.gz
 SQL::Abstract::Plugin::BangOverrides 2.000004  G/GE/GETTY/SQL-Abstract-2.000004.tar.gz
 SQL::Abstract::Plugin::ExtraClauses 2.000004  G/GE/GETTY/SQL-Abstract-2.000004.tar.gz
 SQL::Abstract::Plugin::InsertMulti 0.05  Z/ZI/ZIGOROU/SQL-Abstract-Plugin-InsertMulti-0.05.tar.gz

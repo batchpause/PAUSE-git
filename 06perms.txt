@@ -5,7 +5,7 @@ Description: CSV file of upload permission to the CPAN per namespace
 Columns:     package,userid,best-permission
 Line-Count:  685197
 Written-By:  PAUSE version 1.005
-Date:        Mon, 28 Dec 2026 14:56:10 GMT
+Date:        Mon, 28 Dec 2026 15:18:25 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -388727,12 +388727,12 @@ Module::Build::Pluggable::Base,TOKUHIROM,f
 Module::Build::Pluggable::CPANfile,KAZEBURO,f
 Module::Build::Pluggable::CheckLib,TOKUHIROM,f
 Module::Build::Pluggable::DistTestLibCoreOnly,TOKUHIROM,f
-Module::Build::Pluggable::Fortran,ETJ,c
-Module::Build::Pluggable::Fortran,MGRIMES,f
+Module::Build::Pluggable::Fortran,ETJ,f
+Module::Build::Pluggable::Fortran,MGRIMES,c
 Module::Build::Pluggable::Fortran,ZMUGHAL,c
 Module::Build::Pluggable::GithubMeta,TOKUHIROM,f
-Module::Build::Pluggable::PDL,ETJ,c
-Module::Build::Pluggable::PDL,MGRIMES,f
+Module::Build::Pluggable::PDL,ETJ,f
+Module::Build::Pluggable::PDL,MGRIMES,c
 Module::Build::Pluggable::PDL,ZMUGHAL,c
 Module::Build::Pluggable::PPPort,TOKUHIROM,f
 Module::Build::Pluggable::ReadmeMarkdownFromPod,TOKUHIROM,f
@@ -440450,8 +440450,8 @@ PDL::Opt::NonLinear,ELLIPSE,c
 PDL::Opt::NonLinear,ETJ,f
 PDL::Opt::ParticleSwarm,EWHEELER,f
 PDL::Opt::ParticleSwarm::Simple,EWHEELER,f
-PDL::Opt::QP,ETJ,c
-PDL::Opt::QP,MGRIMES,f
+PDL::Opt::QP,ETJ,f
+PDL::Opt::QP,MGRIMES,c
 PDL::Opt::QP,ZMUGHAL,c
 PDL::Opt::Simplex,CSOE,c
 PDL::Opt::Simplex,DJERIUS,c
