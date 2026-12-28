@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685125
+Line-Count:  685159
 Written-By:  PAUSE version 1.005
-Date:        Mon, 28 Dec 2026 02:55:54 GMT
+Date:        Mon, 28 Dec 2026 04:29:31 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -15281,6 +15281,31 @@ App::BambooCli::Command::Plans,IVANWILLS,f
 App::BambooCli::Command::Project,IVANWILLS,f
 App::BambooCli::Command::Projects,IVANWILLS,f
 App::BambooCli::Config,IVANWILLS,f
+App::Baphomet,VVELOX,f
+App::Baphomet::App,VVELOX,f
+App::Baphomet::App::Command::accused,VVELOX,f
+App::Baphomet::App::Command::banished,VVELOX,f
+App::Baphomet::App::Command::check_rules,VVELOX,f
+App::Baphomet::App::Command::digest,VVELOX,f
+App::Baphomet::App::Command::ledger,VVELOX,f
+App::Baphomet::App::Command::lnms_f2b_extend,VVELOX,f
+App::Baphomet::App::Command::marked,VVELOX,f
+App::Baphomet::App::Command::start,VVELOX,f
+App::Baphomet::App::Command::status,VVELOX,f
+App::Baphomet::App::Command::stop,VVELOX,f
+App::Baphomet::App::Command::test_line,VVELOX,f
+App::Baphomet::App::Command::tracked,VVELOX,f
+App::Baphomet::App::Command::watching,VVELOX,f
+App::Baphomet::App::FanoutCmd,VVELOX,f
+App::Baphomet::ClayTablet,VVELOX,f
+App::Baphomet::ClayTablet::File,VVELOX,f
+App::Baphomet::ClayTablet::Redis,VVELOX,f
+App::Baphomet::Config,VVELOX,f
+App::Baphomet::Galla,VVELOX,f
+App::Baphomet::Namtar,VVELOX,f
+App::Baphomet::Rule,VVELOX,f
+App::Baphomet::Rules,VVELOX,f
+App::Baphomet::Rules::SelfTest,VVELOX,f
 App::BarnesNoble::WishListMinder,CJM,f
 App::Base,BINARY,f
 App::Base,DERIV,c
@@ -368663,17 +368688,23 @@ Log::Gate::active_time,VVELOX,f
 Log::Gate::address,VVELOX,f
 Log::Gate::after,VVELOX,f
 Log::Gate::asn,VVELOX,f
+Log::Gate::ban_not_internal,VVELOX,f
+Log::Gate::ban_var,VVELOX,f
+Log::Gate::banished,VVELOX,f
 Log::Gate::beacon,VVELOX,f
+Log::Gate::breadth,VVELOX,f
 Log::Gate::capture,VVELOX,f
 Log::Gate::capture_regexp,VVELOX,f
 Log::Gate::concurrent,VVELOX,f
 Log::Gate::condition,VVELOX,f
 Log::Gate::country,VVELOX,f
 Log::Gate::daemons,VVELOX,f
+Log::Gate::detection_var,VVELOX,f
 Log::Gate::digest,VVELOX,f
 Log::Gate::dnsbl,VVELOX,f
 Log::Gate::epoch,VVELOX,f
 Log::Gate::extract,VVELOX,f
+Log::Gate::forgive,VVELOX,f
 Log::Gate::forwarded,VVELOX,f
 Log::Gate::fresh,VVELOX,f
 Log::Gate::gate,VVELOX,f
@@ -368691,13 +368722,16 @@ Log::Gate::message_regexp,VVELOX,f
 Log::Gate::method,VVELOX,f
 Log::Gate::module,VVELOX,f
 Log::Gate::mungers,VVELOX,f
+Log::Gate::namtar_list,VVELOX,f
 Log::Gate::network,VVELOX,f
 Log::Gate::normalize,VVELOX,f
 Log::Gate::not_marked,VVELOX,f
 Log::Gate::not_tracked,VVELOX,f
 Log::Gate::novel,VVELOX,f
+Log::Gate::pressure,VVELOX,f
 Log::Gate::reverse_dns,VVELOX,f
 Log::Gate::sample,VVELOX,f
+Log::Gate::scored,VVELOX,f
 Log::Gate::sequence,VVELOX,f
 Log::Gate::stages,VVELOX,f
 Log::Gate::startup,VVELOX,f

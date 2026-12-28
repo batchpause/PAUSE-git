@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277950
-Last-Updated: Mon, 28 Dec 2026 03:41:02 GMT
+Line-Count:   277984
+Last-Updated: Mon, 28 Dec 2026 04:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -9108,6 +9108,31 @@ App::BambooCli::Command::Plans   v0.0.1  I/IV/IVANWILLS/App-BambooCli-v0.0.1.tar
 App::BambooCli::Command::Project v0.0.1  I/IV/IVANWILLS/App-BambooCli-v0.0.1.tar.gz
 App::BambooCli::Command::Projects v0.0.1  I/IV/IVANWILLS/App-BambooCli-v0.0.1.tar.gz
 App::BambooCli::Config           v0.0.1  I/IV/IVANWILLS/App-BambooCli-v0.0.1.tar.gz
+App::Baphomet                  0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App             0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::accused 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::banished 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::check_rules 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::digest 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::ledger 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::lnms_f2b_extend 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::marked 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::start 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::status 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::stop 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::test_line 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::tracked 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::Command::watching 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::App::FanoutCmd  0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::ClayTablet      0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::ClayTablet::File 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::ClayTablet::Redis 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::Config          0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::Galla           0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::Namtar          0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::Rule            0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::Rules           0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+App::Baphomet::Rules::SelfTest 0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 App::BarnesNoble::WishListMinder  0.004  C/CJ/CJM/App-BarnesNoble-WishListMinder-0.004.tar.gz
 App::Base                          0.08  B/BI/BINARY/App-Base-0.08.tar.gz
 App::Base64                    0.001000  C/CE/CEBJYRE/App-Base64-v0.1.0.tar.gz
@@ -136159,7 +136184,11 @@ Log::Gate::active_time         0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::address             0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::after               0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::asn                 0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
+Log::Gate::ban_not_internal    0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+Log::Gate::ban_var             0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
+Log::Gate::banished            0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 Log::Gate::beacon              0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
+Log::Gate::breadth             0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 Log::Gate::capture             0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::capture_regexp      0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::concurrent          0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
@@ -136167,10 +136196,12 @@ Log::Gate::condition           0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::Correlation         0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::country             0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::daemons             0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
+Log::Gate::detection_var       0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 Log::Gate::digest              0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::dnsbl               0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::epoch               0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::extract             0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
+Log::Gate::forgive             0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 Log::Gate::forwarded           0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::fresh               0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::gate                0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
@@ -136190,16 +136221,19 @@ Log::Gate::message_regexp      0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::method              0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::module              0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::mungers             0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
+Log::Gate::namtar_list         0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 Log::Gate::network             0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::normalize           0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::not_marked          0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::not_tracked         0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::novel               0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::Predicate           0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
+Log::Gate::pressure            0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 Log::Gate::Primitives          0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::reverse_dns         0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::Rule                0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::sample              0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
+Log::Gate::scored              0.000001  V/VV/VVELOX/App-Baphomet-0.0.1.tar.gz
 Log::Gate::sequence            0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::Shape               0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
 Log::Gate::stages              0.000001  V/VV/VVELOX/Log-Gate-0.0.2.tar.gz
@@ -204969,7 +205003,7 @@ Perl::Critic::Policy::ProhibitPrintSTDERR 1.000  T/TE/TEODESIAN/perl-critic-poli
 Perl::Critic::Policy::ProhibitRegexForSimpleSubstring 1.001  T/TE/TEODESIAN/perl-critic-policy-prohibitregexforsimplesubstring-1.001.tar.gz
 Perl::Critic::Policy::ProhibitSmartmatch 0.4  H/HO/HOLCAPEK/Perl-Critic-Policy-ProhibitSmartmatch-0.4.tar.gz
 Perl::Critic::Policy::ProhibitUnusedDefinitions 0.008  T/TE/TEODESIAN/Perl-Critic-Policy-ProhibitUnusedDefinitions-0.008.tar.gz
-Perl::Critic::Policy::ProhibitUnusedImports 1.003  T/TE/TEODESIAN/perl-critic-policy-prohibitunusedimports-1.003.tar.gz
+Perl::Critic::Policy::ProhibitUnusedImports 1.004  T/TE/TEODESIAN/perl-critic-policy-prohibitunusedimports-1.004.tar.gz
 Perl::Critic::Policy::ProhibitUsageSubs 1.000  T/TE/TEODESIAN/perl-critic-policy-prohibitusagesubs-1.000.tar.gz
 Perl::Critic::Policy::ProhibitUseLib 1.000  T/TE/TEODESIAN/perl-critic-policy-prohibituselib-1.000.tar.gz
 Perl::Critic::Policy::References::ProhibitComplexDoubleSigils 0.2  X/XE/XENU/Perl-Critic-Policy-References-ProhibitComplexDoubleSigils-0.2.tar.gz
@@ -210865,7 +210899,7 @@ POE::Wheel::ReadLine              1.370  B/BI/BINGOS/POE-1.370.tar.gz
 POE::Wheel::ReadLine::Keymap      1.370  B/BI/BINGOS/POE-1.370.tar.gz
 POE::Wheel::ReadWrite             1.370  B/BI/BINGOS/POE-1.370.tar.gz
 POE::Wheel::Run                   1.370  B/BI/BINGOS/POE-1.370.tar.gz
-POE::Wheel::Run::DaemonHelper  0.001000  V/VV/VVELOX/POE-Wheel-Run-DaemonHelper-0.1.0.tar.gz
+POE::Wheel::Run::DaemonHelper  0.002000  V/VV/VVELOX/POE-Wheel-Run-DaemonHelper-0.2.0.tar.gz
 POE::Wheel::Run::Win32             0.20  B/BI/BINGOS/POE-Wheel-Run-Win32-0.20.tar.gz
 POE::Wheel::Sendfile             0.0200  G/GW/GWYN/POE-Wheel-Sendfile-0.0200.tar.gz
 POE::Wheel::SocketFactory         1.370  B/BI/BINGOS/POE-1.370.tar.gz
