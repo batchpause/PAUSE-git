@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277950
-Last-Updated: Mon, 28 Dec 2026 02:54:37 GMT
+Last-Updated: Mon, 28 Dec 2026 03:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -204650,8 +204650,8 @@ Perl::Critic::Compatibility       1.001  E/EL/ELLIOTJS/Perl-Critic-Compatibility
 Perl::Critic::Config              1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Dancer2            0.4100  G/GE/GEEKRUTH/Perl-Critic-Dancer2-0.4100.tar.gz
 Perl::Critic::Deprecated          1.119  T/TH/THALJEF/Perl-Critic-Deprecated-1.119.tar.gz
-Perl::Critic::Distribution        0.009  T/TE/TEODESIAN/Perl-Critic-Distribution-0.009.tar.gz
-Perl::Critic::Distribution::PPI   0.009  T/TE/TEODESIAN/Perl-Critic-Distribution-0.009.tar.gz
+Perl::Critic::Distribution        0.010  T/TE/TEODESIAN/Perl-Critic-Distribution-0.010.tar.gz
+Perl::Critic::Distribution::PPI   0.010  T/TE/TEODESIAN/Perl-Critic-Distribution-0.010.tar.gz
 Perl::Critic::Document            1.156  P/PE/PETDANCE/Perl-Critic-1.156.tar.gz
 Perl::Critic::Dynamic              0.05  T/TH/THALJEF/Perl-Critic-Dynamic-0.05.tar.gz
 Perl::Critic::DynamicPolicy        0.05  T/TH/THALJEF/Perl-Critic-Dynamic-0.05.tar.gz
@@ -204961,7 +204961,7 @@ Perl::Critic::Policy::PreferredBinaries 0.002  T/TE/TEODESIAN/Perl-Critic-Policy
 Perl::Critic::Policy::PreferredModules 0.005  A/AT/ATOOMIC/Perl-Critic-Policy-PreferredModules-0.005.tar.gz
 Perl::Critic::Policy::ProhibitImplicitImport 0.000001  O/OA/OALDERS/Perl-Critic-Policy-ProhibitImplicitImport-0.000001.tar.gz
 Perl::Critic::Policy::ProhibitLeadingZeros 1.000  T/TE/TEODESIAN/perl-critic-policy-prohibitleadingzeros-1.000.tar.gz
-Perl::Critic::Policy::ProhibitMisplacedMethods 0.001  T/TE/TEODESIAN/Perl-Critic-Policy-ProhibitMisplacedMethods-0.001.tar.gz
+Perl::Critic::Policy::ProhibitMisplacedMethods 0.003  T/TE/TEODESIAN/Perl-Critic-Policy-ProhibitMisplacedMethods-0.003.tar.gz
 Perl::Critic::Policy::ProhibitNoWarningsRedefine 1.000  T/TE/TEODESIAN/perl-critic-policy-prohibitnowarningsredefine-1.000.tar.gz
 Perl::Critic::Policy::ProhibitOrReturn 0.02  U/UT/UTGWKK/Perl-Critic-Policy-ProhibitOrReturn-0.02.tar.gz
 Perl::Critic::Policy::ProhibitPipeOpen 1.000  T/TE/TEODESIAN/perl-critic-policy-prohibitpipeopen-1.000.tar.gz
