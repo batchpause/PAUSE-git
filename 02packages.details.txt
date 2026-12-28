@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277985
-Last-Updated: Mon, 28 Dec 2026 08:54:27 GMT
+Last-Updated: Mon, 28 Dec 2026 11:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -122527,17 +122527,17 @@ IO::Socket::Socks::Wrapped         0.17  O/OL/OLEG/IO-Socket-Socks-Wrapper-0.17.
 IO::Socket::Socks::Wrapper         0.17  O/OL/OLEG/IO-Socket-Socks-Wrapper-0.17.tar.gz
 IO::Socket::Socks::Wrapper::Cleaner 0.17  O/OL/OLEG/IO-Socket-Socks-Wrapper-0.17.tar.gz
 IO::Socket::Socks::Wrapper::Handle 0.17  O/OL/OLEG/IO-Socket-Socks-Wrapper-0.17.tar.gz
-IO::Socket::SSL                   2.099  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::Intercept        2.056  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::OCSP_Cache       2.099  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::OCSP_Resolver    2.099  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::PublicSuffix     undef  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
+IO::Socket::SSL                   2.100  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::Intercept        2.056  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::OCSP_Cache       2.100  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::OCSP_Resolver    2.100  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::PublicSuffix     undef  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
 IO::Socket::SSL::SafeAccept         1.0  M/MK/MKUL/Net-Daemon-SSL-1.0.tar.gz
-IO::Socket::SSL::Session_Cache    2.099  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::SSL_Context      2.099  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::SSL_HANDLE       2.099  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::Trace            2.099  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
-IO::Socket::SSL::Utils            2.015  S/SU/SULLR/IO-Socket-SSL-2.099.tar.gz
+IO::Socket::SSL::Session_Cache    2.100  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::SSL_Context      2.100  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::SSL_HANDLE       2.100  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::Trace            2.100  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
+IO::Socket::SSL::Utils            2.015  S/SU/SULLR/IO-Socket-SSL-2.100.tar.gz
 IO::Socket::Telnet                 0.04  S/SA/SARTAK/IO-Socket-Telnet-0.04.tar.gz
 IO::Socket::Telnet::HalfDuplex     0.02  D/DO/DOY/IO-Socket-Telnet-HalfDuplex-0.02.tar.gz
 IO::Socket::Timeout                0.32  D/DA/DAMS/IO-Socket-Timeout-0.32.tar.gz
