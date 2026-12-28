@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685199
+Line-Count:  685217
 Written-By:  PAUSE version 1.005
-Date:        Mon, 28 Dec 2026 18:42:21 GMT
+Date:        Mon, 28 Dec 2026 21:18:24 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -111105,12 +111105,16 @@ DBIx::QuickORM::DSL,EXODIST,f
 DBIx::QuickORM::Debug,EXODIST,f
 DBIx::QuickORM::Dialect,EXODIST,f
 DBIx::QuickORM::Dialect::DuckDB,EXODIST,f
+DBIx::QuickORM::Dialect::Exasol,EXODIST,f
+DBIx::QuickORM::Dialect::Firebird,EXODIST,f
 DBIx::QuickORM::Dialect::MariaDB,EXODIST,f
 DBIx::QuickORM::Dialect::MySQL,EXODIST,f
 DBIx::QuickORM::Dialect::MySQL::Community,EXODIST,f
 DBIx::QuickORM::Dialect::MySQL::MariaDB,EXODIST,f
 DBIx::QuickORM::Dialect::MySQL::Percona,EXODIST,f
+DBIx::QuickORM::Dialect::Oracle,EXODIST,f
 DBIx::QuickORM::Dialect::PostgreSQL,EXODIST,f
+DBIx::QuickORM::Dialect::SQLServer,EXODIST,f
 DBIx::QuickORM::Dialect::SQLite,EXODIST,f
 DBIx::QuickORM::Exception::DB,EXODIST,f
 DBIx::QuickORM::GlobalLookup,EXODIST,f
@@ -111134,19 +111138,23 @@ DBIx::QuickORM::Manual::Background,EXODIST,f
 DBIx::QuickORM::Manual::BulkInsert,EXODIST,f
 DBIx::QuickORM::Manual::Caching,EXODIST,f
 DBIx::QuickORM::Manual::Classes,EXODIST,f
+DBIx::QuickORM::Manual::Comparisons,EXODIST,f
 DBIx::QuickORM::Manual::Concepts,EXODIST,f
 DBIx::QuickORM::Manual::Connections,EXODIST,f
+DBIx::QuickORM::Manual::CustomDialect,EXODIST,f
 DBIx::QuickORM::Manual::DBIC,EXODIST,f
 DBIx::QuickORM::Manual::DBIxClass,EXODIST,f
 DBIx::QuickORM::Manual::Dialects,EXODIST,f
 DBIx::QuickORM::Manual::DocSchema,EXODIST,f
 DBIx::QuickORM::Manual::DocSchema::Extended,EXODIST,f
 DBIx::QuickORM::Manual::Errors,EXODIST,f
+DBIx::QuickORM::Manual::Failover,EXODIST,f
 DBIx::QuickORM::Manual::Features,EXODIST,f
 DBIx::QuickORM::Manual::ForeignKeys,EXODIST,f
 DBIx::QuickORM::Manual::Glossary,EXODIST,f
 DBIx::QuickORM::Manual::Joins,EXODIST,f
 DBIx::QuickORM::Manual::Keys,EXODIST,f
+DBIx::QuickORM::Manual::MoneyTypes,EXODIST,f
 DBIx::QuickORM::Manual::Optimizations,EXODIST,f
 DBIx::QuickORM::Manual::OrmClasses,EXODIST,f
 DBIx::QuickORM::Manual::Querying,EXODIST,f
@@ -111154,6 +111162,7 @@ DBIx::QuickORM::Manual::Quickstart,EXODIST,f
 DBIx::QuickORM::Manual::ReadBack,EXODIST,f
 DBIx::QuickORM::Manual::Recipes,EXODIST,f
 DBIx::QuickORM::Manual::Relations,EXODIST,f
+DBIx::QuickORM::Manual::Replicas,EXODIST,f
 DBIx::QuickORM::Manual::RowClasses,EXODIST,f
 DBIx::QuickORM::Manual::RowData,EXODIST,f
 DBIx::QuickORM::Manual::SQLBuilder,EXODIST,f
@@ -111163,6 +111172,7 @@ DBIx::QuickORM::Manual::SchemaBuilding,EXODIST,f
 DBIx::QuickORM::Manual::TempTables,EXODIST,f
 DBIx::QuickORM::Manual::Transactions,EXODIST,f
 DBIx::QuickORM::Manual::Types,EXODIST,f
+DBIx::QuickORM::Manual::Upsert,EXODIST,f
 DBIx::QuickORM::Manual::Values,EXODIST,f
 DBIx::QuickORM::Map,EXODIST,f
 DBIx::QuickORM::Map::Table,EXODIST,f
@@ -111170,10 +111180,15 @@ DBIx::QuickORM::MetaTable,EXODIST,f
 DBIx::QuickORM::ORM,EXODIST,f
 DBIx::QuickORM::Plugin,EXODIST,f
 DBIx::QuickORM::Process::BuildSchema,EXODIST,f
+DBIx::QuickORM::Process::InstallAccessors,EXODIST,f
+DBIx::QuickORM::Process::TypeMapper,EXODIST,f
 DBIx::QuickORM::Raw,EXODIST,f
+DBIx::QuickORM::Registry::Dialect,EXODIST,f
 DBIx::QuickORM::Role,EXODIST,f
 DBIx::QuickORM::Role::Async,EXODIST,f
 DBIx::QuickORM::Role::Conflator,EXODIST,f
+DBIx::QuickORM::Role::Dialect::DriverTransactions,EXODIST,f
+DBIx::QuickORM::Role::Dialect::Returning,EXODIST,f
 DBIx::QuickORM::Role::Handle,EXODIST,f
 DBIx::QuickORM::Role::HasORM,EXODIST,f
 DBIx::QuickORM::Role::HasSQLSpec,EXODIST,f
@@ -111187,6 +111202,7 @@ DBIx::QuickORM::Role::STH,EXODIST,f
 DBIx::QuickORM::Role::SelectLike,EXODIST,f
 DBIx::QuickORM::Role::Source,EXODIST,f
 DBIx::QuickORM::Role::Type,EXODIST,f
+DBIx::QuickORM::Role::TypeInfo,EXODIST,f
 DBIx::QuickORM::Role::WhereBuilder,EXODIST,f
 DBIx::QuickORM::Row,EXODIST,f
 DBIx::QuickORM::Row::Async,EXODIST,f
@@ -111195,6 +111211,7 @@ DBIx::QuickORM::RowManager,EXODIST,f
 DBIx::QuickORM::RowManager::Cached,EXODIST,f
 DBIx::QuickORM::RowState,EXODIST,f
 DBIx::QuickORM::SQLAbstract,EXODIST,f
+DBIx::QuickORM::SQLBuilder,EXODIST,f
 DBIx::QuickORM::SQLBuilder::SQLAbstract,EXODIST,f
 DBIx::QuickORM::SQLSpec,EXODIST,f
 DBIx::QuickORM::SQLSpec::Params,EXODIST,f
@@ -391456,6 +391473,7 @@ Mojo::Pg::PubSub,SRI,f
 Mojo::Pg::Results,SRI,f
 Mojo::Pg::Results::Role::MoreMethods,SRCHULO,f
 Mojo::Pg::Role::PromiseClass,WROG,f
+Mojo::Pg::Subscription,SRI,f
 Mojo::Pg::Transaction,SRI,f
 Mojo::PgX::Cursor,NNUTTER,f
 Mojo::PgX::Cursor::Cursor,NNUTTER,f
