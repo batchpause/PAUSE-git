@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278034
-Last-Updated: Tue, 29 Dec 2026 12:29:02 GMT
+Last-Updated: Tue, 29 Dec 2026 13:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -205663,12 +205663,12 @@ Perl::PrereqScanner::Scanner::Superclass 1.100  R/RJ/RJBS/Perl-PrereqScanner-1.1
 Perl::PrereqScanner::Scanner::TestMore 1.100  R/RJ/RJBS/Perl-PrereqScanner-1.100.tar.gz
 Perl::PrereqScanner::Scanner::TestNeeds 0.001  S/SK/SKIRMESS/Perl-PrereqScanner-Scanner-TestNeeds-0.001.tar.gz
 Perl::PrereqScanner::Scanner::Zim v0.2.0  F/FE/FERREIRA/Perl-PrereqScanner-Scanner-Zim-0.2.0.tar.gz
-Perl::Pure::Native               v0.0.1  S/SK/SKAJI/Perl-Pure-Native-v0.0.1.tar.gz
-Perl::Pure::Native::Bridge        undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.1.tar.gz
-Perl::Pure::Native::CLI           undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.1.tar.gz
-Perl::Pure::Native::Image         undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.1.tar.gz
-Perl::Pure::Native::Memfd         undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.1.tar.gz
-Perl::Pure::Native::Windows       undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.1.tar.gz
+Perl::Pure::Native               v0.0.2  S/SK/SKAJI/Perl-Pure-Native-v0.0.2.tar.gz
+Perl::Pure::Native::Bridge        undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.2.tar.gz
+Perl::Pure::Native::CLI           undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.2.tar.gz
+Perl::Pure::Native::Image         undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.2.tar.gz
+Perl::Pure::Native::Memfd         undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.2.tar.gz
+Perl::Pure::Native::Windows       undef  S/SK/SKAJI/Perl-Pure-Native-v0.0.2.tar.gz
 Perl::Repository::APC          2.002001  A/AN/ANDK/Perl-Repository-APC-2.002001.tar.gz
 Perl::Repository::APC2SVN         1.220  A/AN/ANDK/Perl-Repository-APC-2.002001.tar.gz
 Perl::Repository::APC::BAP        1.294  A/AN/ANDK/Perl-Repository-APC-2.002001.tar.gz
