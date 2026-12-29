@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278027
-Last-Updated: Tue, 29 Dec 2026 09:29:02 GMT
+Last-Updated: Tue, 29 Dec 2026 10:54:44 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -147545,7 +147545,7 @@ Module::Build::Pluggable::Base    undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0
 Module::Build::Pluggable::CheckLib 1.04  T/TO/TOKUHIROM/Module-Build-Pluggable-XSUtil-1.04.tar.gz
 Module::Build::Pluggable::CPANfile 0.05  K/KA/KAZEBURO/Module-Build-Pluggable-CPANfile-0.05.tar.gz
 Module::Build::Pluggable::DistTestLibCoreOnly v0.0.6  T/TO/TOKUHIROM/Module-Build-Pluggable-DistTestLibCoreOnly-v0.0.6.tar.gz
-Module::Build::Pluggable::Fortran  0.27  M/MG/MGRIMES/Module-Build-Pluggable-Fortran-0.27.tar.gz
+Module::Build::Pluggable::Fortran 0.271  E/ET/ETJ/Module-Build-Pluggable-Fortran-0.271.tar.gz
 Module::Build::Pluggable::GithubMeta undef  T/TO/TOKUHIROM/Module-Build-Pluggable-0.11.tar.gz
 Module::Build::Pluggable::PDL      0.23  M/MG/MGRIMES/Module-Build-Pluggable-PDL-0.23.tar.gz
 Module::Build::Pluggable::PPPort   0.05  T/TO/TOKUHIROM/Module-Build-Pluggable-PPPort-0.05.tar.gz
