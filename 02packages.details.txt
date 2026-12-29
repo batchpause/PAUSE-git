@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   277990
-Last-Updated: Tue, 29 Dec 2026 19:54:35 GMT
+Last-Updated: Tue, 29 Dec 2026 20:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -82227,40 +82227,40 @@ FU::Validate::err                   1.4  Y/YO/YORHEL/FU-1.4.tar.gz
 FU::XMLWriter                       1.4  Y/YO/YORHEL/FU-1.4.tar.gz
 FU::XS                              1.4  Y/YO/YORHEL/FU-1.4.tar.gz
 Fuckin::Lazy                   0.000002  E/EX/EXODIST/Fuckin-Lazy-0.000002.tar.gz
-Fugu                           0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::CLI                      0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Config                   0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Control                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Control::Client          0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Curl                     0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Daemon                   0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Ed25519                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::EventLoop                0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::File                     0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Imsg                     0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::JSONSocket               0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::KeyDir                   0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Log                      0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Mdnsd                    0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::MQTT                     0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::OpenPGP                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Pidfile                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Privdrop                 0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Process                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Proxy                    0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Proxy::Cache             0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Proxy::Meta              0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Random                   0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::REPL                     0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Sandbox                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Signal                   0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Signer                   0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Signify                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::SSH                      0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::StateFile                0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::TestLog                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::Timeout                  0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
-Fugu::X509                     0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
+Fugu                           0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::CLI                      0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Config                   0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Control                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Control::Client          0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Curl                     0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Daemon                   0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Ed25519                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::EventLoop                0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::File                     0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Imsg                     0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::JSONSocket               0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::KeyDir                   0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Log                      0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Mdnsd                    0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::MQTT                     0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::OpenPGP                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Pidfile                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Privdrop                 0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Process                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Proxy                    0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Proxy::Cache             0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Proxy::Meta              0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Random                   0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::REPL                     0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Sandbox                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Signal                   0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Signer                   0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Signify                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::SSH                      0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::StateFile                0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::TestLog                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::Timeout                  0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
+Fugu::X509                     0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
 Fukurama::Class                   0.032  T/TO/TOBIWAN/Fukurama-Class-0.032.tar.gz
 Fukurama::Class::Abstract         undef  T/TO/TOBIWAN/Fukurama-Class-0.032.tar.gz
 Fukurama::Class::Attributes       undef  T/TO/TOBIWAN/Fukurama-Class-0.032.tar.gz
@@ -213184,7 +213184,7 @@ Protocol::IMAP::Envelope          0.004  T/TE/TEAM/Protocol-IMAP-0.004.tar.gz
 Protocol::IMAP::Fetch             0.004  T/TE/TEAM/Protocol-IMAP-0.004.tar.gz
 Protocol::IMAP::FetchResponseParser 0.004  T/TE/TEAM/Protocol-IMAP-0.004.tar.gz
 Protocol::IMAP::Server            0.004  T/TE/TEAM/Protocol-IMAP-0.004.tar.gz
-Protocol::Imsg                 0.005007  S/SE/SENZILLA/Fugu-0.5.7.tar.gz
+Protocol::Imsg                 0.005008  S/SE/SENZILLA/Fugu-0.5.8.tar.gz
 Protocol::IR::Code                  1.5  B/BW/BWARDEN/Protocol-IR-Code-1.5.tar.gz
 Protocol::IR::Converter             1.5  B/BW/BWARDEN/Protocol-IR-Code-1.5.tar.gz
 Protocol::IR::Format::CSV           1.5  B/BW/BWARDEN/Protocol-IR-Code-1.5.tar.gz
@@ -229706,7 +229706,7 @@ SimpleDNSPlus::ZoneFile            4.01  Z/ZA/ZARABOZO/SimpleDNSPlus-4.01.tar.gz
 SimpleDNSPlus::ZoneFile::Lexer     4.01  Z/ZA/ZARABOZO/SimpleDNSPlus-4.01.tar.gz
 SimpleException                   0.103  C/CA/CAPOEIRAB/Exceptions-0.103.tar.gz
 SimpleFlake                        0.11  J/JE/JEGADE/SimpleFlake-0.11.tar.gz
-SimpleFlow                       0.1962  D/DC/DCON/SimpleFlow-0.1962.tar.gz
+SimpleFlow                       0.1963  D/DC/DCON/SimpleFlow-0.1963.tar.gz
 SimpleMock                         0.05  C/CH/CHOLLOWAY/SimpleMock-0.05.tar.gz
 SimpleMock::Mocks::DBI             0.05  C/CH/CHOLLOWAY/SimpleMock-0.05.tar.gz
 SimpleMock::Mocks::LWP::UserAgent  0.05  C/CH/CHOLLOWAY/SimpleMock-0.05.tar.gz
