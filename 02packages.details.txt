@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278041
-Last-Updated: Tue, 29 Dec 2026 14:54:35 GMT
+Line-Count:   278042
+Last-Updated: Tue, 29 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -51404,6 +51404,7 @@ Crypt::OpenSSL::RC4                0.04  T/TO/TOKUHIROM/Crypt-OpenSSL-RC4-0.04.t
 Crypt::OpenSSL::RSA                0.42  T/TI/TIMLEGGE/Crypt-OpenSSL-RSA-0.42.tar.gz
 Crypt::OpenSSL::SignCSR            0.16  T/TI/TIMLEGGE/Crypt-OpenSSL-SignCSR-0.16.tar.gz
 Crypt::OpenSSL::SMIME              0.05  D/DE/DEEMON/Crypt-OpenSSL-SMIME-0.05.tar.gz
+Crypt::OpenSSL::TS                 0.01  S/SK/SKUPSY/OpenSSL/Crypt-OpenSSL-TS-0.01.tar.gz
 Crypt::OpenSSL::Verify             0.38  T/TI/TIMLEGGE/Crypt-OpenSSL-Verify-0.38.tar.gz
 Crypt::OpenSSL::VerifyX509         0.21  T/TI/TIMLEGGE/Crypt-OpenSSL-VerifyX509-0.21.tar.gz
 Crypt::OpenSSL::X509           2.001006  J/JO/JONASBN/Crypt-OpenSSL-X509-2.1.6.tar.gz
