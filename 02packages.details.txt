@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278033
-Last-Updated: Tue, 29 Dec 2026 12:17:02 GMT
+Line-Count:   278034
+Last-Updated: Tue, 29 Dec 2026 12:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -255420,6 +255420,7 @@ Versioning::Scheme::Perl          0.011  P/PE/PERLANCAR/Versioning-Scheme-0.011.
 Versioning::Scheme::Python        0.001  P/PE/PERLANCAR/Versioning-Scheme-Python-0.001.tar.gz
 Versioning::Scheme::Semantic      0.011  P/PE/PERLANCAR/Versioning-Scheme-0.011.tar.gz
 Vertex                            undef  S/SA/SAIFTYNET/CAD-OpenSCAD-0.12.1.tar.gz
+Vertigan::Logging              0.000007  V/VE/VERTIGAN/Vertigan-Logging-0.0.7.tar.gz
 vFeed                              0.12  G/GO/GOMOR/vFeed-0.12.tar.gz
 vFeed::DB                         undef  G/GO/GOMOR/vFeed-0.12.tar.gz
 vFeed::Log                        undef  G/GO/GOMOR/vFeed-0.12.tar.gz
