@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278026
-Last-Updated: Tue, 29 Dec 2026 04:29:02 GMT
+Last-Updated: Tue, 29 Dec 2026 06:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -148437,7 +148437,7 @@ Mojo::Asset::Memory               undef  S/SR/SRI/Mojolicious-9.57.tar.gz
 Mojo::AsyncAwait                   0.03  J/JB/JBERGER/Mojo-AsyncAwait-0.03.tar.gz
 Mojo::AsyncAwait::Backend::Coro   undef  J/JB/JBERGER/Mojo-AsyncAwait-0.03.tar.gz
 Mojo::AsyncList                    0.02  J/JH/JHTHORSEN/Mojo-AsyncList-0.02.tar.gz
-Mojo::ATProto::OAuth               1.03  M/MA/MADCAT/Mojo-ATProto-OAuth-1.03.tar.gz
+Mojo::ATProto::OAuth               1.04  M/MA/MADCAT/Mojo-ATProto-OAuth-1.04.tar.gz
 Mojo::ATProto::OAuth::Resolver     1.00  M/MA/MADCAT/Mojo-ATProto-OAuth-1.00.tar.gz
 Mojo::Autobox                      0.03  J/JB/JBERGER/Mojo-Autobox-0.03.tar.gz
 Mojo::Autobox::Array              undef  J/JB/JBERGER/Mojo-Autobox-0.03.tar.gz
