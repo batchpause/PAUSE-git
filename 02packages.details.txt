@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   277989
-Last-Updated: Tue, 29 Dec 2026 19:29:02 GMT
+Line-Count:   277990
+Last-Updated: Tue, 29 Dec 2026 19:54:35 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -11118,10 +11118,11 @@ App::ForkProve                 0.004010  M/MI/MIYAGAWA/forkprove-v0.4.10.tar.gz
 App::ForkProve::PipeIterator      undef  M/MI/MIYAGAWA/forkprove-v0.4.10.tar.gz
 App::ForkProve::SourceHandler     undef  M/MI/MIYAGAWA/forkprove-v0.4.10.tar.gz
 App::FormatCPANChanges::PERLANCAR 0.002  P/PE/PERLANCAR/App-FormatCPANChanges-PERLANCAR-0.002.tar.gz
-App::fperlcritic                  0.004  T/TE/TEODESIAN/App-fperlcritic-0.004.tar.gz
-App::fperlcritic::Index           0.004  T/TE/TEODESIAN/App-fperlcritic-0.004.tar.gz
-App::fperlcritic::Runner          0.004  T/TE/TEODESIAN/App-fperlcritic-0.004.tar.gz
-App::fperlcritic::Worker          0.004  T/TE/TEODESIAN/App-fperlcritic-0.004.tar.gz
+App::fperlcritic                  0.005  T/TE/TEODESIAN/App-fperlcritic-0.005.tar.gz
+App::fperlcritic::Index           0.005  T/TE/TEODESIAN/App-fperlcritic-0.005.tar.gz
+App::fperlcritic::Isolated        0.005  T/TE/TEODESIAN/App-fperlcritic-0.005.tar.gz
+App::fperlcritic::Runner          0.005  T/TE/TEODESIAN/App-fperlcritic-0.005.tar.gz
+App::fperlcritic::Worker          0.005  T/TE/TEODESIAN/App-fperlcritic-0.005.tar.gz
 App::FQStat                         6.3  S/SM/SMUELLER/App-FQStat-6.3.tar.gz
 App::FQStat::Actions              undef  S/SM/SMUELLER/App-FQStat-6.3.tar.gz
 App::FQStat::Colors               undef  S/SM/SMUELLER/App-FQStat-6.3.tar.gz
