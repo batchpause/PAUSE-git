@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278026
-Last-Updated: Tue, 29 Dec 2026 07:41:01 GMT
+Line-Count:   278027
+Last-Updated: Tue, 29 Dec 2026 09:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203019,6 +203019,7 @@ PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
 PDL::Demos::ML                    0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
 PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.016.tar.gz
 PDL::Demos::OpenCV                undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
+PDL::Demos::Opt_QP                undef  E/ET/ETJ/PDL-Opt-QP-0.291.tar.gz
 PDL::Demos::PGPLOT                undef  E/ET/ETJ/PGPLOT-2.38.tar.gz
 PDL::Demos::PGPLOT_OO             undef  E/ET/ETJ/PGPLOT-2.38.tar.gz
 PDL::Demos::PLplot                undef  E/ET/ETJ/PDL-Graphics-PLplot-0.842.tar.gz
@@ -203336,7 +203337,7 @@ PDL::Opt::GLPK                     0.08  S/SO/SOMMREY/PDL-Opt-GLPK-0.08.tar.gz
 PDL::Opt::NonLinear               0.091  E/ET/ETJ/PDL-Opt-NonLinear-0.091.tar.gz
 PDL::Opt::ParticleSwarm           undef  E/EW/EWHEELER/PDL-Opt-Simplex-Simple-2.007.tar.gz
 PDL::Opt::ParticleSwarm::Simple   undef  E/EW/EWHEELER/PDL-Opt-Simplex-Simple-2.007.tar.gz
-PDL::Opt::QP                       0.29  E/ET/ETJ/PDL-Opt-QP-0.29.tar.gz
+PDL::Opt::QP                      0.291  E/ET/ETJ/PDL-Opt-QP-0.291.tar.gz
 PDL::Opt::Simplex                 2.098  E/ET/ETJ/PDL-Opt-Simplex-2.098.tar.gz
 PDL::Opt::Simplex::Simple         2.007  E/EW/EWHEELER/PDL-Opt-Simplex-Simple-2.007.tar.gz
 PDL::Options                       0.92  E/ET/ETJ/PDL-2.106.tar.gz
