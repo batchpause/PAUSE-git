@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278042
-Last-Updated: Tue, 29 Dec 2026 15:17:02 GMT
+Last-Updated: Tue, 29 Dec 2026 15:54:25 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -52598,18 +52598,18 @@ currencies::SuccessResponse       undef  S/ST/STDCRM/ZZZ-SDK-0.0.2.tar.gz
 CURRENT                            0.01  T/TA/TAMASHIRO/CURRENT-0.01.tar.gz
 curry                          2.000001  M/MS/MSTROUT/curry-2.000001.tar.gz
 curry::weak                       undef  M/MS/MSTROUT/curry-2.000001.tar.gz
-Curses                             1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
+Curses                             1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
 Curses::Application                 0.2  C/CO/CORLISS/CursesApplication-0.2.tar.gz
-Curses::Field                      1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
-Curses::Form                       1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
+Curses::Field                      1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
+Curses::Form                       1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
 Curses::Forms                     1.997  C/CO/CORLISS/CursesForms-1.997.tar.gz
 Curses::Forms::Dialog               0.4  C/CO/CORLISS/CursesForms-1.997.tar.gz
 Curses::Forms::Dialog::Input        0.4  C/CO/CORLISS/CursesForms-1.997.tar.gz
 Curses::Forms::Dialog::Logon        0.4  C/CO/CORLISS/CursesForms-1.997.tar.gz
-Curses::Item                       1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
-Curses::Menu                       1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
-Curses::Panel                      1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
-Curses::Screen                     1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
+Curses::Item                       1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
+Curses::Menu                       1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
+Curses::Panel                      1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
+Curses::Screen                     1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
 Curses::Simp                   1.004000  P/PI/PIP/Curses-Simp-1.4.A8UG1gG.tgz
 Curses::Simp::BClr             1.004000  P/PI/PIP/Curses-Simp-1.4.A8UG1gG.tgz
 Curses::Simp::FClr             1.004000  P/PI/PIP/Curses-Simp-1.4.A8UG1gG.tgz
@@ -52685,7 +52685,7 @@ Curses::Widgets::Menu             1.103  C/CO/CORLISS/CursesWidgets-1.997.tar.gz
 Curses::Widgets::ProgressBar      1.103  C/CO/CORLISS/CursesWidgets-1.997.tar.gz
 Curses::Widgets::TextField        1.103  C/CO/CORLISS/CursesWidgets-1.997.tar.gz
 Curses::Widgets::TextMemo         1.104  C/CO/CORLISS/CursesWidgets-1.997.tar.gz
-Curses::Window                     1.46  G/GI/GIRAFFED/Curses-1.46.tar.gz
+Curses::Window                     1.47  G/GI/GIRAFFED/Curses-1.47.tar.gz
 CursorBase                        undef  S/SO/SOREAR/STD-20101111.tar.gz
 CursorBase::dfa                   undef  S/SO/SOREAR/STD-20101111.tar.gz
 custom::failures                  0.004  D/DA/DAGOLDEN/failures-0.004.tar.gz
