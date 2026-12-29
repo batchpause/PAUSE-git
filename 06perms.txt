@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685237
+Line-Count:  685242
 Written-By:  PAUSE version 1.005
-Date:        Tue, 29 Dec 2026 19:55:51 GMT
+Date:        Tue, 29 Dec 2026 20:29:43 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -29009,6 +29009,7 @@ App::karr::ActivityLog,GETTY,f
 App::karr::AgentName,GETTY,f
 App::karr::Board,GETTY,f
 App::karr::BoardStore,GETTY,f
+App::karr::CloneState,GETTY,f
 App::karr::Cmd::AgentName,GETTY,f
 App::karr::Cmd::Archive,GETTY,f
 App::karr::Cmd::Backup,GETTY,f
@@ -29034,6 +29035,7 @@ App::karr::Cmd::Metrics,GETTY,f
 App::karr::Cmd::Move,GETTY,f
 App::karr::Cmd::Needs,GETTY,f
 App::karr::Cmd::Pick,GETTY,f
+App::karr::Cmd::Readonly,GETTY,f
 App::karr::Cmd::Repair,GETTY,f
 App::karr::Cmd::Restore,GETTY,f
 App::karr::Cmd::SetRefs,GETTY,f
@@ -29058,6 +29060,7 @@ App::karr::Foundation::Questions,GETTY,f
 App::karr::Foundation::Runner,GETTY,f
 App::karr::Foundation::State,GETTY,f
 App::karr::Git,GETTY,f
+App::karr::Home,GETTY,f
 App::karr::Lock,GETTY,f
 App::karr::Role::BoardAccess,GETTY,f
 App::karr::Role::BoardDiscovery,GETTY,f
@@ -29071,6 +29074,7 @@ App::karr::Role::DependencyCheck,GETTY,f
 App::karr::Role::ExitCodes,GETTY,f
 App::karr::Role::Output,GETTY,f
 App::karr::Role::PickRules,GETTY,f
+App::karr::Role::ReapplyOnStale,GETTY,f
 App::karr::Role::SkillFile,GETTY,f
 App::karr::Role::SyncLifecycle,GETTY,f
 App::karr::Role::TaskMutation,GETTY,f
@@ -563125,6 +563129,7 @@ QFrame,AWIN,f
 QGlobal,AWIN,f
 QGridLayout,AWIN,f
 QGroupBox,AWIN,f
+QIB::OpenRouter,PROCH,f
 QINIU,FUKAI,f
 QImage,AWIN,f
 QImageBlitz,CBUREL,f
