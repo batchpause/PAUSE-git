@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278041
-Last-Updated: Tue, 29 Dec 2026 14:17:02 GMT
+Last-Updated: Tue, 29 Dec 2026 14:54:35 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -233803,7 +233803,7 @@ SQL::Abstract::Test            2.000004  G/GE/GETTY/SQL-Abstract-2.000004.tar.gz
 SQL::Abstract::Tree            2.000004  G/GE/GETTY/SQL-Abstract-2.000004.tar.gz
 SQL::Abstract::Util               undef  R/RI/RIBASUSHI/SQL-Abstract-Classic-1.91.tar.gz
 SQL::Abstract::WithLimit       0.000009  M/MI/MISHOO/DBIx-OO-0.0.9.tar.gz
-SQL::Abstract::XS                  1.01  S/SR/SRI/SQL-Abstract-XS-1.01.tar.gz
+SQL::Abstract::XS                  1.02  S/SR/SRI/SQL-Abstract-XS-1.02.tar.gz
 SQL::Admin                       v0.5.0  B/BA/BARNEY/SQL-Admin-v0.5.0.tar.gz
 SQL::Admin::Catalog              v0.5.0  B/BA/BARNEY/SQL-Admin-v0.5.0.tar.gz
 SQL::Admin::Catalog::Compare     v0.5.0  B/BA/BARNEY/SQL-Admin-v0.5.0.tar.gz
