@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278194
-Last-Updated: Wed, 30 Dec 2026 21:54:44 GMT
+Last-Updated: Wed, 30 Dec 2026 22:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -153093,14 +153093,14 @@ MooX::ChainedAttributes::Role::GenerateAccessor 0.08  B/BL/BLUEFEET/MooX-Chained
 MooX::ClassAttribute              0.011  T/TO/TOBYINK/MooX-ClassAttribute-0.011.tar.gz
 MooX::ClassAttribute::HandleMoose 0.011  T/TO/TOBYINK/MooX-ClassAttribute-0.011.tar.gz
 MooX::Clone                        0.02  S/SI/SIMBABQUE/MooX-Clone-0.02.tar.gz
-MooX::Cmd                         1.002  G/GE/GETTY/MooX-Cmd-1.002.tar.gz
+MooX::Cmd                         1.003  G/GE/GETTY/MooX-Cmd-1.003.tar.gz
 MooX::Cmd::ChainedOptions          0.04  D/DJ/DJERIUS/MooX-Cmd-ChainedOptions-0.04.tar.gz
 MooX::Cmd::ChainedOptions::Base    0.04  D/DJ/DJERIUS/MooX-Cmd-ChainedOptions-0.04.tar.gz
 MooX::Cmd::ChainedOptions::Role    0.04  D/DJ/DJERIUS/MooX-Cmd-ChainedOptions-0.04.tar.gz
-MooX::Cmd::Role                   1.002  G/GE/GETTY/MooX-Cmd-1.002.tar.gz
-MooX::Cmd::Role::AbbrevCmds       1.002  G/GE/GETTY/MooX-Cmd-1.002.tar.gz
-MooX::Cmd::Role::ConfigFromFile   1.002  G/GE/GETTY/MooX-Cmd-1.002.tar.gz
-MooX::Cmd::Tester                 1.002  G/GE/GETTY/MooX-Cmd-1.002.tar.gz
+MooX::Cmd::Role                   1.003  G/GE/GETTY/MooX-Cmd-1.003.tar.gz
+MooX::Cmd::Role::AbbrevCmds       1.003  G/GE/GETTY/MooX-Cmd-1.003.tar.gz
+MooX::Cmd::Role::ConfigFromFile   1.003  G/GE/GETTY/MooX-Cmd-1.003.tar.gz
+MooX::Cmd::Tester                 1.003  G/GE/GETTY/MooX-Cmd-1.003.tar.gz
 MooX::Commander                    0.03  K/KA/KABLAMO/MooX-Commander-0.03.tar.gz
 MooX::Commander::HasOptions       undef  K/KA/KABLAMO/MooX-Commander-0.03.tar.gz
 MooX::Commander::HasSubcommands   undef  K/KA/KABLAMO/MooX-Commander-0.03.tar.gz
@@ -249017,7 +249017,7 @@ Time::List                         0.13  S/SA/SATOSIN/Time-List-0.13.tar.gz
 Time::List::Constant              undef  S/SA/SATOSIN/Time-List-0.13.tar.gz
 Time::List::Rows                   0.13  S/SA/SATOSIN/Time-List-0.13.tar.gz
 Time::List::Rows::Row              0.13  S/SA/SATOSIN/Time-List-0.13.tar.gz
-Time::Local                        1.36  D/DR/DROLSKY/Time-Local-1.36.tar.gz
+Time::Local                        1.37  D/DR/DROLSKY/Time-Local-1.37.tar.gz
 Time::Local::ISO8601              0.001  P/PE/PERLANCAR/Time-Local-ISO8601-0.001.tar.gz
 Time::Local::More                 0.002  P/PE/PERLANCAR/Time-Local-More-0.002.tar.gz
 Time::Local::TZ                    0.04  B/BA/BAMBR/Time-Local-TZ-0.04.tar.gz
