@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278191
-Last-Updated: Wed, 30 Dec 2026 16:41:02 GMT
+Last-Updated: Wed, 30 Dec 2026 17:54:44 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -138397,7 +138397,7 @@ Mail::DMARC::Report::Store::SQL::Grammars::MySQL 2.20261230  M/MS/MSIMERSON/Mail
 Mail::DMARC::Report::Store::SQL::Grammars::PostgreSQL 2.20261230  M/MS/MSIMERSON/Mail-DMARC-2.20261230.tar.gz
 Mail::DMARC::Report::Store::SQL::Grammars::SQLite 2.20261230  M/MS/MSIMERSON/Mail-DMARC-2.20261230.tar.gz
 Mail::DMARC::Report::URI       2.20261230  M/MS/MSIMERSON/Mail-DMARC-2.20261230.tar.gz
-Mail::DMARC::Reporter           0.001.0  N/NH/NHORNE/Mail-DMARC-Reporter-0.001.0.tar.gz
+Mail::DMARC::Reporter           0.001.1  N/NH/NHORNE/Mail-DMARC-Reporter-0.001.1.tar.gz
 Mail::DMARC::Result            2.20261230  M/MS/MSIMERSON/Mail-DMARC-2.20261230.tar.gz
 Mail::DMARC::Result::Reason    2.20261230  M/MS/MSIMERSON/Mail-DMARC-2.20261230.tar.gz
 Mail::DMARC::Test::Transport      undef  M/MS/MSIMERSON/Mail-DMARC-2.20261230.tar.gz
