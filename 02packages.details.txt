@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278194
-Last-Updated: Wed, 30 Dec 2026 21:17:02 GMT
+Last-Updated: Wed, 30 Dec 2026 21:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -47234,7 +47234,7 @@ cmt::libchm                        0.01  L/LE/LENIK/cmt-libchm-0.01.tar.gz
 Cn::Bioinf                        0.031  D/DC/DCON/Cn-Bioinf-0.031.tar.gz
 Cn::Maps                           0.01  D/DC/DCON/Cn-Maps-0.01.tar.gz
 CN::Province                       0.02  Z/ZY/ZYY/CN-Province-0.02.tar.gz
-Cn::Util                         0.0244  D/DC/DCON/Cn-Util-0.0244.tar.gz
+Cn::Util                         0.0245  D/DC/DCON/Cn-Util-0.0245.tar.gz
 CNAB                               0.01  C/CO/COSTELA/CNAB-0.01.tar.gz
 CNC::Cog                          0.061  M/MA/MARKWIN/CNC-Cog-0.061.tar.gz
 CNC::Cog::Gcode                   0.061  M/MA/MARKWIN/CNC-Cog-0.061.tar.gz
