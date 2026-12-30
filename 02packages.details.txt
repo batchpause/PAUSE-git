@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278193
-Last-Updated: Wed, 30 Dec 2026 18:41:02 GMT
+Last-Updated: Wed, 30 Dec 2026 18:54:50 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203436,7 +203436,7 @@ PDL::ML::Engine::LibTorch::AdamW  0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0
 PDL::ML::Engine::LibTorch::LoRA   0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
 PDL::ML::Engine::LibTorch::Tensor 0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
 PDL::ML::Engine::LiteRT           0.015  C/CJ/CJCOLLIER/PDL-ML-Engine-LiteRT-0.015.tar.gz
-PDL::ML::Engine::MLPack           0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-MLPack-0.018.tar.gz
+PDL::ML::Engine::MLPack           0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-MLPack-0.019.tar.gz
 PDL::ML::Engine::ONNX             0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-ONNX-0.018.tar.gz
 PDL::ML::Engine::TensorRT         0.015  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-0.015.tar.gz
 PDL::ML::Engine::TensorRT::EdgeLLM 0.016  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-EdgeLLM-0.016.tar.gz
