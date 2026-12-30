@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685454
+Line-Count:  685472
 Written-By:  PAUSE version 1.005
-Date:        Wed, 30 Dec 2026 03:18:25 GMT
+Date:        Wed, 30 Dec 2026 03:41:27 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -440532,6 +440532,10 @@ PDL::ML::Agent::Context,CJCOLLIER,f
 PDL::ML::Agent::Loop,CJCOLLIER,f
 PDL::ML::Agent::ToolRegistry,CJCOLLIER,f
 PDL::ML::Agent::Trace,CJCOLLIER,f
+PDL::ML::Cloud::BigQueryML,CJCOLLIER,f
+PDL::ML::Cloud::GCP,CJCOLLIER,f
+PDL::ML::Cloud::Pretrained,CJCOLLIER,f
+PDL::ML::Cloud::VertexAI,CJCOLLIER,f
 PDL::ML::DataLoader,CJCOLLIER,f
 PDL::ML::Dataset,CJCOLLIER,f
 PDL::ML::Engine::LibTorch,CJCOLLIER,f
@@ -440545,10 +440549,12 @@ PDL::ML::Engine::TensorRT,CJCOLLIER,f
 PDL::ML::Engine::TensorRT::EdgeLLM,CJCOLLIER,f
 PDL::ML::Engine::Trivial,CJCOLLIER,f
 PDL::ML::Engine::XGBoost,CJCOLLIER,f
+PDL::ML::Explain,CJCOLLIER,f
 PDL::ML::Gateway,CJCOLLIER,f
 PDL::ML::Gateway::Cascade,CJCOLLIER,f
 PDL::ML::Gateway::Client,CJCOLLIER,f
 PDL::ML::Gateway::Router::Heuristic,CJCOLLIER,f
+PDL::ML::Guard,CJCOLLIER,f
 PDL::ML::Hub,CJCOLLIER,f
 PDL::ML::MCP,CJCOLLIER,f
 PDL::ML::MCP::Client,CJCOLLIER,f
@@ -440557,6 +440563,7 @@ PDL::ML::MCP::Transport::GRPC,CJCOLLIER,f
 PDL::ML::Metrics,CJCOLLIER,c
 PDL::ML::Metrics,ETJ,f
 PDL::ML::Metrics,ZMUGHAL,c
+PDL::ML::Monitor,CJCOLLIER,f
 PDL::ML::NDArray,CJCOLLIER,f
 PDL::ML::NDArray::Backend::CPU,CJCOLLIER,f
 PDL::ML::NDArray::Backend::LibTorch,CJCOLLIER,f
@@ -440574,6 +440581,7 @@ PDL::ML::RAG,CJCOLLIER,f
 PDL::ML::RAG::Pipeline,CJCOLLIER,f
 PDL::ML::RAG::Store,CJCOLLIER,f
 PDL::ML::RAG::VectorStore,CJCOLLIER,f
+PDL::ML::Registry,CJCOLLIER,f
 PDL::ML::Serve,CJCOLLIER,f
 PDL::ML::Serve::Adapter::Gemini,CJCOLLIER,f
 PDL::ML::Serve::Adapter::OpenAI,CJCOLLIER,f
@@ -440587,6 +440595,7 @@ PDL::ML::Transformers,CJCOLLIER,f
 PDL::ML::Transformers::AutoConfig,CJCOLLIER,f
 PDL::ML::Transformers::AutoProcessor,CJCOLLIER,f
 PDL::ML::Transformers::AutoTokenizer,CJCOLLIER,f
+PDL::ML::Tune,CJCOLLIER,f
 PDL::ML::Vector::FAISS,CJCOLLIER,f
 PDL::ML::Vector::FAISS::Index,CJCOLLIER,f
 PDL::ML::Vision,CJCOLLIER,f
@@ -553170,6 +553179,15 @@ Perl::Staff,SEWI,f
 Perl::Staff,SZABGAB,c
 Perl::Standalone::Native,SKAJI,f
 Perl::Standalone::Native::Bridge,SKAJI,f
+Perl::Standalone::Native::Bridge::darwin_amd64,SKAJI,f
+Perl::Standalone::Native::Bridge::darwin_arm64,SKAJI,f
+Perl::Standalone::Native::Bridge::freebsd_amd64,SKAJI,f
+Perl::Standalone::Native::Bridge::freebsd_arm64,SKAJI,f
+Perl::Standalone::Native::Bridge::linux_amd64,SKAJI,f
+Perl::Standalone::Native::Bridge::linux_arm,SKAJI,f
+Perl::Standalone::Native::Bridge::linux_arm64,SKAJI,f
+Perl::Standalone::Native::Bridge::linux_i686,SKAJI,f
+Perl::Standalone::Native::Bridge::windows_amd64,SKAJI,f
 Perl::Standalone::Native::CLI,SKAJI,f
 Perl::Standalone::Native::Image,SKAJI,f
 Perl::Standalone::Native::Memfd,SKAJI,f

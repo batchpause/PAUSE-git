@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278105
-Last-Updated: Wed, 30 Dec 2026 03:17:02 GMT
+Line-Count:   278114
+Last-Updated: Wed, 30 Dec 2026 03:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203372,8 +203372,8 @@ PDL::ML::Agent::Context           0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.g
 PDL::ML::Agent::Loop              0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.gz
 PDL::ML::Agent::ToolRegistry      0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.gz
 PDL::ML::Agent::Trace             0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.gz
-PDL::ML::DataLoader               0.002  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.002.tar.gz
-PDL::ML::Dataset                  0.002  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.002.tar.gz
+PDL::ML::DataLoader               0.003  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.003.tar.gz
+PDL::ML::Dataset                  0.003  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.003.tar.gz
 PDL::ML::Engine::LibTorch         0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
 PDL::ML::Engine::LibTorch::AdamW  0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
 PDL::ML::Engine::LibTorch::LoRA   0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
@@ -205800,12 +205800,21 @@ Perl::Signature::Set               1.09  A/AD/ADAMK/Perl-Signature-1.09.tar.gz
 Perl::Snippets                    0.007  P/PE/PERLANCAR/perlsnippets-0.007.tar.gz
 Perl::Squish                       1.06  A/AD/ADAMK/Perl-Squish-1.06.tar.gz
 Perl::Staff                        0.03  S/SE/SEWI/Perl-Staff-0.03.tar.gz
-Perl::Standalone::Native         v0.1.2  S/SK/SKAJI/Perl-Standalone-Native-v0.1.2.tar.gz
+Perl::Standalone::Native         v0.2.0  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
 Perl::Standalone::Native::Bridge  undef  S/SK/SKAJI/Perl-Standalone-Native-v0.1.2.tar.gz
-Perl::Standalone::Native::CLI     undef  S/SK/SKAJI/Perl-Standalone-Native-v0.1.2.tar.gz
-Perl::Standalone::Native::Image   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.1.2.tar.gz
-Perl::Standalone::Native::Memfd   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.1.2.tar.gz
-Perl::Standalone::Native::Windows undef  S/SK/SKAJI/Perl-Standalone-Native-v0.1.2.tar.gz
+Perl::Standalone::Native::Bridge::darwin_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::darwin_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::freebsd_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::freebsd_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::linux_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::linux_arm undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::linux_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::linux_i686 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::windows_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::CLI     undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Image   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Memfd   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Windows undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
 Perl::Strip                         1.2  M/ML/MLEHMANN/Perl-Strip-1.2.tar.gz
 Perl::Stripper                     0.10  P/PE/PERLANCAR/Perl-Stripper-0.10.tar.gz
 Perl::Structure                   0.002  W/WB/WBRASWELL/Perl-Types-0.400.tar.gz
