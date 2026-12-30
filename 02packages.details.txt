@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278170
-Last-Updated: Wed, 30 Dec 2026 13:29:02 GMT
+Line-Count:   278171
+Last-Updated: Wed, 30 Dec 2026 13:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -220436,6 +220436,7 @@ RT::Extension::BriefHistory        3.00  C/CL/CLOOS/RT-Extension-BriefHistory-3.
 RT::Extension::Captcha             2.00  B/BP/BPS/RT-Extension-Captcha-2.00.tar.gz
 RT::Extension::ChangeManagement    1.01  B/BP/BPS/RT-Extension-ChangeManagement-1.01.tar.gz
 RT::Extension::CipherMailHeaders   1.00  L/LE/LENDL/RT-Extension-CipherMailHeaders-1.00.tar.gz
+RT::Extension::ClickToCopy         0.01  F/FI/FIREFART/RT-Extension-ClickToCopy-0.01.tar.gz
 RT::Extension::ColumnMap           0.02  R/RU/RUZ/RT-Extension-ColumnMap-0.02.tar.gz
 RT::Extension::ColumnMap::Test    undef  R/RU/RUZ/RT-Extension-ColumnMap-0.02.tar.gz
 RT::Extension::CommandByMail       3.02  B/BP/BPS/RT-Extension-CommandByMail-3.02.tar.gz
@@ -250379,15 +250380,15 @@ Travel::Routing::DE::HAFAS::Location 0.01  D/DE/DERF/Travel-Routing-DE-HAFAS-0.0
 Travel::Routing::DE::HAFAS::Utils  0.11  D/DE/DERF/Travel-Routing-DE-HAFAS-0.11.tar.gz
 Travel::Routing::DE::VRR           2.25  D/DE/DERF/Travel-Routing-DE-VRR-2.25.tar.gz
 Travel::Status::DE::ASEAG          2.01  D/DE/DERF/Travel-Status-DE-URA-2.01.tar.gz
-Travel::Status::DE::DBRIS          0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::Formation 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::Formation::Carriage 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::Formation::Group 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::Formation::Sector 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::Journey 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::JourneyAtStop 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::Location 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
-Travel::Status::DE::DBRIS::Operators 0.41  D/DE/DERF/Travel-Status-DE-DBRIS-0.41.tar.gz
+Travel::Status::DE::DBRIS          0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::Formation 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::Formation::Carriage 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::Formation::Group 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::Formation::Sector 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::Journey 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::JourneyAtStop 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::Location 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
+Travel::Status::DE::DBRIS::Operators 0.42  D/DE/DERF/Travel-Status-DE-DBRIS-0.42.tar.gz
 Travel::Status::DE::DBWagenreihung 0.18  D/DE/DERF/Travel-Status-DE-DBWagenreihung-0.18.tar.gz
 Travel::Status::DE::DBWagenreihung::Carriage 0.18  D/DE/DERF/Travel-Status-DE-DBWagenreihung-0.18.tar.gz
 Travel::Status::DE::DBWagenreihung::Group 0.18  D/DE/DERF/Travel-Status-DE-DBWagenreihung-0.18.tar.gz
