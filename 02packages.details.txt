@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278171
-Last-Updated: Wed, 30 Dec 2026 13:54:50 GMT
+Last-Updated: Wed, 30 Dec 2026 14:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -79287,7 +79287,7 @@ File::Spec::Win32                  3.75  X/XS/XSAWYERX/PathTools-3.75.tar.gz
 File::Spotlight                    0.05  M/MI/MIYAGAWA/File-Spotlight-0.05.tar.gz
 File::Stamped                      0.09  T/TO/TOKUHIROM/File-Stamped-0.09.tar.gz
 File::stat                         1.15  L/LE/LEONT/perl-5.44.0.tar.gz
-File::stat2                        0.03  P/PH/PHILOU/File-stat2-0.03.tar.gz
+File::stat2                        0.04  P/PH/PHILOU/File-stat2-0.04.tar.gz
 File::Stat::Bits                   0.19  F/FE/FEDOROV/File-Stat-Bits-1.01.tar.gz
 File::Stat::Bits::dirty            0.19  F/FE/FEDOROV/File-Stat-Bits-1.01.tar.gz
 File::stat::Extra                 0.011  H/HA/HAYOBAAN/File-stat-Extra-0.011.tar.gz
@@ -130787,10 +130787,10 @@ LiBot::Message                    undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
 LiBot::Provider::IRC              undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
 LiBot::Provider::Lingr            undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
 LiBot::Test::Handler              undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
-LibPerlRs::Cover                   0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
-LibPerlRs::Cover::Deparse          0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
-LibPerlRs::Cover::Ignore           0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
-LibPerlRs::Cover::Pod              0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
+LibPerlRs::Cover                   0.03  H/HK/HKOBA/LibPerlRs-Cover-0.03.tar.gz
+LibPerlRs::Cover::Deparse          0.03  H/HK/HKOBA/LibPerlRs-Cover-0.03.tar.gz
+LibPerlRs::Cover::Ignore           0.03  H/HK/HKOBA/LibPerlRs-Cover-0.03.tar.gz
+LibPerlRs::Cover::Pod              0.03  H/HK/HKOBA/LibPerlRs-Cover-0.03.tar.gz
 Library::CallNumber::LC            0.23  D/DB/DBWELLS/Library-CallNumber-LC-0.23.tar.gz
 Libravatar::URL                    1.07  M/MS/MSCHWERN/Gravatar-URL-1.07.tar.gz
 LibreDTE::SDK                      0.03  D/DE/DELAF/LibreDTE-SDK-0.03.tar.gz
@@ -254675,7 +254675,7 @@ Util::Utl                        0.0011  R/RO/ROKR/Util-Utl-0.0011.tar.gz
 Util::XML_YAML_Perl                 1.0  R/RC/RCHANDRAM/Util-XML_YAML_Perl-1.0.0.tar.gz
 Utility                           undef  S/ST/STDCRM/ZZZ-SDK-0.0.2.tar.gz
 Utils                               0.1  M/MA/MARKPF/Spread-Message-0.21.tar.gz
-utime2                             0.01  P/PH/PHILOU/utime2-0.01.tar.gz
+utime2                             0.02  P/PH/PHILOU/utime2-0.02.tar.gz
 utl                                1.03  N/NE/NES/Nes-1.03.tar.gz
 UTM5::URFAClient                   0.54  V/VE/VEROLOM/UTM5-URFAClient-0.54.tar.gz
 UTM5::URFAClient::Daemon           0.20  V/VE/VEROLOM/UTM5-URFAClient-Daemon-0.20.tar.gz
