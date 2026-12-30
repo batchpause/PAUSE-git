@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685503
+Line-Count:  685519
 Written-By:  PAUSE version 1.005
-Date:        Wed, 30 Dec 2026 12:17:33 GMT
+Date:        Wed, 30 Dec 2026 12:55:53 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -371326,7 +371326,16 @@ MCE::Subs,MARIOROY,f
 MCE::Util,MARIOROY,f
 MCP,SRI,f
 MCP::Client,SRI,f
+MCP::Client::Exception,SRI,f
+MCP::Client::Transport,SRI,f
+MCP::Client::Transport::HTTP,SRI,f
+MCP::Client::Transport::Memory,SRI,f
+MCP::Client::Transport::Memory::_Server,SRI,f
+MCP::Client::Transport::Stdio,SRI,f
 MCP::Constants,SRI,f
+MCP::Exception,SRI,f
+MCP::Headers,SRI,f
+MCP::Implementation,SRI,f
 MCP::K8s,GETTY,f
 MCP::K8s::Permissions,GETTY,f
 MCP::Kubernetes,GETTY,f
@@ -371334,12 +371343,16 @@ MCP::Picnic,GETTY,f
 MCP::Primitive,SRI,f
 MCP::Prompt,SRI,f
 MCP::Resource,SRI,f
+MCP::ResourceTemplate,SRI,f
 MCP::Run,GETTY,f
 MCP::Run::Bash,GETTY,f
 MCP::Run::Compress,GETTY,f
 MCP::Run::Compress::Filters,GETTY,f
 MCP::Server,SRI,f
 MCP::Server::Context,SRI,f
+MCP::Server::Extension,SRI,f
+MCP::Server::Extension::Apps,SRI,f
+MCP::Server::Extension::Skills,SRI,f
 MCP::Server::KnowledgeStore,WATERKIP,f
 MCP::Server::KnowledgeStore::Command::agent,WATERKIP,f
 MCP::Server::KnowledgeStore::Command::rebuild_vectors,WATERKIP,f
@@ -371355,6 +371368,7 @@ MCP::Server::KnowledgeStore::Tools::Skill,WATERKIP,f
 MCP::Server::KnowledgeStore::Tools::Spec,WATERKIP,f
 MCP::Server::KnowledgeStore::Tools::Support,WATERKIP,f
 MCP::Server::Legacy,SRI,f
+MCP::Server::RequestState,SRI,f
 MCP::Server::Run,GETTY,f
 MCP::Server::Run::Bash,GETTY,f
 MCP::Server::Session,SRI,f
@@ -371362,7 +371376,9 @@ MCP::Server::Subscription,SRI,f
 MCP::Server::Transport,SRI,f
 MCP::Server::Transport::HTTP,SRI,f
 MCP::Server::Transport::Stdio,SRI,f
+MCP::Skill,SRI,f
 MCP::Tool,SRI,f
+MCP::URITemplate,SRI,f
 MCP::Wiki,GETTY,f
 MCP::Wiki::Document,GETTY,f
 MCP::Wiki::Git,GETTY,f
