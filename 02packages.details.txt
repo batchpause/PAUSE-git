@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278114
-Last-Updated: Wed, 30 Dec 2026 03:41:02 GMT
+Line-Count:   278124
+Last-Updated: Wed, 30 Dec 2026 03:54:54 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8965,16 +8965,16 @@ App::annex_to_annex               0.008  S/SP/SPWHITTON/Git-Annex-0.008.tar.gz
 App::annex_to_annex_dropunused    0.008  S/SP/SPWHITTON/Git-Annex-0.008.tar.gz
 App::annex_to_annex_reinject      0.008  S/SP/SPWHITTON/Git-Annex-0.008.tar.gz
 App::ANSIColorUtils               0.011  P/PE/PERLANCAR/App-ANSIColorUtils-0.011.tar.gz
-App::ansicolumn                    2.01  U/UT/UTASHIRO/App-ansicolumn-2.01.tar.gz
-App::ansicolumn::Border           undef  U/UT/UTASHIRO/App-ansicolumn-2.01.tar.gz
-App::ansicolumn::Command          undef  U/UT/UTASHIRO/App-ansicolumn-2.01.tar.gz
-App::ansicolumn::default          undef  U/UT/UTASHIRO/App-ansicolumn-2.01.tar.gz
-App::ansicolumn::Document         undef  U/UT/UTASHIRO/App-ansicolumn-2.01.tar.gz
+App::ansicolumn                    2.02  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
+App::ansicolumn::Border           undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
+App::ansicolumn::Command          undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
+App::ansicolumn::default          undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
+App::ansicolumn::Document         undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
 App::ansiecho                      1.12  U/UT/UTASHIRO/App-ansiecho-1.12.tar.gz
 App::ansiecho::Util               undef  U/UT/UTASHIRO/App-ansiecho-1.12.tar.gz
 App::ansiexpand                    1.06  U/UT/UTASHIRO/App-ansiexpand-1.06.tar.gz
 App::ansifold                      1.43  U/UT/UTASHIRO/App-ansifold-1.43.tar.gz
-App::ansipic                       0.08  U/UT/UTASHIRO/Text-ANSI-Image-0.08.tar.gz
+App::ansipic                       0.09  U/UT/UTASHIRO/Text-ANSI-Image-0.09.tar.gz
 App::ansiprintf                    2.08  U/UT/UTASHIRO/Text-ANSI-Printf-2.08.tar.gz
 App::ansiprintf::Util             undef  U/UT/UTASHIRO/Text-ANSI-Printf-2.08.tar.gz
 App::ansised                       0.01  U/UT/UTASHIRO/App-ansised-0.01.tar.gz
@@ -13633,7 +13633,7 @@ App::NumberUtilRangeUtils         0.003  P/PE/PERLANCAR/App-NumberUtilRangeUtils
 App::numero2bgc                   0.021  T/TU/TULAMILI/App-numero2bgc-0.021.tar.gz
 App::numseq                       0.002  P/PE/PERLANCAR/App-numseq-0.002.tar.gz
 App::numspeed                     0.001  P/PE/PERLANCAR/App-numspeed-0.001.tar.gz
-App::nup                           2.05  U/UT/UTASHIRO/App-nup-2.05.tar.gz
+App::nup                           2.06  U/UT/UTASHIRO/App-nup-2.06.tar.gz
 App::NutrientUtils                0.001  P/PE/PERLANCAR/App-NutrientUtils-0.001.tar.gz
 App::NYTProfUtils                 0.001  P/PE/PERLANCAR/App-NYTProfUtils-0.001.tar.gz
 App::oaf                          undef  S/SH/SHAW/App-oaf-0.04.tar.gz
@@ -13830,7 +13830,7 @@ App::optex::textconv::tika         1.08  U/UT/UTASHIRO/App-optex-textconv-1.08.t
 App::optex::textconv::xls          1.08  U/UT/UTASHIRO/App-optex-textconv-1.08.tar.gz
 App::optex::textconv::Zip         undef  U/UT/UTASHIRO/App-optex-textconv-0.09.tar.gz
 App::optex::Tmpfile               undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
-App::optex::up                     2.05  U/UT/UTASHIRO/App-nup-2.05.tar.gz
+App::optex::up                     2.06  U/UT/UTASHIRO/App-nup-2.06.tar.gz
 App::optex::util                  undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
 App::optex::util::argv            undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
 App::optex::util::filter          undef  U/UT/UTASHIRO/App-optex-1.07.tar.gz
@@ -203133,7 +203133,7 @@ PDL::Demos::General               undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Demos::Gnuplot               undef  E/ET/ETJ/PDL-Graphics-Gnuplot-2.033.tar.gz
 PDL::Demos::GSL_CDF               undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
 PDL::Demos::GSL_RNG               undef  E/ET/ETJ/PDL-GSL-2.104.tar.gz
-PDL::Demos::ML                    0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
+PDL::Demos::ML                    0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::Demos::ML_Preprocess         undef  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.016.tar.gz
 PDL::Demos::OpenCV                undef  E/ET/ETJ/PDL-OpenCV-0.002.tar.gz
 PDL::Demos::Opt_QP                undef  E/ET/ETJ/PDL-Opt-QP-0.291.tar.gz
@@ -203361,7 +203361,7 @@ PDL::Matrix                         0.5  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::MatrixOps                    undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::Meschach                      0.03  E/EG/EGROSS/Meschach-0.03.tar.gz
 PDL::Minuit                       0.002  E/ET/ETJ/PDL-Minuit-0.002.tar.gz
-PDL::ML                           0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
+PDL::ML                           0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::A2A                      0.002  C/CJ/CJCOLLIER/PDL-ML-A2A-0.002.tar.gz
 PDL::ML::A2A::AgentCard           0.002  C/CJ/CJCOLLIER/PDL-ML-A2A-0.002.tar.gz
 PDL::ML::A2A::Client              0.002  C/CJ/CJCOLLIER/PDL-ML-A2A-0.002.tar.gz
@@ -203372,6 +203372,10 @@ PDL::ML::Agent::Context           0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.g
 PDL::ML::Agent::Loop              0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.gz
 PDL::ML::Agent::ToolRegistry      0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.gz
 PDL::ML::Agent::Trace             0.002  C/CJ/CJCOLLIER/PDL-ML-Agent-0.002.tar.gz
+PDL::ML::Cloud::BigQueryML        0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
+PDL::ML::Cloud::GCP               0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
+PDL::ML::Cloud::Pretrained        0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
+PDL::ML::Cloud::VertexAI          0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::DataLoader               0.003  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.003.tar.gz
 PDL::ML::Dataset                  0.003  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.003.tar.gz
 PDL::ML::Engine::LibTorch         0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
@@ -203383,24 +203387,28 @@ PDL::ML::Engine::MLPack           0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-MLPack-0.0
 PDL::ML::Engine::ONNX             0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-ONNX-0.018.tar.gz
 PDL::ML::Engine::TensorRT         0.015  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-0.015.tar.gz
 PDL::ML::Engine::TensorRT::EdgeLLM 0.016  C/CJ/CJCOLLIER/PDL-ML-Engine-TensorRT-EdgeLLM-0.016.tar.gz
-PDL::ML::Engine::Trivial          0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
+PDL::ML::Engine::Trivial          0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::Engine::XGBoost          0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-XGBoost-0.017.tar.gz
-PDL::ML::Gateway                  0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
-PDL::ML::Gateway::Cascade         0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
-PDL::ML::Gateway::Client          0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
-PDL::ML::Gateway::Router::Heuristic 0.016  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.016.tar.gz
+PDL::ML::Explain                  0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
+PDL::ML::Gateway                  0.017  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.017.tar.gz
+PDL::ML::Gateway::Cascade         0.017  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.017.tar.gz
+PDL::ML::Gateway::Client          0.017  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.017.tar.gz
+PDL::ML::Gateway::GeminiAdapter   0.017  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.017.tar.gz
+PDL::ML::Gateway::Router::Heuristic 0.017  C/CJ/CJCOLLIER/PDL-ML-Gateway-0.017.tar.gz
+PDL::ML::Guard                    0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::Hub                      0.015  C/CJ/CJCOLLIER/PDL-ML-Hub-0.015.tar.gz
 PDL::ML::MCP                      0.002  C/CJ/CJCOLLIER/PDL-ML-MCP-0.002.tar.gz
 PDL::ML::MCP::Client              0.002  C/CJ/CJCOLLIER/PDL-ML-MCP-0.002.tar.gz
 PDL::ML::MCP::Server              0.002  C/CJ/CJCOLLIER/PDL-ML-MCP-0.002.tar.gz
 PDL::ML::MCP::Transport::GRPC     0.002  C/CJ/CJCOLLIER/PDL-ML-MCP-0.002.tar.gz
 PDL::ML::Metrics                  0.016  C/CJ/CJCOLLIER/PDL-ML-Metrics-0.016.tar.gz
+PDL::ML::Monitor                  0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::NDArray                  0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar.gz
 PDL::ML::NDArray::Backend::CPU    0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar.gz
 PDL::ML::NDArray::Backend::LibTorch 0.017  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.017.tar.gz
 PDL::ML::NDArray::Dev             0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar.gz
 PDL::ML::Preprocess               0.016  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.016.tar.gz
-PDL::ML::Profile                  0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
+PDL::ML::Profile                  0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::Quantize                 0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
 PDL::ML::Quantize::AWQ            0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
 PDL::ML::Quantize::Calibrator     0.016  C/CJ/CJCOLLIER/PDL-ML-Quantize-0.016.tar.gz
@@ -203410,6 +203418,7 @@ PDL::ML::RAG                      0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
 PDL::ML::RAG::Pipeline            0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
 PDL::ML::RAG::Store               0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
 PDL::ML::RAG::VectorStore         0.017  C/CJ/CJCOLLIER/PDL-ML-RAG-0.017.tar.gz
+PDL::ML::Registry                 0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::Serve                    0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
 PDL::ML::Serve::Adapter::Gemini   0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
 PDL::ML::Serve::Adapter::OpenAI   0.017  C/CJ/CJCOLLIER/PDL-ML-Serve-0.017.tar.gz
@@ -203423,6 +203432,7 @@ PDL::ML::Transformers             0.002  C/CJ/CJCOLLIER/PDL-ML-Transformers-0.00
 PDL::ML::Transformers::AutoConfig 0.002  C/CJ/CJCOLLIER/PDL-ML-Transformers-0.002.tar.gz
 PDL::ML::Transformers::AutoProcessor 0.002  C/CJ/CJCOLLIER/PDL-ML-Transformers-0.002.tar.gz
 PDL::ML::Transformers::AutoTokenizer 0.002  C/CJ/CJCOLLIER/PDL-ML-Transformers-0.002.tar.gz
+PDL::ML::Tune                     0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 PDL::ML::Vector::FAISS            0.017  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.017.tar.gz
 PDL::ML::Vector::FAISS::Index     0.017  C/CJ/CJCOLLIER/PDL-ML-Vector-FAISS-0.017.tar.gz
 PDL::ML::Vision                   0.002  C/CJ/CJCOLLIER/PDL-ML-Vision-0.002.tar.gz
@@ -244592,7 +244602,7 @@ Test::Pcuke::StepDefinition       undef  C/CR/CRUSOE/Test-Pcuke-0.000006.tar.gz
 Test::Pcuke::World                undef  C/CR/CRUSOE/Test-Pcuke-0.000006.tar.gz
 Test::PDF                          0.01  S/ST/STEVAN/Test-PDF-0.01.tar.gz
 Test::PDL                          0.22  E/ET/ETJ/PDL-2.106.tar.gz
-Test::PDL::ML                     0.006  C/CJ/CJCOLLIER/PDL-ML-0.006.tar.gz
+Test::PDL::ML                     0.007  C/CJ/CJCOLLIER/PDL-ML-0.007.tar.gz
 Test::Perinci::CmdLine            1.484  P/PE/PERLANCAR/Test-Perinci-CmdLine-1.484.tar.gz
 Test::Perinci::Sub::Wrapper       0.853  P/PE/PERLANCAR/Perinci-Sub-Wrapper-0.853.tar.gz
 Test::Perinci::Tx::Manager        0.580  P/PE/PERLANCAR/Perinci-Tx-Manager-0.580.tar.gz
@@ -245894,8 +245904,8 @@ Text::ANSI::Highlight::IO         undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.
 Text::ANSI::Highlight::pandoc     undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
 Text::ANSI::Highlight::skylighting undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
 Text::ANSI::Highlight::sourcehighlight undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
-Text::ANSI::Image                  0.08  U/UT/UTASHIRO/Text-ANSI-Image-0.08.tar.gz
-Text::ANSI::Image::kitty          undef  U/UT/UTASHIRO/Text-ANSI-Image-0.08.tar.gz
+Text::ANSI::Image                  0.09  U/UT/UTASHIRO/Text-ANSI-Image-0.09.tar.gz
+Text::ANSI::Image::kitty          undef  U/UT/UTASHIRO/Text-ANSI-Image-0.09.tar.gz
 Text::ANSI::Printf                 2.08  U/UT/UTASHIRO/Text-ANSI-Printf-2.08.tar.gz
 Text::ANSI::Sed                    0.01  U/UT/UTASHIRO/App-ansised-0.01.tar.gz
 Text::ANSI::Tabs                   1.06  U/UT/UTASHIRO/Text-ANSI-Tabs-1.06.tar.gz
