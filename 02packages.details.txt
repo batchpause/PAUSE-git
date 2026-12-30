@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278170
-Last-Updated: Wed, 30 Dec 2026 12:54:43 GMT
+Last-Updated: Wed, 30 Dec 2026 13:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -216792,7 +216792,7 @@ re::engine::LPEG                   0.05  P/PE/PERRAD/re-engine-LPEG-0.05.tar.gz
 re::engine::Lua                    0.22  P/PE/PERRAD/re-engine-Lua-0.22.tar.gz
 re::engine::Oniguruma              0.05  G/GF/GFUJI/re-engine-Oniguruma-0.05.tar.gz
 re::engine::PCRE                   0.17  A/AV/AVAR/re-engine-PCRE-0.17.tar.gz
-re::engine::PCRE2                  0.17  R/RU/RURBAN/re-engine-PCRE2-0.17.tar.gz
+re::engine::PCRE2                  0.18  R/RU/RURBAN/re-engine-PCRE2-0.18.tar.gz
 re::engine::Plan9                  0.16  A/AV/AVAR/re-engine-Plan9-0.16.tar.gz
 re::engine::Plugin                 0.12  V/VP/VPIT/re-engine-Plugin-0.12.tar.gz
 re::engine::RE2                    0.18  D/DG/DGL/re-engine-RE2-0.18.tar.gz
