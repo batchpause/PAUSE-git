@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685535
+Line-Count:  685540
 Written-By:  PAUSE version 1.005
-Date:        Wed, 30 Dec 2026 15:42:20 GMT
+Date:        Wed, 30 Dec 2026 15:55:59 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -9114,6 +9114,7 @@ Amazon::S3::FastUploader::File,DQNEO,f
 Amazon::S3::Lite,BIGFOOT,f
 Amazon::S3::Lite::Constants,BIGFOOT,f
 Amazon::S3::Lite::Credentials,BIGFOOT,f
+Amazon::S3::Lite::Lifecycle,BIGFOOT,f
 Amazon::S3::Lite::Lock,BIGFOOT,f
 Amazon::S3::Lite::Lock::Guard,BIGFOOT,f
 Amazon::S3::Lite::Logger,BIGFOOT,f
@@ -14849,6 +14850,7 @@ App::APA,RWP,f
 App::ASCIIUtils,PERLANCAR,f
 App::AVR::Fuses,PEVANS,f
 App::AWS,BIGFOOT,f
+App::AWS::Native,BIGFOOT,f
 App::AYCABTU,INGY,f
 App::AYCABTU::OO,INGY,f
 App::Access2CSV,NHORNE,f
@@ -17073,6 +17075,7 @@ App::DzilUtils,PERLANCAR,f
 App::EANUtils,PERLANCAR,f
 App::EC2,BIGFOOT,f
 App::EC2::API::Tools,MICVU,f
+App::EC2::VPC,BIGFOOT,f
 App::EC2Cssh,JETEVE,f
 App::ECR,BIGFOOT,f
 App::ECS,BIGFOOT,f
@@ -17265,8 +17268,10 @@ App::FargateStack::Checker,BIGFOOT,f
 App::FargateStack::CloudTrail,BIGFOOT,f
 App::FargateStack::Constants,BIGFOOT,f
 App::FargateStack::CreateStack,BIGFOOT,f
+App::FargateStack::Image,BIGFOOT,f
 App::FargateStack::Init,BIGFOOT,f
 App::FargateStack::Logs,BIGFOOT,f
+App::FargateStack::Ownership,BIGFOOT,f
 App::FargateStack::Pod,BIGFOOT,f
 App::FargateStack::Route53,BIGFOOT,f
 App::Fasops,WANGQ,f

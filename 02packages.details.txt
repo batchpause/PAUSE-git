@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278183
-Last-Updated: Wed, 30 Dec 2026 15:41:02 GMT
+Line-Count:   278190
+Last-Updated: Wed, 30 Dec 2026 15:54:40 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8829,7 +8829,7 @@ App::Ack::Repository::Basic       undef  P/PE/PETDANCE/ack-1.96.tar.gz
 App::Ack::Resource                undef  P/PE/PETDANCE/ack-2.28.tar.gz
 App::Ack::Resource::Basic         undef  P/PE/PETDANCE/ack-2.16.tar.gz
 App::Ack::Resources               undef  P/PE/PETDANCE/ack-2.28.tar.gz
-App::ACM                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::ACM                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::AcmeCpanauthors              0.004  P/PE/PERLANCAR/App-AcmeCpanauthors-0.004.tar.gz
 App::Acmeman                       3.12  S/SG/SGRAY/App-Acmeman-3.12.tar.gz
 App::Acmeman::Apache::Layout      undef  S/SG/SGRAY/App-Acmeman-3.12.tar.gz
@@ -8995,7 +8995,7 @@ App::ape::test                    0.001  T/TE/TEODESIAN/App-Prove-Plugin-Elastic
 App::ape::update                  0.001  T/TE/TEODESIAN/App-Prove-Plugin-Elasticsearch-0.001.tar.gz
 App::Aphra                     0.002009  D/DA/DAVECROSS/App-Aphra-0.2.9.tar.gz
 App::Aphra::File                  undef  D/DA/DAVECROSS/App-Aphra-0.2.9.tar.gz
-App::ApplicationAutoscaling           0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::ApplicationAutoscaling           0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::AppSpec                     v0.7.0  T/TI/TINITA/App-AppSpec-v0.7.0.tar.gz
 App::AppSpec::Schema::Validator  v0.7.0  T/TI/TINITA/App-AppSpec-v0.7.0.tar.gz
 App::AppSpec::Spec               v0.7.0  T/TI/TINITA/App-AppSpec-v0.7.0.tar.gz
@@ -9100,7 +9100,8 @@ App::autotest::Test::Runner       0.006  G/GG/GGOLDBACH/App-autotest-0.006.tar.g
 App::autotest::Test::Runner::Result 0.006  G/GG/GGOLDBACH/App-autotest-0.006.tar.gz
 App::autotest::Test::Runner::Result::History 0.006  G/GG/GGOLDBACH/App-autotest-0.006.tar.gz
 App::AVR::Fuses                    0.01  P/PE/PEVANS/App-AVR-Fuses-0.01.tar.gz
-App::AWS                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::AWS                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::AWS::Native                      0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::AYCABTU                       0.13  I/IN/INGY/App-AYCABTU-0.13.tar.gz
 App::BackupPlan                0.000011  G/GC/GCHIAIA/App-BackupPlan-0.0.11.tar.gz
 App::BackupPlan::Policy        0.000011  G/GC/GCHIAIA/App-BackupPlan-0.0.11.tar.gz
@@ -9197,7 +9198,7 @@ App::Beeminder::Hook                0.1  L/LE/LETO/App-Beeminder-Hook-0.003.tar.
 App::BencherUtils                 0.245  P/PE/PERLANCAR/App-BencherUtils-0.245.tar.gz
 App::Benchmark                     2.00  M/MA/MARCEL/App-Benchmark-2.00.tar.gz
 App::Benchmark::Accessors          2.00  M/MA/MARCEL/App-Benchmark-Accessors-2.00.tar.gz
-App::BenchmarkRole                    0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::BenchmarkRole                    0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Bernard                       0.01  M/MA/MARNANEL/App-Bernard-0.01.tar.gz
 App::Bernard::Filetype::TextXGettextTranslation undef  M/MA/MARNANEL/App-Bernard-0.01.tar.gz
 App::Bernard::Magic::Fuzzaccept   undef  M/MA/MARNANEL/App-Bernard-0.01.tar.gz
@@ -9883,7 +9884,7 @@ App::clipbored                    undef  W/WO/WOLDRICH/App-clipbored-1.2.9.tar.g
 App::CLITestUtils                 0.002  P/PE/PERLANCAR/App-CLITestUtils-0.002.tar.gz
 App::cloc                          1.76  F/FI/FIBO/App-cloc-1.76.tar.gz
 App::cloudconvert                  0.01  V/VO/VOJ/App-cloudconvert-0.01.tar.gz
-App::CloudTrail                       0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::CloudTrail                       0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::ClusterSSH                   4.190  D/DU/DUNCS/App-ClusterSSH-4.19.tar.gz
 App::ClusterSSH::Base              4.19  D/DU/DUNCS/App-ClusterSSH-4.19.tar.gz
 App::ClusterSSH::Cluster           4.19  D/DU/DUNCS/App-ClusterSSH-4.19.tar.gz
@@ -10006,7 +10007,7 @@ App::colourhexdump::Formatter  1.000003  K/KE/KENTNL/App-colourhexdump-1.000003.
 App::colsummary                   0.060  T/TU/TULAMILI/App-colsummary-0.060.tar.gz
 App::column::run                  0.005  P/PE/PERLANCAR/App-column-run-0.005.tar.gz
 App::combinesheets             0.002014  T/TU/TULSOFT/App-combinesheets-0.2.14.tar.gz
-App::Command                          0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::Command                          0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Commando                     0.012  O/OD/ODYNIEC/App-Commando-0.012.tar.gz
 App::Commando::Command            0.012  O/OD/ODYNIEC/App-Commando-0.012.tar.gz
 App::Commando::Logger             0.012  O/OD/ODYNIEC/App-Commando-0.012.tar.gz
@@ -10721,10 +10722,11 @@ App::Easer::V2::Command::Help     2.016  P/PO/POLETTIX/App-Easer-2.016.tar.gz
 App::Easer::V2::Command::Tree     2.016  P/PO/POLETTIX/App-Easer-2.016.tar.gz
 App::easyDifferentialGeneCoexpressionWrapper 1  A/AA/AALAMEER/App-easyDifferentialGeneCoexpressionWrapper-1.tar.gz
 App::EbookUtils                   0.003  P/PE/PERLANCAR/App-EbookUtils-0.003.tar.gz
-App::EC2                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::EC2                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::EC2::VPC                         0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::EC2Cssh                      0.007  J/JE/JETEVE/App-EC2Cssh-0.007.tar.gz
-App::ECR                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::ECS                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::ECR                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::ECS                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Edge                          0.03  B/BA/BAYASHI/App-Edge-0.03.tar.gz
 App::EditorTools                   1.00  M/MG/MGRIMES/App-EditorTools-1.00.tar.gz
 App::EditorTools::Command::InstallEmacs 1.00  M/MG/MGRIMES/App-EditorTools-1.00.tar.gz
@@ -10736,7 +10738,7 @@ App::EditorTools::Command::RenameVariable 1.00  M/MG/MGRIMES/App-EditorTools-1.0
 App::EditorTools::CommandBase::Install 1.00  M/MG/MGRIMES/App-EditorTools-1.00.tar.gz
 App::Eduard                    0.001002  M/MG/MGV/App-Eduard-0.001002.tar.gz
 App::efm_perl                    v1.2.1  D/DE/DELPHINUS/App-efm_perl-1.2.1.tar.gz
-App::EFS                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::EFS                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Egaz                        v0.2.9  W/WA/WANGQ/App-Egaz-0.2.9.tar.gz
 App::Egaz::Command::blastlink     undef  W/WA/WANGQ/App-Egaz-0.2.9.tar.gz
 App::Egaz::Command::blastmatch    undef  W/WA/WANGQ/App-Egaz-0.2.9.tar.gz
@@ -10775,7 +10777,7 @@ App::ElasticSearch::Utilities::QueryString::Ranges 9.1  B/BL/BLHOTSKY/App-Elasti
 App::ElasticSearch::Utilities::QueryString::Text 9.1  B/BL/BLHOTSKY/App-ElasticSearch-Utilities-9.1.tar.gz
 App::ElasticSearch::Utilities::QueryString::Underscored 9.1  B/BL/BLHOTSKY/App-ElasticSearch-Utilities-9.1.tar.gz
 App::ElasticSearch::Utilities::VersionHacks 9.1  B/BL/BLHOTSKY/App-ElasticSearch-Utilities-9.1.tar.gz
-App::ElbV2                            0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::ElbV2                            0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Elog                          0.08  J/JA/JACOBG/App-Elog-0.08.tar.gz
 App::elsquid                      undef  S/SA/SALVOR/App-elsquid-0.15.tar.gz
 App::EmacsLockfileUtils           0.001  P/PE/PERLANCAR/App-EmacsLockfileUtils-0.001.tar.gz
@@ -10833,7 +10835,7 @@ App::EvalServerAdvanced::Seccomp::Plugin::Constants::POSIX 0.024  S/SI/SIMCOP/Ap
 App::EvalServerAdvanced::Seccomp::Plugin::ExecWrapper 0.024  S/SI/SIMCOP/App-EvalServerAdvanced-0.024.tar.gz
 App::EvalServerAdvanced::Seccomp::Profile 0.024  S/SI/SIMCOP/App-EvalServerAdvanced-0.024.tar.gz
 App::EvalServerAdvanced::Seccomp::Syscall 0.024  S/SI/SIMCOP/App-EvalServerAdvanced-0.024.tar.gz
-App::Events                           0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::Events                           0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::EventStreamr                   0.5  T/TE/TECHMAN/App-EventStreamr-0.5.tar.gz
 App::EventStreamr::Config           0.5  T/TE/TECHMAN/App-EventStreamr-0.5.tar.gz
 App::EventStreamr::Devices          0.5  T/TE/TECHMAN/App-EventStreamr-0.5.tar.gz
@@ -10870,34 +10872,36 @@ App::expskip                      0.114  T/TU/TULAMILI/App-expskip-0.114.tar.gz
 App::ExtractCPANModulesFromHTML    0.01  P/PE/PERLANCAR/App-ExtractCPANModulesFromHTML-0.01.tar.gz
 App::ExtractDate                  0.004  P/PE/PERLANCAR/App-ExtractDate-0.004.tar.gz
 App::FakeCDN                       0.01  S/SO/SONGMU/App-FakeCDN-0.01.tar.gz
-App::FargateStack               v1.0.50  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Autoscaling        0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::AutoscalingConfig  0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder            0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::Autoscaling 0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::Certificate 0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::Cluster   0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::EFS       0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::Events    0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::HTTPService 0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::IAM       0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::LogGroup  0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::S3Bucket  0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::Secrets   0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::SecurityGroup 0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::Service   0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::SQSQueue  0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::TaskDefinition 0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::Utils     0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Builder::WafV2     0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Checker            0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::CloudTrail         0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Constants          0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::CreateStack        0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Init         v1.0.50  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Logs               0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Pod                0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
-App::FargateStack::Route53            0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::FargateStack                 1.1.2  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Autoscaling        0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::AutoscalingConfig  0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder            0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::Autoscaling 0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::Certificate 0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::Cluster   0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::EFS       0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::Events    0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::HTTPService 0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::IAM       0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::LogGroup  0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::S3Bucket  0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::Secrets   0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::SecurityGroup 0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::Service   0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::SQSQueue  0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::TaskDefinition 0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::Utils     0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Builder::WafV2     0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Checker            0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::CloudTrail         0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Constants          0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::CreateStack        0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Image              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Init           1.1.2  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Logs               0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Ownership          0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Pod                0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
+App::FargateStack::Route53            0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Fasops                      v0.6.4  W/WA/WANGQ/App-Fasops-0.6.4.tar.gz
 App::Fasops::Command::axt2fas     undef  W/WA/WANGQ/App-Fasops-0.6.4.tar.gz
 App::Fasops::Command::check       undef  W/WA/WANGQ/App-Fasops-0.6.4.tar.gz
@@ -11875,7 +11879,7 @@ App::I18N::Web::Declare           undef  C/CO/CORNELIUS/App-I18N-0.034.tar.gz
 App::I18N::Web::Handler           undef  C/CO/CORNELIUS/App-I18N-0.034.tar.gz
 App::I18N::Web::Handler::API      undef  C/CO/CORNELIUS/App-I18N-0.034.tar.gz
 App::I18N::Web::View              undef  C/CO/CORNELIUS/App-I18N-0.034.tar.gz
-App::IAM                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::IAM                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Icli                          0.48  D/DE/DERF/App-Icli-0.48.tar.gz
 App::id3shit                      undef  W/WO/WOLDRICH/App-id3shit-2.64.tar.gz
 App::idxdb                        0.008  P/PE/PERLANCAR/App-idxdb-0.008.tar.gz
@@ -12539,7 +12543,7 @@ App::logcat_format                undef  V/VI/VICHOU/App-logcat_format-0.06.tar.
 App::LogChannel                    3666  S/SP/SPADKINS/App-Context-0.962.tar.gz
 App::LogGerUtils                  0.002  P/PE/PERLANCAR/App-LogGerUtils-0.002.tar.gz
 App::loggrep                      0.002  D/DF/DFH/App-loggrep-0.002.tar.gz
-App::Logs                             0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::Logs                             0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::LogStats                     0.091  B/BA/BAYASHI/App-LogStats-0.091.tar.gz
 App::lookup                        0.06  S/SY/SYALTUT/App-lookup-0.06.tar.gz
 App::Lorem::Tickit                 0.01  S/SK/SKIM/App-Lorem-Tickit-0.01.tar.gz
@@ -15271,7 +15275,7 @@ App::RoboBot::Type::String        4.004  J/JS/JSIME/App-RoboBot-4.004.tar.gz
 App::RoboBot::Type::Symbol        4.004  J/JS/JSIME/App-RoboBot-4.004.tar.gz
 App::RoboBot::Type::Vector        4.004  J/JS/JSIME/App-RoboBot-4.004.tar.gz
 App::RoboBot::TypeFactory         4.004  J/JS/JSIME/App-RoboBot-4.004.tar.gz
-App::Route53                          0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::Route53                          0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::RouterColorizer           1.242880  J/JM/JMASLAK/App-RouterColorizer-1.242880.tar.gz
 App::rpgrep                       0.002  P/PE/PERLANCAR/App-rpgrep-0.002.tar.gz
 App::RPi::EnvUI                    0.30  S/ST/STEVEB/App-RPi-EnvUI-0.30.tar.gz
@@ -15321,7 +15325,7 @@ App::RunCron::Reporter::Stdout    undef  S/SO/SONGMU/App-RunCron-0.08.tar.gz
 App::runscript                   v1.0.2  S/SV/SVW/App-runscript-1.0.2.tar.gz
 App::RunStopRun                    0.09  G/GR/GRAY/App-RunStopRun-0.09.tar.gz
 App::s2p                          1.004  L/LE/LEONT/App-s2p-1.004.tar.gz
-App::S3Api                            0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::S3Api                            0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::safer                        0.003  P/PE/PERLANCAR/App-safer-0.003.tar.gz
 App::SahUtils                     0.485  P/PE/PERLANCAR/App-SahUtils-0.485.tar.gz
 App::saikoro                      0.300  T/TU/TULAMILI/App-saikoro-0.300.tar.gz
@@ -15550,7 +15554,7 @@ App::sdview::Parser::Pod           0.20  P/PE/PEVANS/App-sdview-0.20.tar.gz
 App::sdview::Style                 0.20  P/PE/PEVANS/App-sdview-0.20.tar.gz
 App::Seacan                      v0.1.0  G/GU/GUGOD/App-Seacan-0.1.0.tar.gz
 App::Search::BackPAN               0.06  M/MA/MANWAR/App-Search-BackPAN-0.06.tar.gz
-App::SecretsManager                   0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::SecretsManager                   0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Security                     undef  S/SP/SPADKINS/App-Context-0.01.tar.gz
 App::SeismicUnixGui            0.088000  G/GL/GLLORE/App-SeismicUnixGui-0.88.0.tar.gz
 App::SeismicUnixGui::big_streams::check 0.000002  G/GL/GLLORE/App-SeismicUnixGui-0.88.0.tar.gz
@@ -16767,7 +16771,7 @@ App::Sqitch::X                 1.006001  D/DW/DWHEELER/App-Sqitch-v1.6.1.tar.gz
 App::SQLiteCounterSimpleUtils     0.002  P/PE/PERLANCAR/App-SQLiteCounterSimpleUtils-0.002.tar.gz
 App::SQLiteKeyValueStoreSimpleUtils 0.002  P/PE/PERLANCAR/App-SQLiteKeyValueStoreSimpleUtils-0.002.tar.gz
 App::SQLiteUtils                  0.006  P/PE/PERLANCAR/App-SQLiteUtils-0.006.tar.gz
-App::SQS                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::SQS                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Sque                         0.010  W/WW/WWOLF/Sque-0.010.tar.gz
 App::Sque::Command::send          0.010  W/WW/WWOLF/Sque-0.010.tar.gz
 App::Sque::Command::work          0.010  W/WW/WWOLF/Sque-0.010.tar.gz
@@ -16816,7 +16820,7 @@ App::streamfinder                 0.003  P/PE/PERLANCAR/App-streamfinder-0.003.t
 App::StringQueryToRegexpUtils     0.001  P/PE/PERLANCAR/App-StringQueryToRegexpUtils-0.001.tar.gz
 App::StringUtilRangeUtils         0.002  P/PE/PERLANCAR/App-StringUtilRangeUtils-0.002.tar.gz
 App::StringWildcardUtils          0.001  P/PE/PERLANCAR/App-StringWildcardUtils-0.001.tar.gz
-App::STS                              0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::STS                              0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::subsort                      0.052  P/PE/PERLANCAR/App-subsort-0.052.tar.gz
 App::SubtitleUtils                0.014  P/PE/PERLANCAR/App-SubtitleUtils-0.014.tar.gz
 App::summ                         0.001  P/PE/PERLANCAR/App-summ-0.001.tar.gz
@@ -17324,7 +17328,7 @@ App::VW::Setup                    undef  B/BE/BEPPU/App-VW-0.02.tar.gz
 App::VW::Start                    undef  B/BE/BEPPU/App-VW-0.02.tar.gz
 App::VW::Stop                     undef  B/BE/BEPPU/App-VW-0.02.tar.gz
 App::Waf                           0.08  O/OR/ORANGE/App-Waf-0.08.tar.gz
-App::WafV2                            0  B/BI/BIGFOOT/App-FargateStack-1.0.50.tar.gz
+App::WafV2                            0  B/BI/BIGFOOT/App-FargateStack-1.1.2.tar.gz
 App::Wallflower                   1.015  B/BO/BOOK/App-Wallflower-1.015.tar.gz
 App::War                           0.05  J/JT/JTRAMMELL/App-War-0.05.tar.gz
 App::watchdiff                    undef  U/UT/UTASHIRO/App-sdif-4.50.tar.gz
@@ -48254,11 +48258,11 @@ Config::Model::Backend::IniFile   2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Backend::Json      2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Backend::Master::Other undef  D/DD/DDUMONT/Config-Model-Itself-2.034.tar.gz
 Config::Model::Backend::MasterModel undef  D/DD/DDUMONT/Config-Model-Itself-2.034.tar.gz
-Config::Model::Backend::OpenSsh::Role::MatchBlock 2.010002001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.2.1.tar.gz
-Config::Model::Backend::OpenSsh::Role::Reader 2.010002001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.2.1.tar.gz
-Config::Model::Backend::OpenSsh::Role::Writer 2.010002001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.2.1.tar.gz
-Config::Model::Backend::OpenSsh::Ssh 2.010002001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.2.1.tar.gz
-Config::Model::Backend::OpenSsh::Sshd 2.010002001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.2.1.tar.gz
+Config::Model::Backend::OpenSsh::Role::MatchBlock 2.010006001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.6.1.tar.gz
+Config::Model::Backend::OpenSsh::Role::Reader 2.010006001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.6.1.tar.gz
+Config::Model::Backend::OpenSsh::Role::Writer 2.010006001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.6.1.tar.gz
+Config::Model::Backend::OpenSsh::Ssh 2.010006001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.6.1.tar.gz
+Config::Model::Backend::OpenSsh::Sshd 2.010006001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.6.1.tar.gz
 Config::Model::Backend::PerlFile  2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Backend::PlainFile 2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Backend::ShellVar  2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
@@ -48312,7 +48316,7 @@ Config::Model::ListId             2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Loader             2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Node               2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::ObjTreeScanner     2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
-Config::Model::OpenSsh         2.010002001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.2.1.tar.gz
+Config::Model::OpenSsh         2.010006001  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.6.1.tar.gz
 Config::Model::Report             2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Role::ComputeFunction 2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
 Config::Model::Role::Constants    2.171  D/DD/DDUMONT/Config-Model-2.171.tar.gz
@@ -142144,6 +142148,9 @@ Math::RiceMath::AstroObs::FFI     undef  K/KE/KEVINRICE/Math-RiceMath-AstroObs-v
 Math::RiceMath::AstroObs::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-AstroObs-v0.1.2.tar.gz
 Math::RiceMath::AstroObs::FFI::Line32 undef  K/KE/KEVINRICE/Math-RiceMath-AstroObs-v0.1.2.tar.gz
 Math::RiceMath::AstroObs::FFI::Line64 undef  K/KE/KEVINRICE/Math-RiceMath-AstroObs-v0.1.2.tar.gz
+Math::RiceMath::Beams          0.002000  K/KE/KEVINRICE/Math-RiceMath-Beams-v0.2.0.tar.gz
+Math::RiceMath::Beams::Error      undef  K/KE/KEVINRICE/Math-RiceMath-Beams-v0.2.0.tar.gz
+Math::RiceMath::Beams::FFI        undef  K/KE/KEVINRICE/Math-RiceMath-Beams-v0.2.0.tar.gz
 Math::RiceMath::Cgt            0.001002  K/KE/KEVINRICE/Math-RiceMath-Cgt-v0.1.2.tar.gz
 Math::RiceMath::Cgt::Dyadic    0.001002  K/KE/KEVINRICE/Math-RiceMath-Cgt-v0.1.2.tar.gz
 Math::RiceMath::Cgt::Error     0.001002  K/KE/KEVINRICE/Math-RiceMath-Cgt-v0.1.2.tar.gz
@@ -172225,7 +172232,7 @@ ParseCron                          0.02  E/EL/ELOHMROW/ParseCron-0.02.tar.gz
 ParseDate                         undef  M/MU/MUIR/scripts/frogbak.tar.gz
 ParseEmptyTagsTest                undef  T/TJ/TJBYRNE/Test-C2FIT-0.08.tar.gz
 ParseEmptyTagsTest2               undef  T/TJ/TJBYRNE/Test-C2FIT-0.08.tar.gz
-ParseMan                          undef  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.2.1.tar.gz
+ParseMan                          undef  D/DD/DDUMONT/Config-Model-OpenSsh-2.10.6.1.tar.gz
 Parser::AAMVA::License             0.55  C/CU/CURTEVANS/Parser-AAMVA-License-0.55.tar.gz
 Parser::Combinators                0.05  A/AN/ANDARA/Parser-Combinators-0.05.tar.gz
 Parser::FIT                         0.1  G/GH/GHANDI/Parser-FIT-0.1.tar.gz
@@ -220289,7 +220296,7 @@ RT::Action::NotifyAtTicketLevelAsComment undef  T/TS/TSIBLEY/RT-Extension-Notify
 RT::Action::NotifyGroup            0.02  R/RU/RUZ/RT-Action-NotifyGroup-0.02.tar.gz
 RT::Action::NotifyGroupAsComment   0.01  R/RU/RUZ/RT-Action-NotifyGroup-0.02.tar.gz
 RT::Action::NotifyOwners          undef  I/ID/IDN/RT-Extension-NotifyOwners-0.02.tar.gz
-RT::Action::OwnerAwayReassign     undef  F/FI/FIREFART/RT-Extension-AwayMode-0.05.tar.gz
+RT::Action::OwnerAwayReassign     undef  F/FI/FIREFART/RT-Extension-AwayMode-0.06.tar.gz
 RT::Action::ParseACNS             undef  A/AL/ALEXMV/RT-Extension-ACNS-1.00.tar.gz
 RT::Action::PushoverNotify        undef  R/RI/RINGERC/RT/Extension/PushoverNotify/RT-Extension-PushoverNotify-0.01.tar.gz
 RT::Action::ReassignOwner         undef  F/FA/FALCONE/RT-Extension-ReassignOwner-0.01.tar.gz
@@ -220367,7 +220374,7 @@ RT::Condition::NotStartedInBusinessHours 0.3  B/BH/BHEISIG/RT-Condition-NotStart
 RT::Condition::OnAbandoned        undef  F/FA/FALCONE/RT-Condition-OwnershipChanges-0.01.tar.gz
 RT::Condition::OnOwned            undef  F/FA/FALCONE/RT-Condition-OwnershipChanges-0.01.tar.gz
 RT::Condition::Owner              undef  T/TS/TSIBLEY/RT-Extension-NotifyBasedOnOwnership-0.01.tar.gz
-RT::Condition::OwnerAway          undef  F/FI/FIREFART/RT-Extension-AwayMode-0.05.tar.gz
+RT::Condition::OwnerAway          undef  F/FI/FIREFART/RT-Extension-AwayMode-0.06.tar.gz
 RT::Condition::OwnershipChanges    0.01  F/FA/FALCONE/RT-Condition-OwnershipChanges-0.01.tar.gz
 RT::Condition::RequestorReply     undef  B/BP/BPS/RT-Extension-HelpDesk-1.00.tar.gz
 RT::Condition::SLA                undef  A/AL/ALEXMV/RT-Extension-SLA-1.04.tar.gz
@@ -220438,7 +220445,7 @@ RT::Extension::AutomaticAssignment::Filter::MemberOfRole undef  B/BP/BPS/RT-Exte
 RT::Extension::AutomaticAssignment::Filter::UserDefined undef  B/BP/BPS/RT-Extension-AutomaticAssignment-2.00.tar.gz
 RT::Extension::AutomaticAssignment::Filter::WorkSchedule undef  B/BP/BPS/RT-Extension-AutomaticAssignment-2.00.tar.gz
 RT::Extension::AutomaticAssignment::Test undef  B/BP/BPS/RT-Extension-AutomaticAssignment-2.00.tar.gz
-RT::Extension::AwayMode            0.05  F/FI/FIREFART/RT-Extension-AwayMode-0.05.tar.gz
+RT::Extension::AwayMode            0.06  F/FI/FIREFART/RT-Extension-AwayMode-0.06.tar.gz
 RT::Extension::AWS::Assets         0.11  B/BP/BPS/RT-Extension-AWS-Assets-0.11.tar.gz
 RT::Extension::BecomeUser          0.02  M/MB/MBP/RT-Extension-BecomeUser-1.01.tar.gz
 RT::Extension::BooleanCustomField  0.05  G/GI/GIBUS/RT-Extension-BooleanCustomField-0.05.tar.gz
