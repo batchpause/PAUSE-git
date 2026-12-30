@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685491
+Line-Count:  685498
 Written-By:  PAUSE version 1.005
-Date:        Wed, 30 Dec 2026 09:29:11 GMT
+Date:        Wed, 30 Dec 2026 09:41:56 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -553206,6 +553206,13 @@ Perl::Standalone::Native::CLI,SKAJI,f
 Perl::Standalone::Native::Image,SKAJI,f
 Perl::Standalone::Native::Memfd,SKAJI,f
 Perl::Standalone::Native::Windows,SKAJI,f
+Perl::Standalone::QRCode,SKAJI,f
+Perl::Standalone::QRCode::Decoder::darwin_arm64,SKAJI,f
+Perl::Standalone::QRCode::Decoder::linux_amd64,SKAJI,f
+Perl::Standalone::QRCode::Decoder::linux_arm64,SKAJI,f
+Perl::Standalone::QRCode::Encoder::darwin_arm64,SKAJI,f
+Perl::Standalone::QRCode::Encoder::linux_amd64,SKAJI,f
+Perl::Standalone::QRCode::Encoder::linux_arm64,SKAJI,f
 Perl::Strip,MLEHMANN,f
 Perl::Stripper,PERLANCAR,f
 Perl::Structure,JJNAPIORK,c
