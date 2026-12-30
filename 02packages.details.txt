@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278124
-Last-Updated: Wed, 30 Dec 2026 03:54:54 GMT
+Last-Updated: Wed, 30 Dec 2026 04:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -218407,7 +218407,7 @@ Rex::Interface::Connection::Base v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Connection::Fake v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Connection::HTTP v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Connection::HTTPS v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
-Rex::Interface::Connection::LibSSH 0.007  G/GE/GETTY/Rex-LibSSH-0.007.tar.gz
+Rex::Interface::Connection::LibSSH 0.008  G/GE/GETTY/Rex-LibSSH-0.008.tar.gz
 Rex::Interface::Connection::Local v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Connection::OpenSSH v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Connection::SSH v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
@@ -218415,7 +218415,7 @@ Rex::Interface::Exec            v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Exec::Base      v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Exec::HTTP      v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Exec::IOReader  v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
-Rex::Interface::Exec::LibSSH      0.007  G/GE/GETTY/Rex-LibSSH-0.007.tar.gz
+Rex::Interface::Exec::LibSSH      0.008  G/GE/GETTY/Rex-LibSSH-0.008.tar.gz
 Rex::Interface::Exec::Local     v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Exec::OpenSSH   v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Exec::SSH       v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
@@ -218426,7 +218426,7 @@ Rex::Interface::Executor::Default v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::File            v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::File::Base      v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::File::HTTP      v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
-Rex::Interface::File::LibSSH      0.007  G/GE/GETTY/Rex-LibSSH-0.007.tar.gz
+Rex::Interface::File::LibSSH      0.008  G/GE/GETTY/Rex-LibSSH-0.008.tar.gz
 Rex::Interface::File::Local     v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::File::OpenSSH   v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::File::SSH       v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
@@ -218434,7 +218434,7 @@ Rex::Interface::File::Sudo      v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Fs              v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Fs::Base        v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Fs::HTTP        v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
-Rex::Interface::Fs::LibSSH        0.007  G/GE/GETTY/Rex-LibSSH-0.007.tar.gz
+Rex::Interface::Fs::LibSSH        0.008  G/GE/GETTY/Rex-LibSSH-0.008.tar.gz
 Rex::Interface::Fs::Local       v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Fs::OpenSSH     v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Interface::Fs::SSH         v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
@@ -218499,7 +218499,7 @@ Rex::JobControl::Mojolicious::Plugin::User 0.018000  J/JF/JFRIED/Rex-JobControl-
 Rex::JobControl::Nodes         0.018000  J/JF/JFRIED/Rex-JobControl-0.18.0.tar.gz
 Rex::JobControl::Project       0.018000  J/JF/JFRIED/Rex-JobControl-0.18.0.tar.gz
 Rex::JobControl::Rexfile       0.018000  J/JF/JFRIED/Rex-JobControl-0.18.0.tar.gz
-Rex::LibSSH                       0.007  G/GE/GETTY/Rex-LibSSH-0.007.tar.gz
+Rex::LibSSH                       0.008  G/GE/GETTY/Rex-LibSSH-0.008.tar.gz
 Rex::Logger                     v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Notify                     v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Output                     v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
