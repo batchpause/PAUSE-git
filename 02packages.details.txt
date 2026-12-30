@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278128
-Last-Updated: Wed, 30 Dec 2026 06:29:02 GMT
+Line-Count:   278134
+Last-Updated: Wed, 30 Dec 2026 06:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -67263,6 +67263,12 @@ Devel::PerlySense::Project       0.0223  J/JO/JOHANL/Devel-PerlySense-0.0223.tar
 Devel::PerlySense::Project::Unknown 0.0223  J/JO/JOHANL/Devel-PerlySense-0.0223.tar.gz
 Devel::PerlySense::Util          0.0223  J/JO/JOHANL/Devel-PerlySense-0.0223.tar.gz
 Devel::PerlySense::Util::Log     0.0223  J/JO/JOHANL/Devel-PerlySense-0.0223.tar.gz
+Devel::Pinpoint                  v0.0.1  K/KF/KFLY/Devel-Pinpoint-v0.0.1.tar.gz
+Devel::Pinpoint::Concatenation    undef  K/KF/KFLY/Devel-Pinpoint-v0.0.1.tar.gz
+Devel::Pinpoint::Dereference      undef  K/KF/KFLY/Devel-Pinpoint-v0.0.1.tar.gz
+Devel::Pinpoint::Function         undef  K/KF/KFLY/Devel-Pinpoint-v0.0.1.tar.gz
+Devel::Pinpoint::Source           undef  K/KF/KFLY/Devel-Pinpoint-v0.0.1.tar.gz
+Devel::Pinpoint::Value            undef  K/KF/KFLY/Devel-Pinpoint-v0.0.1.tar.gz
 Devel::PL_origargv                0.004  T/TO/TOBYINK/Devel-PL_origargv-0.004.tar.gz
 Devel::Platform::Info              1.00  B/BA/BARBIE/Devel-Platform-Info-1.00.tar.gz
 Devel::Platform::Info::BeOS        1.00  B/BA/BARBIE/Devel-Platform-Info-1.00.tar.gz
