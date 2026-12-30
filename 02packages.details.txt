@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278151
-Last-Updated: Wed, 30 Dec 2026 11:41:01 GMT
+Line-Count:   278154
+Last-Updated: Wed, 30 Dec 2026 12:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -142371,10 +142371,11 @@ Math::RiceMath::FluidTwophase::FFI undef  K/KE/KEVINRICE/Math-RiceMath-FluidTwop
 Math::RiceMath::FluidTwophase::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-FluidTwophase-v0.1.2.tar.gz
 Math::RiceMath::FluidTwophase::FFI::Phases undef  K/KE/KEVINRICE/Math-RiceMath-FluidTwophase-v0.1.2.tar.gz
 Math::RiceMath::FluidTwophase::FFI::PhasesF32 undef  K/KE/KEVINRICE/Math-RiceMath-FluidTwophase-v0.1.2.tar.gz
-Math::RiceMath::Frame          0.001002  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1.2.tar.gz
-Math::RiceMath::Frame::Error      undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1.2.tar.gz
-Math::RiceMath::Frame::FFI        undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1.2.tar.gz
-Math::RiceMath::Frame::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1.2.tar.gz
+Math::RiceMath::Frame          0.002000  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.2.0.tar.gz
+Math::RiceMath::Frame::Error      undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.2.0.tar.gz
+Math::RiceMath::Frame::FFI        undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.2.0.tar.gz
+Math::RiceMath::Frame::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.2.0.tar.gz
+Math::RiceMath::Frame::UncertainTable 0.002000  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.2.0.tar.gz
 Math::RiceMath::GraphInvariants 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
 Math::RiceMath::GraphInvariants::Charpoly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
 Math::RiceMath::GraphInvariants::Chromatic 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
@@ -274162,6 +274163,8 @@ XML::LibXML::jQuery                0.08  C/CA/CAFEGRATZ/XML-LibXML-jQuery-0.08.t
 XML::LibXML::LazyBuilder           0.08  T/TO/TORU/XML-LibXML-LazyBuilder-0.08.tar.gz
 XML::LibXML::LazyMatcher           0.02  T/TO/TORU/XML-LibXML-LazyMatcher-0.02.tar.gz
 XML::LibXML::Literal             2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz
+XML::LibXML::MoreFunctions         0.03  P/PH/PHILOU/XML-LibXML-MoreFunctions-0.03.tar.gz
+XML::LibXML::MoreFunctions::Regexp undef  P/PH/PHILOU/XML-LibXML-MoreFunctions-0.03.tar.gz
 XML::LibXML::NamedNodeMap        2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz
 XML::LibXML::Namespace           2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz
 XML::LibXML::Node                2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz

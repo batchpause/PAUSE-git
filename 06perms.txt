@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685500
+Line-Count:  685503
 Written-By:  PAUSE version 1.005
-Date:        Wed, 30 Dec 2026 11:17:44 GMT
+Date:        Wed, 30 Dec 2026 12:17:33 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -382556,6 +382556,7 @@ Math::RiceMath::Frame,KEVINRICE,f
 Math::RiceMath::Frame::Error,KEVINRICE,f
 Math::RiceMath::Frame::FFI,KEVINRICE,f
 Math::RiceMath::Frame::FFI::Detail,KEVINRICE,f
+Math::RiceMath::Frame::UncertainTable,KEVINRICE,f
 Math::RiceMath::GraphInvariants,KEVINRICE,f
 Math::RiceMath::GraphInvariants::Charpoly,KEVINRICE,f
 Math::RiceMath::GraphInvariants::Chromatic,KEVINRICE,f
@@ -668657,6 +668658,8 @@ XML::LibXML::Literal,SHLOMIF,c
 XML::LibXML::Literal,SREZIC,c
 XML::LibXML::Literal,TIMBRODY,c
 XML::LibXML::Literal,TODDR,c
+XML::LibXML::MoreFunctions,PHILOU,f
+XML::LibXML::MoreFunctions::Regexp,PHILOU,f
 XML::LibXML::NamedNodeMap,MSERGEANT,c
 XML::LibXML::NamedNodeMap,PAJAS,c
 XML::LibXML::NamedNodeMap,PERIGRIN,f
