@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278149
-Last-Updated: Wed, 30 Dec 2026 10:41:01 GMT
+Line-Count:   278150
+Last-Updated: Wed, 30 Dec 2026 10:54:36 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -142562,22 +142562,23 @@ Math::RiceMath::Quad::FFI::Options undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1
 Math::RiceMath::Quad::FFI::Options32 undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
 Math::RiceMath::Quad::FFI::Rule   undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
 Math::RiceMath::Quad::FFI::Rule32 undef  K/KE/KEVINRICE/Math-RiceMath-Quad-v0.1.2.tar.gz
-Math::RiceMath::Roots          0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::Error   0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::Error::InvalidInput 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::Error::IterationLimit 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::Error::LibraryNotFound 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::Error::NonFiniteValue 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::Error::NoSignChange 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI     0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Bracket 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Bracket32 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Detail 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Detail32 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Options 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Options32 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Result 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
-Math::RiceMath::Roots::FFI::Result32 0.001002  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.1.2.tar.gz
+Math::RiceMath::Roots          0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::Error   0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::Error::InvalidInput 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::Error::IterationLimit 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::Error::LibraryNotFound 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::Error::NonFiniteValue 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::Error::NoSignChange 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::Error::Overflow 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI     0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Bracket 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Bracket32 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Detail 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Detail32 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Options 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Options32 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Result 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
+Math::RiceMath::Roots::FFI::Result32 0.002000  K/KE/KEVINRICE/Math-RiceMath-Roots-v0.2.0.tar.gz
 Math::RiceMath::Sampling       0.001002  K/KE/KEVINRICE/Math-RiceMath-Sampling-v0.1.2.tar.gz
 Math::RiceMath::Sampling::Error 0.001002  K/KE/KEVINRICE/Math-RiceMath-Sampling-v0.1.2.tar.gz
 Math::RiceMath::Sampling::FFI  0.001002  K/KE/KEVINRICE/Math-RiceMath-Sampling-v0.1.2.tar.gz
