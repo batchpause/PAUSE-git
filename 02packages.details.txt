@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278194
-Last-Updated: Wed, 30 Dec 2026 22:54:33 GMT
+Last-Updated: Wed, 30 Dec 2026 23:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -236719,7 +236719,7 @@ Sub::Recursive                     0.05  L/LO/LODIN/Sub-Recursive-0.05.tar.gz
 Sub::Regex                         0.02  X/XE/XERN/Sub-Regex-0.02.tar.gz
 Sub::Remove                        0.01  S/ST/STEVEB/Sub-Remove-0.01.tar.gz
 Sub::Replace                     v0.2.0  F/FE/FERREIRA/Sub-Replace-0.2.0.tar.gz
-Sub::Retry                         0.08  T/TO/TOKUHIROM/Sub-Retry-0.08.tar.gz
+Sub::Retry                         0.09  T/TO/TOKUHIROM/Sub-Retry-0.09.tar.gz
 Sub::ScopeFinalizer                0.02  H/HI/HIO/Sub-ScopeFinalizer-0.02.tar.gz
 Sub::Sequence                      0.03  B/BA/BAYASHI/Sub-Sequence-0.03.tar.gz
 Sub::Signatures                    0.21  O/OV/OVID/Sub-Signatures-0.21.tar.gz
