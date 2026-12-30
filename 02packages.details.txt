@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278100
-Last-Updated: Tue, 29 Dec 2026 23:17:01 GMT
+Line-Count:   278104
+Last-Updated: Wed, 30 Dec 2026 00:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -130780,6 +130780,10 @@ LiBot::Message                    undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
 LiBot::Provider::IRC              undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
 LiBot::Provider::Lingr            undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
 LiBot::Test::Handler              undef  T/TO/TOKUHIROM/LiBot-v0.0.3.tar.gz
+LibPerlRs::Cover                   0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
+LibPerlRs::Cover::Deparse          0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
+LibPerlRs::Cover::Ignore           0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
+LibPerlRs::Cover::Pod              0.02  H/HK/HKOBA/LibPerlRs-Cover-0.02.tar.gz
 Library::CallNumber::LC            0.23  D/DB/DBWELLS/Library-CallNumber-LC-0.23.tar.gz
 Libravatar::URL                    1.07  M/MS/MSCHWERN/Gravatar-URL-1.07.tar.gz
 LibreDTE::SDK                      0.03  D/DE/DELAF/LibreDTE-SDK-0.03.tar.gz
