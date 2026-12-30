@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278149
-Last-Updated: Wed, 30 Dec 2026 09:54:49 GMT
+Last-Updated: Wed, 30 Dec 2026 10:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -142374,24 +142374,24 @@ Math::RiceMath::Frame          0.001002  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1
 Math::RiceMath::Frame::Error      undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1.2.tar.gz
 Math::RiceMath::Frame::FFI        undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1.2.tar.gz
 Math::RiceMath::Frame::FFI::Detail undef  K/KE/KEVINRICE/Math-RiceMath-Frame-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Charpoly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Chromatic 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Error 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Error::InvalidInput 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Error::NoValue 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Families 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Graph 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Graph::Edges 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Independence 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::IntPoly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Matching 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Metric 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Poly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Spectrum 0.001002  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Trees undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::Tutte undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
-Math::RiceMath::GraphInvariants::TuttePoly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.1.2.tar.gz
+Math::RiceMath::GraphInvariants 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Charpoly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Chromatic 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Error 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Error::InvalidInput 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Error::NoValue 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Families 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Graph 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Graph::Edges 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Independence 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::IntPoly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Matching 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Metric 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Poly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Spectrum 0.002000  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Trees undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::Tutte undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
+Math::RiceMath::GraphInvariants::TuttePoly undef  K/KE/KEVINRICE/Math-RiceMath-GraphInvariants-v0.2.0.tar.gz
 Math::RiceMath::Gum            0.001002  K/KE/KEVINRICE/Math-RiceMath-Gum-v0.1.2.tar.gz
 Math::RiceMath::Gum::Budget    0.001002  K/KE/KEVINRICE/Math-RiceMath-Gum-v0.1.2.tar.gz
 Math::RiceMath::Gum::Combine   0.001002  K/KE/KEVINRICE/Math-RiceMath-Gum-v0.1.2.tar.gz
