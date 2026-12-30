@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278124
-Last-Updated: Wed, 30 Dec 2026 04:41:02 GMT
+Line-Count:   278127
+Last-Updated: Wed, 30 Dec 2026 04:54:38 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -218528,18 +218528,21 @@ Rex::PkgConf                    v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::PkgConf::Base              v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::PkgConf::Debian            v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Profiler                   v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
-Rex::Rancher                      0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Agent               0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Checksum            0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Cilium              0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Distribution        0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Distribution::K3s   0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Distribution::RKE2  0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::K8s                 0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Node                0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Options             0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Server              0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
-Rex::Rancher::Uninstall           0.004  G/GE/GETTY/Rex-Rancher-0.004.tar.gz
+Rex::Rancher                      0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Agent               0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Checksum            0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Cilium              0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Distribution        0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Distribution::K3s   0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Distribution::RKE2  0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Etcd                0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Etcd::SnapshotError 0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::ExitStatus          0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::K8s                 0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Node                0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Options             0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Server              0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
+Rex::Rancher::Uninstall           0.005  G/GE/GETTY/Rex-Rancher-0.005.tar.gz
 Rex::Report                     v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Report::Base               v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
 Rex::Report::YAML               v1.16.1  F/FE/FERKI/Rex-1.16.1.tar.gz
@@ -248951,7 +248954,7 @@ Time::List                         0.13  S/SA/SATOSIN/Time-List-0.13.tar.gz
 Time::List::Constant              undef  S/SA/SATOSIN/Time-List-0.13.tar.gz
 Time::List::Rows                   0.13  S/SA/SATOSIN/Time-List-0.13.tar.gz
 Time::List::Rows::Row              0.13  S/SA/SATOSIN/Time-List-0.13.tar.gz
-Time::Local                        1.35  D/DR/DROLSKY/Time-Local-1.35.tar.gz
+Time::Local                        1.36  D/DR/DROLSKY/Time-Local-1.36.tar.gz
 Time::Local::ISO8601              0.001  P/PE/PERLANCAR/Time-Local-ISO8601-0.001.tar.gz
 Time::Local::More                 0.002  P/PE/PERLANCAR/Time-Local-More-0.002.tar.gz
 Time::Local::TZ                    0.04  B/BA/BAMBR/Time-Local-TZ-0.04.tar.gz
