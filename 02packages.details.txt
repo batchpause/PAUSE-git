@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278191
-Last-Updated: Wed, 30 Dec 2026 16:17:02 GMT
+Last-Updated: Wed, 30 Dec 2026 16:29:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -8968,16 +8968,16 @@ App::annex_to_annex               0.008  S/SP/SPWHITTON/Git-Annex-0.008.tar.gz
 App::annex_to_annex_dropunused    0.008  S/SP/SPWHITTON/Git-Annex-0.008.tar.gz
 App::annex_to_annex_reinject      0.008  S/SP/SPWHITTON/Git-Annex-0.008.tar.gz
 App::ANSIColorUtils               0.011  P/PE/PERLANCAR/App-ANSIColorUtils-0.011.tar.gz
-App::ansicolumn                    2.02  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
-App::ansicolumn::Border           undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
-App::ansicolumn::Command          undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
-App::ansicolumn::default          undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
-App::ansicolumn::Document         undef  U/UT/UTASHIRO/App-ansicolumn-2.02.tar.gz
+App::ansicolumn                    2.03  U/UT/UTASHIRO/App-ansicolumn-2.03.tar.gz
+App::ansicolumn::Border           undef  U/UT/UTASHIRO/App-ansicolumn-2.03.tar.gz
+App::ansicolumn::Command          undef  U/UT/UTASHIRO/App-ansicolumn-2.03.tar.gz
+App::ansicolumn::default          undef  U/UT/UTASHIRO/App-ansicolumn-2.03.tar.gz
+App::ansicolumn::Document         undef  U/UT/UTASHIRO/App-ansicolumn-2.03.tar.gz
 App::ansiecho                      1.12  U/UT/UTASHIRO/App-ansiecho-1.12.tar.gz
 App::ansiecho::Util               undef  U/UT/UTASHIRO/App-ansiecho-1.12.tar.gz
 App::ansiexpand                    1.06  U/UT/UTASHIRO/App-ansiexpand-1.06.tar.gz
 App::ansifold                      1.43  U/UT/UTASHIRO/App-ansifold-1.43.tar.gz
-App::ansipic                       0.09  U/UT/UTASHIRO/Text-ANSI-Image-0.09.tar.gz
+App::ansipic                       0.10  U/UT/UTASHIRO/Text-ANSI-Image-0.10.tar.gz
 App::ansiprintf                    2.08  U/UT/UTASHIRO/Text-ANSI-Printf-2.08.tar.gz
 App::ansiprintf::Util             undef  U/UT/UTASHIRO/Text-ANSI-Printf-2.08.tar.gz
 App::ansised                       0.01  U/UT/UTASHIRO/App-ansised-0.01.tar.gz
@@ -245967,8 +245967,8 @@ Text::ANSI::Highlight::IO         undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.
 Text::ANSI::Highlight::pandoc     undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
 Text::ANSI::Highlight::skylighting undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
 Text::ANSI::Highlight::sourcehighlight undef  U/UT/UTASHIRO/Text-ANSI-Highlight-0.06.tar.gz
-Text::ANSI::Image                  0.09  U/UT/UTASHIRO/Text-ANSI-Image-0.09.tar.gz
-Text::ANSI::Image::kitty          undef  U/UT/UTASHIRO/Text-ANSI-Image-0.09.tar.gz
+Text::ANSI::Image                  0.10  U/UT/UTASHIRO/Text-ANSI-Image-0.10.tar.gz
+Text::ANSI::Image::kitty          undef  U/UT/UTASHIRO/Text-ANSI-Image-0.10.tar.gz
 Text::ANSI::Printf                 2.08  U/UT/UTASHIRO/Text-ANSI-Printf-2.08.tar.gz
 Text::ANSI::Sed                    0.01  U/UT/UTASHIRO/App-ansised-0.01.tar.gz
 Text::ANSI::Tabs                   1.06  U/UT/UTASHIRO/Text-ANSI-Tabs-1.06.tar.gz
