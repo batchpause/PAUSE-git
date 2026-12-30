@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278149
-Last-Updated: Wed, 30 Dec 2026 10:17:02 GMT
+Last-Updated: Wed, 30 Dec 2026 10:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -163832,7 +163832,7 @@ Net::uTorrent                      0.02  R/RA/RARBOX/Net-uTorrent-0.02.tar.gz
 Net::uTP                         v1.0.1  S/SA/SANKO/Net-uTP-v1.0.1.tar.gz
 Net::uTP::Manager                v1.0.1  S/SA/SANKO/Net-uTP-v1.0.1.tar.gz
 Net::uwsgi                          1.1  U/UN/UNBIT/Net-uwsgi-1.1.tar.gz
-Net::validMX                   2.006001  G/GB/GBECHIS/Net-validMX-2.6.1.tar.gz
+Net::validMX                   2.007000  G/GB/GBECHIS/Net-validMX-2.7.0.tar.gz
 Net::vCard                          0.1  J/JL/JLAWRENC/Net-vCard-0.5.tar.gz
 Net::vCard::ADR                   undef  J/JL/JLAWRENC/Net-vCard-0.5.tar.gz
 Net::Versa::Director           0.005000  A/AB/ABRAXXA/Net-Versa-Director-0.005000.tar.gz
