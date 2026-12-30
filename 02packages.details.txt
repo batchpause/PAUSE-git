@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278140
-Last-Updated: Wed, 30 Dec 2026 08:17:02 GMT
+Last-Updated: Wed, 30 Dec 2026 08:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -212804,8 +212804,8 @@ Process::SubProcess::Group        undef  B/BO/BODOLFO/Process-SubProcess-2.1.12.
 Process::SubProcess::Pool         undef  B/BO/BODOLFO/Process-SubProcess-2.1.12.tar.gz
 Process::Sudo                     1.001  R/RP/RPAUL/Process-Sudo-1.001.tar.gz
 Process::YAML                      0.04  S/SM/SMUELLER/Process-YAML-0.04.tar.gz
-Proch::N50                       v1.7.0  P/PR/PROCH/Proch-N50-1.7.0.tar.gz
-Proch::Seqfu                     v1.7.0  P/PR/PROCH/Proch-N50-1.7.0.tar.gz
+Proch::N50                        1.7.1  P/PR/PROCH/Proch-N50-1.7.1.tar.gz
+Proch::Seqfu                      1.7.1  P/PR/PROCH/Proch-N50-1.7.1.tar.gz
 Proclet                            0.35  K/KA/KAZEBURO/Proclet-0.35.tar.gz
 Proclet::Declare                  undef  K/KA/KAZEBURO/Proclet-0.35.tar.gz
 ProductShotAI::SiteKit         0.001000  B/BA/BAIWEI/ProductShotAI-SiteKit-0.1.0.tar.gz
