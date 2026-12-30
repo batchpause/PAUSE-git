@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278173
-Last-Updated: Wed, 30 Dec 2026 15:17:01 GMT
+Line-Count:   278183
+Last-Updated: Wed, 30 Dec 2026 15:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -142548,6 +142548,16 @@ Math::RiceMath::PlatesShells::FFI::Result5f32 undef  K/KE/KEVINRICE/Math-RiceMat
 Math::RiceMath::PlatesShells::FFI::Result5f64 undef  K/KE/KEVINRICE/Math-RiceMath-PlatesShells-v0.1.2.tar.gz
 Math::RiceMath::PlatesShells::FFI::ResultMomentsf32 undef  K/KE/KEVINRICE/Math-RiceMath-PlatesShells-v0.1.2.tar.gz
 Math::RiceMath::PlatesShells::FFI::ResultMomentsf64 undef  K/KE/KEVINRICE/Math-RiceMath-PlatesShells-v0.1.2.tar.gz
+Math::RiceMath::Qinfo          0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::Error   0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::Error::InvalidInput 0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::Error::LibraryNotFound 0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::Error::NoValue 0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::Error::NullPointer 0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::Error::Panic 0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::Error::UnknownError 0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::FFI     0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
+Math::RiceMath::Qinfo::FFI::Detail 0.002000  K/KE/KEVINRICE/Math-RiceMath-Qinfo-v0.2.0.tar.gz
 Math::RiceMath::Qmc            0.001002  K/KE/KEVINRICE/Math-RiceMath-Qmc-v0.1.2.tar.gz
 Math::RiceMath::Qmc::Error        undef  K/KE/KEVINRICE/Math-RiceMath-Qmc-v0.1.2.tar.gz
 Math::RiceMath::Qmc::FFI          undef  K/KE/KEVINRICE/Math-RiceMath-Qmc-v0.1.2.tar.gz

@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685522
+Line-Count:  685535
 Written-By:  PAUSE version 1.005
-Date:        Wed, 30 Dec 2026 15:18:21 GMT
+Date:        Wed, 30 Dec 2026 15:42:20 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -382341,6 +382341,9 @@ Math::RiceMath::AstroObs::FFI,KEVINRICE,f
 Math::RiceMath::AstroObs::FFI::Detail,KEVINRICE,f
 Math::RiceMath::AstroObs::FFI::Line32,KEVINRICE,f
 Math::RiceMath::AstroObs::FFI::Line64,KEVINRICE,f
+Math::RiceMath::Beams,KEVINRICE,f
+Math::RiceMath::Beams::Error,KEVINRICE,f
+Math::RiceMath::Beams::FFI,KEVINRICE,f
 Math::RiceMath::Cgt,KEVINRICE,f
 Math::RiceMath::Cgt::Dyadic,KEVINRICE,f
 Math::RiceMath::Cgt::Error,KEVINRICE,f
@@ -382745,6 +382748,16 @@ Math::RiceMath::PlatesShells::FFI::Result5f32,KEVINRICE,f
 Math::RiceMath::PlatesShells::FFI::Result5f64,KEVINRICE,f
 Math::RiceMath::PlatesShells::FFI::ResultMomentsf32,KEVINRICE,f
 Math::RiceMath::PlatesShells::FFI::ResultMomentsf64,KEVINRICE,f
+Math::RiceMath::Qinfo,KEVINRICE,f
+Math::RiceMath::Qinfo::Error,KEVINRICE,f
+Math::RiceMath::Qinfo::Error::InvalidInput,KEVINRICE,f
+Math::RiceMath::Qinfo::Error::LibraryNotFound,KEVINRICE,f
+Math::RiceMath::Qinfo::Error::NoValue,KEVINRICE,f
+Math::RiceMath::Qinfo::Error::NullPointer,KEVINRICE,f
+Math::RiceMath::Qinfo::Error::Panic,KEVINRICE,f
+Math::RiceMath::Qinfo::Error::UnknownError,KEVINRICE,f
+Math::RiceMath::Qinfo::FFI,KEVINRICE,f
+Math::RiceMath::Qinfo::FFI::Detail,KEVINRICE,f
 Math::RiceMath::Qmc,KEVINRICE,f
 Math::RiceMath::Qmc::Error,KEVINRICE,f
 Math::RiceMath::Qmc::FFI,KEVINRICE,f
