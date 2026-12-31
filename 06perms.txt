@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685564
+Line-Count:  685576
 Written-By:  PAUSE version 1.005
-Date:        Thu, 31 Dec 2026 18:56:03 GMT
+Date:        Thu, 31 Dec 2026 20:17:39 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -443312,12 +443312,16 @@ PETSGI::App::Conference,OODLER,f
 PETSGI::App::Demo,OODLER,f
 PETSGI::App::Files,OODLER,f
 PETSGI::App::Guestbook,OODLER,f
+PETSGI::App::IECForms,OODLER,f
 PETSGI::App::IECLab,OODLER,f
 PETSGI::App::PETGuestbook,OODLER,f
 PETSGI::App::PETPilot,OODLER,f
 PETSGI::App::PETSanta,OODLER,f
 PETSGI::App::PETdiskFiles,OODLER,f
 PETSGI::App::Santa,OODLER,f
+PETSGI::App::Ultimate,OODLER,f
+PETSGI::App::UltimatePRG,OODLER,f
+PETSGI::App::UltimatePRG::Binding,OODLER,f
 PETSGI::App::X16Catalog,OODLER,f
 PETSGI::App::X16Package,OODLER,f
 PETSGI::Application,OODLER,f
@@ -443325,12 +443329,14 @@ PETSGI::BASIC::CursorMenu,OODLER,f
 PETSGI::BASIC::Program,OODLER,f
 PETSGI::Binding::Meatloaf,OODLER,f
 PETSGI::Binding::PETdiskMax,OODLER,f
+PETSGI::Binding::Ultimate,OODLER,f
 PETSGI::BrowserInfo,OODLER,f
 PETSGI::BrowserView,OODLER,f
 PETSGI::Context,OODLER,f
 PETSGI::Directory::Entry,OODLER,f
 PETSGI::ExampleContent,OODLER,f
 PETSGI::Form,OODLER,f
+PETSGI::HTTPRange,OODLER,f
 PETSGI::Materializer::File,OODLER,f
 PETSGI::Page,OODLER,f
 PETSGI::Reader,OODLER,f
@@ -443339,8 +443345,14 @@ PETSGI::Request,OODLER,f
 PETSGI::Resource,OODLER,f
 PETSGI::Response,OODLER,f
 PETSGI::Session::File,OODLER,f
+PETSGI::Target::C128Cache,OODLER,f
+PETSGI::Target::C128Engine,OODLER,f
+PETSGI::Target::C128Forms,OODLER,f
+PETSGI::Target::C128Guestbook,OODLER,f
+PETSGI::Target::C128Santa,OODLER,f
 PETSGI::Target::C64,OODLER,f
 PETSGI::Target::IEC,OODLER,f
+PETSGI::Target::IECForms,OODLER,f
 PETSGI::Target::PET40,OODLER,f
 PETSGI::Target::PET40::Christmas,OODLER,f
 PETSGI::Target::X16,OODLER,f
