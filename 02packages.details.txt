@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278195
-Last-Updated: Thu, 31 Dec 2026 02:41:01 GMT
+Last-Updated: Thu, 31 Dec 2026 02:54:23 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -148797,7 +148797,7 @@ Mojo::JSON::Pointer               undef  S/SR/SRI/Mojolicious-9.57.tar.gz
 Mojo::JSON::XS                    undef  Y/YS/YSYROTA/Mojo-JSON-Any-0.990105.tar.gz
 Mojo::JSON::XS::_Bool             undef  V/VT/VTI/Mojo-JSON-Any-0.990103.tar.gz
 Mojo::JSON_XS                     1.022  N/NI/NICZERO/Mojo-JSON_XS-1.022.tar.gz
-Mojo::JWT                          1.02  J/JB/JBERGER/Mojo-JWT-1.02.tar.gz
+Mojo::JWT                          1.03  J/JB/JBERGER/Mojo-JWT-1.03.tar.gz
 Mojo::JWT::Google                  0.15  V/VE/VEESH/Mojo-JWT-Google-0.15.tar.gz
 Mojo::Leds                         1.18  E/EB/EBRUNI/Mojo-Leds-1.18.tar.gz
 Mojo::Leds::Page                   1.18  E/EB/EBRUNI/Mojo-Leds-1.18.tar.gz
