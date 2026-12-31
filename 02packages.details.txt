@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278197
-Last-Updated: Thu, 31 Dec 2026 11:54:41 GMT
+Last-Updated: Thu, 31 Dec 2026 12:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -255633,7 +255633,7 @@ Versioning::Scheme::Python        0.001  P/PE/PERLANCAR/Versioning-Scheme-Python
 Versioning::Scheme::Semantic      0.011  P/PE/PERLANCAR/Versioning-Scheme-0.011.tar.gz
 Vertex                            undef  S/SA/SAIFTYNET/CAD-OpenSCAD-0.12.1.tar.gz
 Vertigan::Date                 0.000007  V/VE/VERTIGAN/Vertigan-Date-0.0.7.tar.gz
-Vertigan::Encode               0.000007  V/VE/VERTIGAN/Vertigan-Encode-0.0.7.tar.gz
+Vertigan::Encode               0.000008  V/VE/VERTIGAN/Vertigan-Encode-0.0.8.tar.gz
 Vertigan::Logging              0.000009  V/VE/VERTIGAN/Vertigan-Logging-0.0.9.tar.gz
 vFeed                              0.12  G/GO/GOMOR/vFeed-0.12.tar.gz
 vFeed::DB                         undef  G/GO/GOMOR/vFeed-0.12.tar.gz
