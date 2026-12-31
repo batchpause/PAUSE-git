@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278197
-Last-Updated: Thu, 31 Dec 2026 12:17:01 GMT
+Line-Count:   278198
+Last-Updated: Thu, 31 Dec 2026 12:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -147740,7 +147740,7 @@ Module::Build::Smolder             0.02  W/WO/WONKO/Module-Build-Smolder-0.02.ta
 Module::Build::SysPath             0.23  J/JK/JKUTEJ/Module-Build-SysPath-0.23.tar.gz
 Module::Build::TAPArchive          0.04  W/WO/WONKO/Module-Build-TAPArchive-0.04.tar.gz
 Module::Build::TestReporter           1  C/CH/CHROMATIC/Module-Build-TestReporter-1.00.tar.gz
-Module::Build::Tiny               0.053  L/LE/LEONT/Module-Build-Tiny-0.053.tar.gz
+Module::Build::Tiny               0.054  L/LE/LEONT/Module-Build-Tiny-0.054.tar.gz
 Module::Build::Using::PkgConfig    0.03  P/PE/PEVANS/Module-Build-Using-PkgConfig-0.03.tar.gz
 Module::Build::Version             0.87  L/LE/LEONT/Module-Build-Deprecated-0.4210.tar.gz
 Module::Build::WithXSpp            0.14  S/SM/SMUELLER/Module-Build-WithXSpp-0.14.tar.gz
@@ -255635,6 +255635,7 @@ Vertex                            undef  S/SA/SAIFTYNET/CAD-OpenSCAD-0.12.1.tar.
 Vertigan::Date                 0.000007  V/VE/VERTIGAN/Vertigan-Date-0.0.7.tar.gz
 Vertigan::Encode               0.000008  V/VE/VERTIGAN/Vertigan-Encode-0.0.8.tar.gz
 Vertigan::Logging              0.000009  V/VE/VERTIGAN/Vertigan-Logging-0.0.9.tar.gz
+Vertigan::SVG                  0.000007  V/VE/VERTIGAN/Vertigan-SVG-0.0.7.tar.gz
 vFeed                              0.12  G/GO/GOMOR/vFeed-0.12.tar.gz
 vFeed::DB                         undef  G/GO/GOMOR/vFeed-0.12.tar.gz
 vFeed::Log                        undef  G/GO/GOMOR/vFeed-0.12.tar.gz
