@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278199
-Last-Updated: Thu, 31 Dec 2026 14:41:02 GMT
+Last-Updated: Thu, 31 Dec 2026 14:54:37 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -227382,10 +227382,10 @@ Set::Jaccard::SimilarityCoefficient 1.006001  M/ML/MLFISHER/Set-Jaccard-Similari
 Set::Light                         0.96  R/RR/RRWO/Set-Light-0.96.tar.gz
 Set::NestedGroups                  0.01  A/AB/ABARCLAY/Set-NestedGroups-0.01.tar.gz
 Set::NestedGroups::MemberList      0.01  A/AB/ABARCLAY/Set-NestedGroups-0.01.tar.gz
-Set::Object                        1.43  R/RU/RURBAN/Set-Object-1.43.tar.gz
-Set::Object::TieArray              1.43  R/RU/RURBAN/Set-Object-1.43.tar.gz
-Set::Object::TieHash               1.43  R/RU/RURBAN/Set-Object-1.43.tar.gz
-Set::Object::Weak                 undef  R/RU/RURBAN/Set-Object-1.43.tar.gz
+Set::Object                        1.44  R/RU/RURBAN/Set-Object-1.44.tar.gz
+Set::Object::TieArray              1.44  R/RU/RURBAN/Set-Object-1.44.tar.gz
+Set::Object::TieHash               1.44  R/RU/RURBAN/Set-Object-1.44.tar.gz
+Set::Object::Weak                 undef  R/RU/RURBAN/Set-Object-1.44.tar.gz
 Set::Partition                     0.03  D/DL/DLAND/Set-Partition-0.03.tar.gz
 Set::Partitions::Similarity        0.54  K/KU/KUBINA/Set-Partitions-Similarity-0.54.tar.gz
 Set::Product                       0.03  G/GR/GRAY/Set-Product-0.03.tar.gz
@@ -269569,31 +269569,31 @@ WWW::Lovefilm::API                 0.13  P/PM/PMOONEY/WWW-Lovefilm-API-0.13.tar.
 WWW::Lovefilm::API::_UrlAppender   0.13  P/PM/PMOONEY/WWW-Lovefilm-API-0.13.tar.gz
 WWW::Mail15                        0.01  R/RE/REFLOG/WWW-Mail15-0.01.tar.gz
 WWW::Mail15::Message               0.01  R/RE/REFLOG/WWW-Mail15-0.01.tar.gz
-WWW::MailboxOrg                   0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Account     0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Backup      0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Base        0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Blacklist   0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Domain      0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Invoice     0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Mail        0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Mailinglist 0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Passwordreset 0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Spamprotect 0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::System      0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Utils       0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Validate    0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::API::Videochat   0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::Entity::Account  0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::Entity::Domain   0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::JSONRPCRequest   0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::JSONRPCResponse  0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::LWPIO            0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::Role::API        0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::Role::HTTP       0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::Role::IO         0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::Role::RPC        0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
-WWW::MailboxOrg::Types            0.100  G/GE/GETTY/WWW-MailboxOrg-0.100.tar.gz
+WWW::MailboxOrg                   0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Account     0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Backup      0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Base        0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Blacklist   0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Domain      0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Invoice     0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Mail        0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Mailinglist 0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Passwordreset 0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Spamprotect 0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::System      0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Utils       0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Validate    0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::API::Videochat   0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::Entity::Account  0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::Entity::Domain   0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::JSONRPCRequest   0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::JSONRPCResponse  0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::LWPIO            0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::Role::API        0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::Role::HTTP       0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::Role::IO         0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::Role::RPC        0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
+WWW::MailboxOrg::Types            0.101  G/GE/GETTY/WWW-MailboxOrg-0.101.tar.gz
 WWW::Mailchimp                    0.010  A/AR/ARCANEZ/WWW-Mailchimp-0.010.tar.gz
 WWW::Mailgun                       0.54  K/KE/KEITHBRO/WWW-Mailgun-0.54.tar.gz
 WWW::Mailman                      1.061  B/BO/BOOK/WWW-Mailman-1.061.tar.gz
@@ -269958,7 +269958,7 @@ WWW::Ohloh::API::StackEntry      v1.0.2  Y/YA/YANICK/WWW-Ohloh-API-1.0.2.tar.gz
 WWW::OhNoRobotCom::Search         0.004  Z/ZO/ZOFFIX/WWW-OhNoRobotCom-Search-0.004.tar.gz
 WWW::Omegle                        0.02  R/RE/REVMISCHA/WWW-Omegle-0.02.tar.gz
 WWW::OneAll                        0.03  B/BI/BINARY/WWW-OneAll-0.03.tar.gz
-WWW::OpenBao                      0.003  G/GE/GETTY/WWW-OpenBao-0.003.tar.gz
+WWW::OpenBao                      0.004  G/GE/GETTY/WWW-OpenBao-0.004.tar.gz
 WWW::OpenSearch                    0.17  B/BR/BRICAS/WWW-OpenSearch-0.17.tar.gz
 WWW::OpenSearch::Agent            undef  B/BR/BRICAS/WWW-OpenSearch-0.17.tar.gz
 WWW::OpenSearch::Description      undef  B/BR/BRICAS/WWW-OpenSearch-0.17.tar.gz
