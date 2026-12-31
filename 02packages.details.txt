@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278199
-Last-Updated: Thu, 31 Dec 2026 13:54:42 GMT
+Last-Updated: Thu, 31 Dec 2026 14:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -2205,7 +2205,7 @@ Acme::Oil::ed::Scalar             undef  M/MA/MAKAMAKA/Acme-Oil-0.1.tar.gz
 Acme::Onebit                       0.01  I/IA/IAMCAL/Acme-OneBit-0.01.tar.gz
 Acme::OneHundredNotOut              100  S/SI/SIMON/Acme-OneHundredNotOut-100.tar.gz
 Acme::OnePiece                     0.02  H/HI/HIDEHIGO/Acme-OnePiece-0.02.tar.gz
-Acme::Onion                     v0.41.1  K/KF/KFLY/Acme-Onion-v0.41.1.tar.gz
+Acme::Onion                     v0.41.2  K/KF/KFLY/Acme-Onion-v0.41.2.tar.gz
 Acme::Ook                          0.11  J/JH/JHI/Acme-Ook-0.11.tar.gz
 Acme::Opish                      0.0601  G/GE/GENE/Acme-Opish-0.0601.tar.gz
 Acme::Oppai                        0.03  Y/YA/YAPPO/Acme-Oppai-0.03.tar.gz
