@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685544
+Line-Count:  685552
 Written-By:  PAUSE version 1.005
-Date:        Thu, 31 Dec 2026 01:30:12 GMT
+Date:        Thu, 31 Dec 2026 05:18:02 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -580318,6 +580318,10 @@ SNMP::Info::Layer2::Microsens,CVICENTE,c
 SNMP::Info::Layer2::Microsens,EMILLER,c
 SNMP::Info::Layer2::Microsens,MAXB,c
 SNMP::Info::Layer2::Microsens,OLIVER,f
+SNMP::Info::Layer2::MikrotikSwOS,CVICENTE,c
+SNMP::Info::Layer2::MikrotikSwOS,EMILLER,c
+SNMP::Info::Layer2::MikrotikSwOS,MAXB,c
+SNMP::Info::Layer2::MikrotikSwOS,OLIVER,f
 SNMP::Info::Layer2::N2270,CVICENTE,c
 SNMP::Info::Layer2::N2270,EMILLER,c
 SNMP::Info::Layer2::N2270,MAXB,c
@@ -580402,6 +580406,10 @@ SNMP::Info::Layer3::ArubaInstant,CVICENTE,c
 SNMP::Info::Layer3::ArubaInstant,EMILLER,c
 SNMP::Info::Layer3::ArubaInstant,MAXB,c
 SNMP::Info::Layer3::ArubaInstant,OLIVER,f
+SNMP::Info::Layer3::AvayaGateway,CVICENTE,c
+SNMP::Info::Layer3::AvayaGateway,EMILLER,c
+SNMP::Info::Layer3::AvayaGateway,MAXB,c
+SNMP::Info::Layer3::AvayaGateway,OLIVER,f
 SNMP::Info::Layer3::BayRS,CVICENTE,c
 SNMP::Info::Layer3::BayRS,EMILLER,c
 SNMP::Info::Layer3::BayRS,MAXB,c
