@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278197
-Last-Updated: Thu, 31 Dec 2026 07:29:02 GMT
+Last-Updated: Thu, 31 Dec 2026 07:54:40 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -55825,7 +55825,7 @@ Data::HTMLDumper::Output           0.01  P/PH/PHILCROW/Data-HTMLDumper-0.08.tar.
 Data::HyperLogLog::Shared          0.07  E/EG/EGOR/Data-HyperLogLog-Shared-0.07.tar.gz
 Data::ICal                         0.24  B/BP/BPS/Data-ICal-0.24.tar.gz
 Data::ICal::DateTime               0.82  F/FG/FGLOCK/Data-ICal-DateTime-0.82.tar.gz
-Data::ICal::DAVAdapter             0.03  C/CO/CORION/Meetup-API-0.03.tar.gz
+Data::ICal::DAVAdapter             0.04  C/CO/CORION/Meetup-API-0.04.tar.gz
 Data::ICal::Entry                 undef  B/BP/BPS/Data-ICal-0.24.tar.gz
 Data::ICal::Entry::Alarm          undef  B/BP/BPS/Data-ICal-0.24.tar.gz
 Data::ICal::Entry::Alarm::Audio   undef  B/BP/BPS/Data-ICal-0.24.tar.gz
@@ -143460,9 +143460,9 @@ Meerkat::Cursor                   0.016  D/DA/DAGOLDEN/Meerkat-0.016.tar.gz
 Meerkat::DateTime                 0.016  D/DA/DAGOLDEN/Meerkat-0.016.tar.gz
 Meerkat::Role::Document           0.016  D/DA/DAGOLDEN/Meerkat-0.016.tar.gz
 Meerkat::Types                    0.016  D/DA/DAGOLDEN/Meerkat-0.016.tar.gz
-Meetup::API                        0.03  C/CO/CORION/Meetup-API-0.03.tar.gz
-Meetup::API::v3                    0.03  C/CO/CORION/Meetup-API-0.03.tar.gz
-Meetup::ToICal                     0.03  C/CO/CORION/Meetup-API-0.03.tar.gz
+Meetup::API                        0.04  C/CO/CORION/Meetup-API-0.04.tar.gz
+Meetup::API::v3                    0.04  C/CO/CORION/Meetup-API-0.04.tar.gz
+Meetup::ToICal                     0.04  C/CO/CORION/Meetup-API-0.04.tar.gz
 MegaDistro                         0.02  D/DB/DBUCHMAN/MegaDistro-0.02-5.tar.gz
 MegaDistro::Config                undef  D/DB/DBUCHMAN/MegaDistro-0.02-5.tar.gz
 MegaDistro::DebMaker::Build       undef  D/DB/DBUCHMAN/MegaDistro-0.02-5.tar.gz
