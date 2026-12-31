@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278207
-Last-Updated: Thu, 31 Dec 2026 19:29:02 GMT
+Last-Updated: Thu, 31 Dec 2026 19:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -47239,7 +47239,7 @@ cmt::libchm                        0.01  L/LE/LENIK/cmt-libchm-0.01.tar.gz
 Cn::Bioinf                        0.031  D/DC/DCON/Cn-Bioinf-0.031.tar.gz
 Cn::Maps                           0.01  D/DC/DCON/Cn-Maps-0.01.tar.gz
 CN::Province                       0.02  Z/ZY/ZYY/CN-Province-0.02.tar.gz
-Cn::Util                         0.0245  D/DC/DCON/Cn-Util-0.0245.tar.gz
+Cn::Util                         0.0246  D/DC/DCON/Cn-Util-0.0246.tar.gz
 CNAB                               0.01  C/CO/COSTELA/CNAB-0.01.tar.gz
 CNC::Cog                          0.061  M/MA/MARKWIN/CNC-Cog-0.061.tar.gz
 CNC::Cog::Gcode                   0.061  M/MA/MARKWIN/CNC-Cog-0.061.tar.gz
@@ -203437,11 +203437,11 @@ PDL::ML::Cloud::Pretrained        0.009  C/CJ/CJCOLLIER/PDL-ML-0.009.tar.gz
 PDL::ML::Cloud::VertexAI          0.009  C/CJ/CJCOLLIER/PDL-ML-0.009.tar.gz
 PDL::ML::DataLoader               0.003  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.003.tar.gz
 PDL::ML::Dataset                  0.003  C/CJ/CJCOLLIER/PDL-ML-Dataset-0.003.tar.gz
-PDL::ML::Engine::LibTorch         0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.018.tar.gz
-PDL::ML::Engine::LibTorch::AdamW  0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.018.tar.gz
-PDL::ML::Engine::LibTorch::LoRA   0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.018.tar.gz
-PDL::ML::Engine::LibTorch::Tensor 0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.018.tar.gz
-PDL::ML::Engine::LibTorch::Trainer 0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.018.tar.gz
+PDL::ML::Engine::LibTorch         0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.019.tar.gz
+PDL::ML::Engine::LibTorch::AdamW  0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.019.tar.gz
+PDL::ML::Engine::LibTorch::LoRA   0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.019.tar.gz
+PDL::ML::Engine::LibTorch::Tensor 0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.019.tar.gz
+PDL::ML::Engine::LibTorch::Trainer 0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.019.tar.gz
 PDL::ML::Engine::LiteRT           0.015  C/CJ/CJCOLLIER/PDL-ML-Engine-LiteRT-0.015.tar.gz
 PDL::ML::Engine::MLPack           0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-MLPack-0.019.tar.gz
 PDL::ML::Engine::ONNX             0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-ONNX-0.019.tar.gz
@@ -203465,7 +203465,7 @@ PDL::ML::Metrics                  0.016  C/CJ/CJCOLLIER/PDL-ML-Metrics-0.016.tar
 PDL::ML::Monitor                  0.009  C/CJ/CJCOLLIER/PDL-ML-0.009.tar.gz
 PDL::ML::NDArray                  0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar.gz
 PDL::ML::NDArray::Backend::CPU    0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar.gz
-PDL::ML::NDArray::Backend::LibTorch 0.018  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.018.tar.gz
+PDL::ML::NDArray::Backend::LibTorch 0.019  C/CJ/CJCOLLIER/PDL-ML-Engine-LibTorch-0.019.tar.gz
 PDL::ML::NDArray::Dev             0.002  C/CJ/CJCOLLIER/PDL-ML-NDArray-0.002.tar.gz
 PDL::ML::Preprocess               0.016  C/CJ/CJCOLLIER/PDL-ML-Preprocess-0.016.tar.gz
 PDL::ML::Profile                  0.009  C/CJ/CJCOLLIER/PDL-ML-0.009.tar.gz
