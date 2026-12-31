@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685554
+Line-Count:  685557
 Written-By:  PAUSE version 1.005
-Date:        Thu, 31 Dec 2026 12:55:59 GMT
+Date:        Thu, 31 Dec 2026 16:18:02 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -66037,6 +66037,9 @@ CHI::Driver::DBI::t::SQLite,HAARG,c
 CHI::Driver::DBI::t::SQLite,JSWARTZ,c
 CHI::Driver::DBI::t::SQLite,PERRIN,f
 CHI::Driver::DBIC,DUNCAN,f
+CHI::Driver::DB_File,ASB,c
+CHI::Driver::DB_File,HAARG,c
+CHI::Driver::DB_File,JSWARTZ,f
 CHI::Driver::Elasticache::Memcache,ZEBARDY,f
 CHI::Driver::FastMmap,ASB,c
 CHI::Driver::FastMmap,HAARG,c
