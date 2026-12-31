@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278199
-Last-Updated: Thu, 31 Dec 2026 14:54:37 GMT
+Last-Updated: Thu, 31 Dec 2026 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -147956,7 +147956,7 @@ Module::Husbandry                 0.002  R/RB/RBS/Module-Husbandry-0.002.tar.gz
 Module::Implementation             0.09  D/DR/DROLSKY/Module-Implementation-0.09.tar.gz
 Module::Info                       0.39  N/NE/NEILB/Module-Info-0.39.tar.gz
 Module::Info::_version             0.39  N/NE/NEILB/Module-Info-0.39.tar.gz
-Module::Info::File                 1.01  J/JO/JONASBN/Module-Info-File-1.01.tar.gz
+Module::Info::File                 1.02  J/JO/JONASBN/Module-Info-File-1.02.tar.gz
 Module::Info::Safe                 0.39  N/NE/NEILB/Module-Info-0.39.tar.gz
 Module::Info::Unsafe               0.39  N/NE/NEILB/Module-Info-0.39.tar.gz
 Module::Inspector                  1.05  A/AD/ADAMK/Module-Inspector-1.05.tar.gz
