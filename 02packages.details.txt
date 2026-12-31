@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278199
-Last-Updated: Thu, 31 Dec 2026 14:29:02 GMT
+Last-Updated: Thu, 31 Dec 2026 14:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14560,7 +14560,7 @@ App::podweaver                     1.00  S/SG/SGRAHAM/App-podweaver-1.00.tar.gz
 App::powerdiff                   v1.0.1  P/PO/POWERMAN/App-powerdiff-v1.0.1.tar.gz
 App::PowerManagementUtils         0.005  P/PE/PERLANCAR/App-PowerManagementUtils-0.005.tar.gz
 App::PP::Autolink                  2.15  S/SL/SLAFFAN/App-PP-Autolink-2.15.tar.gz
-App::PPE                        v0.41.1  K/KF/KFLY/App-PPE-v0.41.1.tar.gz
+App::PPE                        v0.41.2  K/KF/KFLY/App-PPE-v0.41.2.tar.gz
 App::pperlbrew                 0.2612040  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
 App::PPerlbrew::HTTP              undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
 App::PPerlbrew::Patchperl         undef  P/PE/PETAMEM/App-pperlbrew-0.2612040.tar.gz
@@ -36461,7 +36461,7 @@ CDBI_link                         undef  V/VE/VESELOSKY/CGI-Builder-Auth-0.06.ta
 CDBI_user                         undef  V/VE/VESELOSKY/CGI-Builder-Auth-0.06.tar.gz
 CDBIFB::Alias                     undef  D/DA/DAVEBAIRD/Class-DBI-FormBuilder-0.483.tar.gz
 CDBIFB::Toy                       undef  D/DA/DAVEBAIRD/Class-DBI-FormBuilder-0.483.tar.gz
-CDD                             v0.41.1  K/KF/KFLY/Contextual-Diag-v0.41.1.tar.gz
+CDD                             v0.41.2  K/KF/KFLY/Contextual-Diag-v0.41.2.tar.gz
 CDDB                              1.220  R/RC/RCAPUTO/CDDB-1.222.tar.gz
 CDDB::Fake                         2.00  J/JV/JV/CDDB-Fake-2.00.tar.gz
 CDDB::Fake::Track                  2.00  J/JV/JV/CDDB-Fake-2.00.tar.gz
@@ -48792,8 +48792,8 @@ Context::Singleton::Singleton    v1.0.9  B/BA/BARNEY/barney/Context-Singleton-1.
 Context::Vars                      0.05  L/LN/LNATION/Context-Vars-0.05.tar.gz
 Context::Vars::Context             0.05  L/LN/LNATION/Context-Vars-0.05.tar.gz
 Contextual::Call                   0.01  H/HI/HIO/Contextual-Call-0.01.tar.gz
-Contextual::Diag                v0.41.1  K/KF/KFLY/Contextual-Diag-v0.41.1.tar.gz
-Contextual::Diag::Value         v0.41.1  K/KF/KFLY/Contextual-Diag-v0.41.1.tar.gz
+Contextual::Diag                v0.41.2  K/KF/KFLY/Contextual-Diag-v0.41.2.tar.gz
+Contextual::Diag::Value         v0.41.2  K/KF/KFLY/Contextual-Diag-v0.41.2.tar.gz
 Contextual::Return             0.004014  D/DC/DCONWAY/Contextual-Return-0.004014.tar.gz
 Contextual::Return::Lvalue     0.004014  D/DC/DCONWAY/Contextual-Return-0.004014.tar.gz
 Contextual::Return::Value      0.004014  D/DC/DCONWAY/Contextual-Return-0.004014.tar.gz
@@ -82321,7 +82321,7 @@ Function::Parameters           2.002006  M/MA/MAUKE/Function-Parameters-2.002006
 Function::Parameters::Info     2.002006  M/MA/MAUKE/Function-Parameters-2.002006.tar.gz
 Function::Parameters::Param    2.002006  M/MA/MAUKE/Function-Parameters-2.002006.tar.gz
 Function::Register                  1.2  C/CW/CWEST/Function-Register-1.2.tar.gz
-Function::Return               v0.151.1  K/KF/KFLY/Function-Return-v0.151.1.tar.gz
+Function::Return               v0.151.2  K/KF/KFLY/Function-Return-v0.151.2.tar.gz
 Function::Return::Info            undef  K/KF/KFLY/Function-Return-0.07.tar.gz
 Function::Return::Meta             0.09  K/KF/KFLY/Function-Return-0.09.tar.gz
 Function::Runner                  0.003  H/HO/HOEKIT/Function-Runner-0.003.tar.gz
@@ -149653,7 +149653,7 @@ Mojolicious::Plugin::Iconify       1.20  G/GD/GDT/Mojolicious-Plugin-Iconify-1.2
 Mojolicious::Plugin::Iconify::API  1.20  G/GD/GDT/Mojolicious-Plugin-Iconify-1.20.tar.gz
 Mojolicious::Plugin::Ident         0.31  P/PL/PLICEASE/Mojolicious-Plugin-Ident-0.31.tar.gz
 Mojolicious::Plugin::Ident::Response 0.31  P/PL/PLICEASE/Mojolicious-Plugin-Ident-0.31.tar.gz
-Mojolicious::Plugin::Inertia    v0.11.1  K/KF/KFLY/Mojolicious-Plugin-Inertia-v0.11.1.tar.gz
+Mojolicious::Plugin::Inertia    v0.11.2  K/KF/KFLY/Mojolicious-Plugin-Inertia-v0.11.2.tar.gz
 Mojolicious::Plugin::INIConfig     0.06  K/KI/KIMOTO/Mojolicious-Plugin-INIConfig-0.06.tar.gz
 Mojolicious::Plugin::INIConfig::Extended 0.09  H/HE/HESCO/Mojolicious-Plugin-INIConfig-Extended-0.09.tar.gz
 Mojolicious::Plugin::InlineJSON 1.000000  V/VE/VEESH/Mojolicious-Plugin-InlineJSON-1.000000.tar.gz
@@ -155198,7 +155198,7 @@ Nagios::WebTransact::Timed         0.06  H/HO/HOPCROFTS/Nagios-WebTransact-Timed
 name                           0.000001  G/GR/GRAF/name-v0.0.1.tar.gz
 namespace                          0.05  A/AM/AMICHAUER/namespace-0.05.tar.gz
 namespace::alias                   0.02  F/FL/FLORA/namespace-alias-0.02.tar.gz
-namespace::allclean             v0.41.1  K/KF/KFLY/namespace-allclean-v0.41.1.tar.gz
+namespace::allclean             v0.41.2  K/KF/KFLY/namespace-allclean-v0.41.2.tar.gz
 namespace::autoclean               0.31  E/ET/ETHER/namespace-autoclean-0.31.tar.gz
 namespace::clean                   0.27  R/RI/RIBASUSHI/namespace-clean-0.27.tar.gz
 namespace::clean::xs               0.09  R/RA/RANDIR/namespace-clean-xs-0.09.tar.gz
@@ -207181,7 +207181,7 @@ PHP::Object                        0.15  M/MO/MOB/PHP-0.15.tar.gz
 PHP::ParseStr                  0.000002  A/AB/ABAYLISS/PHP-ParseStr-0.0.2.tar.gz
 PHP::Serialization                 0.34  B/BO/BOBTFISH/PHP-Serialization-0.34.tar.gz
 PHP::Serialization::Object         0.34  B/BO/BOBTFISH/PHP-Serialization-0.34.tar.gz
-PHP::Serialization::XS             0.12  K/KU/KULP/PHP-Serialization-XS-0.12.tar.gz
+PHP::Serialization::XS             0.13  K/KU/KULP/PHP-Serialization-XS-0.13.tar.gz
 PHP::Session                       0.27  M/MI/MIYAGAWA/PHP-Session-0.27.tar.gz
 PHP::Session::DB                    0.2  R/RA/RALAMOSM/PHP-Session-DB-0.2.tgz
 PHP::Session::Serializer::PHP      0.26  M/MI/MIYAGAWA/PHP-Session-0.27.tar.gz
@@ -208479,7 +208479,7 @@ Plack::Middleware::Scrutiny        0.02  A/AW/AWWAIID/Plack-Middleware-Scrutiny-
 Plack::Middleware::Scrutiny::Child undef  A/AW/AWWAIID/Plack-Middleware-Scrutiny-0.02.tar.gz
 Plack::Middleware::Scrutiny::IOWrap undef  A/AW/AWWAIID/Plack-Middleware-Scrutiny-0.02.tar.gz
 Plack::Middleware::Scrutiny::Util undef  A/AW/AWWAIID/Plack-Middleware-Scrutiny-0.02.tar.gz
-Plack::Middleware::SecureHeaders v0.11.1  K/KF/KFLY/Plack-Middleware-SecureHeaders-v0.11.1.tar.gz
+Plack::Middleware::SecureHeaders v0.11.2  K/KF/KFLY/Plack-Middleware-SecureHeaders-v0.11.2.tar.gz
 Plack::Middleware::Security::Common v0.13.2  R/RR/RRWO/Plack-Middleware-Security-Simple-v0.13.2.tar.gz
 Plack::Middleware::Security::Simple v0.13.2  R/RR/RRWO/Plack-Middleware-Security-Simple-v0.13.2.tar.gz
 Plack::Middleware::SentrySDK      undef  P/PM/PMB/Sentry-SDK-2.3.0.tar.gz
@@ -218183,7 +218183,7 @@ Result                              0.3  A/AS/ASCOPE/Net-Google-0.62.tar.gz
 Result::Err                       0.006  T/TO/TOBYINK/results-0.006.tar.gz
 Result::Ok                        0.006  T/TO/TOBYINK/results-0.006.tar.gz
 Result::OkList                    0.006  T/TO/TOBYINK/results-0.006.tar.gz
-Result::Simple                  v0.71.1  K/KF/KFLY/Result-Simple-v0.71.1.tar.gz
+Result::Simple                  v0.71.2  K/KF/KFLY/Result-Simple-v0.71.2.tar.gz
 Result::Trait                     0.006  T/TO/TOBYINK/results-0.006.tar.gz
 resultArr                             0  M/MA/MARKLEEUW/SVN-TeamTools-Indexer-0.002.tar.gz
 results                           0.006  T/TO/TOBYINK/results-0.006.tar.gz
@@ -236763,7 +236763,7 @@ Sub::Versive                      undef  S/SI/SIMON/Sub-Versive-0.01.tar.gz
 Sub::Way                           0.02  B/BA/BAYASHI/Sub-Way-0.02.tar.gz
 Sub::WhenBodied                   undef  Z/ZE/ZEFRAM/Sub-WhenBodied-0.000.tar.gz
 Sub::WrapInType                    0.09  M/MP/MPOLIIU/Sub-WrapInType-0.09.tar.gz
-Sub::WrapInType::Attribute      v0.21.1  K/KF/KFLY/Sub-WrapInType-Attribute-v0.21.1.tar.gz
+Sub::WrapInType::Attribute      v0.21.2  K/KF/KFLY/Sub-WrapInType-Attribute-v0.21.2.tar.gz
 Sub::WrapPackages                  2.02  D/DC/DCANTRELL/Sub-WrapPackages-2.02.tar.gz
 Sub::WrapPackages::CallTree        2.02  D/DC/DCANTRELL/Sub-WrapPackages-2.02.tar.gz
 SubBusFrame                        0.01  D/DM/DMUSGR/Glade-Perl-0.57.tar.gz
