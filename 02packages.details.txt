@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278195
-Last-Updated: Thu, 31 Dec 2026 02:29:01 GMT
+Last-Updated: Thu, 31 Dec 2026 02:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -205866,21 +205866,21 @@ Perl::Signature::Set               1.09  A/AD/ADAMK/Perl-Signature-1.09.tar.gz
 Perl::Snippets                    0.007  P/PE/PERLANCAR/perlsnippets-0.007.tar.gz
 Perl::Squish                       1.06  A/AD/ADAMK/Perl-Squish-1.06.tar.gz
 Perl::Staff                        0.03  S/SE/SEWI/Perl-Staff-0.03.tar.gz
-Perl::Standalone::Native         v0.2.0  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native         v0.2.1  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
 Perl::Standalone::Native::Bridge  undef  S/SK/SKAJI/Perl-Standalone-Native-v0.1.2.tar.gz
-Perl::Standalone::Native::Bridge::darwin_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::darwin_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::freebsd_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::freebsd_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::linux_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::linux_arm undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::linux_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::linux_i686 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Bridge::windows_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::CLI     undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Image   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Memfd   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
-Perl::Standalone::Native::Windows undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.0.tar.gz
+Perl::Standalone::Native::Bridge::darwin_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::darwin_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::freebsd_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::freebsd_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::linux_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::linux_arm undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::linux_arm64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::linux_i686 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Bridge::windows_amd64 undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::CLI     undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Image   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Memfd   undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
+Perl::Standalone::Native::Windows undef  S/SK/SKAJI/Perl-Standalone-Native-v0.2.1.tar.gz
 Perl::Standalone::QRCode         v0.0.1  S/SK/SKAJI/Perl-Standalone-QRCode-v0.0.1.tar.gz
 Perl::Standalone::QRCode::Decoder::darwin_arm64 undef  S/SK/SKAJI/Perl-Standalone-QRCode-v0.0.1.tar.gz
 Perl::Standalone::QRCode::Decoder::linux_amd64 undef  S/SK/SKAJI/Perl-Standalone-QRCode-v0.0.1.tar.gz
