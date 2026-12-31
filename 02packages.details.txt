@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278197
-Last-Updated: Thu, 31 Dec 2026 06:29:01 GMT
+Last-Updated: Thu, 31 Dec 2026 07:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -150072,7 +150072,7 @@ Mojolicious::Plugin::Webpack       1.02  J/JH/JHTHORSEN/Mojolicious-Plugin-Webpa
 Mojolicious::Plugin::WebPush       0.05  E/ET/ETJ/Mojolicious-Plugin-WebPush-0.05.tar.gz
 Mojolicious::Plugin::WebSocketProxy 0.16  D/DE/DERIV/Mojo-WebSocketProxy-0.16.tar.gz
 Mojolicious::Plugin::Webtail       0.07  H/HA/HAYAJO/Mojolicious-Plugin-Webtail-0.07.tar.gz
-Mojolicious::Plugin::WithCSRFProtection 1.03  I/IS/ISHIGAKI/Mojolicious-Plugin-WithCSRFProtection-1.03.tar.gz
+Mojolicious::Plugin::WithCSRFProtection 1.04  I/IS/ISHIGAKI/Mojolicious-Plugin-WithCSRFProtection-1.04.tar.gz
 Mojolicious::Plugin::Wolowitz  1.000001  G/GU/GUGOD/Mojolicious-Plugin-Wolowitz-1.0.1.tar.gz
 Mojolicious::Plugin::Wordpress     0.03  J/JH/JHTHORSEN/Mojolicious-Plugin-Wordpress-0.03.tar.gz
 Mojolicious::Plugin::WriteExcel    3.00  Z/ZA/ZAKAME/Mojolicious-Plugin-WriteExcel-3.00.tar.gz
@@ -254964,20 +254964,20 @@ Validator::Lazy::Role::Composer    0.03  A/AN/ANTONC/Validator-Lazy-0.03.tar.gz
 Validator::Lazy::Role::Notifications 0.03  A/AN/ANTONC/Validator-Lazy-0.03.tar.gz
 Validator::Lazy::TestRole::ExtRoleExample 0.03  A/AN/ANTONC/Validator-Lazy-0.03.tar.gz
 Validator::Lazy::TestRole::FieldDep 0.03  A/AN/ANTONC/Validator-Lazy-0.03.tar.gz
-Validator::LIVR                    2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::Collection 2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::Common     2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::Conditional 2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::DateTime   2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
+Validator::LIVR                    2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::Collection 2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::Common     2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::Conditional 2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::DateTime   2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
 Validator::LIVR::Rules::Filters    0.09  K/KO/KOORCHIK/Validator-LIVR-0.09.tar.gz
-Validator::LIVR::Rules::Format     2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
+Validator::LIVR::Rules::Format     2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
 Validator::LIVR::Rules::Helpers    0.09  K/KO/KOORCHIK/Validator-LIVR-0.09.tar.gz
-Validator::LIVR::Rules::Meta       2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::Modifiers  2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::Numeric    2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::Special    2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::String     2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
-Validator::LIVR::Rules::Types      2.22  K/KO/KOORCHIK/Validator-LIVR-2.22.tar.gz
+Validator::LIVR::Rules::Meta       2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::Modifiers  2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::Numeric    2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::Special    2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::String     2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
+Validator::LIVR::Rules::Types      2.23  K/KO/KOORCHIK/Validator-LIVR-2.23.tar.gz
 Validator::Var                     0.03  S/SE/SEMENOVF/Validator-Var-0.03.tar.gz
 Valiemon                           0.05  P/PO/POKUTUNA/Valiemon-0.05.tar.gz
 Valiemon::Attributes              undef  P/PO/POKUTUNA/Valiemon-0.05.tar.gz
