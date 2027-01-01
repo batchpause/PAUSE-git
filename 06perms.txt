@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685589
+Line-Count:  685596
 Written-By:  PAUSE version 1.005
-Date:        Fri, 01 Jan 2027 20:29:30 GMT
+Date:        Fri, 01 Jan 2027 20:42:03 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -411954,6 +411954,7 @@ Net::Blossom::Server::Backend::Postgres::BlobStore,NHUBBARD,f
 Net::Blossom::Server::Backend::Postgres::BlobStore::_Stream,NHUBBARD,f
 Net::Blossom::Server::Backend::Postgres::BlobStore::_Upload,NHUBBARD,f
 Net::Blossom::Server::Backend::Postgres::MetadataStore,NHUBBARD,f
+Net::Blossom::Server::Backend::Postgres::_Handle,NHUBBARD,f
 Net::Blossom::Server::Backend::Postgres::_Stream,NHUBBARD,f
 Net::Blossom::Server::Backend::Postgres::_Upload,NHUBBARD,f
 Net::Blossom::Server::Backend::S3,NHUBBARD,f
@@ -411966,6 +411967,7 @@ Net::Blossom::Server::Backend::SQLite,NHUBBARD,f
 Net::Blossom::Server::Backend::SQLite::BlobStore,NHUBBARD,f
 Net::Blossom::Server::Backend::SQLite::BlobStore::_Upload,NHUBBARD,f
 Net::Blossom::Server::Backend::SQLite::MetadataStore,NHUBBARD,f
+Net::Blossom::Server::Backend::SQLite::_Handle,NHUBBARD,f
 Net::Blossom::Server::Backend::SQLite::_Upload,NHUBBARD,f
 Net::Blossom::Server::BlobResult,NHUBBARD,f
 Net::Blossom::Server::BlobStore,NHUBBARD,f
@@ -418935,10 +418937,15 @@ Net::Nostr::Relay,NHUBBARD,f
 Net::Nostr::RelayAccess,NHUBBARD,f
 Net::Nostr::RelayAdmin,NHUBBARD,f
 Net::Nostr::RelayGroups,NHUBBARD,f
+Net::Nostr::RelayGroups::_Rejection,NHUBBARD,f
 Net::Nostr::RelayInfo,NHUBBARD,f
 Net::Nostr::RelayList,NHUBBARD,f
 Net::Nostr::RelayMonitor,NHUBBARD,f
 Net::Nostr::RelayStore,NHUBBARD,f
+Net::Nostr::RelayStore::Postgres,NHUBBARD,f
+Net::Nostr::RelayStore::Postgres::_Cursor,NHUBBARD,f
+Net::Nostr::RelayStore::SQLite,NHUBBARD,f
+Net::Nostr::RelayStore::Test,NHUBBARD,f
 Net::Nostr::RemoteSigning,NHUBBARD,f
 Net::Nostr::RemoteSigning::BunkerConnection,NHUBBARD,f
 Net::Nostr::RemoteSigning::Discovery,NHUBBARD,f
