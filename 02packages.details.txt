@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278214
-Last-Updated: Fri, 01 Jan 2027 16:54:16 GMT
+Last-Updated: Fri, 01 Jan 2027 17:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -125098,14 +125098,14 @@ JSON::Pointer::Extend              0.02  V/VR/VRAG/JSON-Pointer-Extend-0.02.tar.
 JSON::Pointer::Marpa             v1.0.4  S/SV/SVW/JSON-Pointer-Marpa-v1.0.4.tar.gz
 JSON::Pointer::Marpa::Semantics  v1.0.4  S/SV/SVW/JSON-Pointer-Marpa-v1.0.4.tar.gz
 JSON::Pointer::Syntax              0.07  Z/ZI/ZIGOROU/JSON-Pointer-0.07.tar.gz
-JSON::PP                           4.19  I/IS/ISHIGAKI/JSON-PP-4.19.tar.gz
+JSON::PP                           4.20  I/IS/ISHIGAKI/JSON-PP-4.20.tar.gz
 JSON::PP5005                       1.10  M/MA/MAKAMAKA/JSON-2.27.tar.gz
 JSON::PP56                         1.08  M/MA/MAKAMAKA/JSON-2.27.tar.gz
 JSON::PP58                         1.03  M/MA/MAKAMAKA/JSON-2.27.tar.gz
-JSON::PP::Boolean                  4.19  I/IS/ISHIGAKI/JSON-PP-4.19.tar.gz
+JSON::PP::Boolean                  4.20  I/IS/ISHIGAKI/JSON-PP-4.20.tar.gz
 JSON::PP::Compat5005               1.10  M/MA/MAKAMAKA/JSON-PP-Compat5005-1.10.tar.gz
 JSON::PP::Compat5006               1.09  M/MA/MAKAMAKA/JSON-PP-Compat5006-1.09.tar.gz
-JSON::PP::IncrParser               4.19  I/IS/ISHIGAKI/JSON-PP-4.19.tar.gz
+JSON::PP::IncrParser               4.20  I/IS/ISHIGAKI/JSON-PP-4.20.tar.gz
 JSON::PP::Monkey                 v0.1.0  F/FE/FERREIRA/JSON-PP-Monkey-0.1.0.tar.gz
 JSON::Relaxed                     0.098  J/JV/JV/JSON-Relaxed-0.098.tar.gz
 JSON::Relaxed::ErrorCodes         0.098  J/JV/JV/JSON-Relaxed-0.098.tar.gz
@@ -274223,8 +274223,8 @@ XML::LibXML::jQuery                0.08  C/CA/CAFEGRATZ/XML-LibXML-jQuery-0.08.t
 XML::LibXML::LazyBuilder           0.08  T/TO/TORU/XML-LibXML-LazyBuilder-0.08.tar.gz
 XML::LibXML::LazyMatcher           0.02  T/TO/TORU/XML-LibXML-LazyMatcher-0.02.tar.gz
 XML::LibXML::Literal             2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz
-XML::LibXML::MoreFunctions         0.03  P/PH/PHILOU/XML-LibXML-MoreFunctions-0.03.tar.gz
-XML::LibXML::MoreFunctions::Regexp undef  P/PH/PHILOU/XML-LibXML-MoreFunctions-0.03.tar.gz
+XML::LibXML::MoreFunctions         0.04  P/PH/PHILOU/XML-LibXML-MoreFunctions-0.04.tar.gz
+XML::LibXML::MoreFunctions::Regexp undef  P/PH/PHILOU/XML-LibXML-MoreFunctions-0.04.tar.gz
 XML::LibXML::NamedNodeMap        2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz
 XML::LibXML::Namespace           2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz
 XML::LibXML::Node                2.0213  T/TO/TODDR/XML-LibXML-2.0213.tar.gz
