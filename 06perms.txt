@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685596
+Line-Count:  685608
 Written-By:  PAUSE version 1.005
-Date:        Fri, 01 Jan 2027 20:42:03 GMT
+Date:        Fri, 01 Jan 2027 21:41:11 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -421427,6 +421427,12 @@ Net::SSH::Perl::Key,DBROBINS,c
 Net::SSH::Perl::Key,SCHWIGON,f
 Net::SSH::Perl::Key,SYMX,c
 Net::SSH::Perl::Key,TURNSTEP,c
+Net::SSH::Perl::Key::Certificate,BDFOY,c
+Net::SSH::Perl::Key::Certificate,BTROTT,c
+Net::SSH::Perl::Key::Certificate,DBROBINS,c
+Net::SSH::Perl::Key::Certificate,SCHWIGON,f
+Net::SSH::Perl::Key::Certificate,SYMX,c
+Net::SSH::Perl::Key::Certificate,TURNSTEP,c
 Net::SSH::Perl::Key::DSA,BDFOY,c
 Net::SSH::Perl::Key::DSA,BTROTT,c
 Net::SSH::Perl::Key::DSA,DBROBINS,c
@@ -421602,6 +421608,12 @@ Net::SSH::Perl::Util::Win32,SCHWIGON,f
 Net::SSH::Perl::Util::Win32,SYMX,c
 Net::SSH::Perl::Util::Win32,TURNSTEP,c
 Net::SSH::Perl::WithSocks,RKINYON,f
+Net::SSH::Perl::_ProxyCommand,BDFOY,c
+Net::SSH::Perl::_ProxyCommand,BTROTT,c
+Net::SSH::Perl::_ProxyCommand,DBROBINS,c
+Net::SSH::Perl::_ProxyCommand,SCHWIGON,f
+Net::SSH::Perl::_ProxyCommand,SYMX,c
+Net::SSH::Perl::_ProxyCommand,TURNSTEP,c
 Net::SSH::Putty,ARFREITAS,f
 Net::SSH::Tunnel,SYAGI,f
 Net::SSH::W32Perl,SCOTTS,f
