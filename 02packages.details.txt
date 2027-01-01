@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278219
-Last-Updated: Fri, 01 Jan 2027 12:17:02 GMT
+Last-Updated: Fri, 01 Jan 2027 14:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -212698,7 +212698,7 @@ Proc::Hevy::Reader                undef  P/PR/PRAVUS/Proc-Lite-0.10.tar.gz
 Proc::Hevy::Writer                undef  P/PR/PRAVUS/Proc-Lite-0.10.tar.gz
 Proc::Info::Environment            0.01  M/MS/MSCHILLI/Proc-Info-Environment-0.01.tar.gz
 Proc::Info::Environment::Linux    undef  M/MS/MSCHILLI/Proc-Info-Environment-0.01.tar.gz
-Proc::InvokeEditor                 1.14  M/MS/MSTEVENS/Proc-InvokeEditor-1.14.tar.gz
+Proc::InvokeEditor                 1.15  M/MS/MSTEVENS/Proc-InvokeEditor-1.15.tar.gz
 Proc::JobQueue                    0.903  M/MU/MUIR/modules/Proc-JobQueue-0.903.tar.gz
 Proc::JobQueue::BackgroundQueue   undef  M/MU/MUIR/modules/Proc-JobQueue-0.903.tar.gz
 Proc::JobQueue::Command           undef  M/MU/MUIR/modules/Proc-JobQueue-0.903.tar.gz
