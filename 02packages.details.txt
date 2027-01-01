@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278219
-Last-Updated: Fri, 01 Jan 2027 14:17:02 GMT
+Line-Count:   278220
+Last-Updated: Fri, 01 Jan 2027 15:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -14482,6 +14482,7 @@ App::plasm::run                    0.03  P/PL/PLICEASE/App-plasm-0.03.tar.gz
 App::plasm::wat                    0.03  P/PL/PLICEASE/App-plasm-0.03.tar.gz
 App::PlatformInfo                 0.006  P/PE/PERLANCAR/App-PlatformInfo-0.006.tar.gz
 App::PlatformMatchUtils           0.001  P/PE/PERLANCAR/App-PlatformMatchUtils-0.001.tar.gz
+App::Platine                       0.01  P/PH/PHILOU/App-Platine-0.01.tar.gz
 App::Plex::Archiver                0.01  P/PD/PDURDEN/App-Plex-Archiver-0.01.tar.gz
 App::plmetrics                     0.06  B/BA/BAYASHI/App-plmetrics-0.06.tar.gz
 App::plockf                        0.05  S/SR/SREZIC/App-plockf-0.05.tar.gz
