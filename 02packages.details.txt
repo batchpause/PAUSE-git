@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278219
-Last-Updated: Fri, 01 Jan 2027 08:17:01 GMT
+Last-Updated: Fri, 01 Jan 2027 08:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -77901,10 +77901,10 @@ Faster::Maths                      0.02  P/PE/PEVANS/Faster-Maths-0.02.tar.gz
 FastGlob                            1.6  A/AT/ATOOMIC/FastGlob-1.6.tar.gz
 FASTX::Abi                       v1.0.1  P/PR/PROCH/FASTX-Abi-1.0.1.tar.gz
 FASTX::PE                        v1.5.1  P/PR/PROCH/FASTX-Reader-1.5.1.tar.gz
-FASTX::Reader                    1.17.0  P/PR/PROCH/FASTX-Reader-1.17.0.tar.gz
-FASTX::ReaderPaired              1.17.0  P/PR/PROCH/FASTX-Reader-1.17.0.tar.gz
-FASTX::ScriptHelper              1.17.0  P/PR/PROCH/FASTX-Reader-1.17.0.tar.gz
-FASTX::Seq                       1.17.0  P/PR/PROCH/FASTX-Reader-1.17.0.tar.gz
+FASTX::Reader                    1.18.0  P/PR/PROCH/FASTX-Reader-1.18.0.tar.gz
+FASTX::ReaderPaired              1.18.0  P/PR/PROCH/FASTX-Reader-1.18.0.tar.gz
+FASTX::ScriptHelper              1.18.0  P/PR/PROCH/FASTX-Reader-1.18.0.tar.gz
+FASTX::Seq                       1.18.0  P/PR/PROCH/FASTX-Reader-1.18.0.tar.gz
 FASTX::sw                        v1.0.1  P/PR/PROCH/FASTX-Abi-1.0.1.tar.gz
 FASTX::XS                      0.000004  P/PR/PROCH/FASTX-XS-0.0.4.tar.gz
 Fatal                              2.37  T/TO/TODDR/autodie-2.37.tar.gz
@@ -212871,8 +212871,8 @@ Process::SubProcess::Group        undef  B/BO/BODOLFO/Process-SubProcess-2.1.12.
 Process::SubProcess::Pool         undef  B/BO/BODOLFO/Process-SubProcess-2.1.12.tar.gz
 Process::Sudo                     1.001  R/RP/RPAUL/Process-Sudo-1.001.tar.gz
 Process::YAML                      0.04  S/SM/SMUELLER/Process-YAML-0.04.tar.gz
-Proch::N50                        1.7.2  P/PR/PROCH/Proch-N50-1.7.2.tar.gz
-Proch::Seqfu                      1.7.2  P/PR/PROCH/Proch-N50-1.7.2.tar.gz
+Proch::N50                        1.7.3  P/PR/PROCH/Proch-N50-1.7.3.tar.gz
+Proch::Seqfu                      1.7.3  P/PR/PROCH/Proch-N50-1.7.3.tar.gz
 Proclet                            0.35  K/KA/KAZEBURO/Proclet-0.35.tar.gz
 Proclet::Declare                  undef  K/KA/KAZEBURO/Proclet-0.35.tar.gz
 ProductShotAI::SiteKit         0.001000  B/BA/BAIWEI/ProductShotAI-SiteKit-0.1.0.tar.gz
