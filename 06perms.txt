@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685581
+Line-Count:  685589
 Written-By:  PAUSE version 1.005
-Date:        Fri, 01 Jan 2027 19:55:34 GMT
+Date:        Fri, 01 Jan 2027 20:29:30 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -580574,6 +580574,10 @@ SNMP::Info::Layer3::Lancom,CVICENTE,c
 SNMP::Info::Layer3::Lancom,EMILLER,c
 SNMP::Info::Layer3::Lancom,MAXB,c
 SNMP::Info::Layer3::Lancom,OLIVER,f
+SNMP::Info::Layer3::LancomSX,CVICENTE,c
+SNMP::Info::Layer3::LancomSX,EMILLER,c
+SNMP::Info::Layer3::LancomSX,MAXB,c
+SNMP::Info::Layer3::LancomSX,OLIVER,f
 SNMP::Info::Layer3::Lantronix,CVICENTE,c
 SNMP::Info::Layer3::Lantronix,EMILLER,c
 SNMP::Info::Layer3::Lantronix,MAXB,c
@@ -580782,6 +580786,10 @@ SNMP::Info::Layer7::Synology,CVICENTE,c
 SNMP::Info::Layer7::Synology,EMILLER,c
 SNMP::Info::Layer7::Synology,MAXB,c
 SNMP::Info::Layer7::Synology,OLIVER,f
+SNMP::Info::Layer7::Viptela,CVICENTE,c
+SNMP::Info::Layer7::Viptela,EMILLER,c
+SNMP::Info::Layer7::Viptela,MAXB,c
+SNMP::Info::Layer7::Viptela,OLIVER,f
 SNMP::Info::MAU,CVICENTE,c
 SNMP::Info::MAU,EMILLER,c
 SNMP::Info::MAU,MAXB,c
