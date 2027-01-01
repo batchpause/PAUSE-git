@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278214
-Last-Updated: Fri, 01 Jan 2027 19:41:02 GMT
+Line-Count:   278216
+Last-Updated: Fri, 01 Jan 2027 19:54:19 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -125369,7 +125369,6 @@ JSON::YAJL                         0.10  L/LB/LBROCARD/JSON-YAJL-0.10.tar.gz
 JSON::YAJL::Generator              0.10  L/LB/LBROCARD/JSON-YAJL-0.10.tar.gz
 JSON::YAJL::Parser                 0.10  L/LB/LBROCARD/JSON-YAJL-0.10.tar.gz
 JSON::YY                           0.09  E/EG/EGOR/JSON-YY-0.09.tar.gz
-JSON::YY::Doc                      0.06  E/EG/EGOR/JSON-YY-0.06.tar.gz
 JSON_File                         0.004  G/GE/GETTY/JSON_File-0.004.tar.gz
 JSON_minify                         1.1  R/RC/RCOSCALI/JSON_minify-1.1.tar.gz
 JSONAPI::Document                   2.4  Z/ZI/ZIALI/JSONAPI-Document-2.4.tar.gz
@@ -132457,6 +132456,9 @@ Lingua::Zompist::Cadhinor          0.92  P/PN/PNE/Lingua-Zompist-Cadhinor-0.92.t
 Lingua::Zompist::Cuezi             0.01  P/PN/PNE/Lingua-Zompist-Cuezi-0.01.tar.gz
 Lingua::Zompist::Kebreni           0.90  P/PN/PNE/Lingua-Zompist-Kebreni-0.90.tar.gz
 Lingua::Zompist::Verdurian         0.91  P/PN/PNE/Lingua-Zompist-Verdurian-0.91.tar.gz
+LinguINI                          1.001  B/BR/BRIANDFOY/LinguINI-1.001.tar.gz
+LinguINI::Lint                    1.001  B/BR/BRIANDFOY/LinguINI-1.001.tar.gz
+LinguINI::Writer                  1.001  B/BR/BRIANDFOY/LinguINI-1.001.tar.gz
 Lingy                          0.001019  I/IN/INGY/Lingy-0.1.19.tar.gz
 Lingy::Atom                       undef  I/IN/INGY/Lingy-0.1.19.tar.gz
 Lingy::Base                       undef  I/IN/INGY/Lingy-0.1.1.tar.gz
