@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278219
-Last-Updated: Fri, 01 Jan 2027 10:17:02 GMT
+Last-Updated: Fri, 01 Jan 2027 11:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -219234,7 +219234,7 @@ Robotics::Tecan::Genesis::Liha    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.
 Robotics::Tecan::Genesis::Roma    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Genesis::Session undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Server            0.22  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
-Robots::Validate                 v0.6.3  R/RR/RRWO/Robots-Validate-v0.6.3.tar.gz
+Robots::Validate                 v0.6.4  R/RR/RRWO/Robots-Validate-v0.6.4.tar.gz
 Rocket::Touchdown                  0.04  L/LN/LNATION/Rocket-Touchdown-0.04.tar.gz
 Rocket::Touchdown::CLI             0.04  L/LN/LNATION/Rocket-Touchdown-0.04.tar.gz
 Rocket::Touchdown::CLI::Craft      0.04  L/LN/LNATION/Rocket-Touchdown-0.04.tar.gz
