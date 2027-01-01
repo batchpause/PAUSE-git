@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278214
-Last-Updated: Fri, 01 Jan 2027 15:54:23 GMT
+Last-Updated: Fri, 01 Jan 2027 16:54:16 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -125095,8 +125095,8 @@ JSON::Pointer                      0.07  Z/ZI/ZIGOROU/JSON-Pointer-0.07.tar.gz
 JSON::Pointer::Context             0.07  Z/ZI/ZIGOROU/JSON-Pointer-0.07.tar.gz
 JSON::Pointer::Exception           0.07  Z/ZI/ZIGOROU/JSON-Pointer-0.07.tar.gz
 JSON::Pointer::Extend              0.02  V/VR/VRAG/JSON-Pointer-Extend-0.02.tar.gz
-JSON::Pointer::Marpa             v1.0.3  S/SV/SVW/JSON-Pointer-Marpa-v1.0.3.tar.gz
-JSON::Pointer::Marpa::Semantics   undef  S/SV/SVW/JSON-Pointer-Marpa-v1.0.3.tar.gz
+JSON::Pointer::Marpa             v1.0.4  S/SV/SVW/JSON-Pointer-Marpa-v1.0.4.tar.gz
+JSON::Pointer::Marpa::Semantics  v1.0.4  S/SV/SVW/JSON-Pointer-Marpa-v1.0.4.tar.gz
 JSON::Pointer::Syntax              0.07  Z/ZI/ZIGOROU/JSON-Pointer-0.07.tar.gz
 JSON::PP                           4.19  I/IS/ISHIGAKI/JSON-PP-4.19.tar.gz
 JSON::PP5005                       1.10  M/MA/MAKAMAKA/JSON-2.27.tar.gz
