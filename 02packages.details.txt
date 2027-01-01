@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278214
-Last-Updated: Fri, 01 Jan 2027 17:41:02 GMT
+Last-Updated: Fri, 01 Jan 2027 19:29:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -76908,7 +76908,7 @@ ExtUtils::MakeMaker::Attributes   0.001  D/DB/DBOOK/ExtUtils-MakeMaker-Attribute
 ExtUtils::MakeMaker::BigHelper     0.92  E/ED/EDGEWISE/ExtUtils-MakeMaker-BigHelper-0.92.tar.gz
 ExtUtils::MakeMaker::charstar      7.78  B/BI/BINGOS/ExtUtils-MakeMaker-7.78.tar.gz
 ExtUtils::MakeMaker::Config        7.78  B/BI/BINGOS/ExtUtils-MakeMaker-7.78.tar.gz
-ExtUtils::MakeMaker::CPANfile      0.12  I/IS/ISHIGAKI/ExtUtils-MakeMaker-CPANfile-0.12.tar.gz
+ExtUtils::MakeMaker::CPANfile      0.13  I/IS/ISHIGAKI/ExtUtils-MakeMaker-CPANfile-0.13.tar.gz
 ExtUtils::MakeMaker::Dist::Zilla::Develop 0.03  D/DO/DOY/ExtUtils-MakeMaker-Dist-Zilla-Develop-0.03.tar.gz
 ExtUtils::MakeMaker::Extensions   0.001  R/RE/REHSACK/ExtUtils-MakeMaker-Extensions-0.001.tar.gz
 ExtUtils::MakeMaker::JSONMETA     7.001  R/RJ/RJBS/JSON-CPAN-Meta-7.001.tar.gz
@@ -203886,7 +203886,7 @@ Pegex::Tree::Wrap                 undef  I/IN/INGY/Pegex-0.75.tar.gz
 Pegex::vCard                       0.05  I/IN/INGY/Pegex-vCard-0.05.tar.gz
 Pegex::vCard::Data                undef  I/IN/INGY/Pegex-vCard-0.05.tar.gz
 Pegex::vCard::Grammar             undef  I/IN/INGY/Pegex-vCard-0.05.tar.gz
-PeGS::PDF                         0.103  B/BR/BRIANDFOY/PeGS-PDF-0.103.tar.gz
+PeGS::PDF                         0.104  B/BR/BRIANDFOY/PeGS-PDF-0.104.tar.gz
 Pen                               undef  T/TQ/TQISJIM/HTML-Pen-1_01.tar.gz
 Penguin                            3.00  F/FS/FSG/Penguin-3.00.tar.gz
 Penguin::Channel::TCP             undef  F/FS/FSG/Penguin-3.00.tar.gz
@@ -276004,7 +276004,7 @@ Xymon::Server                      0.02  D/DA/DAVIDP/Xymon-Server-0.02.tar.gz
 Xymon::Server::ExcelOutages        0.03  D/DA/DAVIDP/Xymon-Server-ExcelOutages-0.03.tar.gz
 Xymon::Server::History             0.20  D/DA/DAVIDP/Xymon-Server-History-0.20.tar.gz
 Xymon::Server::Status              0.01  D/DA/DAVIDP/Xymon-Server-Status-0.01.tar.gz
-XYPoint                           0.103  B/BR/BRIANDFOY/PeGS-PDF-0.103.tar.gz
+XYPoint                           0.104  B/BR/BRIANDFOY/PeGS-PDF-0.104.tar.gz
 y2k                                 0.1  M/MS/MSCHWERN/D-oh-Year-0.06.tar.gz
 YA::CLI                           0.007  W/WA/WATERKIP/YA-CLI-0.007.tar.gz
 YA::CLI::ActionRole               0.007  W/WA/WATERKIP/YA-CLI-0.007.tar.gz
