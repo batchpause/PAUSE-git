@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278219
-Last-Updated: Fri, 01 Jan 2027 08:54:40 GMT
+Last-Updated: Fri, 01 Jan 2027 10:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -69076,7 +69076,7 @@ Dist::Milla                    1.000022  M/MI/MIYAGAWA/Dist-Milla-v1.0.22.tar.gz
 Dist::Milla::App               1.000022  M/MI/MIYAGAWA/Dist-Milla-v1.0.22.tar.gz
 Dist::PolicyFiles                  0.09  K/KL/KLAUSRIN/Dist-PolicyFiles-0.09.tar.gz
 Dist::Setup                        0.18  M/MA/MATHIAS/Dist-Setup/Dist-Setup-0.18.tar.gz
-Dist::Starter                    v0.3.0  S/SV/SVW/Dist-Starter-v0.3.0.tar.gz
+Dist::Starter                    v0.4.0  S/SV/SVW/Dist-Starter-v0.4.0.tar.gz
 Dist::Starter::Context           v0.1.0  S/SV/SVW/Dist-Starter-v0.1.0.tar.gz
 Dist::Starter::Exception         v0.1.0  S/SV/SVW/Dist-Starter-v0.1.0.tar.gz
 Dist::Surveyor                    0.023  D/DB/DBOOK/Dist-Surveyor-0.023.tar.gz
