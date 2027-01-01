@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278220
-Last-Updated: Fri, 01 Jan 2027 02:29:02 GMT
+Last-Updated: Fri, 01 Jan 2027 03:41:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203375,7 +203375,7 @@ PDL::IO::HDF5::Group              undef  E/ET/ETJ/PDL-IO-HDF5-0.762.tar.gz
 PDL::IO::HDF5::tkview             undef  E/ET/ETJ/PDL-IO-HDF5-0.762.tar.gz
 PDL::IO::IDL                      2.099  E/ET/ETJ/PDL-IO-IDL-2.099.tar.gz
 PDL::IO::Image                    1.001  K/KM/KMX/PDL-IO-Image-1.001.tar.gz
-PDL::IO::Matlab                   0.010  E/ET/ETJ/PDL-IO-Matlab-0.010.tar.gz
+PDL::IO::Matlab                   0.011  E/ET/ETJ/PDL-IO-Matlab-0.011.tar.gz
 PDL::IO::MDIF                     undef  E/EW/EWHEELER/PDL-IO-Touchstone-1.016.tar.gz
 PDL::IO::Misc                     undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::IO::NDF                       1.07  G/GS/GSB/PDL-IO-NDF-1.07.tar.gz
