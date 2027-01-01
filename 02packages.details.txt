@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278219
-Last-Updated: Fri, 01 Jan 2027 07:54:40 GMT
+Last-Updated: Fri, 01 Jan 2027 08:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -11357,7 +11357,7 @@ App::gimpgitbuild::Command::env v0.32.1  S/SH/SHLOMIF/App-gimpgitbuild-0.32.1.ta
 App::gimpgitbuild::Command::runenv v0.32.1  S/SH/SHLOMIF/App-gimpgitbuild-0.32.1.tar.gz
 App::gist                          0.16  A/AL/ALEXBIO/App-gist-0.16.tar.gz
 App::gist::Auth                    0.16  A/AL/ALEXBIO/App-gist-0.16.tar.gz
-App::Git::Autofixup               0.005  T/TO/TORBIAK/App-Git-Autofixup-0.005.tar.gz
+App::Git::Autofixup            0.005001  T/TO/TORBIAK/App-Git-Autofixup-0.005001.tar.gz
 App::git::clean_forge_fork        0.007  S/SP/SPWHITTON/API-GitForge-0.007.tar.gz
 App::git::clean_forge_repo        0.007  S/SP/SPWHITTON/API-GitForge-0.007.tar.gz
 App::git::hub                  0.001005  I/IN/INGY/App-git-hub-0.1.5.tar.gz
