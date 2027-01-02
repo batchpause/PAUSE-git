@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685621
+Line-Count:  685622
 Written-By:  PAUSE version 1.005
-Date:        Sat, 02 Jan 2027 08:41:22 GMT
+Date:        Sat, 02 Jan 2027 09:55:35 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -647382,6 +647382,7 @@ Vertigan::Logging,VERTIGAN,f
 Vertigan::SVG,VERTIGAN,f
 Vertigan::String,VERTIGAN,f
 Vertigan::Web,VERTIGAN,f
+Vertigan::Web::CGI,VERTIGAN,f
 Vertigan::Web::Client,VERTIGAN,f
 Vertigan::Web::FCGI,VERTIGAN,f
 Vertigan::Web::Request,VERTIGAN,f
