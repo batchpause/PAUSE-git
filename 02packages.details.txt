@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278244
-Last-Updated: Sat, 02 Jan 2027 13:41:01 GMT
+Last-Updated: Sat, 02 Jan 2027 14:17:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -41939,7 +41939,7 @@ Cfwp::fio                          0.04  C/CC/CCCACHE/Cfwp-fio-0.04.tar.gz
 cgh_analysis                        1.9  C/CJ/CJONES/Microarray-0.45c.zip
 cgh_plot                            1.9  C/CJ/CJONES/Microarray-0.45c.zip
 CGI                                5.02  L/LE/LEEJO/CGI-5.02.tar.gz
-CGI::ACL                           0.10  N/NH/NHORNE/CGI-ACL-0.10.tar.gz
+CGI::ACL                           0.11  N/NH/NHORNE/CGI-ACL-0.11.tar.gz
 CGI::AIS::Session                  0.02  D/DA/DAVIDNICO/CGI-AIS-Session-0.02.tar.gz
 CGI::Ajax                         0.707  B/BP/BPEDERSE/CGI-Ajax-0.707.tar.gz
 CGI::Alert                         2.09  E/ES/ESM/CGI-Alert-2.09.tar.gz
@@ -219251,7 +219251,7 @@ Robotics::Tecan::Genesis::Liha    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.
 Robotics::Tecan::Genesis::Roma    undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Genesis::Session undef  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
 Robotics::Tecan::Server            0.22  J/JC/JCLINE/Robotics-023/Robotics-0.23.tar.bz2
-Robots::Validate                 v0.6.4  R/RR/RRWO/Robots-Validate-v0.6.4.tar.gz
+Robots::Validate                 v0.6.5  R/RR/RRWO/Robots-Validate-v0.6.5.tar.gz
 Rocket::Touchdown                  0.04  L/LN/LNATION/Rocket-Touchdown-0.04.tar.gz
 Rocket::Touchdown::CLI             0.04  L/LN/LNATION/Rocket-Touchdown-0.04.tar.gz
 Rocket::Touchdown::CLI::Craft      0.04  L/LN/LNATION/Rocket-Touchdown-0.04.tar.gz
