@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278240
-Last-Updated: Sat, 02 Jan 2027 09:54:19 GMT
+Last-Updated: Sat, 02 Jan 2027 10:17:01 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -246572,9 +246572,9 @@ Text::Label::Prepender              1.0  T/TB/TBONE/Text-Label-Prepender-1.0.tar
 Text::LangTag                     undef  M/MH/MHOSKEN/SIL-Shoe-1.37.tar.gz
 Text::Language::Guess              0.02  M/MS/MSCHILLI/Text-Language-Guess-0.02.tar.gz
 Text::LAS::Parser                  0.01  K/KY/KYOMAIODP/Text-LAS-Parser-0.01.tar.gz
-Text::Layout                      0.045  J/JV/JV/Text-Layout-0.045.tar.gz
-Text::Layout::FontConfig          0.045  J/JV/JV/Text-Layout-0.045.tar.gz
-Text::Layout::FontDescriptor      0.045  J/JV/JV/Text-Layout-0.045.tar.gz
+Text::Layout                      0.046  J/JV/JV/Text-Layout-0.046.tar.gz
+Text::Layout::FontConfig          0.046  J/JV/JV/Text-Layout-0.046.tar.gz
+Text::Layout::FontDescriptor      0.046  J/JV/JV/Text-Layout-0.046.tar.gz
 Text::Levenshtein                  0.15  N/NE/NEILB/Text-Levenshtein-0.15.tar.gz
 Text::Levenshtein::BV              0.08  W/WO/WOLLMERS/Text-Levenshtein-BV-0.08.tar.gz
 Text::Levenshtein::Damerau         0.41  U/UG/UGEXE/Text-Levenshtein-Damerau-0.41.tar.gz
