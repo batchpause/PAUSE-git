@@ -3,9 +3,9 @@ Description: CSV file of upload permission to the CPAN per namespace
     best-permission is one of "m" for "modulelist", "f" for
     "first-come", "c" for "co-maint"
 Columns:     package,userid,best-permission
-Line-Count:  685623
+Line-Count:  685625
 Written-By:  PAUSE version 1.005
-Date:        Sat, 02 Jan 2027 10:55:38 GMT
+Date:        Sat, 02 Jan 2027 11:29:28 GMT
 
 A,ADAMK,f
 A1z::HTML5::Template,CEEJAY,f
@@ -17269,12 +17269,14 @@ App::FargateStack::Checker,BIGFOOT,f
 App::FargateStack::CloudTrail,BIGFOOT,f
 App::FargateStack::Constants,BIGFOOT,f
 App::FargateStack::CreateStack,BIGFOOT,f
+App::FargateStack::Help,BIGFOOT,f
 App::FargateStack::Image,BIGFOOT,f
 App::FargateStack::Init,BIGFOOT,f
 App::FargateStack::Logs,BIGFOOT,f
 App::FargateStack::Ownership,BIGFOOT,f
 App::FargateStack::Pod,BIGFOOT,f
 App::FargateStack::Route53,BIGFOOT,f
+App::FargateStack::Schedule,BIGFOOT,f
 App::Fasops,WANGQ,f
 App::Fasops::Command::axt2fas,WANGQ,f
 App::Fasops::Command::check,WANGQ,f
