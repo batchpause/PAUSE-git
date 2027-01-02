@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278249
-Last-Updated: Sat, 02 Jan 2027 14:41:02 GMT
+Last-Updated: Sat, 02 Jan 2027 14:54:20 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -203253,13 +203253,13 @@ PDL::Filter::LinSmooth            undef  E/ET/ETJ/PDL-Filter-2.098.tar.gz
 PDL::Filter::SavGol               undef  E/ET/ETJ/PDL-Filter-2.098.tar.gz
 PDL::Finance::TA                  0.010  V/VI/VIKAS/PDL-Finance-TA-0.010.tar.gz
 PDL::Finance::Talib               0.009  K/KM/KMX/PDL-Finance-Talib-0.009.tar.gz
-PDL::Fit                          2.101  E/ET/ETJ/PDL-Fit-2.101.tar.gz
-PDL::Fit::Gaussian                undef  E/ET/ETJ/PDL-Fit-2.101.tar.gz
+PDL::Fit                          2.102  E/ET/ETJ/PDL-Fit-2.102.tar.gz
+PDL::Fit::Gaussian                undef  E/ET/ETJ/PDL-Fit-2.102.tar.gz
 PDL::Fit::Levmar                 0.0111  E/ET/ETJ/PDL-Fit-Levmar-0.0111.tar.gz
 PDL::Fit::Levmar::Func           0.0103  E/ET/ETJ/PDL-Fit-Levmar-0.0111.tar.gz
-PDL::Fit::Linfit                  undef  E/ET/ETJ/PDL-Fit-2.101.tar.gz
-PDL::Fit::LM                      undef  E/ET/ETJ/PDL-Fit-2.101.tar.gz
-PDL::Fit::Polynomial              undef  E/ET/ETJ/PDL-Fit-2.101.tar.gz
+PDL::Fit::Linfit                  undef  E/ET/ETJ/PDL-Fit-2.102.tar.gz
+PDL::Fit::LM                      undef  E/ET/ETJ/PDL-Fit-2.102.tar.gz
+PDL::Fit::Polynomial              undef  E/ET/ETJ/PDL-Fit-2.102.tar.gz
 PDL::Func                         undef  E/ET/ETJ/PDL-2.106.tar.gz
 PDL::FuncND                        0.13  D/DJ/DJERIUS/PDL-FuncND-0.13.tar.gz
 PDL::GA                            0.08  M/MO/MOOCOW/PDL-GA-0.08.tar.gz
