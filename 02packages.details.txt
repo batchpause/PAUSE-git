@@ -5,7 +5,7 @@ Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
 Line-Count:   278231
-Last-Updated: Sat, 02 Jan 2027 03:54:11 GMT
+Last-Updated: Sat, 02 Jan 2027 04:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -244298,13 +244298,13 @@ Test::Mail                         0.06  S/SK/SKUD/Test-Mail-0.06.tar.gz
 Test::Manifest                    2.026  B/BR/BRIANDFOY/Test-Manifest-2.026.tar.gz
 Test::ManyParams                   0.10  B/BI/BIGJ/Test-ManyParams-0.10.tar.gz
 Test::Map::Tube                  v5.2.2  M/MA/MANWAR/Map-Tube-v5.2.2.tar.gz
-Test::MasterData::Declare          0.02  M/MA/MACOPY/Test-MasterData-Declare-0.02.tar.gz
-Test::MasterData::Declare::Compare::RowCustrom undef  M/MA/MACOPY/Test-MasterData-Declare-0.02.tar.gz
-Test::MasterData::Declare::Compare::RowHash undef  M/MA/MACOPY/Test-MasterData-Declare-0.02.tar.gz
-Test::MasterData::Declare::CompareRow undef  M/MA/MACOPY/Test-MasterData-Declare-0.02.tar.gz
-Test::MasterData::Declare::Reader undef  M/MA/MACOPY/Test-MasterData-Declare-0.02.tar.gz
-Test::MasterData::Declare::Row    undef  M/MA/MACOPY/Test-MasterData-Declare-0.02.tar.gz
-Test::MasterData::Declare::Runner undef  M/MA/MACOPY/Test-MasterData-Declare-0.02.tar.gz
+Test::MasterData::Declare          0.03  M/MA/MACOPY/Test-MasterData-Declare-0.03.tar.gz
+Test::MasterData::Declare::Compare::RowCustrom undef  M/MA/MACOPY/Test-MasterData-Declare-0.03.tar.gz
+Test::MasterData::Declare::Compare::RowHash undef  M/MA/MACOPY/Test-MasterData-Declare-0.03.tar.gz
+Test::MasterData::Declare::CompareRow undef  M/MA/MACOPY/Test-MasterData-Declare-0.03.tar.gz
+Test::MasterData::Declare::Reader undef  M/MA/MACOPY/Test-MasterData-Declare-0.03.tar.gz
+Test::MasterData::Declare::Row    undef  M/MA/MACOPY/Test-MasterData-Declare-0.03.tar.gz
+Test::MasterData::Declare::Runner undef  M/MA/MACOPY/Test-MasterData-Declare-0.03.tar.gz
 Test::MaxMind::DB::Common::Data 0.040001  M/MA/MAXMIND/MaxMind-DB-Common-0.040001.tar.gz
 Test::MaxMind::DB::Common::Util 0.040001  M/MA/MAXMIND/MaxMind-DB-Common-0.040001.tar.gz
 Test::MBD                          0.58  B/BD/BDUGGAN/Module-Build-Database-0.58.tar.gz
