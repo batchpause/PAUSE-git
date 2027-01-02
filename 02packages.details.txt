@@ -4,8 +4,8 @@ Description:  Package names found in directory $CPAN/authors/id/
 Columns:      package name, version, path
 Intended-For: Automated fetch routines, namespace documentation.
 Written-By:   PAUSE version 1.005
-Line-Count:   278234
-Last-Updated: Sat, 02 Jan 2027 08:29:02 GMT
+Line-Count:   278239
+Last-Updated: Sat, 02 Jan 2027 08:41:02 GMT
 
 A1z::Html                          0.04  C/CE/CEEJAY/A1z-Html-0.04.tar.gz
 A1z::HTML5::Template               0.22  C/CE/CEEJAY/A1z-HTML5-Template-0.22.tar.gz
@@ -233324,14 +233324,14 @@ SPVM::Compress::Raw::Zlib::Inflate undef  K/KI/KIMOTO/SPVM-Compress-Raw-Zlib-0.0
 SPVM::Compress::Raw::Zlib::Z_stream undef  K/KI/KIMOTO/SPVM-Compress-Raw-Zlib-0.010.tar.gz
 SPVM::Countable                   undef  K/KI/KIMOTO/SPVM-0.990218.tar.gz
 SPVM::Cwd                         undef  K/KI/KIMOTO/SPVM-File-Spec-0.094.tar.gz
-SPVM::DBI                         0.008  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
-SPVM::DBI::BindData::Blob         undef  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
-SPVM::DBI::Constant               undef  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
+SPVM::DBI                         0.009  K/KI/KIMOTO/SPVM-DBI-0.009.tar.gz
+SPVM::DBI::BindData::Blob         undef  K/KI/KIMOTO/SPVM-DBI-0.009.tar.gz
+SPVM::DBI::Constant               undef  K/KI/KIMOTO/SPVM-DBI-0.009.tar.gz
 SPVM::DBI::Data                   undef  K/KI/KIMOTO/SPVM-DBI-0.004.tar.gz
 SPVM::DBI::Db                     undef  K/KI/KIMOTO/SPVM-DBI-0.003.tar.gz
 SPVM::DBI::Dr                     undef  K/KI/KIMOTO/SPVM-DBI-0.003.tar.gz
-SPVM::DBI::Error::SQLState        undef  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
-SPVM::DBI::St                     undef  K/KI/KIMOTO/SPVM-DBI-0.008.tar.gz
+SPVM::DBI::Error::SQLState        undef  K/KI/KIMOTO/SPVM-DBI-0.009.tar.gz
+SPVM::DBI::St                     undef  K/KI/KIMOTO/SPVM-DBI-0.009.tar.gz
 SPVM::Digest::MD5                 1.010  K/KI/KIMOTO/SPVM-Digest-MD5-1.010.tar.gz
 SPVM::Digest::SHA                 0.073  K/KI/KIMOTO/SPVM-Digest-SHA-0.073.tar.gz
 SPVM::Dist                        undef  K/KI/KIMOTO/SPVM-0.990218.tar.gz
@@ -255672,6 +255672,11 @@ Vertigan::File::Util           0.000007  V/VE/VERTIGAN/Vertigan-File-v0.0.7.tar.
 Vertigan::Logging              0.001000  V/VE/VERTIGAN/Vertigan-Logging-0.1.0.tar.gz
 Vertigan::String               0.000007  V/VE/VERTIGAN/Vertigan-String-0.0.7.tar.gz
 Vertigan::SVG                  0.000007  V/VE/VERTIGAN/Vertigan-SVG-0.0.7.tar.gz
+Vertigan::Web                  0.000007  V/VE/VERTIGAN/Vertigan-Web-0.0.7.tar.gz
+Vertigan::Web::Client          0.000007  V/VE/VERTIGAN/Vertigan-Web-0.0.7.tar.gz
+Vertigan::Web::FCGI            0.000007  V/VE/VERTIGAN/Vertigan-Web-0.0.7.tar.gz
+Vertigan::Web::Request         0.000007  V/VE/VERTIGAN/Vertigan-Web-0.0.7.tar.gz
+Vertigan::Web::Server          0.000007  V/VE/VERTIGAN/Vertigan-Web-0.0.7.tar.gz
 vFeed                              0.12  G/GO/GOMOR/vFeed-0.12.tar.gz
 vFeed::DB                         undef  G/GO/GOMOR/vFeed-0.12.tar.gz
 vFeed::Log                        undef  G/GO/GOMOR/vFeed-0.12.tar.gz
